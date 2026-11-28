@@ -7,6 +7,7 @@ import {VIDEOS3D} from '../videos3d';
 import {Video3D, durationFrames3D} from './three/Video3D';
 import {VideoMix, durationFramesMix} from './mix/VideoMix';
 import {VIDEOSMIX} from '../videosmix';
+import {ProfilePic} from './ProfilePic';
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -30,5 +31,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={cfg.id} id={cfg.id} component={VideoMix} durationInFrames={durationFramesMix(cfg)} fps={30}
         width={1080} height={1920} defaultProps={{config: cfg}} />
     ))}
+    <Composition id="pdp" component={ProfilePic} durationInFrames={60} fps={30} width={1080} height={1080}
+      defaultProps={{action: 'present' as const, bg: 'dark' as const}} />
   </>
 );
