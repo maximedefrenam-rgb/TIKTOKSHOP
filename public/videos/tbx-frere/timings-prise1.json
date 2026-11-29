@@ -1,0 +1,351 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.058,
+   "end": 0.068
+  },
+  {
+   "word": "mais",
+   "start": 0.095,
+   "end": 0.203
+  },
+  {
+   "word": "allô",
+   "start": 0.237,
+   "end": 0.542
+  },
+  {
+   "word": "t'as",
+   "start": 0.576,
+   "end": 0.814
+  },
+  {
+   "word": "encore",
+   "start": 0.833,
+   "end": 0.949
+  },
+  {
+   "word": "aucune",
+   "start": 0.983,
+   "end": 1.22
+  },
+  {
+   "word": "idée",
+   "start": 1.265,
+   "end": 1.39
+  },
+  {
+   "word": "de",
+   "start": 1.401,
+   "end": 1.424
+  },
+  {
+   "word": "cadeau",
+   "start": 1.464,
+   "end": 1.695
+  },
+  {
+   "word": "pour",
+   "start": 1.708,
+   "end": 1.763
+  },
+  {
+   "word": "ton",
+   "start": 1.78,
+   "end": 1.831
+  },
+  {
+   "word": "petit",
+   "start": 1.864,
+   "end": 2.034
+  },
+  {
+   "word": "frère",
+   "start": 2.057,
+   "end": 2.305
+  },
+  {
+   "word": "La",
+   "start": 2.592,
+   "end": 2.603
+  },
+  {
+   "word": "montre",
+   "start": 2.643,
+   "end": 2.874
+  },
+  {
+   "word": "connectée",
+   "start": 2.916,
+   "end": 3.281
+  },
+  {
+   "word": "Toobur",
+   "start": 3.348,
+   "end": 4.23
+  },
+  {
+   "word": "il",
+   "start": 4.275,
+   "end": 4.365
+  },
+  {
+   "word": "décroche",
+   "start": 4.399,
+   "end": 4.636
+  },
+  {
+   "word": "ses",
+   "start": 4.67,
+   "end": 4.772
+  },
+  {
+   "word": "appels",
+   "start": 4.806,
+   "end": 4.975
+  },
+  {
+   "word": "au",
+   "start": 4.998,
+   "end": 5.043
+  },
+  {
+   "word": "poignet",
+   "start": 5.088,
+   "end": 5.45
+  },
+  {
+   "word": "ses",
+   "start": 5.599,
+   "end": 5.608
+  },
+  {
+   "word": "notifs",
+   "start": 5.658,
+   "end": 6.218
+  },
+  {
+   "word": "sa",
+   "start": 6.263,
+   "end": 6.353
+  },
+  {
+   "word": "musique",
+   "start": 6.387,
+   "end": 6.964
+  },
+  {
+   "word": "sur",
+   "start": 6.997,
+   "end": 7.099
+  },
+  {
+   "word": "un",
+   "start": 7.122,
+   "end": 7.167
+  },
+  {
+   "word": "écran",
+   "start": 7.235,
+   "end": 7.438
+  },
+  {
+   "word": "d'un",
+   "start": 7.506,
+   "end": 7.641
+  },
+  {
+   "word": "virgule",
+   "start": 7.692,
+   "end": 7.913
+  },
+  {
+   "word": "quatre-vingt-trois",
+   "start": 7.941,
+   "end": 8.489
+  },
+  {
+   "word": "pouces",
+   "start": 8.514,
+   "end": 8.794
+  },
+  {
+   "word": "plus",
+   "start": 8.985,
+   "end": 9.012
+  },
+  {
+   "word": "de",
+   "start": 9.057,
+   "end": 9.148
+  },
+  {
+   "word": "cent",
+   "start": 9.202,
+   "end": 9.419
+  },
+  {
+   "word": "modes",
+   "start": 9.453,
+   "end": 9.622
+  },
+  {
+   "word": "sport",
+   "start": 9.69,
+   "end": 10.097
+  },
+  {
+   "word": "le",
+   "start": 10.142,
+   "end": 10.233
+  },
+  {
+   "word": "sommeil",
+   "start": 10.283,
+   "end": 10.775
+  },
+  {
+   "word": "le",
+   "start": 10.798,
+   "end": 10.843
+  },
+  {
+   "word": "cardio",
+   "start": 10.901,
+   "end": 11.317
+  },
+  {
+   "word": "deuxième",
+   "start": 11.56,
+   "end": 11.75
+  },
+  {
+   "word": "au",
+   "start": 11.773,
+   "end": 11.818
+  },
+  {
+   "word": "classement",
+   "start": 11.847,
+   "end": 12.089
+  },
+  {
+   "word": "des",
+   "start": 12.123,
+   "end": 12.225
+  },
+  {
+   "word": "ventes",
+   "start": 12.265,
+   "end": 12.834
+  },
+  {
+   "word": "et",
+   "start": 12.897,
+   "end": 12.909
+  },
+  {
+   "word": "elle",
+   "start": 12.922,
+   "end": 12.976
+  },
+  {
+   "word": "retrouve",
+   "start": 13.031,
+   "end": 13.315
+  },
+  {
+   "word": "son",
+   "start": 13.349,
+   "end": 13.451
+  },
+  {
+   "word": "téléphone",
+   "start": 13.498,
+   "end": 14.264
+  },
+  {
+   "word": "chrono",
+   "start": 14.548,
+   "end": 14.675
+  },
+  {
+   "word": "minuteur",
+   "start": 14.733,
+   "end": 15.217
+  },
+  {
+   "word": "météo",
+   "start": 15.268,
+   "end": 15.624
+  },
+  {
+   "word": "réveil",
+   "start": 15.669,
+   "end": 16.031
+  },
+  {
+   "word": "et",
+   "start": 16.238,
+   "end": 16.256
+  },
+  {
+   "word": "il",
+   "start": 16.265,
+   "end": 16.283
+  },
+  {
+   "word": "règle",
+   "start": 16.328,
+   "end": 16.554
+  },
+  {
+   "word": "ses",
+   "start": 16.605,
+   "end": 16.758
+  },
+  {
+   "word": "alarmes",
+   "start": 16.791,
+   "end": 16.963
+  },
+  {
+   "word": "à",
+   "start": 16.996,
+   "end": 17.03
+  },
+  {
+   "word": "la",
+   "start": 17.052,
+   "end": 17.097
+  },
+  {
+   "word": "voix",
+   "start": 17.142,
+   "end": 17.369
+  },
+  {
+   "word": "panier",
+   "start": 17.535,
+   "end": 17.628
+  },
+  {
+   "word": "orange",
+   "start": 17.687,
+   "end": 18.238
+  },
+  {
+   "word": "FONCE",
+   "start": 18.306,
+   "end": 18.713
+  }
+ ],
+ "durationSec": 18.834,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 6
+ }
+}

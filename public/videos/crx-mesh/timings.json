@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "C'est",
+   "start": 0.127,
+   "end": 0.203
+  },
+  {
+   "word": "une",
+   "start": 0.22,
+   "end": 0.271
+  },
+  {
+   "word": "blague",
+   "start": 0.316,
+   "end": 0.61
+  },
+  {
+   "word": "Tu",
+   "start": 0.756,
+   "end": 0.851
+  },
+  {
+   "word": "lis",
+   "start": 0.902,
+   "end": 1.055
+  },
+  {
+   "word": "jamais",
+   "start": 1.094,
+   "end": 1.326
+  },
+  {
+   "word": "ce",
+   "start": 1.349,
+   "end": 1.394
+  },
+  {
+   "word": "qui",
+   "start": 1.411,
+   "end": 1.462
+  },
+  {
+   "word": "est",
+   "start": 1.479,
+   "end": 1.529
+  },
+  {
+   "word": "écrit",
+   "start": 1.563,
+   "end": 1.733
+  },
+  {
+   "word": "sur",
+   "start": 1.75,
+   "end": 1.801
+  },
+  {
+   "word": "ton",
+   "start": 1.834,
+   "end": 1.936
+  },
+  {
+   "word": "sachet",
+   "start": 1.977,
+   "end": 2.207
+  },
+  {
+   "word": "de",
+   "start": 2.23,
+   "end": 2.275
+  },
+  {
+   "word": "créatine",
+   "start": 2.309,
+   "end": 2.682
+  },
+  {
+   "word": "OstroVit",
+   "start": 2.976,
+   "end": 3.76
+  },
+  {
+   "word": "créatine",
+   "start": 3.794,
+   "end": 4.167
+  },
+  {
+   "word": "monohydrate",
+   "start": 4.201,
+   "end": 4.709
+  },
+  {
+   "word": "ultra",
+   "start": 4.777,
+   "end": 5.116
+  },
+  {
+   "word": "micronisée",
+   "start": 5.164,
+   "end": 5.862
+  },
+  {
+   "word": "deux",
+   "start": 5.889,
+   "end": 5.998
+  },
+  {
+   "word": "cents",
+   "start": 6.031,
+   "end": 6.201
+  },
+  {
+   "word": "mesh",
+   "start": 6.255,
+   "end": 6.54
+  },
+  {
+   "word": "c'est",
+   "start": 6.608,
+   "end": 6.809
+  },
+  {
+   "word": "écrit",
+   "start": 6.843,
+   "end": 7.012
+  },
+  {
+   "word": "sur",
+   "start": 7.046,
+   "end": 7.148
+  },
+  {
+   "word": "le",
+   "start": 7.171,
+   "end": 7.216
+  },
+  {
+   "word": "sachet",
+   "start": 7.256,
+   "end": 7.622
+  },
+  {
+   "word": "trois",
+   "start": 7.893,
+   "end": 7.95
+  },
+  {
+   "word": "grammes",
+   "start": 7.994,
+   "end": 8.288
+  },
+  {
+   "word": "par",
+   "start": 8.322,
+   "end": 8.424
+  },
+  {
+   "word": "dose",
+   "start": 8.478,
+   "end": 9.034
+  },
+  {
+   "word": "cent",
+   "start": 9.102,
+   "end": 9.373
+  },
+  {
+   "word": "doses",
+   "start": 9.407,
+   "end": 9.577
+  },
+  {
+   "word": "dans",
+   "start": 9.604,
+   "end": 9.712
+  },
+  {
+   "word": "le",
+   "start": 9.735,
+   "end": 9.78
+  },
+  {
+   "word": "sachet",
+   "start": 9.821,
+   "end": 10.797
+  },
+  {
+   "word": "trois",
+   "start": 10.963,
+   "end": 11.0
+  },
+  {
+   "word": "grammes",
+   "start": 11.045,
+   "end": 11.339
+  },
+  {
+   "word": "de",
+   "start": 11.362,
+   "end": 11.407
+  },
+  {
+   "word": "créatine",
+   "start": 11.441,
+   "end": 11.814
+  },
+  {
+   "word": "par",
+   "start": 11.848,
+   "end": 11.95
+  },
+  {
+   "word": "jour",
+   "start": 12.004,
+   "end": 12.221
+  },
+  {
+   "word": "augmentent",
+   "start": 12.288,
+   "end": 12.831
+  },
+  {
+   "word": "la",
+   "start": 12.854,
+   "end": 12.899
+  },
+  {
+   "word": "performance",
+   "start": 12.944,
+   "end": 13.441
+  },
+  {
+   "word": "physique",
+   "start": 13.486,
+   "end": 13.848
+  },
+  {
+   "word": "lors",
+   "start": 13.888,
+   "end": 14.051
+  },
+  {
+   "word": "d'exercices",
+   "start": 14.085,
+   "end": 14.661
+  },
+  {
+   "word": "courts",
+   "start": 14.71,
+   "end": 15.204
+  },
+  {
+   "word": "intenses",
+   "start": 15.255,
+   "end": 15.814
+  },
+  {
+   "word": "et",
+   "start": 15.837,
+   "end": 15.882
+  },
+  {
+   "word": "répétés",
+   "start": 15.95,
+   "end": 17.034
+  },
+  {
+   "word": "boutique",
+   "start": 17.313,
+   "end": 17.373
+  },
+  {
+   "word": "officielle",
+   "start": 17.418,
+   "end": 18.119
+  },
+  {
+   "word": "panier",
+   "start": 18.153,
+   "end": 18.39
+  },
+  {
+   "word": "orange",
+   "start": 18.438,
+   "end": 19.068
+  },
+  {
+   "word": "FONCE",
+   "start": 19.17,
+   "end": 19.543
+  }
+ ],
+ "durationSec": 19.801,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "words": [
+  {
+   "word": "Y'a",
+   "start": 0.062,
+   "end": 0.203
+  },
+  {
+   "word": "pas",
+   "start": 0.22,
+   "end": 0.271
+  },
+  {
+   "word": "de",
+   "start": 0.294,
+   "end": 0.339
+  },
+  {
+   "word": "machine",
+   "start": 0.373,
+   "end": 0.61
+  },
+  {
+   "word": "à",
+   "start": 0.644,
+   "end": 0.678
+  },
+  {
+   "word": "café",
+   "start": 0.732,
+   "end": 0.949
+  },
+  {
+   "word": "à",
+   "start": 0.983,
+   "end": 1.017
+  },
+  {
+   "word": "la",
+   "start": 1.04,
+   "end": 1.085
+  },
+  {
+   "word": "salle",
+   "start": 1.13,
+   "end": 1.356
+  },
+  {
+   "word": "Et",
+   "start": 1.511,
+   "end": 1.54
+  },
+  {
+   "word": "alors",
+   "start": 1.585,
+   "end": 1.879
+  },
+  {
+   "word": "frérot",
+   "start": 1.902,
+   "end": 2.151
+  },
+  {
+   "word": "Tu",
+   "start": 2.325,
+   "end": 2.37
+  },
+  {
+   "word": "sors",
+   "start": 2.438,
+   "end": 2.641
+  },
+  {
+   "word": "un",
+   "start": 2.686,
+   "end": 2.777
+  },
+  {
+   "word": "ZAP",
+   "start": 2.845,
+   "end": 3.048
+  },
+  {
+   "word": "cerise",
+   "start": 3.099,
+   "end": 3.387
+  },
+  {
+   "word": "noire",
+   "start": 3.432,
+   "end": 3.658
+  },
+  {
+   "word": "de",
+   "start": 3.703,
+   "end": 3.794
+  },
+  {
+   "word": "ta",
+   "start": 3.817,
+   "end": 3.862
+  },
+  {
+   "word": "poche",
+   "start": 3.93,
+   "end": 4.54
+  },
+  {
+   "word": "cent",
+   "start": 4.797,
+   "end": 4.811
+  },
+  {
+   "word": "milligrammes",
+   "start": 4.838,
+   "end": 5.286
+  },
+  {
+   "word": "de",
+   "start": 5.308,
+   "end": 5.353
+  },
+  {
+   "word": "caféine",
+   "start": 5.421,
+   "end": 5.76
+  },
+  {
+   "word": "par",
+   "start": 5.811,
+   "end": 5.963
+  },
+  {
+   "word": "sachet",
+   "start": 6.004,
+   "end": 6.641
+  },
+  {
+   "word": "zéro",
+   "start": 6.771,
+   "end": 6.913
+  },
+  {
+   "word": "tasse",
+   "start": 6.98,
+   "end": 7.523
+  },
+  {
+   "word": "zéro",
+   "start": 7.557,
+   "end": 7.726
+  },
+  {
+   "word": "shaker",
+   "start": 7.771,
+   "end": 8.404
+  },
+  {
+   "word": "zéro",
+   "start": 8.506,
+   "end": 8.675
+  },
+  {
+   "word": "attente",
+   "start": 8.743,
+   "end": 9.353
+  },
+  {
+   "word": "elle-théanine",
+   "start": 9.475,
+   "end": 10.235
+  },
+  {
+   "word": "vitamines",
+   "start": 10.269,
+   "end": 10.641
+  },
+  {
+   "word": "B",
+   "start": 10.743,
+   "end": 10.913
+  },
+  {
+   "word": "fabriqué",
+   "start": 10.997,
+   "end": 11.523
+  },
+  {
+   "word": "en",
+   "start": 11.546,
+   "end": 11.591
+  },
+  {
+   "word": "Suède",
+   "start": 11.658,
+   "end": 11.997
+  },
+  {
+   "word": "goût",
+   "start": 12.174,
+   "end": 12.32
+  },
+  {
+   "word": "cerise",
+   "start": 12.371,
+   "end": 12.727
+  },
+  {
+   "word": "noire",
+   "start": 12.772,
+   "end": 13.134
+  },
+  {
+   "word": "deux",
+   "start": 13.215,
+   "end": 13.541
+  },
+  {
+   "word": "boîtes",
+   "start": 13.585,
+   "end": 13.812
+  },
+  {
+   "word": "de",
+   "start": 13.857,
+   "end": 13.947
+  },
+  {
+   "word": "dix-huit",
+   "start": 13.981,
+   "end": 14.151
+  },
+  {
+   "word": "sachets",
+   "start": 14.205,
+   "end": 14.625
+  },
+  {
+   "word": "et",
+   "start": 14.739,
+   "end": 14.75
+  },
+  {
+   "word": "ça",
+   "start": 14.818,
+   "end": 14.954
+  },
+  {
+   "word": "tient",
+   "start": 15.021,
+   "end": 15.225
+  },
+  {
+   "word": "dans",
+   "start": 15.252,
+   "end": 15.36
+  },
+  {
+   "word": "ta",
+   "start": 15.383,
+   "end": 15.428
+  },
+  {
+   "word": "poche",
+   "start": 15.519,
+   "end": 15.767
+  },
+  {
+   "word": "de",
+   "start": 15.79,
+   "end": 15.835
+  },
+  {
+   "word": "jogging",
+   "start": 15.886,
+   "end": 16.31
+  },
+  {
+   "word": "trente-six",
+   "start": 16.467,
+   "end": 16.818
+  },
+  {
+   "word": "sachets",
+   "start": 16.873,
+   "end": 17.428
+  },
+  {
+   "word": "panier",
+   "start": 17.479,
+   "end": 17.767
+  },
+  {
+   "word": "orange",
+   "start": 17.826,
+   "end": 18.581
+  },
+  {
+   "word": "FONCE",
+   "start": 18.683,
+   "end": 19.123
+  }
+ ],
+ "durationSec": 19.304,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 5
+ }
+}

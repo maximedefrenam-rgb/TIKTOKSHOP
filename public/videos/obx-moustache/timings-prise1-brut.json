@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.151,
+   "end": 0.16
+  },
+  {
+   "word": "veux",
+   "start": 0.187,
+   "end": 0.32
+  },
+  {
+   "word": "tester",
+   "start": 0.377,
+   "end": 0.72
+  },
+  {
+   "word": "la",
+   "start": 0.747,
+   "end": 0.8
+  },
+  {
+   "word": "moustache",
+   "start": 0.84,
+   "end": 1.28
+  },
+  {
+   "word": "de",
+   "start": 1.307,
+   "end": 1.36
+  },
+  {
+   "word": "ton",
+   "start": 1.42,
+   "end": 1.6
+  },
+  {
+   "word": "grand-père",
+   "start": 1.627,
+   "end": 2.36
+  },
+  {
+   "word": "sans",
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "word": "prendre",
+   "start": 2.61,
+   "end": 2.96
+  },
+  {
+   "word": "le",
+   "start": 2.987,
+   "end": 3.04
+  },
+  {
+   "word": "risque",
+   "start": 3.1,
+   "end": 3.44
+  },
+  {
+   "word": "Avec",
+   "start": 4.176,
+   "end": 4.24
+  },
+  {
+   "word": "le",
+   "start": 4.267,
+   "end": 4.32
+  },
+  {
+   "word": "OneBlade",
+   "start": 4.4,
+   "end": 4.96
+  },
+  {
+   "word": "trois",
+   "start": 4.987,
+   "end": 5.12
+  },
+  {
+   "word": "cent",
+   "start": 5.152,
+   "end": 5.28
+  },
+  {
+   "word": "soixante",
+   "start": 5.333,
+   "end": 5.76
+  },
+  {
+   "word": "et",
+   "start": 5.787,
+   "end": 5.84
+  },
+  {
+   "word": "l'appli",
+   "start": 5.86,
+   "end": 6.64
+  },
+  {
+   "word": "tu",
+   "start": 6.667,
+   "end": 6.72
+  },
+  {
+   "word": "vois",
+   "start": 6.768,
+   "end": 6.96
+  },
+  {
+   "word": "le",
+   "start": 6.987,
+   "end": 7.04
+  },
+  {
+   "word": "style",
+   "start": 7.093,
+   "end": 7.36
+  },
+  {
+   "word": "sur",
+   "start": 7.42,
+   "end": 7.6
+  },
+  {
+   "word": "ta",
+   "start": 7.653,
+   "end": 7.76
+  },
+  {
+   "word": "tête",
+   "start": 7.84,
+   "end": 8.16
+  },
+  {
+   "word": "en",
+   "start": 8.213,
+   "end": 8.32
+  },
+  {
+   "word": "direct",
+   "start": 8.389,
+   "end": 9.199
+  },
+  {
+   "word": "et",
+   "start": 9.273,
+   "end": 9.286
+  },
+  {
+   "word": "elle",
+   "start": 9.302,
+   "end": 9.366
+  },
+  {
+   "word": "te",
+   "start": 9.419,
+   "end": 9.526
+  },
+  {
+   "word": "guide",
+   "start": 9.593,
+   "end": 9.926
+  },
+  {
+   "word": "pas",
+   "start": 9.946,
+   "end": 10.006
+  },
+  {
+   "word": "à",
+   "start": 10.086,
+   "end": 10.166
+  },
+  {
+   "word": "pas",
+   "start": 10.226,
+   "end": 10.606
+  },
+  {
+   "word": "lame",
+   "start": 10.934,
+   "end": 10.966
+  },
+  {
+   "word": "de",
+   "start": 11.019,
+   "end": 11.126
+  },
+  {
+   "word": "rechange",
+   "start": 11.179,
+   "end": 11.766
+  },
+  {
+   "word": "peigne",
+   "start": 11.846,
+   "end": 12.246
+  },
+  {
+   "word": "corps",
+   "start": 12.313,
+   "end": 12.886
+  },
+  {
+   "word": "sabot",
+   "start": 12.953,
+   "end": 13.286
+  },
+  {
+   "word": "réglable",
+   "start": 13.313,
+   "end": 13.766
+  },
+  {
+   "word": "quatre",
+   "start": 14.452,
+   "end": 14.486
+  },
+  {
+   "word": "virgule",
+   "start": 14.546,
+   "end": 14.886
+  },
+  {
+   "word": "cinq",
+   "start": 14.966,
+   "end": 15.126
+  },
+  {
+   "word": "étoiles",
+   "start": 15.206,
+   "end": 16.006
+  },
+  {
+   "word": "vingt-deux",
+   "start": 16.046,
+   "end": 16.566
+  },
+  {
+   "word": "mille",
+   "start": 16.606,
+   "end": 16.726
+  },
+  {
+   "word": "sept",
+   "start": 16.774,
+   "end": 16.966
+  },
+  {
+   "word": "cents",
+   "start": 17.006,
+   "end": 17.206
+  },
+  {
+   "word": "vendus",
+   "start": 17.254,
+   "end": 17.966
+  },
+  {
+   "word": "deuxième",
+   "start": 18.038,
+   "end": 18.486
+  },
+  {
+   "word": "au",
+   "start": 18.513,
+   "end": 18.566
+  },
+  {
+   "word": "classement",
+   "start": 18.612,
+   "end": 18.966
+  },
+  {
+   "word": "des",
+   "start": 19.006,
+   "end": 19.126
+  },
+  {
+   "word": "ventes",
+   "start": 19.19,
+   "end": 19.766
+  },
+  {
+   "word": "panier",
+   "start": 20.136,
+   "end": 20.246
+  },
+  {
+   "word": "orange",
+   "start": 20.326,
+   "end": 21.046
+  },
+  {
+   "word": "FONCE",
+   "start": 21.166,
+   "end": 21.766
+  }
+ ],
+ "durationSec": 22.126,
+ "model": "eleven_v3"
+}

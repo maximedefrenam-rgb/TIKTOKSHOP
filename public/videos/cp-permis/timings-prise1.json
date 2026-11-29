@@ -1,0 +1,386 @@
+{
+ "words": [
+  {
+   "word": "Frérot",
+   "start": 0.054,
+   "end": 0.567
+  },
+  {
+   "word": "t'as",
+   "start": 0.598,
+   "end": 0.693
+  },
+  {
+   "word": "eu",
+   "start": 0.714,
+   "end": 0.756
+  },
+  {
+   "word": "ton",
+   "start": 0.787,
+   "end": 0.882
+  },
+  {
+   "word": "permis",
+   "start": 0.92,
+   "end": 1.386
+  },
+  {
+   "word": "t'as",
+   "start": 1.402,
+   "end": 1.512
+  },
+  {
+   "word": "ta",
+   "start": 1.533,
+   "end": 1.575
+  },
+  {
+   "word": "première",
+   "start": 1.609,
+   "end": 1.89
+  },
+  {
+   "word": "caisse",
+   "start": 1.953,
+   "end": 2.457
+  },
+  {
+   "word": "mais",
+   "start": 2.469,
+   "end": 2.52
+  },
+  {
+   "word": "tu",
+   "start": 2.561,
+   "end": 2.646
+  },
+  {
+   "word": "sais",
+   "start": 2.671,
+   "end": 2.772
+  },
+  {
+   "word": "même",
+   "start": 2.809,
+   "end": 2.961
+  },
+  {
+   "word": "pas",
+   "start": 2.976,
+   "end": 3.024
+  },
+  {
+   "word": "ce",
+   "start": 3.045,
+   "end": 3.087
+  },
+  {
+   "word": "qu'elle",
+   "start": 3.108,
+   "end": 3.213
+  },
+  {
+   "word": "a",
+   "start": 3.244,
+   "end": 3.276
+  },
+  {
+   "word": "dans",
+   "start": 3.288,
+   "end": 3.339
+  },
+  {
+   "word": "le",
+   "start": 3.36,
+   "end": 3.402
+  },
+  {
+   "word": "ventre",
+   "start": 3.427,
+   "end": 3.591
+  },
+  {
+   "word": "le",
+   "start": 3.81,
+   "end": 3.817
+  },
+  {
+   "word": "CarPal",
+   "start": 3.88,
+   "end": 4.447
+  },
+  {
+   "word": "en",
+   "start": 4.489,
+   "end": 4.573
+  },
+  {
+   "word": "Bluetooth",
+   "start": 4.624,
+   "end": 5.14
+  },
+  {
+   "word": "sur",
+   "start": 5.187,
+   "end": 5.329
+  },
+  {
+   "word": "Android",
+   "start": 5.376,
+   "end": 5.707
+  },
+  {
+   "word": "et",
+   "start": 5.77,
+   "end": 5.896
+  },
+  {
+   "word": "iPhone",
+   "start": 5.95,
+   "end": 6.651
+  },
+  {
+   "word": "il",
+   "start": 6.698,
+   "end": 6.72
+  },
+  {
+   "word": "fait",
+   "start": 6.745,
+   "end": 6.846
+  },
+  {
+   "word": "le",
+   "start": 6.867,
+   "end": 6.909
+  },
+  {
+   "word": "bilan",
+   "start": 6.956,
+   "end": 7.161
+  },
+  {
+   "word": "de",
+   "start": 7.182,
+   "end": 7.224
+  },
+  {
+   "word": "santé",
+   "start": 7.265,
+   "end": 7.475
+  },
+  {
+   "word": "de",
+   "start": 7.517,
+   "end": 7.601
+  },
+  {
+   "word": "toute",
+   "start": 7.654,
+   "end": 7.916
+  },
+  {
+   "word": "ta",
+   "start": 7.938,
+   "end": 7.979
+  },
+  {
+   "word": "voiture",
+   "start": 8.019,
+   "end": 8.735
+  },
+  {
+   "word": "il",
+   "start": 8.79,
+   "end": 8.798
+  },
+  {
+   "word": "lit",
+   "start": 8.83,
+   "end": 8.924
+  },
+  {
+   "word": "les",
+   "start": 8.956,
+   "end": 9.05
+  },
+  {
+   "word": "codes",
+   "start": 9.082,
+   "end": 9.239
+  },
+  {
+   "word": "défaut",
+   "start": 9.287,
+   "end": 9.743
+  },
+  {
+   "word": "il",
+   "start": 9.785,
+   "end": 9.869
+  },
+  {
+   "word": "les",
+   "start": 9.901,
+   "end": 9.995
+  },
+  {
+   "word": "efface",
+   "start": 10.058,
+   "end": 10.751
+  },
+  {
+   "word": "et",
+   "start": 10.772,
+   "end": 10.814
+  },
+  {
+   "word": "il",
+   "start": 10.835,
+   "end": 10.877
+  },
+  {
+   "word": "a",
+   "start": 10.909,
+   "end": 10.94
+  },
+  {
+   "word": "le",
+   "start": 10.961,
+   "end": 11.003
+  },
+  {
+   "word": "guide",
+   "start": 11.045,
+   "end": 11.255
+  },
+  {
+   "word": "de",
+   "start": 11.276,
+   "end": 11.318
+  },
+  {
+   "word": "réparation",
+   "start": 11.36,
+   "end": 12.2
+  },
+  {
+   "word": "et",
+   "start": 12.359,
+   "end": 12.371
+  },
+  {
+   "word": "il",
+   "start": 12.377,
+   "end": 12.389
+  },
+  {
+   "word": "parle",
+   "start": 12.436,
+   "end": 12.641
+  },
+  {
+   "word": "douze",
+   "start": 12.704,
+   "end": 12.956
+  },
+  {
+   "word": "langues",
+   "start": 12.994,
+   "end": 13.649
+  },
+  {
+   "word": "plus",
+   "start": 13.762,
+   "end": 13.775
+  },
+  {
+   "word": "de",
+   "start": 13.816,
+   "end": 13.901
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 13.946,
+   "end": 14.468
+  },
+  {
+   "word": "marques",
+   "start": 14.515,
+   "end": 14.846
+  },
+  {
+   "word": "selon",
+   "start": 14.877,
+   "end": 15.035
+  },
+  {
+   "word": "la",
+   "start": 15.056,
+   "end": 15.098
+  },
+  {
+   "word": "marque",
+   "start": 15.134,
+   "end": 15.727
+  },
+  {
+   "word": "quatre",
+   "start": 15.903,
+   "end": 15.916
+  },
+  {
+   "word": "virgule",
+   "start": 15.964,
+   "end": 16.168
+  },
+  {
+   "word": "quatre",
+   "start": 16.195,
+   "end": 16.357
+  },
+  {
+   "word": "étoiles",
+   "start": 16.42,
+   "end": 16.924
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 16.956,
+   "end": 17.302
+  },
+  {
+   "word": "mille",
+   "start": 17.365,
+   "end": 17.491
+  },
+  {
+   "word": "vendus",
+   "start": 17.529,
+   "end": 18.246
+  },
+  {
+   "word": "panier",
+   "start": 18.343,
+   "end": 18.501
+  },
+  {
+   "word": "orange",
+   "start": 18.555,
+   "end": 19.131
+  },
+  {
+   "word": "FONCE",
+   "start": 19.162,
+   "end": 19.509
+  }
+ ],
+ "durationSec": 19.67,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.27,
+  "cuts": 1
+ }
+}

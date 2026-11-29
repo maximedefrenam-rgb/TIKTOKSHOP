@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Attends",
+   "start": 0.136,
+   "end": 0.24
+  },
+  {
+   "word": "attends",
+   "start": 0.28,
+   "end": 0.96
+  },
+  {
+   "word": "t'as",
+   "start": 0.98,
+   "end": 1.12
+  },
+  {
+   "word": "fait",
+   "start": 1.136,
+   "end": 1.2
+  },
+  {
+   "word": "ta",
+   "start": 1.253,
+   "end": 1.36
+  },
+  {
+   "word": "vidange",
+   "start": 1.4,
+   "end": 1.76
+  },
+  {
+   "word": "toi-même",
+   "start": 1.8,
+   "end": 2.24
+  },
+  {
+   "word": "et",
+   "start": 2.373,
+   "end": 2.64
+  },
+  {
+   "word": "le",
+   "start": 2.667,
+   "end": 2.72
+  },
+  {
+   "word": "témoin",
+   "start": 2.78,
+   "end": 3.04
+  },
+  {
+   "word": "d'entretien",
+   "start": 3.06,
+   "end": 3.52
+  },
+  {
+   "word": "reste",
+   "start": 3.56,
+   "end": 3.76
+  },
+  {
+   "word": "allumé",
+   "start": 3.78,
+   "end": 4.08
+  },
+  {
+   "word": "Le",
+   "start": 4.947,
+   "end": 4.96
+  },
+  {
+   "word": "CarPal",
+   "start": 5.04,
+   "end": 5.44
+  },
+  {
+   "word": "remet",
+   "start": 5.5,
+   "end": 5.72
+  },
+  {
+   "word": "l'entretien",
+   "start": 5.74,
+   "end": 6.16
+  },
+  {
+   "word": "à",
+   "start": 6.24,
+   "end": 6.32
+  },
+  {
+   "word": "zéro",
+   "start": 6.4,
+   "end": 6.64
+  },
+  {
+   "word": "depuis",
+   "start": 6.674,
+   "end": 6.88
+  },
+  {
+   "word": "ton",
+   "start": 6.92,
+   "end": 7.04
+  },
+  {
+   "word": "téléphone",
+   "start": 7.096,
+   "end": 8.08
+  },
+  {
+   "word": "et",
+   "start": 8.152,
+   "end": 8.16
+  },
+  {
+   "word": "il",
+   "start": 8.213,
+   "end": 8.32
+  },
+  {
+   "word": "gère",
+   "start": 8.36,
+   "end": 8.56
+  },
+  {
+   "word": "aussi",
+   "start": 8.6,
+   "end": 8.8
+  },
+  {
+   "word": "la",
+   "start": 8.827,
+   "end": 8.88
+  },
+  {
+   "word": "batterie",
+   "start": 8.926,
+   "end": 9.6
+  },
+  {
+   "word": "le",
+   "start": 9.653,
+   "end": 9.76
+  },
+  {
+   "word": "frein",
+   "start": 9.8,
+   "end": 10
+  },
+  {
+   "word": "de",
+   "start": 10.027,
+   "end": 10.08
+  },
+  {
+   "word": "parking",
+   "start": 10.13,
+   "end": 10.88
+  },
+  {
+   "word": "les",
+   "start": 10.92,
+   "end": 11.04
+  },
+  {
+   "word": "pneus",
+   "start": 11.1,
+   "end": 11.76
+  },
+  {
+   "word": "le",
+   "start": 11.813,
+   "end": 11.92
+  },
+  {
+   "word": "filtre",
+   "start": 11.96,
+   "end": 12.24
+  },
+  {
+   "word": "à",
+   "start": 12.28,
+   "end": 12.32
+  },
+  {
+   "word": "particules",
+   "start": 12.366,
+   "end": 13.28
+  },
+  {
+   "word": "six",
+   "start": 13.49,
+   "end": 13.52
+  },
+  {
+   "word": "fonctions",
+   "start": 13.58,
+   "end": 14
+  },
+  {
+   "word": "d'entretien",
+   "start": 14.04,
+   "end": 14.56
+  },
+  {
+   "word": "dans",
+   "start": 14.608,
+   "end": 14.8
+  },
+  {
+   "word": "un",
+   "start": 14.853,
+   "end": 14.96
+  },
+  {
+   "word": "boîtier",
+   "start": 14.987,
+   "end": 15.28
+  },
+  {
+   "word": "qui",
+   "start": 15.32,
+   "end": 15.44
+  },
+  {
+   "word": "tient",
+   "start": 15.52,
+   "end": 15.68
+  },
+  {
+   "word": "dans",
+   "start": 15.712,
+   "end": 15.84
+  },
+  {
+   "word": "ta",
+   "start": 15.867,
+   "end": 15.92
+  },
+  {
+   "word": "main",
+   "start": 15.968,
+   "end": 16.64
+  },
+  {
+   "word": "quatre",
+   "start": 16.863,
+   "end": 16.88
+  },
+  {
+   "word": "virgule",
+   "start": 16.94,
+   "end": 17.2
+  },
+  {
+   "word": "quatre",
+   "start": 17.234,
+   "end": 17.44
+  },
+  {
+   "word": "étoiles",
+   "start": 17.52,
+   "end": 18.16
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 18.2,
+   "end": 18.56
+  },
+  {
+   "word": "mille",
+   "start": 18.6,
+   "end": 18.72
+  },
+  {
+   "word": "vendus",
+   "start": 18.768,
+   "end": 19.4
+  },
+  {
+   "word": "panier",
+   "start": 19.81,
+   "end": 19.92
+  },
+  {
+   "word": "orange",
+   "start": 19.989,
+   "end": 20.64
+  },
+  {
+   "word": "FONCE",
+   "start": 20.72,
+   "end": 21.12
+  }
+ ],
+ "durationSec": 21.316,
+ "model": "eleven_v3"
+}

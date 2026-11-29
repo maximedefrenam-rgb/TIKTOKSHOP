@@ -126,6 +126,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B('[amazed] il fait le bilan de santé de toute ta voiture,', photo(CAR, 'BILAN DE SANTÉ', 'bilan', 'DE TOUTE TA VOITURE', 'toute')),
     B('[excited] il lit les codes défaut, il les efface, et il a le guide de réparation,', CPCODES),
     B('[enthusiastic] et il parle douze langues,', big('12 LANGUES 🌍', 200)),
+    B('[amazed] plus de quatre-vingt-dix marques, selon la marque,', big('90+ MARQUES', 200, {}, SELON('selon', 560))),
+    B('[excited] quatre virgule quatre étoiles, vingt-cinq mille vendus,', CPAVIS()),
     B('[shouting] panier orange, FONCE !', cta([[PRIX.carpal, 'panier']])),
   ]},
 
@@ -153,6 +155,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B('[excited] Le OneBlade trois cent soixante, avec son sabot réglable,', two('ONEBLADE 360', 'SABOT RÉGLABLE', 'sabot', 180, 140)),
     B("[enthusiastic] et sur l'appli, tu testes des styles de barbe en direct,", big('TESTE TON STYLE\nEN DIRECT 📱', 150, {}, SELON('direct', 640, 'selon Philips'))),
     B("[amazed] elle t'affiche même les minutes qui te restent,", big('MINUTES\nRESTANTES 🔋', 190, {}, SELON('minutes', 640, 'selon Philips'))),
+    B('[excited] quatre virgule cinq étoiles, vingt-deux mille sept cents vendus,', OBAVIS()),
+    B('[enthusiastic] lame de rechange, peigne corps, sabot réglable, tout est dans la boîte,', KIT('lame', 'peigne', 'sabot')),
     B('[excited] quatre virgule cinq étoiles, vingt-deux mille sept cents vendus,', OBAVIS()),
     B('[shouting] boutique officielle, panier orange, FONCE !', cta([[PRIX.ob, 'boutique'], ['BOUTIQUE OFFICIELLE', 'panier']])),
   ]},
@@ -182,6 +186,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B('[amazed] plus de cent modes sport, le sommeil, le cardio,', cut([['100+ MODES SPORT', undefined, 'cent'], ['SOMMEIL', undefined, 'sommeil'], ['CARDIO', undefined, 'cardio']])),
     B('[excited] deuxième au classement des ventes,', big('2E AU CLASSEMENT\nDES VENTES 🏆', 160)),
     B('[mischievously] et elle retrouve son téléphone,', big('TROUVE SON\nTÉLÉPHONE 🔎', 190)),
+    B('[enthusiastic] chrono, minuteur, météo, réveil,', three([['CHRONO · MINUTEUR', 'chrono', 120], ['MÉTÉO · RÉVEIL', 'météo', 130]])),
+    B('[amazed] et il règle ses alarmes à la voix,', big('ALARME\nÀ LA VOIX 🎙️', 190)),
     B('[shouting] panier orange, FONCE !', cta([[PRIX.tb, 'panier']])),
   ]},
   'tbx-assis': {p: 'tb', jacket: 1, blocks: [
@@ -191,6 +197,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B("[amazed] et elle a même un exercice de respiration,", big('EXERCICE DE\nRESPIRATION 🌬️', 160)),
     B('[excited] plus de cent modes sport,', big('100+ MODES\nSPORT', 200)),
     B('[amazed] et ton sommeil en quatre phases, la nuit,', big('SOMMEIL EN\n4 PHASES 😴', 180)),
+    B('[enthusiastic] tu décroches tes appels au poignet, et tes notifs arrivent direct,', two('APPELS 📞', 'NOTIFS 🔔', 'notifs', 170, 170)),
     B('[shouting] deuxième au classement des ventes, panier orange, FONCE !', cta([['2E AU CLASSEMENT DES VENTES', 'deuxième'], [PRIX.tb, 'panier']])),
   ]},
   'tbx-cardio': {p: 'tb', jacket: 2, blocks: [
@@ -209,6 +216,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B('[amazed] elle analyse ton sommeil en quatre phases,', big('SOMMEIL EN\n4 PHASES 😴', 180)),
     B('[excited] et tu décroches tes appels au poignet,', big('TES APPELS\nAU POIGNET 📞', 190)),
     B('[enthusiastic] plus de cent modes sport, et ton cardio en direct,', two('100+ MODES SPORT', 'CARDIO EN DIRECT ❤️', 'cardio', 140, 130)),
+    B('[excited] chrono, minuteur, et rappel quand tu restes trop assis,', three([['CHRONO · MINUTEUR', 'chrono', 120], ['RAPPEL SÉDENTARITÉ', 'rappel', 110]])),
+    B("[mischievously] et si tu paumes ton téléphone, elle t'aide à le retrouver,", big('TROUVE TON\nTÉLÉPHONE 🔎', 190)),
     B('[shouting] panier orange, FONCE !', cta([[PRIX.tb, 'panier']])),
   ]},
   'tbx-photo': {p: 'tb', jacket: 1, blocks: [

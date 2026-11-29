@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "C'est",
+   "start": 0.15,
+   "end": 0.24
+  },
+  {
+   "word": "une",
+   "start": 0.26,
+   "end": 0.32
+  },
+  {
+   "word": "blague",
+   "start": 0.373,
+   "end": 0.72
+  },
+  {
+   "word": "Tu",
+   "start": 1.067,
+   "end": 1.6
+  },
+  {
+   "word": "lis",
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "word": "jamais",
+   "start": 1.886,
+   "end": 2.16
+  },
+  {
+   "word": "ce",
+   "start": 2.187,
+   "end": 2.24
+  },
+  {
+   "word": "qui",
+   "start": 2.26,
+   "end": 2.32
+  },
+  {
+   "word": "est",
+   "start": 2.34,
+   "end": 2.4
+  },
+  {
+   "word": "écrit",
+   "start": 2.44,
+   "end": 2.64
+  },
+  {
+   "word": "sur",
+   "start": 2.66,
+   "end": 2.72
+  },
+  {
+   "word": "ton",
+   "start": 2.76,
+   "end": 2.88
+  },
+  {
+   "word": "sachet",
+   "start": 2.928,
+   "end": 3.2
+  },
+  {
+   "word": "de",
+   "start": 3.227,
+   "end": 3.28
+  },
+  {
+   "word": "créatine",
+   "start": 3.32,
+   "end": 3.76
+  },
+  {
+   "word": "OstroVit",
+   "start": 5.155,
+   "end": 6.08
+  },
+  {
+   "word": "créatine",
+   "start": 6.12,
+   "end": 6.56
+  },
+  {
+   "word": "monohydrate",
+   "start": 6.6,
+   "end": 7.2
+  },
+  {
+   "word": "ultra",
+   "start": 7.28,
+   "end": 7.68
+  },
+  {
+   "word": "micronisée",
+   "start": 7.737,
+   "end": 8.56
+  },
+  {
+   "word": "deux",
+   "start": 8.592,
+   "end": 8.72
+  },
+  {
+   "word": "cents",
+   "start": 8.76,
+   "end": 8.96
+  },
+  {
+   "word": "mesh",
+   "start": 9.024,
+   "end": 9.36
+  },
+  {
+   "word": "c'est",
+   "start": 9.6,
+   "end": 9.92
+  },
+  {
+   "word": "écrit",
+   "start": 9.96,
+   "end": 10.16
+  },
+  {
+   "word": "sur",
+   "start": 10.2,
+   "end": 10.32
+  },
+  {
+   "word": "le",
+   "start": 10.347,
+   "end": 10.4
+  },
+  {
+   "word": "sachet",
+   "start": 10.448,
+   "end": 10.88
+  },
+  {
+   "word": "trois",
+   "start": 11.778,
+   "end": 11.845
+  },
+  {
+   "word": "grammes",
+   "start": 11.898,
+   "end": 12.245
+  },
+  {
+   "word": "par",
+   "start": 12.285,
+   "end": 12.405
+  },
+  {
+   "word": "dose",
+   "start": 12.469,
+   "end": 13.125
+  },
+  {
+   "word": "cent",
+   "start": 13.205,
+   "end": 13.525
+  },
+  {
+   "word": "doses",
+   "start": 13.565,
+   "end": 13.765
+  },
+  {
+   "word": "dans",
+   "start": 13.797,
+   "end": 13.925
+  },
+  {
+   "word": "le",
+   "start": 13.952,
+   "end": 14.005
+  },
+  {
+   "word": "sachet",
+   "start": 14.053,
+   "end": 15.205
+  },
+  {
+   "word": "trois",
+   "start": 15.401,
+   "end": 15.445
+  },
+  {
+   "word": "grammes",
+   "start": 15.498,
+   "end": 15.845
+  },
+  {
+   "word": "de",
+   "start": 15.872,
+   "end": 15.925
+  },
+  {
+   "word": "créatine",
+   "start": 15.965,
+   "end": 16.405
+  },
+  {
+   "word": "par",
+   "start": 16.445,
+   "end": 16.565
+  },
+  {
+   "word": "jour",
+   "start": 16.629,
+   "end": 16.885
+  },
+  {
+   "word": "augmentent",
+   "start": 16.965,
+   "end": 17.605
+  },
+  {
+   "word": "la",
+   "start": 17.632,
+   "end": 17.685
+  },
+  {
+   "word": "performance",
+   "start": 17.738,
+   "end": 18.325
+  },
+  {
+   "word": "physique",
+   "start": 18.378,
+   "end": 18.805
+  },
+  {
+   "word": "lors",
+   "start": 18.853,
+   "end": 19.045
+  },
+  {
+   "word": "d'exercices",
+   "start": 19.085,
+   "end": 19.765
+  },
+  {
+   "word": "courts",
+   "start": 19.822,
+   "end": 20.405
+  },
+  {
+   "word": "intenses",
+   "start": 20.465,
+   "end": 21.125
+  },
+  {
+   "word": "et",
+   "start": 21.152,
+   "end": 21.205
+  },
+  {
+   "word": "répétés",
+   "start": 21.285,
+   "end": 22.565
+  },
+  {
+   "word": "boutique",
+   "start": 22.894,
+   "end": 22.965
+  },
+  {
+   "word": "officielle",
+   "start": 23.018,
+   "end": 23.845
+  },
+  {
+   "word": "panier",
+   "start": 23.885,
+   "end": 24.165
+  },
+  {
+   "word": "orange",
+   "start": 24.222,
+   "end": 24.965
+  },
+  {
+   "word": "FONCE",
+   "start": 25.085,
+   "end": 25.525
+  }
+ ],
+ "durationSec": 25.809,
+ "model": "eleven_v3"
+}

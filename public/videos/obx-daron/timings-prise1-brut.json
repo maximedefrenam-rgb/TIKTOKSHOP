@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.071,
+   "end": 0.08
+  },
+  {
+   "word": "rasoir",
+   "start": 0.14,
+   "end": 0.48
+  },
+  {
+   "word": "de",
+   "start": 0.533,
+   "end": 0.64
+  },
+  {
+   "word": "ton",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "word": "daron",
+   "start": 0.84,
+   "end": 1.28
+  },
+  {
+   "word": "il",
+   "start": 1.307,
+   "end": 1.36
+  },
+  {
+   "word": "a",
+   "start": 1.4,
+   "end": 1.44
+  },
+  {
+   "word": "le",
+   "start": 1.467,
+   "end": 1.52
+  },
+  {
+   "word": "même",
+   "start": 1.552,
+   "end": 1.68
+  },
+  {
+   "word": "âge",
+   "start": 1.72,
+   "end": 1.84
+  },
+  {
+   "word": "que",
+   "start": 1.88,
+   "end": 2
+  },
+  {
+   "word": "toi",
+   "start": 2.06,
+   "end": 2.24
+  },
+  {
+   "word": "J'hallucine",
+   "start": 2.74,
+   "end": 3.44
+  },
+  {
+   "word": "Offre-lui",
+   "start": 4.444,
+   "end": 4.72
+  },
+  {
+   "word": "le",
+   "start": 4.773,
+   "end": 4.88
+  },
+  {
+   "word": "OneBlade",
+   "start": 4.96,
+   "end": 5.44
+  },
+  {
+   "word": "trois",
+   "start": 5.467,
+   "end": 5.6
+  },
+  {
+   "word": "cent",
+   "start": 5.632,
+   "end": 5.76
+  },
+  {
+   "word": "soixante",
+   "start": 5.813,
+   "end": 6.16
+  },
+  {
+   "word": "de",
+   "start": 6.213,
+   "end": 6.32
+  },
+  {
+   "word": "Philips",
+   "start": 6.38,
+   "end": 7.2
+  },
+  {
+   "word": "visage",
+   "start": 7.49,
+   "end": 7.76
+  },
+  {
+   "word": "et",
+   "start": 7.84,
+   "end": 8
+  },
+  {
+   "word": "corps",
+   "start": 8.067,
+   "end": 8.48
+  },
+  {
+   "word": "avec",
+   "start": 8.592,
+   "end": 9.04
+  },
+  {
+   "word": "peigne",
+   "start": 9.093,
+   "end": 9.44
+  },
+  {
+   "word": "corps",
+   "start": 9.493,
+   "end": 9.76
+  },
+  {
+   "word": "et",
+   "start": 9.813,
+   "end": 9.92
+  },
+  {
+   "word": "protection",
+   "start": 9.971,
+   "end": 10.48
+  },
+  {
+   "word": "peau",
+   "start": 10.533,
+   "end": 10.8
+  },
+  {
+   "word": "et",
+   "start": 11.337,
+   "end": 11.364
+  },
+  {
+   "word": "l'appli",
+   "start": 11.404,
+   "end": 11.684
+  },
+  {
+   "word": "lui",
+   "start": 11.744,
+   "end": 11.924
+  },
+  {
+   "word": "dit",
+   "start": 11.964,
+   "end": 12.084
+  },
+  {
+   "word": "quand",
+   "start": 12.111,
+   "end": 12.244
+  },
+  {
+   "word": "sa",
+   "start": 12.271,
+   "end": 12.324
+  },
+  {
+   "word": "lame",
+   "start": 12.372,
+   "end": 12.564
+  },
+  {
+   "word": "fatigue",
+   "start": 12.614,
+   "end": 13.444
+  },
+  {
+   "word": "boutique",
+   "start": 13.835,
+   "end": 13.924
+  },
+  {
+   "word": "officielle",
+   "start": 13.991,
+   "end": 14.484
+  },
+  {
+   "word": "Philips",
+   "start": 14.534,
+   "end": 14.964
+  },
+  {
+   "word": "quatre",
+   "start": 15.427,
+   "end": 15.444
+  },
+  {
+   "word": "virgule",
+   "start": 15.504,
+   "end": 15.764
+  },
+  {
+   "word": "cinq",
+   "start": 15.844,
+   "end": 16.004
+  },
+  {
+   "word": "étoiles",
+   "start": 16.084,
+   "end": 16.804
+  },
+  {
+   "word": "vingt-deux",
+   "start": 16.844,
+   "end": 17.204
+  },
+  {
+   "word": "mille",
+   "start": 17.244,
+   "end": 17.364
+  },
+  {
+   "word": "sept",
+   "start": 17.412,
+   "end": 17.604
+  },
+  {
+   "word": "cents",
+   "start": 17.644,
+   "end": 17.844
+  },
+  {
+   "word": "vendus",
+   "start": 17.892,
+   "end": 18.165
+  },
+  {
+   "word": "le",
+   "start": 18.777,
+   "end": 18.804
+  },
+  {
+   "word": "cadeau",
+   "start": 18.884,
+   "end": 19.284
+  },
+  {
+   "word": "est",
+   "start": 19.344,
+   "end": 19.524
+  },
+  {
+   "word": "dans",
+   "start": 19.54,
+   "end": 19.604
+  },
+  {
+   "word": "le",
+   "start": 19.631,
+   "end": 19.684
+  },
+  {
+   "word": "panier",
+   "start": 19.764,
+   "end": 20.084
+  },
+  {
+   "word": "orange",
+   "start": 20.141,
+   "end": 20.884
+  },
+  {
+   "word": "FONCE",
+   "start": 21.004,
+   "end": 21.524
+  }
+ ],
+ "durationSec": 21.891,
+ "model": "eleven_v3"
+}

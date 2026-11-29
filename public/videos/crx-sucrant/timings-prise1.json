@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Arrête",
+   "start": 0.088,
+   "end": 0.238
+  },
+  {
+   "word": "tout",
+   "start": 0.276,
+   "end": 0.742
+  },
+  {
+   "word": "ta",
+   "start": 0.784,
+   "end": 0.868
+  },
+  {
+   "word": "créatine",
+   "start": 0.915,
+   "end": 1.246
+  },
+  {
+   "word": "est",
+   "start": 1.261,
+   "end": 1.309
+  },
+  {
+   "word": "blindée",
+   "start": 1.34,
+   "end": 1.561
+  },
+  {
+   "word": "de",
+   "start": 1.582,
+   "end": 1.624
+  },
+  {
+   "word": "trucs",
+   "start": 1.665,
+   "end": 1.813
+  },
+  {
+   "word": "que",
+   "start": 1.828,
+   "end": 1.876
+  },
+  {
+   "word": "t'as",
+   "start": 1.907,
+   "end": 2.065
+  },
+  {
+   "word": "jamais",
+   "start": 2.083,
+   "end": 2.191
+  },
+  {
+   "word": "demandés",
+   "start": 2.227,
+   "end": 2.506
+  },
+  {
+   "word": "La",
+   "start": 2.658,
+   "end": 2.668
+  },
+  {
+   "word": "créatine",
+   "start": 2.715,
+   "end": 3.046
+  },
+  {
+   "word": "OstroVit",
+   "start": 3.077,
+   "end": 3.802
+  },
+  {
+   "word": "monohydrate",
+   "start": 3.849,
+   "end": 4.432
+  },
+  {
+   "word": "sans",
+   "start": 4.507,
+   "end": 4.81
+  },
+  {
+   "word": "additifs",
+   "start": 4.841,
+   "end": 5.125
+  },
+  {
+   "word": "sucrants",
+   "start": 5.166,
+   "end": 5.503
+  },
+  {
+   "word": "selon",
+   "start": 5.566,
+   "end": 5.881
+  },
+  {
+   "word": "la",
+   "start": 5.922,
+   "end": 6.007
+  },
+  {
+   "word": "marque",
+   "start": 6.033,
+   "end": 6.259
+  },
+  {
+   "word": "ultra",
+   "start": 6.531,
+   "end": 6.573
+  },
+  {
+   "word": "micronisée",
+   "start": 6.618,
+   "end": 7.14
+  },
+  {
+   "word": "trois",
+   "start": 7.203,
+   "end": 7.518
+  },
+  {
+   "word": "cents",
+   "start": 7.539,
+   "end": 7.644
+  },
+  {
+   "word": "grammes",
+   "start": 7.675,
+   "end": 8.21
+  },
+  {
+   "word": "cent",
+   "start": 8.248,
+   "end": 8.399
+  },
+  {
+   "word": "doses",
+   "start": 8.441,
+   "end": 9.155
+  },
+  {
+   "word": "trois",
+   "start": 9.31,
+   "end": 9.344
+  },
+  {
+   "word": "grammes",
+   "start": 9.376,
+   "end": 9.596
+  },
+  {
+   "word": "de",
+   "start": 9.618,
+   "end": 9.659
+  },
+  {
+   "word": "créatine",
+   "start": 9.707,
+   "end": 10.037
+  },
+  {
+   "word": "par",
+   "start": 10.069,
+   "end": 10.163
+  },
+  {
+   "word": "jour",
+   "start": 10.214,
+   "end": 10.415
+  },
+  {
+   "word": "augmentent",
+   "start": 10.462,
+   "end": 10.856
+  },
+  {
+   "word": "la",
+   "start": 10.877,
+   "end": 10.919
+  },
+  {
+   "word": "performance",
+   "start": 10.956,
+   "end": 11.36
+  },
+  {
+   "word": "physique",
+   "start": 11.395,
+   "end": 11.675
+  },
+  {
+   "word": "lors",
+   "start": 11.738,
+   "end": 11.989
+  },
+  {
+   "word": "d'exercices",
+   "start": 11.99,
+   "end": 12.368
+  },
+  {
+   "word": "courts",
+   "start": 12.404,
+   "end": 12.872
+  },
+  {
+   "word": "intenses",
+   "start": 12.919,
+   "end": 13.313
+  },
+  {
+   "word": "et",
+   "start": 13.397,
+   "end": 13.565
+  },
+  {
+   "word": "répétés",
+   "start": 13.607,
+   "end": 14.384
+  },
+  {
+   "word": "citron",
+   "start": 14.549,
+   "end": 14.825
+  },
+  {
+   "word": "naturel",
+   "start": 14.906,
+   "end": 15.581
+  },
+  {
+   "word": "pomme",
+   "start": 15.659,
+   "end": 16.053
+  },
+  {
+   "word": "verte",
+   "start": 16.079,
+   "end": 16.462
+  },
+  {
+   "word": "mangue",
+   "start": 16.513,
+   "end": 17.029
+  },
+  {
+   "word": "melon",
+   "start": 17.077,
+   "end": 17.344
+  },
+  {
+   "word": "boutique",
+   "start": 17.605,
+   "end": 17.717
+  },
+  {
+   "word": "officielle",
+   "start": 17.758,
+   "end": 18.221
+  },
+  {
+   "word": "panier",
+   "start": 18.315,
+   "end": 18.662
+  },
+  {
+   "word": "orange",
+   "start": 18.706,
+   "end": 19.039
+  },
+  {
+   "word": "FONCE",
+   "start": 19.26,
+   "end": 19.732
+  }
+ ],
+ "durationSec": 19.905,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.27,
+  "cuts": 4
+ }
+}

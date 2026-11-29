@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "J'hallucine",
+   "start": 0.127,
+   "end": 1.017
+  },
+  {
+   "word": "plus",
+   "start": 1.044,
+   "end": 1.153
+  },
+  {
+   "word": "de",
+   "start": 1.22,
+   "end": 1.356
+  },
+  {
+   "word": "quatre",
+   "start": 1.385,
+   "end": 1.559
+  },
+  {
+   "word": "mille",
+   "start": 1.627,
+   "end": 1.763
+  },
+  {
+   "word": "huit",
+   "start": 1.797,
+   "end": 1.898
+  },
+  {
+   "word": "cents",
+   "start": 1.921,
+   "end": 2.034
+  },
+  {
+   "word": "personnes",
+   "start": 2.075,
+   "end": 2.441
+  },
+  {
+   "word": "ont",
+   "start": 2.458,
+   "end": 2.508
+  },
+  {
+   "word": "déjà",
+   "start": 2.549,
+   "end": 2.712
+  },
+  {
+   "word": "pris",
+   "start": 2.739,
+   "end": 2.847
+  },
+  {
+   "word": "ce",
+   "start": 2.892,
+   "end": 2.983
+  },
+  {
+   "word": "pack",
+   "start": 3.037,
+   "end": 3.254
+  },
+  {
+   "word": "quatre",
+   "start": 3.507,
+   "end": 3.536
+  },
+  {
+   "word": "virgule",
+   "start": 3.587,
+   "end": 3.807
+  },
+  {
+   "word": "six",
+   "start": 3.858,
+   "end": 4.011
+  },
+  {
+   "word": "étoiles",
+   "start": 4.079,
+   "end": 4.553
+  },
+  {
+   "word": "trois",
+   "start": 4.587,
+   "end": 4.757
+  },
+  {
+   "word": "cent",
+   "start": 4.797,
+   "end": 4.96
+  },
+  {
+   "word": "quarante-sept",
+   "start": 4.987,
+   "end": 5.502
+  },
+  {
+   "word": "avis",
+   "start": 5.529,
+   "end": 6.316
+  },
+  {
+   "word": "le",
+   "start": 6.59,
+   "end": 6.616
+  },
+  {
+   "word": "Pack",
+   "start": 6.623,
+   "end": 6.655
+  },
+  {
+   "word": "Force",
+   "start": 6.712,
+   "end": 6.994
+  },
+  {
+   "word": "Nutrimea",
+   "start": 7.045,
+   "end": 7.807
+  },
+  {
+   "word": "créatine",
+   "start": 7.858,
+   "end": 8.214
+  },
+  {
+   "word": "Creapure",
+   "start": 8.265,
+   "end": 8.689
+  },
+  {
+   "word": "et",
+   "start": 8.712,
+   "end": 8.757
+  },
+  {
+   "word": "collagène",
+   "start": 8.797,
+   "end": 9.163
+  },
+  {
+   "word": "marin",
+   "start": 9.22,
+   "end": 9.909
+  },
+  {
+   "word": "trois",
+   "start": 10.075,
+   "end": 10.112
+  },
+  {
+   "word": "grammes",
+   "start": 10.157,
+   "end": 10.451
+  },
+  {
+   "word": "de",
+   "start": 10.474,
+   "end": 10.519
+  },
+  {
+   "word": "créatine",
+   "start": 10.57,
+   "end": 10.926
+  },
+  {
+   "word": "par",
+   "start": 10.96,
+   "end": 11.062
+  },
+  {
+   "word": "jour",
+   "start": 11.129,
+   "end": 11.401
+  },
+  {
+   "word": "augmentent",
+   "start": 11.451,
+   "end": 11.841
+  },
+  {
+   "word": "la",
+   "start": 11.852,
+   "end": 11.875
+  },
+  {
+   "word": "performance",
+   "start": 11.915,
+   "end": 12.35
+  },
+  {
+   "word": "physique",
+   "start": 12.395,
+   "end": 12.757
+  },
+  {
+   "word": "lors",
+   "start": 12.784,
+   "end": 12.892
+  },
+  {
+   "word": "d'exercices",
+   "start": 12.926,
+   "end": 13.367
+  },
+  {
+   "word": "courts",
+   "start": 13.406,
+   "end": 13.909
+  },
+  {
+   "word": "intenses",
+   "start": 13.96,
+   "end": 14.316
+  },
+  {
+   "word": "et",
+   "start": 14.429,
+   "end": 14.655
+  },
+  {
+   "word": "répétés",
+   "start": 14.7,
+   "end": 15.74
+  },
+  {
+   "word": "boutique",
+   "start": 16.018,
+   "end": 16.079
+  },
+  {
+   "word": "officielle",
+   "start": 16.123,
+   "end": 16.757
+  },
+  {
+   "word": "expédié",
+   "start": 16.807,
+   "end": 17.163
+  },
+  {
+   "word": "de",
+   "start": 17.186,
+   "end": 17.231
+  },
+  {
+   "word": "France",
+   "start": 17.279,
+   "end": 17.638
+  },
+  {
+   "word": "panier",
+   "start": 17.723,
+   "end": 18.045
+  },
+  {
+   "word": "orange",
+   "start": 18.103,
+   "end": 18.519
+  },
+  {
+   "word": "FONCE",
+   "start": 18.757,
+   "end": 19.333
+  }
+ ],
+ "durationSec": 19.513,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 1
+ }
+}

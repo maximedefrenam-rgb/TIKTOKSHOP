@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Attends",
+   "start": 0.128,
+   "end": 0.226
+  },
+  {
+   "word": "attends",
+   "start": 0.264,
+   "end": 0.906
+  },
+  {
+   "word": "t'as",
+   "start": 0.925,
+   "end": 1.057
+  },
+  {
+   "word": "fait",
+   "start": 1.072,
+   "end": 1.132
+  },
+  {
+   "word": "ta",
+   "start": 1.182,
+   "end": 1.283
+  },
+  {
+   "word": "vidange",
+   "start": 1.321,
+   "end": 1.66
+  },
+  {
+   "word": "toi-même",
+   "start": 1.698,
+   "end": 2.113
+  },
+  {
+   "word": "et",
+   "start": 2.23,
+   "end": 2.288
+  },
+  {
+   "word": "le",
+   "start": 2.313,
+   "end": 2.363
+  },
+  {
+   "word": "témoin",
+   "start": 2.42,
+   "end": 2.665
+  },
+  {
+   "word": "d'entretien",
+   "start": 2.684,
+   "end": 3.118
+  },
+  {
+   "word": "reste",
+   "start": 3.156,
+   "end": 3.345
+  },
+  {
+   "word": "allumé",
+   "start": 3.363,
+   "end": 3.646
+  },
+  {
+   "word": "Le",
+   "start": 3.873,
+   "end": 3.886
+  },
+  {
+   "word": "CarPal",
+   "start": 3.961,
+   "end": 4.338
+  },
+  {
+   "word": "remet",
+   "start": 4.395,
+   "end": 4.603
+  },
+  {
+   "word": "l'entretien",
+   "start": 4.621,
+   "end": 5.018
+  },
+  {
+   "word": "à",
+   "start": 5.093,
+   "end": 5.169
+  },
+  {
+   "word": "zéro",
+   "start": 5.244,
+   "end": 5.471
+  },
+  {
+   "word": "depuis",
+   "start": 5.503,
+   "end": 5.697
+  },
+  {
+   "word": "ton",
+   "start": 5.735,
+   "end": 5.848
+  },
+  {
+   "word": "téléphone",
+   "start": 5.901,
+   "end": 6.829
+  },
+  {
+   "word": "et",
+   "start": 6.897,
+   "end": 6.904
+  },
+  {
+   "word": "il",
+   "start": 6.954,
+   "end": 7.055
+  },
+  {
+   "word": "gère",
+   "start": 7.093,
+   "end": 7.282
+  },
+  {
+   "word": "aussi",
+   "start": 7.32,
+   "end": 7.508
+  },
+  {
+   "word": "la",
+   "start": 7.534,
+   "end": 7.584
+  },
+  {
+   "word": "batterie",
+   "start": 7.627,
+   "end": 8.263
+  },
+  {
+   "word": "le",
+   "start": 8.313,
+   "end": 8.414
+  },
+  {
+   "word": "frein",
+   "start": 8.452,
+   "end": 8.64
+  },
+  {
+   "word": "de",
+   "start": 8.666,
+   "end": 8.716
+  },
+  {
+   "word": "parking",
+   "start": 8.763,
+   "end": 9.471
+  },
+  {
+   "word": "les",
+   "start": 9.508,
+   "end": 9.621
+  },
+  {
+   "word": "pneus",
+   "start": 9.678,
+   "end": 10.301
+  },
+  {
+   "word": "le",
+   "start": 10.351,
+   "end": 10.452
+  },
+  {
+   "word": "filtre",
+   "start": 10.489,
+   "end": 10.754
+  },
+  {
+   "word": "à",
+   "start": 10.791,
+   "end": 10.829
+  },
+  {
+   "word": "particules",
+   "start": 10.872,
+   "end": 11.735
+  },
+  {
+   "word": "six",
+   "start": 11.933,
+   "end": 11.961
+  },
+  {
+   "word": "fonctions",
+   "start": 12.018,
+   "end": 12.414
+  },
+  {
+   "word": "d'entretien",
+   "start": 12.452,
+   "end": 12.942
+  },
+  {
+   "word": "dans",
+   "start": 12.987,
+   "end": 13.169
+  },
+  {
+   "word": "un",
+   "start": 13.219,
+   "end": 13.32
+  },
+  {
+   "word": "boîtier",
+   "start": 13.345,
+   "end": 13.621
+  },
+  {
+   "word": "qui",
+   "start": 13.659,
+   "end": 13.772
+  },
+  {
+   "word": "tient",
+   "start": 13.848,
+   "end": 13.999
+  },
+  {
+   "word": "dans",
+   "start": 14.029,
+   "end": 14.15
+  },
+  {
+   "word": "ta",
+   "start": 14.175,
+   "end": 14.225
+  },
+  {
+   "word": "main",
+   "start": 14.271,
+   "end": 14.904
+  },
+  {
+   "word": "quatre",
+   "start": 15.115,
+   "end": 15.131
+  },
+  {
+   "word": "virgule",
+   "start": 15.187,
+   "end": 15.433
+  },
+  {
+   "word": "quatre",
+   "start": 15.465,
+   "end": 15.659
+  },
+  {
+   "word": "étoiles",
+   "start": 15.735,
+   "end": 16.338
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 16.376,
+   "end": 16.716
+  },
+  {
+   "word": "mille",
+   "start": 16.754,
+   "end": 16.867
+  },
+  {
+   "word": "vendus",
+   "start": 16.912,
+   "end": 17.508
+  },
+  {
+   "word": "panier",
+   "start": 17.895,
+   "end": 17.999
+  },
+  {
+   "word": "orange",
+   "start": 18.064,
+   "end": 18.678
+  },
+  {
+   "word": "FONCE",
+   "start": 18.754,
+   "end": 19.131
+  }
+ ],
+ "durationSec": 19.331,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.06,
+  "cuts": 2
+ }
+}

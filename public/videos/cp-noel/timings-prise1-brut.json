@@ -1,0 +1,336 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.068,
+   "end": 0.08
+  },
+  {
+   "word": "mais",
+   "start": 0.112,
+   "end": 0.24
+  },
+  {
+   "word": "allô",
+   "start": 0.3,
+   "end": 0.72
+  },
+  {
+   "word": "ton",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "word": "père",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "word": "passe",
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "word": "ses",
+   "start": 1.48,
+   "end": 1.6
+  },
+  {
+   "word": "dimanches",
+   "start": 1.64,
+   "end": 2
+  },
+  {
+   "word": "sous",
+   "start": 2.016,
+   "end": 2.08
+  },
+  {
+   "word": "le",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "capot",
+   "start": 2.24,
+   "end": 2.56
+  },
+  {
+   "word": "et",
+   "start": 2.587,
+   "end": 2.64
+  },
+  {
+   "word": "t'as",
+   "start": 2.68,
+   "end": 2.88
+  },
+  {
+   "word": "pas",
+   "start": 2.9,
+   "end": 2.96
+  },
+  {
+   "word": "d'idée",
+   "start": 3,
+   "end": 3.2
+  },
+  {
+   "word": "de",
+   "start": 3.227,
+   "end": 3.28
+  },
+  {
+   "word": "cadeau",
+   "start": 3.328,
+   "end": 3.6
+  },
+  {
+   "word": "le",
+   "start": 4.298,
+   "end": 4.325
+  },
+  {
+   "word": "Topdon",
+   "start": 4.405,
+   "end": 4.725
+  },
+  {
+   "word": "CarPal",
+   "start": 4.805,
+   "end": 5.365
+  },
+  {
+   "word": "il",
+   "start": 5.472,
+   "end": 5.685
+  },
+  {
+   "word": "le",
+   "start": 5.738,
+   "end": 5.845
+  },
+  {
+   "word": "branche",
+   "start": 5.898,
+   "end": 6.165
+  },
+  {
+   "word": "sur",
+   "start": 6.205,
+   "end": 6.325
+  },
+  {
+   "word": "la",
+   "start": 6.352,
+   "end": 6.405
+  },
+  {
+   "word": "prise",
+   "start": 6.445,
+   "end": 6.645
+  },
+  {
+   "word": "OBD",
+   "start": 6.685,
+   "end": 7.365
+  },
+  {
+   "word": "et",
+   "start": 7.434,
+   "end": 7.445
+  },
+  {
+   "word": "son",
+   "start": 7.485,
+   "end": 7.605
+  },
+  {
+   "word": "téléphone",
+   "start": 7.661,
+   "end": 8.165
+  },
+  {
+   "word": "devient",
+   "start": 8.205,
+   "end": 8.485
+  },
+  {
+   "word": "un",
+   "start": 8.512,
+   "end": 8.565
+  },
+  {
+   "word": "scanner",
+   "start": 8.625,
+   "end": 9.525
+  },
+  {
+   "word": "il",
+   "start": 9.67,
+   "end": 9.685
+  },
+  {
+   "word": "lit",
+   "start": 9.725,
+   "end": 9.845
+  },
+  {
+   "word": "les",
+   "start": 9.885,
+   "end": 10.005
+  },
+  {
+   "word": "codes",
+   "start": 10.045,
+   "end": 10.245
+  },
+  {
+   "word": "défaut",
+   "start": 10.305,
+   "end": 10.885
+  },
+  {
+   "word": "il",
+   "start": 10.912,
+   "end": 10.965
+  },
+  {
+   "word": "les",
+   "start": 11.025,
+   "end": 11.205
+  },
+  {
+   "word": "efface",
+   "start": 11.265,
+   "end": 12.005
+  },
+  {
+   "word": "et",
+   "start": 12.032,
+   "end": 12.085
+  },
+  {
+   "word": "il",
+   "start": 12.138,
+   "end": 12.245
+  },
+  {
+   "word": "a",
+   "start": 12.285,
+   "end": 12.325
+  },
+  {
+   "word": "le",
+   "start": 12.352,
+   "end": 12.405
+  },
+  {
+   "word": "guide",
+   "start": 12.445,
+   "end": 12.645
+  },
+  {
+   "word": "de",
+   "start": 12.698,
+   "end": 12.805
+  },
+  {
+   "word": "réparation",
+   "start": 12.858,
+   "end": 13.684
+  },
+  {
+   "word": "quatre",
+   "start": 13.716,
+   "end": 13.853
+  },
+  {
+   "word": "virgule",
+   "start": 13.893,
+   "end": 14.213
+  },
+  {
+   "word": "quatre",
+   "start": 14.23,
+   "end": 14.333
+  },
+  {
+   "word": "étoiles",
+   "start": 14.413,
+   "end": 15.053
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 15.093,
+   "end": 15.533
+  },
+  {
+   "word": "mille",
+   "start": 15.573,
+   "end": 15.693
+  },
+  {
+   "word": "vendus",
+   "start": 15.741,
+   "end": 16.413
+  },
+  {
+   "word": "et",
+   "start": 16.653,
+   "end": 16.685
+  },
+  {
+   "word": "ça",
+   "start": 16.701,
+   "end": 16.733
+  },
+  {
+   "word": "rentre",
+   "start": 16.781,
+   "end": 17.053
+  },
+  {
+   "word": "dans",
+   "start": 17.085,
+   "end": 17.213
+  },
+  {
+   "word": "une",
+   "start": 17.253,
+   "end": 17.373
+  },
+  {
+   "word": "chaussette",
+   "start": 17.4,
+   "end": 17.693
+  },
+  {
+   "word": "de",
+   "start": 17.72,
+   "end": 17.773
+  },
+  {
+   "word": "Noël",
+   "start": 17.826,
+   "end": 18.493
+  },
+  {
+   "word": "panier",
+   "start": 18.533,
+   "end": 18.813
+  },
+  {
+   "word": "orange",
+   "start": 18.87,
+   "end": 19.533
+  },
+  {
+   "word": "FONCE",
+   "start": 19.613,
+   "end": 20.013
+  }
+ ],
+ "durationSec": 20.193,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Tes",
+   "start": 0.21,
+   "end": 0.24
+  },
+  {
+   "word": "résolutions",
+   "start": 0.28,
+   "end": 0.8
+  },
+  {
+   "word": "de",
+   "start": 0.827,
+   "end": 0.88
+  },
+  {
+   "word": "janvier",
+   "start": 0.94,
+   "end": 1.44
+  },
+  {
+   "word": "tu",
+   "start": 1.493,
+   "end": 1.6
+  },
+  {
+   "word": "les",
+   "start": 1.64,
+   "end": 1.76
+  },
+  {
+   "word": "commences",
+   "start": 1.792,
+   "end": 2.08
+  },
+  {
+   "word": "en",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "janvier",
+   "start": 2.22,
+   "end": 2.64
+  },
+  {
+   "word": "Nan",
+   "start": 3.02,
+   "end": 3.2
+  },
+  {
+   "word": "mais",
+   "start": 3.232,
+   "end": 3.36
+  },
+  {
+   "word": "allô",
+   "start": 3.4,
+   "end": 3.68
+  },
+  {
+   "word": "Le",
+   "start": 4.229,
+   "end": 4.24
+  },
+  {
+   "word": "Pack",
+   "start": 4.304,
+   "end": 4.56
+  },
+  {
+   "word": "Force",
+   "start": 4.613,
+   "end": 4.88
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.92,
+   "end": 5.76
+  },
+  {
+   "word": "créatine",
+   "start": 5.8,
+   "end": 6.24
+  },
+  {
+   "word": "Creapure",
+   "start": 6.28,
+   "end": 6.88
+  },
+  {
+   "word": "cinq",
+   "start": 6.92,
+   "end": 7.04
+  },
+  {
+   "word": "cents",
+   "start": 7.067,
+   "end": 7.2
+  },
+  {
+   "word": "grammes",
+   "start": 7.253,
+   "end": 7.92
+  },
+  {
+   "word": "plus",
+   "start": 8.062,
+   "end": 8.08
+  },
+  {
+   "word": "le",
+   "start": 8.133,
+   "end": 8.24
+  },
+  {
+   "word": "collagène",
+   "start": 8.288,
+   "end": 8.64
+  },
+  {
+   "word": "marin",
+   "start": 8.693,
+   "end": 9.12
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 9.154,
+   "end": 9.68
+  },
+  {
+   "word": "gélules",
+   "start": 9.72,
+   "end": 10.32
+  },
+  {
+   "word": "trois",
+   "start": 10.516,
+   "end": 10.56
+  },
+  {
+   "word": "grammes",
+   "start": 10.613,
+   "end": 10.96
+  },
+  {
+   "word": "de",
+   "start": 10.987,
+   "end": 11.04
+  },
+  {
+   "word": "créatine",
+   "start": 11.1,
+   "end": 11.52
+  },
+  {
+   "word": "par",
+   "start": 11.58,
+   "end": 11.76
+  },
+  {
+   "word": "jour",
+   "start": 11.888,
+   "end": 12.4
+  },
+  {
+   "word": "augmentent",
+   "start": 12.45,
+   "end": 12.88
+  },
+  {
+   "word": "la",
+   "start": 12.907,
+   "end": 12.96
+  },
+  {
+   "word": "performance",
+   "start": 13.013,
+   "end": 13.6
+  },
+  {
+   "word": "physique",
+   "start": 13.653,
+   "end": 14.08
+  },
+  {
+   "word": "lors",
+   "start": 14.128,
+   "end": 14.32
+  },
+  {
+   "word": "d'exercices",
+   "start": 14.36,
+   "end": 14.88
+  },
+  {
+   "word": "courts",
+   "start": 14.937,
+   "end": 15.68
+  },
+  {
+   "word": "intenses",
+   "start": 15.74,
+   "end": 16.32
+  },
+  {
+   "word": "et",
+   "start": 16.373,
+   "end": 16.48
+  },
+  {
+   "word": "répétés",
+   "start": 16.533,
+   "end": 17.439
+  },
+  {
+   "word": "testée",
+   "start": 17.512,
+   "end": 17.848
+  },
+  {
+   "word": "antidopage",
+   "start": 17.888,
+   "end": 18.568
+  },
+  {
+   "word": "vegan",
+   "start": 18.675,
+   "end": 19.288
+  },
+  {
+   "word": "sans",
+   "start": 19.368,
+   "end": 19.688
+  },
+  {
+   "word": "gluten",
+   "start": 19.757,
+   "end": 20.248
+  },
+  {
+   "word": "deux",
+   "start": 20.952,
+   "end": 20.968
+  },
+  {
+   "word": "produits",
+   "start": 21.03,
+   "end": 21.688
+  },
+  {
+   "word": "un",
+   "start": 21.741,
+   "end": 21.848
+  },
+  {
+   "word": "seul",
+   "start": 21.896,
+   "end": 22.088
+  },
+  {
+   "word": "colis",
+   "start": 22.148,
+   "end": 22.808
+  },
+  {
+   "word": "panier",
+   "start": 22.848,
+   "end": 23.048
+  },
+  {
+   "word": "orange",
+   "start": 23.117,
+   "end": 23.848
+  },
+  {
+   "word": "FONCE",
+   "start": 23.968,
+   "end": 24.488
+  }
+ ],
+ "durationSec": 24.842,
+ "model": "eleven_v3"
+}

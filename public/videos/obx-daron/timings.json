@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.068,
+   "end": 0.076
+  },
+  {
+   "word": "rasoir",
+   "start": 0.133,
+   "end": 0.457
+  },
+  {
+   "word": "de",
+   "start": 0.508,
+   "end": 0.61
+  },
+  {
+   "word": "ton",
+   "start": 0.648,
+   "end": 0.762
+  },
+  {
+   "word": "daron",
+   "start": 0.8,
+   "end": 1.219
+  },
+  {
+   "word": "il",
+   "start": 1.245,
+   "end": 1.295
+  },
+  {
+   "word": "a",
+   "start": 1.333,
+   "end": 1.371
+  },
+  {
+   "word": "le",
+   "start": 1.397,
+   "end": 1.448
+  },
+  {
+   "word": "même",
+   "start": 1.478,
+   "end": 1.6
+  },
+  {
+   "word": "âge",
+   "start": 1.638,
+   "end": 1.752
+  },
+  {
+   "word": "que",
+   "start": 1.79,
+   "end": 1.905
+  },
+  {
+   "word": "toi",
+   "start": 1.962,
+   "end": 2.133
+  },
+  {
+   "word": "J'hallucine",
+   "start": 2.61,
+   "end": 3.276
+  },
+  {
+   "word": "Offre-lui",
+   "start": 3.624,
+   "end": 3.887
+  },
+  {
+   "word": "le",
+   "start": 3.938,
+   "end": 4.039
+  },
+  {
+   "word": "OneBlade",
+   "start": 4.116,
+   "end": 4.573
+  },
+  {
+   "word": "trois",
+   "start": 4.599,
+   "end": 4.725
+  },
+  {
+   "word": "cent",
+   "start": 4.756,
+   "end": 4.878
+  },
+  {
+   "word": "soixante",
+   "start": 4.928,
+   "end": 5.259
+  },
+  {
+   "word": "de",
+   "start": 5.309,
+   "end": 5.411
+  },
+  {
+   "word": "Philips",
+   "start": 5.468,
+   "end": 6.249
+  },
+  {
+   "word": "visage",
+   "start": 6.525,
+   "end": 6.782
+  },
+  {
+   "word": "et",
+   "start": 6.859,
+   "end": 7.011
+  },
+  {
+   "word": "corps",
+   "start": 7.075,
+   "end": 7.468
+  },
+  {
+   "word": "avec",
+   "start": 7.575,
+   "end": 8.001
+  },
+  {
+   "word": "peigne",
+   "start": 8.052,
+   "end": 8.382
+  },
+  {
+   "word": "corps",
+   "start": 8.433,
+   "end": 8.687
+  },
+  {
+   "word": "et",
+   "start": 8.738,
+   "end": 8.839
+  },
+  {
+   "word": "protection",
+   "start": 8.888,
+   "end": 9.373
+  },
+  {
+   "word": "peau",
+   "start": 9.423,
+   "end": 9.678
+  },
+  {
+   "word": "et",
+   "start": 9.786,
+   "end": 9.811
+  },
+  {
+   "word": "l'appli",
+   "start": 9.849,
+   "end": 10.116
+  },
+  {
+   "word": "lui",
+   "start": 10.173,
+   "end": 10.345
+  },
+  {
+   "word": "dit",
+   "start": 10.383,
+   "end": 10.497
+  },
+  {
+   "word": "quand",
+   "start": 10.523,
+   "end": 10.649
+  },
+  {
+   "word": "sa",
+   "start": 10.675,
+   "end": 10.726
+  },
+  {
+   "word": "lame",
+   "start": 10.771,
+   "end": 10.954
+  },
+  {
+   "word": "fatigue",
+   "start": 11.002,
+   "end": 11.792
+  },
+  {
+   "word": "boutique",
+   "start": 12.165,
+   "end": 12.249
+  },
+  {
+   "word": "officielle",
+   "start": 12.313,
+   "end": 12.783
+  },
+  {
+   "word": "Philips",
+   "start": 12.83,
+   "end": 13.24
+  },
+  {
+   "word": "quatre",
+   "start": 13.388,
+   "end": 13.404
+  },
+  {
+   "word": "virgule",
+   "start": 13.461,
+   "end": 13.709
+  },
+  {
+   "word": "cinq",
+   "start": 13.785,
+   "end": 13.937
+  },
+  {
+   "word": "étoiles",
+   "start": 14.014,
+   "end": 14.699
+  },
+  {
+   "word": "vingt-deux",
+   "start": 14.737,
+   "end": 15.08
+  },
+  {
+   "word": "mille",
+   "start": 15.118,
+   "end": 15.233
+  },
+  {
+   "word": "sept",
+   "start": 15.278,
+   "end": 15.461
+  },
+  {
+   "word": "cents",
+   "start": 15.499,
+   "end": 15.69
+  },
+  {
+   "word": "vendus",
+   "start": 15.736,
+   "end": 15.996
+  },
+  {
+   "word": "le",
+   "start": 16.237,
+   "end": 16.263
+  },
+  {
+   "word": "cadeau",
+   "start": 16.339,
+   "end": 16.72
+  },
+  {
+   "word": "est",
+   "start": 16.777,
+   "end": 16.949
+  },
+  {
+   "word": "dans",
+   "start": 16.964,
+   "end": 17.025
+  },
+  {
+   "word": "le",
+   "start": 17.051,
+   "end": 17.101
+  },
+  {
+   "word": "panier",
+   "start": 17.177,
+   "end": 17.482
+  },
+  {
+   "word": "orange",
+   "start": 17.536,
+   "end": 18.244
+  },
+  {
+   "word": "FONCE",
+   "start": 18.358,
+   "end": 18.854
+  }
+ ],
+ "durationSec": 19.122,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.05,
+  "cuts": 5
+ }
+}

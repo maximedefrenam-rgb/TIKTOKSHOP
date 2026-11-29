@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Arrête",
+   "start": 0.115,
+   "end": 0.271
+  },
+  {
+   "word": "tout",
+   "start": 0.298,
+   "end": 0.407
+  },
+  {
+   "word": "T'es",
+   "start": 0.601,
+   "end": 0.702
+  },
+  {
+   "word": "team",
+   "start": 0.729,
+   "end": 0.838
+  },
+  {
+   "word": "café",
+   "start": 0.906,
+   "end": 1.177
+  },
+  {
+   "word": "ou",
+   "start": 1.267,
+   "end": 1.448
+  },
+  {
+   "word": "team",
+   "start": 1.502,
+   "end": 1.719
+  },
+  {
+   "word": "ZAP",
+   "start": 1.753,
+   "end": 1.923
+  },
+  {
+   "word": "Réponds",
+   "start": 2.174,
+   "end": 2.354
+  },
+  {
+   "word": "Un",
+   "start": 2.459,
+   "end": 2.492
+  },
+  {
+   "word": "expresso",
+   "start": 2.543,
+   "end": 3.373
+  },
+  {
+   "word": "à",
+   "start": 3.441,
+   "end": 3.509
+  },
+  {
+   "word": "peu",
+   "start": 3.526,
+   "end": 3.577
+  },
+  {
+   "word": "près",
+   "start": 3.617,
+   "end": 3.78
+  },
+  {
+   "word": "quatre-vingts",
+   "start": 3.819,
+   "end": 4.255
+  },
+  {
+   "word": "milligrammes",
+   "start": 4.268,
+   "end": 4.594
+  },
+  {
+   "word": "de",
+   "start": 4.617,
+   "end": 4.662
+  },
+  {
+   "word": "caféine",
+   "start": 4.716,
+   "end": 5.204
+  },
+  {
+   "word": "un",
+   "start": 5.34,
+   "end": 5.351
+  },
+  {
+   "word": "sachet",
+   "start": 5.392,
+   "end": 5.69
+  },
+  {
+   "word": "ZAP",
+   "start": 5.724,
+   "end": 5.893
+  },
+  {
+   "word": "cerise",
+   "start": 5.944,
+   "end": 6.232
+  },
+  {
+   "word": "noire",
+   "start": 6.277,
+   "end": 6.707
+  },
+  {
+   "word": "cent",
+   "start": 6.747,
+   "end": 6.91
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.937,
+   "end": 7.792
+  },
+  {
+   "word": "et",
+   "start": 7.959,
+   "end": 7.973
+  },
+  {
+   "word": "il",
+   "start": 7.981,
+   "end": 7.996
+  },
+  {
+   "word": "tient",
+   "start": 8.064,
+   "end": 8.335
+  },
+  {
+   "word": "dans",
+   "start": 8.362,
+   "end": 8.47
+  },
+  {
+   "word": "ta",
+   "start": 8.515,
+   "end": 8.606
+  },
+  {
+   "word": "poche",
+   "start": 8.674,
+   "end": 9.013
+  },
+  {
+   "word": "sans",
+   "start": 9.081,
+   "end": 9.352
+  },
+  {
+   "word": "tasse",
+   "start": 9.42,
+   "end": 10.369
+  },
+  {
+   "word": "dis-moi",
+   "start": 10.496,
+   "end": 10.64
+  },
+  {
+   "word": "ta",
+   "start": 10.685,
+   "end": 10.775
+  },
+  {
+   "word": "team",
+   "start": 10.816,
+   "end": 10.979
+  },
+  {
+   "word": "en",
+   "start": 11.002,
+   "end": 11.047
+  },
+  {
+   "word": "commentaire",
+   "start": 11.081,
+   "end": 12.131
+  },
+  {
+   "word": "elle-théanine",
+   "start": 12.317,
+   "end": 12.945
+  },
+  {
+   "word": "vitamines",
+   "start": 12.979,
+   "end": 13.352
+  },
+  {
+   "word": "B",
+   "start": 13.42,
+   "end": 13.555
+  },
+  {
+   "word": "fabriqué",
+   "start": 13.623,
+   "end": 14.097
+  },
+  {
+   "word": "en",
+   "start": 14.12,
+   "end": 14.165
+  },
+  {
+   "word": "Suède",
+   "start": 14.233,
+   "end": 14.708
+  },
+  {
+   "word": "goût",
+   "start": 14.832,
+   "end": 14.911
+  },
+  {
+   "word": "cerise",
+   "start": 14.962,
+   "end": 15.25
+  },
+  {
+   "word": "noire",
+   "start": 15.295,
+   "end": 15.589
+  },
+  {
+   "word": "deux",
+   "start": 15.67,
+   "end": 15.996
+  },
+  {
+   "word": "boîtes",
+   "start": 16.041,
+   "end": 16.335
+  },
+  {
+   "word": "de",
+   "start": 16.38,
+   "end": 16.47
+  },
+  {
+   "word": "dix-huit",
+   "start": 16.504,
+   "end": 16.742
+  },
+  {
+   "word": "sachets",
+   "start": 16.782,
+   "end": 17.623
+  },
+  {
+   "word": "trente-six",
+   "start": 17.746,
+   "end": 18.03
+  },
+  {
+   "word": "sachets",
+   "start": 18.07,
+   "end": 18.572
+  },
+  {
+   "word": "panier",
+   "start": 18.606,
+   "end": 18.843
+  },
+  {
+   "word": "orange",
+   "start": 18.882,
+   "end": 19.453
+  },
+  {
+   "word": "FONCE",
+   "start": 19.555,
+   "end": 19.86
+  }
+ ],
+ "durationSec": 20.036,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}

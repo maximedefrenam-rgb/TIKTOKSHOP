@@ -1,0 +1,35 @@
+/** Lot 10 (29/11) : configs construites depuis lot10-specs.ts (blocs) + timings. */
+import {fromBlocks} from '../../src/lib/blocks';
+import {JACKETS} from '../../src/lib/variant';
+import {SPECS, PRODUCTS} from './lot10-specs';
+import t_cp_noel from '../../public/videos/cp-noel/timings.json';
+import t_cp_vidange from '../../public/videos/cp-vidange/timings.json';
+import t_cp_airbag from '../../public/videos/cp-airbag/timings.json';
+import t_cp_permis from '../../public/videos/cp-permis/timings.json';
+import t_obx_reveillon from '../../public/videos/obx-reveillon/timings.json';
+import t_obx_daron from '../../public/videos/obx-daron/timings.json';
+import t_obx_3jours from '../../public/videos/obx-3jours/timings.json';
+import t_obx_corps from '../../public/videos/obx-corps/timings.json';
+import t_obx_moustache from '../../public/videos/obx-moustache/timings.json';
+import t_tbx_frere from '../../public/videos/tbx-frere/timings.json';
+import t_tbx_assis from '../../public/videos/tbx-assis/timings.json';
+import t_tbx_cardio from '../../public/videos/tbx-cardio/timings.json';
+import t_tbx_eau from '../../public/videos/tbx-eau/timings.json';
+import t_tbx_photo from '../../public/videos/tbx-photo/timings.json';
+import t_zx_nuit from '../../public/videos/zx-nuit/timings.json';
+import t_zx_famille from '../../public/videos/zx-famille/timings.json';
+import t_zx_machine from '../../public/videos/zx-machine/timings.json';
+import t_zx_team from '../../public/videos/zx-team/timings.json';
+import t_pk_janvier from '../../public/videos/pk-janvier/timings.json';
+import t_pk_creapure from '../../public/videos/pk-creapure/timings.json';
+import t_pk_5mois from '../../public/videos/pk-5mois/timings.json';
+import t_pk_avis from '../../public/videos/pk-avis/timings.json';
+import t_crx_sucrant from '../../public/videos/crx-sucrant/timings.json';
+import t_crx_santa from '../../public/videos/crx-santa/timings.json';
+import t_crx_mesh from '../../public/videos/crx-mesh/timings.json';
+const T = {'cp-noel': t_cp_noel, 'cp-vidange': t_cp_vidange, 'cp-airbag': t_cp_airbag, 'cp-permis': t_cp_permis, 'obx-reveillon': t_obx_reveillon, 'obx-daron': t_obx_daron, 'obx-3jours': t_obx_3jours, 'obx-corps': t_obx_corps, 'obx-moustache': t_obx_moustache, 'tbx-frere': t_tbx_frere, 'tbx-assis': t_tbx_assis, 'tbx-cardio': t_tbx_cardio, 'tbx-eau': t_tbx_eau, 'tbx-photo': t_tbx_photo, 'zx-nuit': t_zx_nuit, 'zx-famille': t_zx_famille, 'zx-machine': t_zx_machine, 'zx-team': t_zx_team, 'pk-janvier': t_pk_janvier, 'pk-creapure': t_pk_creapure, 'pk-5mois': t_pk_5mois, 'pk-avis': t_pk_avis, 'crx-sucrant': t_crx_sucrant, 'crx-santa': t_crx_santa, 'crx-mesh': t_crx_mesh};
+const mk = (id: keyof typeof T) => {
+  const s = SPECS[id];
+  return fromBlocks({id, timings: T[id], ...PRODUCTS[s.p], jacket: JACKETS[s.jacket % 3], blocks: s.blocks});
+};
+export const L10 = Object.fromEntries((Object.keys(T) as (keyof typeof T)[]).map((id) => [id, mk(id)]));

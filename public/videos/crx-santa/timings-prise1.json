@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.143,
+   "end": 0.648
+  },
+  {
+   "word": "Secret",
+   "start": 0.686,
+   "end": 0.914
+  },
+  {
+   "word": "Santa",
+   "start": 0.965,
+   "end": 1.219
+  },
+  {
+   "word": "au",
+   "start": 1.27,
+   "end": 1.371
+  },
+  {
+   "word": "taf",
+   "start": 1.41,
+   "end": 1.829
+  },
+  {
+   "word": "petit",
+   "start": 1.879,
+   "end": 2.133
+  },
+  {
+   "word": "budget",
+   "start": 2.188,
+   "end": 2.667
+  },
+  {
+   "word": "et",
+   "start": 2.692,
+   "end": 2.743
+  },
+  {
+   "word": "ton",
+   "start": 2.781,
+   "end": 2.895
+  },
+  {
+   "word": "collègue",
+   "start": 2.941,
+   "end": 3.2
+  },
+  {
+   "word": "vit",
+   "start": 3.238,
+   "end": 3.352
+  },
+  {
+   "word": "à",
+   "start": 3.39,
+   "end": 3.429
+  },
+  {
+   "word": "la",
+   "start": 3.454,
+   "end": 3.505
+  },
+  {
+   "word": "salle",
+   "start": 3.555,
+   "end": 3.81
+  },
+  {
+   "word": "La",
+   "start": 4.014,
+   "end": 4.023
+  },
+  {
+   "word": "créatine",
+   "start": 4.08,
+   "end": 4.48
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.556,
+   "end": 5.394
+  },
+  {
+   "word": "cent",
+   "start": 5.44,
+   "end": 5.623
+  },
+  {
+   "word": "doses",
+   "start": 5.673,
+   "end": 5.928
+  },
+  {
+   "word": "dans",
+   "start": 5.958,
+   "end": 6.08
+  },
+  {
+   "word": "un",
+   "start": 6.131,
+   "end": 6.232
+  },
+  {
+   "word": "seul",
+   "start": 6.278,
+   "end": 6.461
+  },
+  {
+   "word": "sachet",
+   "start": 6.507,
+   "end": 7.071
+  },
+  {
+   "word": "citron",
+   "start": 7.28,
+   "end": 7.604
+  },
+  {
+   "word": "naturel",
+   "start": 7.658,
+   "end": 8.213
+  },
+  {
+   "word": "pomme",
+   "start": 8.251,
+   "end": 8.442
+  },
+  {
+   "word": "verte",
+   "start": 8.492,
+   "end": 8.823
+  },
+  {
+   "word": "mangue",
+   "start": 8.869,
+   "end": 9.204
+  },
+  {
+   "word": "melon",
+   "start": 9.242,
+   "end": 9.966
+  },
+  {
+   "word": "trois",
+   "start": 10.135,
+   "end": 10.199
+  },
+  {
+   "word": "grammes",
+   "start": 10.25,
+   "end": 10.58
+  },
+  {
+   "word": "de",
+   "start": 10.631,
+   "end": 10.732
+  },
+  {
+   "word": "créatine",
+   "start": 10.771,
+   "end": 11.113
+  },
+  {
+   "word": "par",
+   "start": 11.151,
+   "end": 11.266
+  },
+  {
+   "word": "jour",
+   "start": 11.327,
+   "end": 11.571
+  },
+  {
+   "word": "augmentent",
+   "start": 11.628,
+   "end": 12.03
+  },
+  {
+   "word": "la",
+   "start": 12.054,
+   "end": 12.105
+  },
+  {
+   "word": "performance",
+   "start": 12.15,
+   "end": 12.638
+  },
+  {
+   "word": "physique",
+   "start": 12.68,
+   "end": 13.019
+  },
+  {
+   "word": "lors",
+   "start": 13.095,
+   "end": 13.4
+  },
+  {
+   "word": "d'exercices",
+   "start": 13.438,
+   "end": 13.933
+  },
+  {
+   "word": "courts",
+   "start": 13.966,
+   "end": 14.467
+  },
+  {
+   "word": "intenses",
+   "start": 14.524,
+   "end": 15.152
+  },
+  {
+   "word": "et",
+   "start": 15.178,
+   "end": 15.229
+  },
+  {
+   "word": "répétés",
+   "start": 15.279,
+   "end": 16.295
+  },
+  {
+   "word": "regarde",
+   "start": 16.421,
+   "end": 16.688
+  },
+  {
+   "word": "le",
+   "start": 16.713,
+   "end": 16.764
+  },
+  {
+   "word": "prix",
+   "start": 16.81,
+   "end": 16.992
+  },
+  {
+   "word": "dans",
+   "start": 17.008,
+   "end": 17.069
+  },
+  {
+   "word": "le",
+   "start": 17.094,
+   "end": 17.145
+  },
+  {
+   "word": "panier",
+   "start": 17.202,
+   "end": 17.45
+  },
+  {
+   "word": "orange",
+   "start": 17.493,
+   "end": 17.983
+  },
+  {
+   "word": "et",
+   "start": 18.033,
+   "end": 18.135
+  },
+  {
+   "word": "dis-moi",
+   "start": 18.173,
+   "end": 18.364
+  },
+  {
+   "word": "qui",
+   "start": 18.402,
+   "end": 18.516
+  },
+  {
+   "word": "a",
+   "start": 18.554,
+   "end": 18.592
+  },
+  {
+   "word": "validé",
+   "start": 18.643,
+   "end": 18.973
+  }
+ ],
+ "durationSec": 19.148,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.05,
+  "cuts": 1
+ }
+}

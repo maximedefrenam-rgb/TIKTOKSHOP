@@ -1,0 +1,371 @@
+{
+ "words": [
+  {
+   "word": "T'as",
+   "start": 0.072,
+   "end": 0.16
+  },
+  {
+   "word": "bu",
+   "start": 0.213,
+   "end": 0.32
+  },
+  {
+   "word": "combien",
+   "start": 0.4,
+   "end": 0.96
+  },
+  {
+   "word": "de",
+   "start": 1.013,
+   "end": 1.12
+  },
+  {
+   "word": "verres",
+   "start": 1.16,
+   "end": 1.36
+  },
+  {
+   "word": "d'eau",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "word": "aujourd'hui",
+   "start": 1.55,
+   "end": 2
+  },
+  {
+   "word": "Zéro",
+   "start": 2.68,
+   "end": 3.04
+  },
+  {
+   "word": "Sérieux",
+   "start": 3.68,
+   "end": 4.16
+  },
+  {
+   "word": "La",
+   "start": 4.947,
+   "end": 4.96
+  },
+  {
+   "word": "montre",
+   "start": 5.008,
+   "end": 5.28
+  },
+  {
+   "word": "Toobur",
+   "start": 5.36,
+   "end": 5.84
+  },
+  {
+   "word": "te",
+   "start": 5.893,
+   "end": 6
+  },
+  {
+   "word": "rappelle",
+   "start": 6.048,
+   "end": 6.32
+  },
+  {
+   "word": "de",
+   "start": 6.373,
+   "end": 6.48
+  },
+  {
+   "word": "boire",
+   "start": 6.533,
+   "end": 6.8
+  },
+  {
+   "word": "de",
+   "start": 6.827,
+   "end": 6.88
+  },
+  {
+   "word": "l'eau",
+   "start": 6.92,
+   "end": 7.52
+  },
+  {
+   "word": "elle",
+   "start": 7.768,
+   "end": 7.8
+  },
+  {
+   "word": "te",
+   "start": 7.813,
+   "end": 7.84
+  },
+  {
+   "word": "réveille",
+   "start": 7.893,
+   "end": 8.64
+  },
+  {
+   "word": "elle",
+   "start": 8.656,
+   "end": 8.72
+  },
+  {
+   "word": "te",
+   "start": 8.773,
+   "end": 8.88
+  },
+  {
+   "word": "donne",
+   "start": 8.92,
+   "end": 9.12
+  },
+  {
+   "word": "la",
+   "start": 9.147,
+   "end": 9.2
+  },
+  {
+   "word": "météo",
+   "start": 9.26,
+   "end": 10.16
+  },
+  {
+   "word": "elle",
+   "start": 10.304,
+   "end": 10.32
+  },
+  {
+   "word": "analyse",
+   "start": 10.38,
+   "end": 10.8
+  },
+  {
+   "word": "ton",
+   "start": 10.86,
+   "end": 11.04
+  },
+  {
+   "word": "sommeil",
+   "start": 11.08,
+   "end": 11.36
+  },
+  {
+   "word": "en",
+   "start": 11.413,
+   "end": 11.52
+  },
+  {
+   "word": "quatre",
+   "start": 11.554,
+   "end": 11.76
+  },
+  {
+   "word": "phases",
+   "start": 11.817,
+   "end": 12.559
+  },
+  {
+   "word": "et",
+   "start": 12.62,
+   "end": 12.647
+  },
+  {
+   "word": "tu",
+   "start": 12.7,
+   "end": 12.807
+  },
+  {
+   "word": "décroches",
+   "start": 12.887,
+   "end": 13.287
+  },
+  {
+   "word": "tes",
+   "start": 13.327,
+   "end": 13.447
+  },
+  {
+   "word": "appels",
+   "start": 13.507,
+   "end": 13.767
+  },
+  {
+   "word": "au",
+   "start": 13.794,
+   "end": 13.847
+  },
+  {
+   "word": "poignet",
+   "start": 13.874,
+   "end": 14.727
+  },
+  {
+   "word": "plus",
+   "start": 14.869,
+   "end": 14.887
+  },
+  {
+   "word": "de",
+   "start": 14.94,
+   "end": 15.047
+  },
+  {
+   "word": "cent",
+   "start": 15.111,
+   "end": 15.367
+  },
+  {
+   "word": "modes",
+   "start": 15.407,
+   "end": 15.607
+  },
+  {
+   "word": "sport",
+   "start": 15.674,
+   "end": 16.247
+  },
+  {
+   "word": "et",
+   "start": 16.274,
+   "end": 16.327
+  },
+  {
+   "word": "ton",
+   "start": 16.367,
+   "end": 16.487
+  },
+  {
+   "word": "cardio",
+   "start": 16.544,
+   "end": 16.887
+  },
+  {
+   "word": "en",
+   "start": 16.914,
+   "end": 16.967
+  },
+  {
+   "word": "direct",
+   "start": 17.036,
+   "end": 17.927
+  },
+  {
+   "word": "chrono",
+   "start": 18.258,
+   "end": 18.647
+  },
+  {
+   "word": "minuteur",
+   "start": 18.716,
+   "end": 19.367
+  },
+  {
+   "word": "et",
+   "start": 19.474,
+   "end": 19.687
+  },
+  {
+   "word": "rappel",
+   "start": 19.751,
+   "end": 20.087
+  },
+  {
+   "word": "quand",
+   "start": 20.127,
+   "end": 20.327
+  },
+  {
+   "word": "tu",
+   "start": 20.354,
+   "end": 20.407
+  },
+  {
+   "word": "restes",
+   "start": 20.455,
+   "end": 20.727
+  },
+  {
+   "word": "trop",
+   "start": 20.775,
+   "end": 20.967
+  },
+  {
+   "word": "assis",
+   "start": 21.027,
+   "end": 21.847
+  },
+  {
+   "word": "et",
+   "start": 21.919,
+   "end": 21.927
+  },
+  {
+   "word": "si",
+   "start": 21.98,
+   "end": 22.087
+  },
+  {
+   "word": "tu",
+   "start": 22.14,
+   "end": 22.247
+  },
+  {
+   "word": "paumes",
+   "start": 22.3,
+   "end": 22.487
+  },
+  {
+   "word": "ton",
+   "start": 22.527,
+   "end": 22.647
+  },
+  {
+   "word": "téléphone",
+   "start": 22.695,
+   "end": 23.527
+  },
+  {
+   "word": "elle",
+   "start": 23.559,
+   "end": 23.687
+  },
+  {
+   "word": "t'aide",
+   "start": 23.767,
+   "end": 23.927
+  },
+  {
+   "word": "à",
+   "start": 23.967,
+   "end": 24.007
+  },
+  {
+   "word": "le",
+   "start": 24.034,
+   "end": 24.087
+  },
+  {
+   "word": "retrouver",
+   "start": 24.135,
+   "end": 25.287
+  },
+  {
+   "word": "panier",
+   "start": 25.432,
+   "end": 25.607
+  },
+  {
+   "word": "orange",
+   "start": 25.664,
+   "end": 26.327
+  },
+  {
+   "word": "FONCE",
+   "start": 26.407,
+   "end": 26.887
+  }
+ ],
+ "durationSec": 27.089,
+ "model": "eleven_v3"
+}

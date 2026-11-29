@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Tes",
+   "start": 0.133,
+   "end": 0.149
+  },
+  {
+   "word": "photos",
+   "start": 0.181,
+   "end": 0.375
+  },
+  {
+   "word": "de",
+   "start": 0.401,
+   "end": 0.451
+  },
+  {
+   "word": "groupe",
+   "start": 0.505,
+   "end": 1.206
+  },
+  {
+   "word": "toujours",
+   "start": 1.239,
+   "end": 1.507
+  },
+  {
+   "word": "avec",
+   "start": 1.538,
+   "end": 1.658
+  },
+  {
+   "word": "ton",
+   "start": 1.715,
+   "end": 1.885
+  },
+  {
+   "word": "bras",
+   "start": 1.915,
+   "end": 2.036
+  },
+  {
+   "word": "tendu",
+   "start": 2.096,
+   "end": 2.413
+  },
+  {
+   "word": "et",
+   "start": 2.439,
+   "end": 2.489
+  },
+  {
+   "word": "ta",
+   "start": 2.539,
+   "end": 2.639
+  },
+  {
+   "word": "tête",
+   "start": 2.685,
+   "end": 2.866
+  },
+  {
+   "word": "coupée",
+   "start": 2.911,
+   "end": 3.243
+  },
+  {
+   "word": "Avec",
+   "start": 3.499,
+   "end": 3.544
+  },
+  {
+   "word": "la",
+   "start": 3.594,
+   "end": 3.695
+  },
+  {
+   "word": "Toobur",
+   "start": 3.745,
+   "end": 4.525
+  },
+  {
+   "word": "tu",
+   "start": 4.551,
+   "end": 4.601
+  },
+  {
+   "word": "déclenches",
+   "start": 4.676,
+   "end": 5.053
+  },
+  {
+   "word": "l'appareil",
+   "start": 5.091,
+   "end": 5.431
+  },
+  {
+   "word": "photo",
+   "start": 5.481,
+   "end": 5.733
+  },
+  {
+   "word": "depuis",
+   "start": 5.776,
+   "end": 6.035
+  },
+  {
+   "word": "ta",
+   "start": 6.085,
+   "end": 6.185
+  },
+  {
+   "word": "montre",
+   "start": 6.231,
+   "end": 6.714
+  },
+  {
+   "word": "tu",
+   "start": 6.856,
+   "end": 6.865
+  },
+  {
+   "word": "gères",
+   "start": 6.94,
+   "end": 7.091
+  },
+  {
+   "word": "ta",
+   "start": 7.141,
+   "end": 7.242
+  },
+  {
+   "word": "musique",
+   "start": 7.289,
+   "end": 7.695
+  },
+  {
+   "word": "et",
+   "start": 7.796,
+   "end": 7.997
+  },
+  {
+   "word": "tu",
+   "start": 8.047,
+   "end": 8.148
+  },
+  {
+   "word": "retrouves",
+   "start": 8.178,
+   "end": 8.45
+  },
+  {
+   "word": "ton",
+   "start": 8.487,
+   "end": 8.601
+  },
+  {
+   "word": "téléphone",
+   "start": 8.653,
+   "end": 9.28
+  },
+  {
+   "word": "appels",
+   "start": 9.529,
+   "end": 9.812
+  },
+  {
+   "word": "notifications",
+   "start": 9.882,
+   "end": 10.869
+  },
+  {
+   "word": "assistant",
+   "start": 10.914,
+   "end": 11.321
+  },
+  {
+   "word": "vocal",
+   "start": 11.385,
+   "end": 11.774
+  },
+  {
+   "word": "deuxième",
+   "start": 12.018,
+   "end": 12.304
+  },
+  {
+   "word": "au",
+   "start": 12.33,
+   "end": 12.38
+  },
+  {
+   "word": "classement",
+   "start": 12.423,
+   "end": 12.757
+  },
+  {
+   "word": "des",
+   "start": 12.776,
+   "end": 12.833
+  },
+  {
+   "word": "ventes",
+   "start": 12.893,
+   "end": 13.436
+  },
+  {
+   "word": "plus",
+   "start": 13.576,
+   "end": 13.588
+  },
+  {
+   "word": "de",
+   "start": 13.638,
+   "end": 13.739
+  },
+  {
+   "word": "cent",
+   "start": 13.815,
+   "end": 14.117
+  },
+  {
+   "word": "modes",
+   "start": 14.154,
+   "end": 14.343
+  },
+  {
+   "word": "sport",
+   "start": 14.406,
+   "end": 14.796
+  },
+  {
+   "word": "le",
+   "start": 14.871,
+   "end": 14.972
+  },
+  {
+   "word": "sommeil",
+   "start": 15.048,
+   "end": 15.576
+  },
+  {
+   "word": "le",
+   "start": 15.602,
+   "end": 15.652
+  },
+  {
+   "word": "cardio",
+   "start": 15.717,
+   "end": 16.482
+  },
+  {
+   "word": "grand",
+   "start": 16.677,
+   "end": 16.708
+  },
+  {
+   "word": "écran",
+   "start": 16.821,
+   "end": 17.237
+  },
+  {
+   "word": "panier",
+   "start": 17.331,
+   "end": 17.765
+  },
+  {
+   "word": "orange",
+   "start": 17.819,
+   "end": 18.595
+  },
+  {
+   "word": "FONCE",
+   "start": 18.708,
+   "end": 19.199
+  }
+ ],
+ "durationSec": 19.409,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.06,
+  "cuts": 5
+ }
+}

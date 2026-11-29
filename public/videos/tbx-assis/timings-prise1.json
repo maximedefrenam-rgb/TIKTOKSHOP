@@ -1,0 +1,366 @@
+{
+ "words": [
+  {
+   "word": "Huit",
+   "start": 0.169,
+   "end": 0.203
+  },
+  {
+   "word": "heures",
+   "start": 0.232,
+   "end": 0.407
+  },
+  {
+   "word": "sur",
+   "start": 0.441,
+   "end": 0.542
+  },
+  {
+   "word": "ta",
+   "start": 0.587,
+   "end": 0.678
+  },
+  {
+   "word": "chaise",
+   "start": 0.701,
+   "end": 1.153
+  },
+  {
+   "word": "et",
+   "start": 1.175,
+   "end": 1.22
+  },
+  {
+   "word": "t'as",
+   "start": 1.254,
+   "end": 1.424
+  },
+  {
+   "word": "même",
+   "start": 1.464,
+   "end": 1.627
+  },
+  {
+   "word": "pas",
+   "start": 1.661,
+   "end": 1.763
+  },
+  {
+   "word": "bougé",
+   "start": 1.78,
+   "end": 2.0
+  },
+  {
+   "word": "ton",
+   "start": 2.025,
+   "end": 2.102
+  },
+  {
+   "word": "cul",
+   "start": 2.153,
+   "end": 2.305
+  },
+  {
+   "word": "une",
+   "start": 2.356,
+   "end": 2.508
+  },
+  {
+   "word": "seule",
+   "start": 2.542,
+   "end": 2.712
+  },
+  {
+   "word": "fois",
+   "start": 2.739,
+   "end": 2.847
+  },
+  {
+   "word": "La",
+   "start": 3.074,
+   "end": 3.097
+  },
+  {
+   "word": "montre",
+   "start": 3.138,
+   "end": 3.368
+  },
+  {
+   "word": "Toobur",
+   "start": 3.413,
+   "end": 3.775
+  },
+  {
+   "word": "te",
+   "start": 3.843,
+   "end": 3.978
+  },
+  {
+   "word": "rappelle",
+   "start": 4.005,
+   "end": 4.249
+  },
+  {
+   "word": "de",
+   "start": 4.272,
+   "end": 4.317
+  },
+  {
+   "word": "te",
+   "start": 4.362,
+   "end": 4.453
+  },
+  {
+   "word": "lever",
+   "start": 4.498,
+   "end": 5.199
+  },
+  {
+   "word": "elle",
+   "start": 5.324,
+   "end": 5.335
+  },
+  {
+   "word": "compte",
+   "start": 5.374,
+   "end": 5.606
+  },
+  {
+   "word": "tes",
+   "start": 5.657,
+   "end": 5.81
+  },
+  {
+   "word": "pas",
+   "start": 5.86,
+   "end": 6.216
+  },
+  {
+   "word": "tes",
+   "start": 6.233,
+   "end": 6.284
+  },
+  {
+   "word": "calories",
+   "start": 6.329,
+   "end": 6.894
+  },
+  {
+   "word": "ta",
+   "start": 6.917,
+   "end": 6.962
+  },
+  {
+   "word": "distance",
+   "start": 7.015,
+   "end": 7.504
+  },
+  {
+   "word": "et",
+   "start": 7.642,
+   "end": 7.66
+  },
+  {
+   "word": "elle",
+   "start": 7.665,
+   "end": 7.687
+  },
+  {
+   "word": "a",
+   "start": 7.721,
+   "end": 7.755
+  },
+  {
+   "word": "même",
+   "start": 7.796,
+   "end": 7.958
+  },
+  {
+   "word": "un",
+   "start": 7.981,
+   "end": 8.026
+  },
+  {
+   "word": "exercice",
+   "start": 8.083,
+   "end": 8.501
+  },
+  {
+   "word": "de",
+   "start": 8.524,
+   "end": 8.569
+  },
+  {
+   "word": "respiration",
+   "start": 8.636,
+   "end": 9.586
+  },
+  {
+   "word": "plus",
+   "start": 9.708,
+   "end": 9.721
+  },
+  {
+   "word": "de",
+   "start": 9.766,
+   "end": 9.857
+  },
+  {
+   "word": "cent",
+   "start": 9.911,
+   "end": 10.128
+  },
+  {
+   "word": "modes",
+   "start": 10.162,
+   "end": 10.331
+  },
+  {
+   "word": "sport",
+   "start": 10.376,
+   "end": 10.874
+  },
+  {
+   "word": "et",
+   "start": 10.932,
+   "end": 10.942
+  },
+  {
+   "word": "ton",
+   "start": 10.975,
+   "end": 11.077
+  },
+  {
+   "word": "sommeil",
+   "start": 11.128,
+   "end": 11.416
+  },
+  {
+   "word": "en",
+   "start": 11.439,
+   "end": 11.484
+  },
+  {
+   "word": "quatre",
+   "start": 11.523,
+   "end": 11.755
+  },
+  {
+   "word": "phases",
+   "start": 11.803,
+   "end": 12.23
+  },
+  {
+   "word": "la",
+   "start": 12.275,
+   "end": 12.365
+  },
+  {
+   "word": "nuit",
+   "start": 12.406,
+   "end": 12.907
+  },
+  {
+   "word": "tu",
+   "start": 12.966,
+   "end": 12.981
+  },
+  {
+   "word": "décroches",
+   "start": 13.032,
+   "end": 13.388
+  },
+  {
+   "word": "tes",
+   "start": 13.422,
+   "end": 13.524
+  },
+  {
+   "word": "appels",
+   "start": 13.575,
+   "end": 13.931
+  },
+  {
+   "word": "au",
+   "start": 13.953,
+   "end": 13.998
+  },
+  {
+   "word": "poignet",
+   "start": 14.043,
+   "end": 14.608
+  },
+  {
+   "word": "et",
+   "start": 14.631,
+   "end": 14.676
+  },
+  {
+   "word": "tes",
+   "start": 14.71,
+   "end": 14.812
+  },
+  {
+   "word": "notifs",
+   "start": 14.863,
+   "end": 15.151
+  },
+  {
+   "word": "arrivent",
+   "start": 15.185,
+   "end": 15.422
+  },
+  {
+   "word": "direct",
+   "start": 15.47,
+   "end": 16.236
+  },
+  {
+   "word": "deuxième",
+   "start": 16.39,
+   "end": 16.58
+  },
+  {
+   "word": "au",
+   "start": 16.603,
+   "end": 16.647
+  },
+  {
+   "word": "classement",
+   "start": 16.686,
+   "end": 16.986
+  },
+  {
+   "word": "des",
+   "start": 17.003,
+   "end": 17.054
+  },
+  {
+   "word": "ventes",
+   "start": 17.108,
+   "end": 17.393
+  },
+  {
+   "word": "panier",
+   "start": 17.461,
+   "end": 17.732
+  },
+  {
+   "word": "orange",
+   "start": 17.791,
+   "end": 18.275
+  },
+  {
+   "word": "FONCE",
+   "start": 18.342,
+   "end": 18.681
+  }
+ ],
+ "durationSec": 18.86,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 2
+ }
+}

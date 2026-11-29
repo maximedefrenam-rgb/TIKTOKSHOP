@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Tes",
+   "start": 0.051,
+   "end": 0.076
+  },
+  {
+   "word": "résolutions",
+   "start": 0.11,
+   "end": 0.551
+  },
+  {
+   "word": "de",
+   "start": 0.574,
+   "end": 0.619
+  },
+  {
+   "word": "janvier",
+   "start": 0.67,
+   "end": 1.093
+  },
+  {
+   "word": "tu",
+   "start": 1.138,
+   "end": 1.229
+  },
+  {
+   "word": "les",
+   "start": 1.263,
+   "end": 1.365
+  },
+  {
+   "word": "commences",
+   "start": 1.392,
+   "end": 1.636
+  },
+  {
+   "word": "en",
+   "start": 1.659,
+   "end": 1.704
+  },
+  {
+   "word": "janvier",
+   "start": 1.754,
+   "end": 2.11
+  },
+  {
+   "word": "Nan",
+   "start": 2.244,
+   "end": 2.317
+  },
+  {
+   "word": "mais",
+   "start": 2.344,
+   "end": 2.453
+  },
+  {
+   "word": "allô",
+   "start": 2.487,
+   "end": 2.724
+  },
+  {
+   "word": "Le",
+   "start": 2.884,
+   "end": 2.894
+  },
+  {
+   "word": "Pack",
+   "start": 2.948,
+   "end": 3.165
+  },
+  {
+   "word": "Force",
+   "start": 3.21,
+   "end": 3.436
+  },
+  {
+   "word": "Nutrimea",
+   "start": 3.47,
+   "end": 4.182
+  },
+  {
+   "word": "créatine",
+   "start": 4.216,
+   "end": 4.589
+  },
+  {
+   "word": "Creapure",
+   "start": 4.622,
+   "end": 5.131
+  },
+  {
+   "word": "cinq",
+   "start": 5.165,
+   "end": 5.267
+  },
+  {
+   "word": "cents",
+   "start": 5.289,
+   "end": 5.402
+  },
+  {
+   "word": "grammes",
+   "start": 5.447,
+   "end": 6.012
+  },
+  {
+   "word": "plus",
+   "start": 6.133,
+   "end": 6.148
+  },
+  {
+   "word": "le",
+   "start": 6.193,
+   "end": 6.283
+  },
+  {
+   "word": "collagène",
+   "start": 6.324,
+   "end": 6.622
+  },
+  {
+   "word": "marin",
+   "start": 6.667,
+   "end": 7.029
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 7.058,
+   "end": 7.504
+  },
+  {
+   "word": "gélules",
+   "start": 7.538,
+   "end": 8.046
+  },
+  {
+   "word": "trois",
+   "start": 8.212,
+   "end": 8.25
+  },
+  {
+   "word": "grammes",
+   "start": 8.295,
+   "end": 8.589
+  },
+  {
+   "word": "de",
+   "start": 8.611,
+   "end": 8.656
+  },
+  {
+   "word": "créatine",
+   "start": 8.707,
+   "end": 9.063
+  },
+  {
+   "word": "par",
+   "start": 9.114,
+   "end": 9.267
+  },
+  {
+   "word": "jour",
+   "start": 9.375,
+   "end": 9.809
+  },
+  {
+   "word": "augmentent",
+   "start": 9.851,
+   "end": 10.216
+  },
+  {
+   "word": "la",
+   "start": 10.239,
+   "end": 10.283
+  },
+  {
+   "word": "performance",
+   "start": 10.328,
+   "end": 10.826
+  },
+  {
+   "word": "physique",
+   "start": 10.871,
+   "end": 11.233
+  },
+  {
+   "word": "lors",
+   "start": 11.273,
+   "end": 11.436
+  },
+  {
+   "word": "d'exercices",
+   "start": 11.47,
+   "end": 11.911
+  },
+  {
+   "word": "courts",
+   "start": 11.959,
+   "end": 12.589
+  },
+  {
+   "word": "intenses",
+   "start": 12.639,
+   "end": 13.131
+  },
+  {
+   "word": "et",
+   "start": 13.176,
+   "end": 13.267
+  },
+  {
+   "word": "répétés",
+   "start": 13.311,
+   "end": 14.079
+  },
+  {
+   "word": "testée",
+   "start": 14.141,
+   "end": 14.426
+  },
+  {
+   "word": "antidopage",
+   "start": 14.46,
+   "end": 15.036
+  },
+  {
+   "word": "vegan",
+   "start": 15.127,
+   "end": 15.646
+  },
+  {
+   "word": "sans",
+   "start": 15.714,
+   "end": 15.985
+  },
+  {
+   "word": "gluten",
+   "start": 16.044,
+   "end": 16.46
+  },
+  {
+   "word": "deux",
+   "start": 16.679,
+   "end": 16.692
+  },
+  {
+   "word": "produits",
+   "start": 16.745,
+   "end": 17.302
+  },
+  {
+   "word": "un",
+   "start": 17.347,
+   "end": 17.438
+  },
+  {
+   "word": "seul",
+   "start": 17.479,
+   "end": 17.641
+  },
+  {
+   "word": "colis",
+   "start": 17.692,
+   "end": 18.252
+  },
+  {
+   "word": "panier",
+   "start": 18.285,
+   "end": 18.455
+  },
+  {
+   "word": "orange",
+   "start": 18.513,
+   "end": 19.133
+  },
+  {
+   "word": "FONCE",
+   "start": 19.235,
+   "end": 19.675
+  }
+ ],
+ "durationSec": 19.905,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 5
+ }
+}

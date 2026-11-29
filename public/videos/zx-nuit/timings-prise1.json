@@ -1,0 +1,331 @@
+{
+ "words": [
+  {
+   "word": "Il",
+   "start": 0.062,
+   "end": 0.072
+  },
+  {
+   "word": "fait",
+   "start": 0.101,
+   "end": 0.216
+  },
+  {
+   "word": "nuit",
+   "start": 0.245,
+   "end": 0.36
+  },
+  {
+   "word": "à",
+   "start": 0.432,
+   "end": 0.505
+  },
+  {
+   "word": "dix-sept",
+   "start": 0.541,
+   "end": 0.793
+  },
+  {
+   "word": "heures",
+   "start": 0.834,
+   "end": 1.297
+  },
+  {
+   "word": "et",
+   "start": 1.322,
+   "end": 1.369
+  },
+  {
+   "word": "t'as",
+   "start": 1.405,
+   "end": 1.55
+  },
+  {
+   "word": "la",
+   "start": 1.561,
+   "end": 1.586
+  },
+  {
+   "word": "flemme",
+   "start": 1.694,
+   "end": 1.946
+  },
+  {
+   "word": "d'aller",
+   "start": 1.982,
+   "end": 2.09
+  },
+  {
+   "word": "à",
+   "start": 2.126,
+   "end": 2.162
+  },
+  {
+   "word": "la",
+   "start": 2.186,
+   "end": 2.234
+  },
+  {
+   "word": "salle",
+   "start": 2.282,
+   "end": 2.523
+  },
+  {
+   "word": "Un",
+   "start": 2.72,
+   "end": 2.732
+  },
+  {
+   "word": "sachet",
+   "start": 2.775,
+   "end": 3.092
+  },
+  {
+   "word": "ZAP",
+   "start": 3.164,
+   "end": 3.308
+  },
+  {
+   "word": "cerise",
+   "start": 3.38,
+   "end": 3.741
+  },
+  {
+   "word": "noire",
+   "start": 3.765,
+   "end": 3.957
+  },
+  {
+   "word": "sous",
+   "start": 3.986,
+   "end": 4.101
+  },
+  {
+   "word": "la",
+   "start": 4.125,
+   "end": 4.173
+  },
+  {
+   "word": "lèvre",
+   "start": 4.245,
+   "end": 4.533
+  },
+  {
+   "word": "cent",
+   "start": 4.809,
+   "end": 4.838
+  },
+  {
+   "word": "milligrammes",
+   "start": 4.881,
+   "end": 5.343
+  },
+  {
+   "word": "de",
+   "start": 5.367,
+   "end": 5.415
+  },
+  {
+   "word": "caféine",
+   "start": 5.487,
+   "end": 6.063
+  },
+  {
+   "word": "plus",
+   "start": 6.107,
+   "end": 6.28
+  },
+  {
+   "word": "qu'un",
+   "start": 6.304,
+   "end": 6.496
+  },
+  {
+   "word": "expresso",
+   "start": 6.541,
+   "end": 7.0
+  },
+  {
+   "word": "elle-théanine",
+   "start": 7.114,
+   "end": 7.845
+  },
+  {
+   "word": "vitamines",
+   "start": 7.881,
+   "end": 8.205
+  },
+  {
+   "word": "B",
+   "start": 8.314,
+   "end": 8.494
+  },
+  {
+   "word": "fabriqué",
+   "start": 8.584,
+   "end": 9.142
+  },
+  {
+   "word": "en",
+   "start": 9.167,
+   "end": 9.214
+  },
+  {
+   "word": "Suède",
+   "start": 9.262,
+   "end": 9.934
+  },
+  {
+   "word": "et",
+   "start": 9.996,
+   "end": 10.007
+  },
+  {
+   "word": "l'énergie",
+   "start": 10.043,
+   "end": 10.44
+  },
+  {
+   "word": "qui",
+   "start": 10.476,
+   "end": 10.584
+  },
+  {
+   "word": "monte",
+   "start": 10.627,
+   "end": 11.088
+  },
+  {
+   "word": "direct",
+   "start": 11.16,
+   "end": 11.593
+  },
+  {
+   "word": "dans",
+   "start": 11.622,
+   "end": 11.737
+  },
+  {
+   "word": "ta",
+   "start": 11.785,
+   "end": 11.881
+  },
+  {
+   "word": "zone",
+   "start": 11.924,
+   "end": 12.169
+  },
+  {
+   "word": "goût",
+   "start": 12.363,
+   "end": 12.447
+  },
+  {
+   "word": "cerise",
+   "start": 12.501,
+   "end": 12.807
+  },
+  {
+   "word": "noire",
+   "start": 12.831,
+   "end": 13.168
+  },
+  {
+   "word": "deux",
+   "start": 13.254,
+   "end": 13.6
+  },
+  {
+   "word": "boîtes",
+   "start": 13.648,
+   "end": 13.888
+  },
+  {
+   "word": "de",
+   "start": 13.936,
+   "end": 14.032
+  },
+  {
+   "word": "dix-huit",
+   "start": 14.068,
+   "end": 14.321
+  },
+  {
+   "word": "sachets",
+   "start": 14.378,
+   "end": 15.113
+  },
+  {
+   "word": "et",
+   "start": 15.295,
+   "end": 15.309
+  },
+  {
+   "word": "ça",
+   "start": 15.316,
+   "end": 15.33
+  },
+  {
+   "word": "tient",
+   "start": 15.402,
+   "end": 15.546
+  },
+  {
+   "word": "dans",
+   "start": 15.575,
+   "end": 15.69
+  },
+  {
+   "word": "ta",
+   "start": 15.738,
+   "end": 15.834
+  },
+  {
+   "word": "poche",
+   "start": 15.882,
+   "end": 16.05
+  },
+  {
+   "word": "de",
+   "start": 16.075,
+   "end": 16.122
+  },
+  {
+   "word": "jogging",
+   "start": 16.177,
+   "end": 16.627
+  },
+  {
+   "word": "trente-six",
+   "start": 16.819,
+   "end": 17.193
+  },
+  {
+   "word": "sachets",
+   "start": 17.236,
+   "end": 17.625
+  },
+  {
+   "word": "panier",
+   "start": 17.679,
+   "end": 17.913
+  },
+  {
+   "word": "orange",
+   "start": 17.976,
+   "end": 18.778
+  },
+  {
+   "word": "FONCE",
+   "start": 18.886,
+   "end": 19.283
+  }
+ ],
+ "durationSec": 19.461,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.11,
+  "cuts": 5
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.68
+  },
+  {
+   "word": "Secret",
+   "start": 0.72,
+   "end": 0.96
+  },
+  {
+   "word": "Santa",
+   "start": 1.013,
+   "end": 1.28
+  },
+  {
+   "word": "au",
+   "start": 1.333,
+   "end": 1.44
+  },
+  {
+   "word": "taf",
+   "start": 1.48,
+   "end": 1.92
+  },
+  {
+   "word": "petit",
+   "start": 1.973,
+   "end": 2.24
+  },
+  {
+   "word": "budget",
+   "start": 2.297,
+   "end": 2.8
+  },
+  {
+   "word": "et",
+   "start": 2.827,
+   "end": 2.88
+  },
+  {
+   "word": "ton",
+   "start": 2.92,
+   "end": 3.04
+  },
+  {
+   "word": "collègue",
+   "start": 3.088,
+   "end": 3.36
+  },
+  {
+   "word": "vit",
+   "start": 3.4,
+   "end": 3.52
+  },
+  {
+   "word": "à",
+   "start": 3.56,
+   "end": 3.6
+  },
+  {
+   "word": "la",
+   "start": 3.627,
+   "end": 3.68
+  },
+  {
+   "word": "salle",
+   "start": 3.733,
+   "end": 4
+  },
+  {
+   "word": "La",
+   "start": 4.791,
+   "end": 4.8
+  },
+  {
+   "word": "créatine",
+   "start": 4.86,
+   "end": 5.28
+  },
+  {
+   "word": "OstroVit",
+   "start": 5.36,
+   "end": 6.24
+  },
+  {
+   "word": "cent",
+   "start": 6.288,
+   "end": 6.48
+  },
+  {
+   "word": "doses",
+   "start": 6.533,
+   "end": 6.8
+  },
+  {
+   "word": "dans",
+   "start": 6.832,
+   "end": 6.96
+  },
+  {
+   "word": "un",
+   "start": 7.013,
+   "end": 7.12
+  },
+  {
+   "word": "seul",
+   "start": 7.168,
+   "end": 7.36
+  },
+  {
+   "word": "sachet",
+   "start": 7.408,
+   "end": 8
+  },
+  {
+   "word": "citron",
+   "start": 8.22,
+   "end": 8.56
+  },
+  {
+   "word": "naturel",
+   "start": 8.617,
+   "end": 9.2
+  },
+  {
+   "word": "pomme",
+   "start": 9.24,
+   "end": 9.44
+  },
+  {
+   "word": "verte",
+   "start": 9.493,
+   "end": 9.84
+  },
+  {
+   "word": "mangue",
+   "start": 9.888,
+   "end": 10.24
+  },
+  {
+   "word": "melon",
+   "start": 10.28,
+   "end": 11.04
+  },
+  {
+   "word": "trois",
+   "start": 11.218,
+   "end": 11.285
+  },
+  {
+   "word": "grammes",
+   "start": 11.338,
+   "end": 11.685
+  },
+  {
+   "word": "de",
+   "start": 11.738,
+   "end": 11.845
+  },
+  {
+   "word": "créatine",
+   "start": 11.885,
+   "end": 12.245
+  },
+  {
+   "word": "par",
+   "start": 12.285,
+   "end": 12.405
+  },
+  {
+   "word": "jour",
+   "start": 12.469,
+   "end": 12.725
+  },
+  {
+   "word": "augmentent",
+   "start": 12.785,
+   "end": 13.207
+  },
+  {
+   "word": "la",
+   "start": 13.233,
+   "end": 13.286
+  },
+  {
+   "word": "performance",
+   "start": 13.333,
+   "end": 13.846
+  },
+  {
+   "word": "physique",
+   "start": 13.89,
+   "end": 14.246
+  },
+  {
+   "word": "lors",
+   "start": 14.326,
+   "end": 14.646
+  },
+  {
+   "word": "d'exercices",
+   "start": 14.686,
+   "end": 15.206
+  },
+  {
+   "word": "courts",
+   "start": 15.24,
+   "end": 15.766
+  },
+  {
+   "word": "intenses",
+   "start": 15.826,
+   "end": 16.486
+  },
+  {
+   "word": "et",
+   "start": 16.513,
+   "end": 16.566
+  },
+  {
+   "word": "répétés",
+   "start": 16.619,
+   "end": 17.686
+  },
+  {
+   "word": "regarde",
+   "start": 17.818,
+   "end": 18.098
+  },
+  {
+   "word": "le",
+   "start": 18.125,
+   "end": 18.178
+  },
+  {
+   "word": "prix",
+   "start": 18.226,
+   "end": 18.418
+  },
+  {
+   "word": "dans",
+   "start": 18.434,
+   "end": 18.498
+  },
+  {
+   "word": "le",
+   "start": 18.525,
+   "end": 18.578
+  },
+  {
+   "word": "panier",
+   "start": 18.638,
+   "end": 18.898
+  },
+  {
+   "word": "orange",
+   "start": 18.944,
+   "end": 19.458
+  },
+  {
+   "word": "et",
+   "start": 19.511,
+   "end": 19.618
+  },
+  {
+   "word": "dis-moi",
+   "start": 19.658,
+   "end": 19.858
+  },
+  {
+   "word": "qui",
+   "start": 19.898,
+   "end": 20.018
+  },
+  {
+   "word": "a",
+   "start": 20.058,
+   "end": 20.098
+  },
+  {
+   "word": "validé",
+   "start": 20.151,
+   "end": 20.498
+  }
+ ],
+ "durationSec": 20.689,
+ "model": "eleven_v3"
+}
