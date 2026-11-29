@@ -27,3 +27,12 @@ noire, Vitavea autobronzant, Novoma collagène, Lashilé Good Hair, Medicube ton
 Nuclever Cortisol Manager.
 
 Attends mes instructions pour la suite.
+
+---
+**LOT 9 (29/11) — PRÊT, IL NE RESTE QUE VOIX + RENDU** (20 vidéos, 5 par produit : Topdon CarPal, Frisia Tétines bleues,
+Philips OneBlade 360, montre Toobur). Scripts et scènes : `videos/variantes/lot9-specs.ts` ; textes de voix :
+`videos/<id>/voix.txt` (7 068 caractères) ; faits : `produits/<nom>/infos.md` ; légendes : `out/legendes-lot9.txt`.
+Mise en page déjà vérifiée sur images fixes. À faire dans la nouvelle session (nouvelle clé ElevenLabs) :
+1. `bash scripts/lot9.sh voix` (lit le solde, voix Simon eleven_v3 stabilité 0, tighten, musique, configs, typecheck) ;
+2. `bash scripts/lot9.sh rendu` (≈ 20 × 2–3 min) ; vérifier les images clés dans `out/frames/` ;
+3. lignes dans `suivi.md`, commit + push, envoyer les vidéos.
