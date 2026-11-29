@@ -219,23 +219,23 @@
 | 2026-11-28 | medicube duo bleu + rouge | Lot 8 (blocs) | Duo Medicube -20 %, derniers jours | v1 (duo-dernier) |  |  |  |
 | 2026-11-28 | ZAP menthe verte DUO (150 mg) | Lot 8 (blocs) | ZAP menthe en Black Friday jusqu'au 30/11 | v1 (zapm-dernier) |  |  |  |
 | 2026-11-28 | Nutrimea Pack Force (créatine + collagène) | Lot 8 (blocs) | Créatine + collagène -22 %, derniers jours | v1 (pack-dernier) |  |  |  |
-| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | 30 € pour scanner toute ta caisse ?! 😳 Topdon CarPal, 29,99 € avec les | v1 (carpal-ouatte) |  |  |  |
-| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | Voyant moteur allumé ? Branche le CarPal, lis le code sur ton tel 🔧 29 | v1 (carpal-voyant) |  |  |  |
-| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | Un scanner auto à 29,99 €, qui a validé ? 😳 Topdon CarPal, 4,4★, 25K v | v1 (carpal-valide) |  |  |  |
-| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | Le garage juste pour lire un code ? Le CarPal le lit sur ton téléphone | v1 (carpal-garage) |  |  |  |
-| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | Une occasion sans la scanner ?! 😱 Topdon CarPal en Bluetooth, 29,99 €  | v1 (carpal-occasion) |  |  |  |
-| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | 200 g de bonbons acides à 6,99 € ?! 🍬 Tétines Bleues framboise Frisia, | v1 (frisia-ouatte) |  |  |  |
-| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | Le bonbon qui te fait plisser les yeux 😵 Tétines Bleues framboise acid | v1 (frisia-acide) |  |  |  |
-| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | Soirée film sans bonbons ? Jamais 🍿 Tétines Bleues Frisia, -20 % au-de | v1 (frisia-film) |  |  |  |
-| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | 6,99 € les Tétines Bleues, qui a validé ? 😳 Framboise, bleu, acide, ex | v1 (frisia-valide) |  |  |  |
-| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | Astuce 💡 Livraison gratuite dès 20 € et -20 % au-delà de 25 € : fais t | v1 (frisia-astuce) |  |  |  |
-| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | Le OneBlade 360 Philips à 29,99 € avec les coupons ?! 😳 Le plus bas su | v1 (ob-ouatte) |  |  |  |
-| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | Ta barbe = une pelouse pas tondue ? 😂 OneBlade 360 avec appli, 29,99 € | v1 (ob-barbe) |  |  |  |
-| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | 22,7K vendus, 4,5★ : le OneBlade 360 Philips à 29,99 € avec les coupon | v1 (ob-classement) |  |  |  |
-| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | Ton rasoir lâche en pleine joue ? Le OneBlade 360 t'affiche le temps r | v1 (ob-batterie) |  |  |  |
-| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | Le cadeau de Noël pour ton mec 🎁 OneBlade 360 visage + corps, 29,99 €  | v1 (ob-noel) |  |  |  |
-| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | Une montre connectée à 23,99 € avec les coupons ?! 😳 Appels, 100+ spor | v1 (tb-ouatte) |  |  |  |
-| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | À la salle avec ton tel en main ? Musique, pas, cardio au poignet ⌚ 23 | v1 (tb-salle) |  |  |  |
-| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | 23,99 € la montre connectée, qui a validé ? 😳 Écran 1,83", appels, not | v1 (tb-valide) |  |  |  |
-| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | T'as vraiment dormi combien ? 😴 Analyse du sommeil en 4 phases, 23,99  | v1 (tb-sommeil) |  |  |  |
-| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | Arrête de sortir ton téléphone 📵 Notifs, appels, alarme à la voix au p | v1 (tb-telephone) |  |  |  |
+| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | 30 € pour scanner toute ta caisse ?! 😳 Topdon CarPal, 29,99 € avec les | v2 (carpal-ouatte) |  |  |  |
+| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | Voyant moteur allumé ? Branche le CarPal, lis le code sur ton tel 🔧 29 | v2 (carpal-voyant) |  |  |  |
+| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | Un scanner auto à 29,99 €, qui a validé ? 😳 Topdon CarPal, 4,4★, 25K v | v2 (carpal-valide) |  |  |  |
+| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | Le garage juste pour lire un code ? Le CarPal le lit sur ton téléphone | v2 (carpal-garage) |  |  |  |
+| 2026-11-29 | Topdon CarPal | Lot 9 (blocs) | Une occasion sans la scanner ?! 😱 Topdon CarPal en Bluetooth, 29,99 €  | v2 (carpal-occasion) |  |  |  |
+| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | 200 g de bonbons acides à 6,99 € ?! 🍬 Tétines Bleues framboise Frisia, | v2 (frisia-ouatte) |  |  |  |
+| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | Le bonbon qui te fait plisser les yeux 😵 Tétines Bleues framboise acid | v2 (frisia-acide) |  |  |  |
+| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | Soirée film sans bonbons ? Jamais 🍿 Tétines Bleues Frisia, -20 % au-de | v2 (frisia-film) |  |  |  |
+| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | 6,99 € les Tétines Bleues, qui a validé ? 😳 Framboise, bleu, acide, ex | v2 (frisia-valide) |  |  |  |
+| 2026-11-29 | Frisia Tétines bleues (200 g) | Lot 9 (blocs) | Astuce 💡 Livraison gratuite dès 20 € et -20 % au-delà de 25 € : fais t | v2 (frisia-astuce) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | Le OneBlade 360 Philips à 29,99 € avec les coupons ?! 😳 Le plus bas su | v2 (ob-ouatte) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | Ta barbe = une pelouse pas tondue ? 😂 OneBlade 360 avec appli, 29,99 € | v2 (ob-barbe) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | 22,7K vendus, 4,5★ : le OneBlade 360 Philips à 29,99 € avec les coupon | v2 (ob-classement) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | Ton rasoir lâche en pleine joue ? Le OneBlade 360 t'affiche le temps r | v2 (ob-batterie) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 9 (blocs) | Le cadeau de Noël pour ton mec 🎁 OneBlade 360 visage + corps, 29,99 €  | v2 (ob-noel) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | Une montre connectée à 23,99 € avec les coupons ?! 😳 Appels, 100+ spor | v2 (tb-ouatte) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | À la salle avec ton tel en main ? Musique, pas, cardio au poignet ⌚ 23 | v2 (tb-salle) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | 23,99 € la montre connectée, qui a validé ? 😳 Écran 1,83", appels, not | v2 (tb-valide) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | T'as vraiment dormi combien ? 😴 Analyse du sommeil en 4 phases, 23,99  | v2 (tb-sommeil) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | Arrête de sortir ton téléphone 📵 Notifs, appels, alarme à la voix au p | v2 (tb-telephone) |  |  |  |

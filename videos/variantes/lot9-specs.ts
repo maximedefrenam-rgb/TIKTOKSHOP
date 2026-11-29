@@ -235,7 +235,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   ]},
   'tb-sommeil': {p: 'tb', jacket: 0, blocks: [
     B("[shouting] T'as VRAIMENT dormi combien cette nuit, toi ?!", hook("T'AS VRAIMENT DORMI\nCOMBIEN ?! 😴", 170)),
-    B('[excited] La montre Toobur analyse ton sommeil en quatre phases,', photo(SOMMEIL, 'SOMMEIL EN 4 PHASES', 'quatre')),
+    B('[excited] La montre Toobur analyse ton sommeil en quatre phases,', photo(SOMMEIL, 'SOMMEIL EN 4 PHASES', 'montre')),
     B('[enthusiastic] léger, profond, paradoxal, éveillé,', cut([['LÉGER', undefined, 'léger'], ['PROFOND', undefined, 'profond'], ['PARADOXAL (REM)', undefined, 'paradoxal'], ['ÉVEILLÉ', undefined, 'éveillé']])),
     B("[amazed] plus le réveil, et le rappel pour boire de l'eau,", two('RÉVEIL ⏰', "RAPPEL : BOIS DE L'EAU 💧", 'rappel', 180, 100)),
     B('[excited] et en journée, cardio, pas, et plus de cent modes sport,', three([['CARDIO ❤️', 'cardio', 140], ['PAS 👟', 'pas', 140], ['100+ MODES SPORT', 'cent', 120]])),
