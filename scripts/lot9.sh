@@ -19,6 +19,6 @@ case "${1:-}" in
     npx tsc --noEmit
     npm run -s eleven:test ;;
   rendu)
-    for id in $IDS; do [ -f out/$id-v1.mp4 ] || node scripts/render.mjs $id; done ;;
+    for id in $IDS; do [ -f out/$id-v2.mp4 ] || node scripts/render.mjs $id; done ;;
   *) echo "usage : bash scripts/lot9.sh voix|rendu"; exit 1 ;;
 esac

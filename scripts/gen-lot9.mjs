@@ -15,7 +15,7 @@ const mk = (id: keyof typeof T) => {
 };
 export const L9 = Object.fromEntries((Object.keys(T) as (keyof typeof T)[]).map((id) => [id, mk(id)]));
 `);
-for (const id of ok) writeFileSync(`videos/${id}/config.ts`, `/** Variante — définie dans videos/variantes/lot9-specs.ts. version: 1 */
+for (const id of ok) writeFileSync(`videos/${id}/config.ts`, `/** Variante — définie dans videos/variantes/lot9-specs.ts. version: 2 */
 import {L9} from '../variantes/lot9';
 export const config = L9['${id}'];
 `);
