@@ -289,7 +289,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   ]},
   'pk-5mois': {p: 'pack', jacket: 2, blocks: [
     B("[shouting] Ouatte-de-fuck, cent quarante-quatre doses de créatine dans un seul sachet ?!", hook('144 DOSES\nDANS 1 SACHET ?!', 190)),
-    B("[amazed] à une dose par jour, t'es tranquille presque cinq mois,", big('PRESQUE\n5 MOIS 📅', 210)),
+    B("[amazed] à une dose par jour, t'es tranquille presque cinq mois,", big('PRESQUE\n5 MOIS ⏳', 210)),
     B('[excited] créatine Creapure, plus collagène marin, quatre-vingt-dix gélules,', two('CREAPURE®', '+ 90 GÉLULES\nDE COLLAGÈNE', 'collagène', 180, 120)),
     B(ALLEG_SAY, ALLEG),
     B('[excited] quatre virgule six étoiles, quatre mille huit cents vendus,', avis(4.6, 347, 4835, 'quatre', 'mille')),

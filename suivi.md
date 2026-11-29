@@ -239,3 +239,28 @@
 | 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | 23,99 € la montre connectée, qui a validé ? 😳 Écran 1,83", appels, not | v2 (tb-valide) |  |  |  |
 | 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | T'as vraiment dormi combien ? 😴 Analyse du sommeil en 4 phases, 23,99  | v2 (tb-sommeil) |  |  |  |
 | 2026-11-29 | Montre connectée Toobur | Lot 9 (blocs) | Arrête de sortir ton téléphone 📵 Notifs, appels, alarme à la voix au p | v2 (tb-telephone) |  |  |  |
+| 2026-11-29 | Topdon CarPal | Lot 10 (blocs) | Ton père vit sous le capot ? Son cadeau de Noël 🎁 Topdon CarPal, son t | v1 (cp-noel) |  |  |  |
+| 2026-11-29 | Topdon CarPal | Lot 10 (blocs) | Vidange faite, témoin d'entretien toujours allumé ? 🔧 Le CarPal le rem | v1 (cp-vidange) |  |  |  |
+| 2026-11-29 | Topdon CarPal | Lot 10 (blocs) | Voyant airbag allumé ? 😱 Le CarPal scanne toute ta voiture, gravité +  | v1 (cp-airbag) |  |  |  |
+| 2026-11-29 | Topdon CarPal | Lot 10 (blocs) | Première caisse ? Fais-lui un bilan de santé 🚗 Topdon CarPal en Blueto | v1 (cp-permis) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 10 (blocs) | Pas de barbe de naufragé au réveillon 🎄 Philips OneBlade 360 visage +  | v1 (obx-reveillon) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 10 (blocs) | Le rasoir de ton daron a ton âge ? 😂 Offre-lui le Philips OneBlade 360 | v1 (obx-daron) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 10 (blocs) | Ta barbe de 3 jours ressemble à 3 semaines ? OneBlade 360 + sabot régl | v1 (obx-3jours) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 10 (blocs) | Un seul appareil pour la barbe ET le corps 😳 Philips OneBlade 360, pei | v1 (obx-corps) |  |  |  |
+| 2026-11-29 | Philips OneBlade 360 | Lot 10 (blocs) | Teste la moustache sans prendre de risque 🥸 OneBlade 360 + appli, ton  | v1 (obx-moustache) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 10 (blocs) | Pas d'idée de cadeau pour ton petit frère ? 🎁 Montre Toobur : appels,  | v1 (tbx-frere) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 10 (blocs) | 8 h sur ta chaise sans bouger ? 🪑 La montre Toobur te rappelle de te l | v1 (tbx-assis) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 10 (blocs) | Ton cardio à l'aveugle ? ❤️ Montre Toobur : fréquence cardiaque, chron | v1 (tbx-cardio) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 10 (blocs) | T'as bu combien de verres d'eau aujourd'hui ? 💧 La montre Toobur te le | v1 (tbx-eau) |  |  |  |
+| 2026-11-29 | Montre connectée Toobur | Lot 10 (blocs) | Fini les photos de groupe tête coupée 📸 Déclenche ton appareil photo d | v1 (tbx-photo) |  |  |  |
+| 2026-11-29 | ZAP cerise noire | Lot 10 (blocs) | Nuit à 17 h et la flemme d'aller à la salle ? 🌚 ZAP cerise noire, 100  | v1 (zx-nuit) |  |  |  |
+| 2026-11-29 | ZAP cerise noire | Lot 10 (blocs) | Repas de Noël de 6 heures ? 🎄 Un ZAP cerise noire discret dans ta poch | v1 (zx-famille) |  |  |  |
+| 2026-11-29 | ZAP cerise noire | Lot 10 (blocs) | Pas de machine à café à la salle ? ☕ ZAP cerise noire : 0 tasse, 0 sha | v1 (zx-machine) |  |  |  |
+| 2026-11-29 | ZAP cerise noire | Lot 10 (blocs) | Team café ou team ZAP ? ☕🍒 Dis-le en commentaire 👇 | v1 (zx-team) |  |  |  |
+| 2026-11-29 | Pack Force Nutrimea | Lot 10 (blocs) | Tes résolutions de janvier ? Commence maintenant 💪 Pack Force Nutrimea | v1 (pk-janvier) |  |  |  |
+| 2026-11-29 | Pack Force Nutrimea | Lot 10 (blocs) | Creapure, tu connais ? 🤔 Créatine 100 % pure, testée antidopage, vegan | v1 (pk-creapure) |  |  |  |
+| 2026-11-29 | Pack Force Nutrimea | Lot 10 (blocs) | 144 doses de créatine dans un seul sachet 😳 Presque 5 mois avec le Pac | v1 (pk-5mois) |  |  |  |
+| 2026-11-29 | Pack Force Nutrimea | Lot 10 (blocs) | 4 835 vendus, 4,6★ 🔥 Pack Force Nutrimea : créatine Creapure + collagè | v1 (pk-avis) |  |  |  |
+| 2026-11-29 | Créatine OstroVit citron | Lot 10 (blocs) | Créatine OstroVit sans additifs sucrants (selon la marque), ultra micr | v1 (crx-sucrant) |  |  |  |
+| 2026-11-29 | Créatine OstroVit citron | Lot 10 (blocs) | Secret Santa petit budget et ton collègue vit à la salle ? 🎅 Créatine  | v1 (crx-santa) |  |  |  |
+| 2026-11-29 | Créatine OstroVit citron | Lot 10 (blocs) | Tu lis ce qui est écrit sur ton sachet ? 🔍 OstroVit ultra micronisée 2 | v1 (crx-mesh) |  |  |  |
