@@ -1,0 +1,231 @@
+{
+ "words": [
+  {
+   "word": "Ta",
+   "start": 0.058,
+   "end": 0.068
+  },
+  {
+   "word": "soirée",
+   "start": 0.108,
+   "end": 0.339
+  },
+  {
+   "word": "film",
+   "start": 0.393,
+   "end": 0.61
+  },
+  {
+   "word": "sans",
+   "start": 0.651,
+   "end": 0.814
+  },
+  {
+   "word": "bonbons",
+   "start": 0.847,
+   "end": 1.085
+  },
+  {
+   "word": "Nan",
+   "start": 1.259,
+   "end": 1.31
+  },
+  {
+   "word": "mais",
+   "start": 1.337,
+   "end": 1.445
+  },
+  {
+   "word": "allô",
+   "start": 1.479,
+   "end": 1.717
+  },
+  {
+   "word": "Les",
+   "start": 1.991,
+   "end": 2.016
+  },
+  {
+   "word": "Tétines",
+   "start": 2.05,
+   "end": 2.288
+  },
+  {
+   "word": "Bleues",
+   "start": 2.321,
+   "end": 2.457
+  },
+  {
+   "word": "de",
+   "start": 2.468,
+   "end": 2.491
+  },
+  {
+   "word": "Frisia",
+   "start": 2.536,
+   "end": 2.966
+  },
+  {
+   "word": "framboise",
+   "start": 3.033,
+   "end": 3.44
+  },
+  {
+   "word": "acide",
+   "start": 3.508,
+   "end": 4.186
+  },
+  {
+   "word": "en",
+   "start": 4.374,
+   "end": 4.389
+  },
+  {
+   "word": "deux",
+   "start": 4.403,
+   "end": 4.457
+  },
+  {
+   "word": "cents",
+   "start": 4.48,
+   "end": 4.593
+  },
+  {
+   "word": "grammes",
+   "start": 4.638,
+   "end": 4.999
+  },
+  {
+   "word": "ou",
+   "start": 5.067,
+   "end": 5.203
+  },
+  {
+   "word": "jusqu'à",
+   "start": 5.237,
+   "end": 5.474
+  },
+  {
+   "word": "deux",
+   "start": 5.501,
+   "end": 5.61
+  },
+  {
+   "word": "kilos",
+   "start": 5.644,
+   "end": 5.813
+  },
+  {
+   "word": "et",
+   "start": 5.836,
+   "end": 5.881
+  },
+  {
+   "word": "demi",
+   "start": 5.908,
+   "end": 6.016
+  },
+  {
+   "word": "pour",
+   "start": 6.044,
+   "end": 6.152
+  },
+  {
+   "word": "les",
+   "start": 6.186,
+   "end": 6.288
+  },
+  {
+   "word": "vrais",
+   "start": 6.321,
+   "end": 6.491
+  },
+  {
+   "word": "et",
+   "start": 6.616,
+   "end": 6.627
+  },
+  {
+   "word": "moins",
+   "start": 6.661,
+   "end": 6.83
+  },
+  {
+   "word": "vingt",
+   "start": 6.898,
+   "end": 7.034
+  },
+  {
+   "word": "pour",
+   "start": 7.061,
+   "end": 7.169
+  },
+  {
+   "word": "cent",
+   "start": 7.21,
+   "end": 7.373
+  },
+  {
+   "word": "au-delà",
+   "start": 7.418,
+   "end": 7.644
+  },
+  {
+   "word": "de",
+   "start": 7.667,
+   "end": 7.712
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 7.746,
+   "end": 7.983
+  },
+  {
+   "word": "euros",
+   "start": 8.028,
+   "end": 8.661
+  },
+  {
+   "word": "Black",
+   "start": 8.836,
+   "end": 8.864
+  },
+  {
+   "word": "Friday",
+   "start": 8.923,
+   "end": 9.271
+  },
+  {
+   "word": "jusqu'au",
+   "start": 9.305,
+   "end": 9.542
+  },
+  {
+   "word": "trente",
+   "start": 9.593,
+   "end": 9.949
+  },
+  {
+   "word": "panier",
+   "start": 10.034,
+   "end": 10.356
+  },
+  {
+   "word": "orange",
+   "start": 10.414,
+   "end": 11.034
+  },
+  {
+   "word": "FONCE",
+   "start": 11.135,
+   "end": 11.644
+  }
+ ],
+ "durationSec": 11.755,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 3
+ }
+}

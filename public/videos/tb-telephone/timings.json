@@ -1,0 +1,246 @@
+{
+ "words": [
+  {
+   "word": "Arrête",
+   "start": 0.173,
+   "end": 0.339
+  },
+  {
+   "word": "de",
+   "start": 0.362,
+   "end": 0.407
+  },
+  {
+   "word": "sortir",
+   "start": 0.461,
+   "end": 0.746
+  },
+  {
+   "word": "ton",
+   "start": 0.78,
+   "end": 0.881
+  },
+  {
+   "word": "téléphone",
+   "start": 0.915,
+   "end": 1.22
+  },
+  {
+   "word": "toutes",
+   "start": 1.249,
+   "end": 1.424
+  },
+  {
+   "word": "les",
+   "start": 1.441,
+   "end": 1.492
+  },
+  {
+   "word": "deux",
+   "start": 1.532,
+   "end": 1.695
+  },
+  {
+   "word": "minutes",
+   "start": 1.737,
+   "end": 2.102
+  },
+  {
+   "word": "putain",
+   "start": 2.136,
+   "end": 2.508
+  },
+  {
+   "word": "tes",
+   "start": 2.749,
+   "end": 2.762
+  },
+  {
+   "word": "notifs",
+   "start": 2.813,
+   "end": 3.101
+  },
+  {
+   "word": "arrivent",
+   "start": 3.124,
+   "end": 3.304
+  },
+  {
+   "word": "direct",
+   "start": 3.343,
+   "end": 3.575
+  },
+  {
+   "word": "sur",
+   "start": 3.592,
+   "end": 3.643
+  },
+  {
+   "word": "ta",
+   "start": 3.688,
+   "end": 3.779
+  },
+  {
+   "word": "montre",
+   "start": 3.819,
+   "end": 4.32
+  },
+  {
+   "word": "tu",
+   "start": 4.382,
+   "end": 4.392
+  },
+  {
+   "word": "décroches",
+   "start": 4.442,
+   "end": 4.731
+  },
+  {
+   "word": "tes",
+   "start": 4.764,
+   "end": 4.866
+  },
+  {
+   "word": "appels",
+   "start": 4.9,
+   "end": 5.476
+  },
+  {
+   "word": "tu",
+   "start": 5.521,
+   "end": 5.612
+  },
+  {
+   "word": "règles",
+   "start": 5.657,
+   "end": 5.883
+  },
+  {
+   "word": "ton",
+   "start": 5.9,
+   "end": 5.951
+  },
+  {
+   "word": "alarme",
+   "start": 5.985,
+   "end": 6.222
+  },
+  {
+   "word": "à",
+   "start": 6.256,
+   "end": 6.29
+  },
+  {
+   "word": "la",
+   "start": 6.313,
+   "end": 6.358
+  },
+  {
+   "word": "voix",
+   "start": 6.381,
+   "end": 6.968
+  },
+  {
+   "word": "et",
+   "start": 7.139,
+   "end": 7.152
+  },
+  {
+   "word": "si",
+   "start": 7.158,
+   "end": 7.171
+  },
+  {
+   "word": "tu",
+   "start": 7.194,
+   "end": 7.239
+  },
+  {
+   "word": "paumes",
+   "start": 7.284,
+   "end": 7.51
+  },
+  {
+   "word": "ton",
+   "start": 7.527,
+   "end": 7.578
+  },
+  {
+   "word": "téléphone",
+   "start": 7.619,
+   "end": 8.392
+  },
+  {
+   "word": "elle",
+   "start": 8.419,
+   "end": 8.527
+  },
+  {
+   "word": "t'aide",
+   "start": 8.561,
+   "end": 8.731
+  },
+  {
+   "word": "à",
+   "start": 8.747,
+   "end": 8.764
+  },
+  {
+   "word": "le",
+   "start": 8.775,
+   "end": 8.798
+  },
+  {
+   "word": "retrouver",
+   "start": 8.839,
+   "end": 9.205
+  },
+  {
+   "word": "vingt-trois",
+   "start": 9.392,
+   "end": 9.81
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 9.83,
+   "end": 10.488
+  },
+  {
+   "word": "avec",
+   "start": 10.515,
+   "end": 10.624
+  },
+  {
+   "word": "les",
+   "start": 10.658,
+   "end": 10.759
+  },
+  {
+   "word": "coupons",
+   "start": 10.793,
+   "end": 11.302
+  },
+  {
+   "word": "panier",
+   "start": 11.353,
+   "end": 11.573
+  },
+  {
+   "word": "orange",
+   "start": 11.631,
+   "end": 12.251
+  },
+  {
+   "word": "FONCE",
+   "start": 12.353,
+   "end": 12.861
+  }
+ ],
+ "durationSec": 13.035,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 2
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "words": [
+  {
+   "word": "Six",
+   "start": 0.145,
+   "end": 0.16
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 0.217,
+   "end": 1.041
+  },
+  {
+   "word": "les",
+   "start": 1.1,
+   "end": 1.28
+  },
+  {
+   "word": "bonbons",
+   "start": 1.32,
+   "end": 1.6
+  },
+  {
+   "word": "numéro",
+   "start": 1.657,
+   "end": 2
+  },
+  {
+   "word": "un",
+   "start": 2.08,
+   "end": 2.24
+  },
+  {
+   "word": "des",
+   "start": 2.3,
+   "end": 2.48
+  },
+  {
+   "word": "ventes",
+   "start": 2.528,
+   "end": 2.96
+  },
+  {
+   "word": "qui",
+   "start": 3,
+   "end": 3.12
+  },
+  {
+   "word": "a",
+   "start": 3.16,
+   "end": 3.2
+  },
+  {
+   "word": "validé",
+   "start": 3.253,
+   "end": 3.6
+  },
+  {
+   "word": "premier",
+   "start": 4.508,
+   "end": 4.56
+  },
+  {
+   "word": "au",
+   "start": 4.587,
+   "end": 4.64
+  },
+  {
+   "word": "classement",
+   "start": 4.686,
+   "end": 5.36
+  },
+  {
+   "word": "vingt-deux",
+   "start": 5.44,
+   "end": 5.88
+  },
+  {
+   "word": "mille",
+   "start": 5.9,
+   "end": 6
+  },
+  {
+   "word": "vendus",
+   "start": 6.064,
+   "end": 6.72
+  },
+  {
+   "word": "quatre",
+   "start": 6.754,
+   "end": 6.96
+  },
+  {
+   "word": "virgule",
+   "start": 7.02,
+   "end": 7.28
+  },
+  {
+   "word": "cinq",
+   "start": 7.36,
+   "end": 7.52
+  },
+  {
+   "word": "étoiles",
+   "start": 7.6,
+   "end": 8
+  },
+  {
+   "word": "framboise",
+   "start": 8.459,
+   "end": 9.12
+  },
+  {
+   "word": "bleu",
+   "start": 9.16,
+   "end": 9.6
+  },
+  {
+   "word": "et",
+   "start": 9.653,
+   "end": 9.76
+  },
+  {
+   "word": "ACIDE",
+   "start": 9.92,
+   "end": 10.56
+  },
+  {
+   "word": "expédié",
+   "start": 11.235,
+   "end": 11.52
+  },
+  {
+   "word": "depuis",
+   "start": 11.543,
+   "end": 11.68
+  },
+  {
+   "word": "la",
+   "start": 11.733,
+   "end": 11.84
+  },
+  {
+   "word": "France",
+   "start": 11.897,
+   "end": 12.56
+  },
+  {
+   "word": "livraison",
+   "start": 12.77,
+   "end": 13.04
+  },
+  {
+   "word": "gratuite",
+   "start": 13.093,
+   "end": 13.52
+  },
+  {
+   "word": "dès",
+   "start": 13.58,
+   "end": 13.76
+  },
+  {
+   "word": "vingt",
+   "start": 13.8,
+   "end": 13.92
+  },
+  {
+   "word": "euros",
+   "start": 13.973,
+   "end": 14.64
+  },
+  {
+   "word": "panier",
+   "start": 14.68,
+   "end": 14.96
+  },
+  {
+   "word": "orange",
+   "start": 15.029,
+   "end": 15.76
+  },
+  {
+   "word": "FONCE",
+   "start": 15.84,
+   "end": 16.24
+  }
+ ],
+ "durationSec": 16.431,
+ "model": "eleven_v3"
+}

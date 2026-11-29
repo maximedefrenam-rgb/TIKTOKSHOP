@@ -1,0 +1,246 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.139,
+   "end": 0.16
+  },
+  {
+   "word": "sais",
+   "start": 0.192,
+   "end": 0.32
+  },
+  {
+   "word": "pas",
+   "start": 0.36,
+   "end": 0.48
+  },
+  {
+   "word": "quoi",
+   "start": 0.512,
+   "end": 0.64
+  },
+  {
+   "word": "offrir",
+   "start": 0.68,
+   "end": 0.96
+  },
+  {
+   "word": "à",
+   "start": 1,
+   "end": 1.04
+  },
+  {
+   "word": "ton",
+   "start": 1.06,
+   "end": 1.12
+  },
+  {
+   "word": "mec",
+   "start": 1.18,
+   "end": 1.36
+  },
+  {
+   "word": "pour",
+   "start": 1.392,
+   "end": 1.52
+  },
+  {
+   "word": "Noël",
+   "start": 1.573,
+   "end": 1.76
+  },
+  {
+   "word": "Arrête",
+   "start": 2.24,
+   "end": 2.64
+  },
+  {
+   "word": "de",
+   "start": 2.667,
+   "end": 2.72
+  },
+  {
+   "word": "chercher",
+   "start": 2.752,
+   "end": 3.12
+  },
+  {
+   "word": "le",
+   "start": 3.752,
+   "end": 3.763
+  },
+  {
+   "word": "Philips",
+   "start": 3.823,
+   "end": 4.243
+  },
+  {
+   "word": "OneBlade",
+   "start": 4.303,
+   "end": 4.723
+  },
+  {
+   "word": "trois",
+   "start": 4.75,
+   "end": 4.883
+  },
+  {
+   "word": "cent",
+   "start": 4.915,
+   "end": 5.043
+  },
+  {
+   "word": "soixante",
+   "start": 5.096,
+   "end": 5.683
+  },
+  {
+   "word": "visage",
+   "start": 5.743,
+   "end": 6.083
+  },
+  {
+   "word": "et",
+   "start": 6.11,
+   "end": 6.163
+  },
+  {
+   "word": "corps",
+   "start": 6.216,
+   "end": 6.803
+  },
+  {
+   "word": "dans",
+   "start": 6.947,
+   "end": 6.963
+  },
+  {
+   "word": "la",
+   "start": 6.99,
+   "end": 7.043
+  },
+  {
+   "word": "boîte",
+   "start": 7.096,
+   "end": 7.523
+  },
+  {
+   "word": "lame",
+   "start": 7.619,
+   "end": 8.003
+  },
+  {
+   "word": "de",
+   "start": 8.056,
+   "end": 8.163
+  },
+  {
+   "word": "rechange",
+   "start": 8.216,
+   "end": 8.723
+  },
+  {
+   "word": "peigne",
+   "start": 8.83,
+   "end": 9.203
+  },
+  {
+   "word": "corps",
+   "start": 9.27,
+   "end": 9.683
+  },
+  {
+   "word": "sabot",
+   "start": 9.776,
+   "end": 10.243
+  },
+  {
+   "word": "réglable",
+   "start": 10.296,
+   "end": 11.123
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 11.395,
+   "end": 11.683
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 11.729,
+   "end": 12.483
+  },
+  {
+   "word": "avec",
+   "start": 12.531,
+   "end": 12.723
+  },
+  {
+   "word": "les",
+   "start": 12.763,
+   "end": 12.883
+  },
+  {
+   "word": "coupons",
+   "start": 12.923,
+   "end": 13.603
+  },
+  {
+   "word": "au",
+   "start": 13.63,
+   "end": 13.683
+  },
+  {
+   "word": "lieu",
+   "start": 13.715,
+   "end": 13.843
+  },
+  {
+   "word": "de",
+   "start": 13.923,
+   "end": 14.083
+  },
+  {
+   "word": "cinquante",
+   "start": 14.123,
+   "end": 14.483
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 14.517,
+   "end": 15.763
+  },
+  {
+   "word": "livré",
+   "start": 15.973,
+   "end": 16.163
+  },
+  {
+   "word": "avant",
+   "start": 16.216,
+   "end": 16.483
+  },
+  {
+   "word": "Noël",
+   "start": 16.536,
+   "end": 17.283
+  },
+  {
+   "word": "panier",
+   "start": 17.323,
+   "end": 17.603
+  },
+  {
+   "word": "orange",
+   "start": 17.66,
+   "end": 18.563
+  },
+  {
+   "word": "FONCE",
+   "start": 18.643,
+   "end": 19.123
+  }
+ ],
+ "durationSec": 19.487,
+ "model": "eleven_v3"
+}

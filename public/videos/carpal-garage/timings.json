@@ -1,0 +1,231 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.126,
+   "end": 0.136
+  },
+  {
+   "word": "vas",
+   "start": 0.169,
+   "end": 0.271
+  },
+  {
+   "word": "encore",
+   "start": 0.31,
+   "end": 0.542
+  },
+  {
+   "word": "filer",
+   "start": 0.593,
+   "end": 0.814
+  },
+  {
+   "word": "ton",
+   "start": 0.847,
+   "end": 0.949
+  },
+  {
+   "word": "fric",
+   "start": 0.972,
+   "end": 1.153
+  },
+  {
+   "word": "au",
+   "start": 1.175,
+   "end": 1.22
+  },
+  {
+   "word": "garage",
+   "start": 1.269,
+   "end": 1.559
+  },
+  {
+   "word": "juste",
+   "start": 1.616,
+   "end": 1.898
+  },
+  {
+   "word": "pour",
+   "start": 1.925,
+   "end": 2.034
+  },
+  {
+   "word": "lire",
+   "start": 2.061,
+   "end": 2.169
+  },
+  {
+   "word": "un",
+   "start": 2.192,
+   "end": 2.237
+  },
+  {
+   "word": "code",
+   "start": 2.292,
+   "end": 2.508
+  },
+  {
+   "word": "Le",
+   "start": 2.716,
+   "end": 2.731
+  },
+  {
+   "word": "CarPal",
+   "start": 2.782,
+   "end": 3.206
+  },
+  {
+   "word": "en",
+   "start": 3.295,
+   "end": 3.345
+  },
+  {
+   "word": "Bluetooth",
+   "start": 3.386,
+   "end": 3.955
+  },
+  {
+   "word": "sur",
+   "start": 3.989,
+   "end": 4.091
+  },
+  {
+   "word": "Android",
+   "start": 4.133,
+   "end": 4.429
+  },
+  {
+   "word": "et",
+   "start": 4.43,
+   "end": 4.431
+  },
+  {
+   "word": "iPhone",
+   "start": 4.479,
+   "end": 5.176
+  },
+  {
+   "word": "il",
+   "start": 5.235,
+   "end": 5.244
+  },
+  {
+   "word": "fait",
+   "start": 5.285,
+   "end": 5.448
+  },
+  {
+   "word": "le",
+   "start": 5.47,
+   "end": 5.515
+  },
+  {
+   "word": "bilan",
+   "start": 5.549,
+   "end": 5.719
+  },
+  {
+   "word": "de",
+   "start": 5.764,
+   "end": 5.854
+  },
+  {
+   "word": "santé",
+   "start": 5.911,
+   "end": 6.193
+  },
+  {
+   "word": "de",
+   "start": 6.216,
+   "end": 6.261
+  },
+  {
+   "word": "toute",
+   "start": 6.318,
+   "end": 6.6
+  },
+  {
+   "word": "ta",
+   "start": 6.645,
+   "end": 6.699
+  },
+  {
+   "word": "voiture",
+   "start": 6.758,
+   "end": 7.513
+  },
+  {
+   "word": "moteur",
+   "start": 7.698,
+   "end": 8.064
+  },
+  {
+   "word": "boîte",
+   "start": 8.109,
+   "end": 8.471
+  },
+  {
+   "word": "ABS",
+   "start": 8.573,
+   "end": 8.946
+  },
+  {
+   "word": "airbag",
+   "start": 8.996,
+   "end": 9.352
+  },
+  {
+   "word": "clim",
+   "start": 9.42,
+   "end": 9.759
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 9.997,
+   "end": 10.309
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 10.328,
+   "end": 10.851
+  },
+  {
+   "word": "avec",
+   "start": 10.892,
+   "end": 11.054
+  },
+  {
+   "word": "les",
+   "start": 11.088,
+   "end": 11.19
+  },
+  {
+   "word": "coupons",
+   "start": 11.224,
+   "end": 11.732
+  },
+  {
+   "word": "panier",
+   "start": 11.783,
+   "end": 12.004
+  },
+  {
+   "word": "orange",
+   "start": 12.062,
+   "end": 12.682
+  },
+  {
+   "word": "FONCE",
+   "start": 12.749,
+   "end": 13.156
+  }
+ ],
+ "durationSec": 13.244,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}

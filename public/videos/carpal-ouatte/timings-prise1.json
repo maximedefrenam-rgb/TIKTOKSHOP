@@ -1,0 +1,241 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.075,
+   "end": 1.168
+  },
+  {
+   "word": "trente",
+   "start": 1.202,
+   "end": 1.371
+  },
+  {
+   "word": "balles",
+   "start": 1.422,
+   "end": 1.642
+  },
+  {
+   "word": "pour",
+   "start": 1.67,
+   "end": 1.778
+  },
+  {
+   "word": "scanner",
+   "start": 1.837,
+   "end": 2.253
+  },
+  {
+   "word": "TOUTE",
+   "start": 2.287,
+   "end": 2.558
+  },
+  {
+   "word": "ta",
+   "start": 2.592,
+   "end": 2.659
+  },
+  {
+   "word": "voiture",
+   "start": 2.702,
+   "end": 2.998
+  },
+  {
+   "word": "Le",
+   "start": 3.244,
+   "end": 3.255
+  },
+  {
+   "word": "Topdon",
+   "start": 3.323,
+   "end": 3.594
+  },
+  {
+   "word": "CarPal",
+   "start": 3.662,
+   "end": 4.068
+  },
+  {
+   "word": "tu",
+   "start": 4.136,
+   "end": 4.272
+  },
+  {
+   "word": "le",
+   "start": 4.295,
+   "end": 4.34
+  },
+  {
+   "word": "branches",
+   "start": 4.37,
+   "end": 4.611
+  },
+  {
+   "word": "sur",
+   "start": 4.645,
+   "end": 4.746
+  },
+  {
+   "word": "la",
+   "start": 4.769,
+   "end": 4.814
+  },
+  {
+   "word": "prise",
+   "start": 4.848,
+   "end": 5.017
+  },
+  {
+   "word": "OBD",
+   "start": 5.051,
+   "end": 5.628
+  },
+  {
+   "word": "et",
+   "start": 5.651,
+   "end": 5.695
+  },
+  {
+   "word": "ton",
+   "start": 5.729,
+   "end": 5.831
+  },
+  {
+   "word": "téléphone",
+   "start": 5.865,
+   "end": 6.17
+  },
+  {
+   "word": "devient",
+   "start": 6.221,
+   "end": 6.441
+  },
+  {
+   "word": "un",
+   "start": 6.464,
+   "end": 6.509
+  },
+  {
+   "word": "scanner",
+   "start": 6.56,
+   "end": 6.984
+  },
+  {
+   "word": "moteur",
+   "start": 7.319,
+   "end": 7.558
+  },
+  {
+   "word": "boîte",
+   "start": 7.626,
+   "end": 8.033
+  },
+  {
+   "word": "ABS",
+   "start": 8.152,
+   "end": 8.575
+  },
+  {
+   "word": "airbag",
+   "start": 8.626,
+   "end": 9.05
+  },
+  {
+   "word": "clim",
+   "start": 9.104,
+   "end": 9.389
+  },
+  {
+   "word": "trente-sept",
+   "start": 9.554,
+   "end": 9.872
+  },
+  {
+   "word": "quarante-neuf",
+   "start": 9.892,
+   "end": 10.246
+  },
+  {
+   "word": "et",
+   "start": 10.403,
+   "end": 10.719
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 10.787,
+   "end": 11.194
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 11.214,
+   "end": 11.804
+  },
+  {
+   "word": "avec",
+   "start": 11.831,
+   "end": 11.94
+  },
+  {
+   "word": "les",
+   "start": 11.957,
+   "end": 12.008
+  },
+  {
+   "word": "coupons",
+   "start": 12.041,
+   "end": 12.347
+  },
+  {
+   "word": "livraison",
+   "start": 12.462,
+   "end": 12.746
+  },
+  {
+   "word": "gratuite",
+   "start": 12.783,
+   "end": 13.424
+  },
+  {
+   "word": "Black",
+   "start": 13.458,
+   "end": 13.627
+  },
+  {
+   "word": "Friday",
+   "start": 13.675,
+   "end": 13.966
+  },
+  {
+   "word": "jusqu'au",
+   "start": 14.0,
+   "end": 14.305
+  },
+  {
+   "word": "trente",
+   "start": 14.322,
+   "end": 14.78
+  },
+  {
+   "word": "panier",
+   "start": 14.831,
+   "end": 15.051
+  },
+  {
+   "word": "orange",
+   "start": 15.109,
+   "end": 15.729
+  },
+  {
+   "word": "FONCE",
+   "start": 15.831,
+   "end": 16.203
+  }
+ ],
+ "durationSec": 16.379,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 5
+ }
+}

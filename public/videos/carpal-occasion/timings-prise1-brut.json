@@ -1,0 +1,241 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.139,
+   "end": 0.16
+  },
+  {
+   "word": "achètes",
+   "start": 0.22,
+   "end": 0.56
+  },
+  {
+   "word": "une",
+   "start": 0.58,
+   "end": 0.64
+  },
+  {
+   "word": "voiture",
+   "start": 0.68,
+   "end": 0.96
+  },
+  {
+   "word": "d'occasion",
+   "start": 1,
+   "end": 1.44
+  },
+  {
+   "word": "sans",
+   "start": 1.488,
+   "end": 1.68
+  },
+  {
+   "word": "la",
+   "start": 1.707,
+   "end": 1.76
+  },
+  {
+   "word": "scanner",
+   "start": 1.82,
+   "end": 2.24
+  },
+  {
+   "word": "T'es",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "word": "malade",
+   "start": 2.84,
+   "end": 3.2
+  },
+  {
+   "word": "Branche",
+   "start": 4.053,
+   "end": 4.24
+  },
+  {
+   "word": "le",
+   "start": 4.267,
+   "end": 4.32
+  },
+  {
+   "word": "CarPal",
+   "start": 4.38,
+   "end": 4.8
+  },
+  {
+   "word": "sur",
+   "start": 4.82,
+   "end": 4.88
+  },
+  {
+   "word": "la",
+   "start": 4.933,
+   "end": 5.04
+  },
+  {
+   "word": "prise",
+   "start": 5.08,
+   "end": 5.28
+  },
+  {
+   "word": "OBD",
+   "start": 5.32,
+   "end": 6.08
+  },
+  {
+   "word": "scan",
+   "start": 6.144,
+   "end": 6.4
+  },
+  {
+   "word": "complet",
+   "start": 6.45,
+   "end": 6.8
+  },
+  {
+   "word": "sur",
+   "start": 6.84,
+   "end": 6.96
+  },
+  {
+   "word": "ton",
+   "start": 6.98,
+   "end": 7.04
+  },
+  {
+   "word": "téléphone",
+   "start": 7.088,
+   "end": 8.079
+  },
+  {
+   "word": "plus",
+   "start": 8.182,
+   "end": 8.246
+  },
+  {
+   "word": "de",
+   "start": 8.326,
+   "end": 8.486
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 8.532,
+   "end": 9.126
+  },
+  {
+   "word": "marques",
+   "start": 9.166,
+   "end": 9.766
+  },
+  {
+   "word": "plus",
+   "start": 9.814,
+   "end": 10.006
+  },
+  {
+   "word": "de",
+   "start": 10.086,
+   "end": 10.246
+  },
+  {
+   "word": "dix",
+   "start": 10.286,
+   "end": 10.366
+  },
+  {
+   "word": "mille",
+   "start": 10.386,
+   "end": 10.486
+  },
+  {
+   "word": "modèles",
+   "start": 10.546,
+   "end": 11.445
+  },
+  {
+   "word": "codes",
+   "start": 11.579,
+   "end": 11.612
+  },
+  {
+   "word": "défaut",
+   "start": 11.712,
+   "end": 12.172
+  },
+  {
+   "word": "gravité",
+   "start": 12.236,
+   "end": 12.812
+  },
+  {
+   "word": "guide",
+   "start": 12.852,
+   "end": 13.052
+  },
+  {
+   "word": "de",
+   "start": 13.079,
+   "end": 13.132
+  },
+  {
+   "word": "réparation",
+   "start": 13.185,
+   "end": 14.332
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 14.404,
+   "end": 14.892
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 14.915,
+   "end": 15.532
+  },
+  {
+   "word": "avec",
+   "start": 15.612,
+   "end": 15.932
+  },
+  {
+   "word": "les",
+   "start": 15.972,
+   "end": 16.092
+  },
+  {
+   "word": "coupons",
+   "start": 16.132,
+   "end": 16.732
+  },
+  {
+   "word": "livraison",
+   "start": 16.812,
+   "end": 17.292
+  },
+  {
+   "word": "gratuite",
+   "start": 17.345,
+   "end": 18.092
+  },
+  {
+   "word": "panier",
+   "start": 18.152,
+   "end": 18.412
+  },
+  {
+   "word": "orange",
+   "start": 18.481,
+   "end": 19.212
+  },
+  {
+   "word": "FONCE",
+   "start": 19.292,
+   "end": 19.772
+  }
+ ],
+ "durationSec": 20.193,
+ "model": "eleven_v3"
+}

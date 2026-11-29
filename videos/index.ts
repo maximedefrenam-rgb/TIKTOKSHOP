@@ -202,6 +202,27 @@ import {config as l8_duo_dernier} from './duo-dernier/config';
 import {config as l8_zapm_dernier} from './zapm-dernier/config';
 import {config as l8_pack_dernier} from './pack-dernier/config';
 
+import {config as l9_carpal_ouatte} from './carpal-ouatte/config';
+import {config as l9_carpal_voyant} from './carpal-voyant/config';
+import {config as l9_carpal_valide} from './carpal-valide/config';
+import {config as l9_carpal_garage} from './carpal-garage/config';
+import {config as l9_carpal_occasion} from './carpal-occasion/config';
+import {config as l9_frisia_ouatte} from './frisia-ouatte/config';
+import {config as l9_frisia_acide} from './frisia-acide/config';
+import {config as l9_frisia_film} from './frisia-film/config';
+import {config as l9_frisia_valide} from './frisia-valide/config';
+import {config as l9_frisia_astuce} from './frisia-astuce/config';
+import {config as l9_ob_ouatte} from './ob-ouatte/config';
+import {config as l9_ob_barbe} from './ob-barbe/config';
+import {config as l9_ob_classement} from './ob-classement/config';
+import {config as l9_ob_batterie} from './ob-batterie/config';
+import {config as l9_ob_noel} from './ob-noel/config';
+import {config as l9_tb_ouatte} from './tb-ouatte/config';
+import {config as l9_tb_salle} from './tb-salle/config';
+import {config as l9_tb_valide} from './tb-valide/config';
+import {config as l9_tb_sommeil} from './tb-sommeil/config';
+import {config as l9_tb_telephone} from './tb-telephone/config';
+
 export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAutobronzant, creatineBraquage, zapSnus, vitaveaPromo, novomaDonne, novomaSquat, zapCreve, lashileFleurs, lashileBaddies, medicubePointsNoirs, medicubePromo, karacareCasquette, karacareFilles, nucleverFace, nucleverSommeil,
   v_creatine_coach, v_creatine_kebab, v_creatine_serie, v_zap_poubelle, v_zap_cardio, v_zap_poche, v_vitavea_fantome, v_vitavea_dubai, v_vitavea_uv, v_novoma_genoux, v_novoma_28000, v_novoma_3en1, v_lashile_casse, v_lashile_meuf, v_lashile_bonbons, v_medicube_ton_nez, v_medicube_coreenne, v_medicube_miroir, v_karacare_salaire, v_karacare_paille, v_karacare_elu, v_nuclever_oreiller, v_nuclever_stress, v_nuclever_55000,
   v_windboss_resine, v_windboss_centimes, v_topdon_voyant, v_topdon_coupons, v_granions_shaker, v_granions_athletes, v_granions_shampoing, v_granions_80cts, v_meelito_prix, v_meelito_rein,
@@ -212,4 +233,5 @@ export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAu
   l6_pack_duo, l6_pack_routine, l6_pack_economie, l6_pack_placard, l6_pack_noel, l6_riz_flan, l6_riz_fromageblanc, l6_riz_croissant, l6_riz_jambes, l6_riz_gainer,
   l7_zapm_150, l7_zapm_40cts, l7_zapm_cerise, l7_zapm_seance, l7_zapm_deux, l7_trio_ouatte, l7_trio_complete, l7_trio_210, l7_trio_noel, l7_trio_plusbas, l7_duo_ouatte, l7_duo_bleurouge, l7_duo_17cts, l7_duo_pores, l7_duo_20,
   l8_zapm_dimanche, l8_zapm_2expressos, l8_zapm_terrasse, l8_zapm_legday, l8_zapm_partiels, l8_zapm_trajet, l8_zapm_72, l8_zapm_frais, l8_zapm_valide, l8_zapm_jogging, l8_zapc_gout, l8_zapc_camp, l8_zapc_reveil, l8_zapc_shaker, l8_zapc_bureau, l8_zapc_ouatte, l8_nuc_plusbas, l8_nuc_gourde, l8_nuc_taf, l8_nuc_routine, l8_nuc_etoi, l8_nuc_valide, l8_nuc_rince, l8_nuc_enchaine, l8_trio_dimanche, l8_trio_coreens, l8_trio_coupons, l8_trio_cadeau, l8_trio_2700, l8_duo_dimanche, l8_duo_pots, l8_duo_attends, l8_duo_glass, l8_duo_pad17, l8_top_dimanche, l8_top_efface, l8_top_mainsvides, l8_top_hiver, l8_top_daron, l8_top_valide, l8_top_ecran, l8_pack_findimanche, l8_pack_colis, l8_pack_5880, l8_pack_stock, l8_pack_salle, l8_pack_potesalle, l8_pack_separement,
-  l8_top_dernier, l8_top_garage3, l8_duo_dernier, l8_zapm_dernier, l8_pack_dernier];
+  l8_top_dernier, l8_top_garage3, l8_duo_dernier, l8_zapm_dernier, l8_pack_dernier,
+  l9_carpal_ouatte, l9_carpal_voyant, l9_carpal_valide, l9_carpal_garage, l9_carpal_occasion, l9_frisia_ouatte, l9_frisia_acide, l9_frisia_film, l9_frisia_valide, l9_frisia_astuce, l9_ob_ouatte, l9_ob_barbe, l9_ob_classement, l9_ob_batterie, l9_ob_noel, l9_tb_ouatte, l9_tb_salle, l9_tb_valide, l9_tb_sommeil, l9_tb_telephone];

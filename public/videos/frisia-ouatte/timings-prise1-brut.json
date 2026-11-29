@@ -1,0 +1,221 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.144,
+   "end": 1.28
+  },
+  {
+   "word": "deux",
+   "start": 1.312,
+   "end": 1.44
+  },
+  {
+   "word": "cents",
+   "start": 1.48,
+   "end": 1.68
+  },
+  {
+   "word": "grammes",
+   "start": 1.733,
+   "end": 2.08
+  },
+  {
+   "word": "de",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "bonbons",
+   "start": 2.2,
+   "end": 2.48
+  },
+  {
+   "word": "acides",
+   "start": 2.533,
+   "end": 2.8
+  },
+  {
+   "word": "à",
+   "start": 2.88,
+   "end": 2.96
+  },
+  {
+   "word": "six",
+   "start": 3.02,
+   "end": 3.2
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 3.234,
+   "end": 4
+  },
+  {
+   "word": "Les",
+   "start": 5.02,
+   "end": 5.04
+  },
+  {
+   "word": "Tétines",
+   "start": 5.12,
+   "end": 5.6
+  },
+  {
+   "word": "Bleues",
+   "start": 5.64,
+   "end": 5.84
+  },
+  {
+   "word": "de",
+   "start": 5.867,
+   "end": 5.92
+  },
+  {
+   "word": "Frisia",
+   "start": 6,
+   "end": 6.56
+  },
+  {
+   "word": "framboise",
+   "start": 6.656,
+   "end": 7.76
+  },
+  {
+   "word": "et",
+   "start": 7.84,
+   "end": 8
+  },
+  {
+   "word": "bien",
+   "start": 8.064,
+   "end": 8.32
+  },
+  {
+   "word": "acides",
+   "start": 8.427,
+   "end": 9.44
+  },
+  {
+   "word": "quatre",
+   "start": 9.646,
+   "end": 9.68
+  },
+  {
+   "word": "virgule",
+   "start": 9.76,
+   "end": 10.08
+  },
+  {
+   "word": "cinq",
+   "start": 10.2,
+   "end": 10.4
+  },
+  {
+   "word": "étoiles",
+   "start": 10.48,
+   "end": 11.28
+  },
+  {
+   "word": "vingt-deux",
+   "start": 11.32,
+   "end": 11.76
+  },
+  {
+   "word": "mille",
+   "start": 11.8,
+   "end": 11.92
+  },
+  {
+   "word": "vendus",
+   "start": 11.984,
+   "end": 12.56
+  },
+  {
+   "word": "premier",
+   "start": 12.64,
+   "end": 13.2
+  },
+  {
+   "word": "au",
+   "start": 13.227,
+   "end": 13.28
+  },
+  {
+   "word": "classement",
+   "start": 13.326,
+   "end": 13.68
+  },
+  {
+   "word": "des",
+   "start": 13.7,
+   "end": 13.76
+  },
+  {
+   "word": "ventes",
+   "start": 13.824,
+   "end": 14.56
+  },
+  {
+   "word": "expédié",
+   "start": 14.773,
+   "end": 15.133
+  },
+  {
+   "word": "depuis",
+   "start": 15.167,
+   "end": 15.373
+  },
+  {
+   "word": "la",
+   "start": 15.426,
+   "end": 15.533
+  },
+  {
+   "word": "France",
+   "start": 15.602,
+   "end": 16.493
+  },
+  {
+   "word": "livraison",
+   "start": 16.62,
+   "end": 17.06
+  },
+  {
+   "word": "gratuite",
+   "start": 17.122,
+   "end": 17.62
+  },
+  {
+   "word": "dès",
+   "start": 17.68,
+   "end": 17.86
+  },
+  {
+   "word": "vingt",
+   "start": 17.9,
+   "end": 18.02
+  },
+  {
+   "word": "euros",
+   "start": 18.087,
+   "end": 18.74
+  },
+  {
+   "word": "panier",
+   "start": 18.8,
+   "end": 19.14
+  },
+  {
+   "word": "orange",
+   "start": 19.197,
+   "end": 19.86
+  },
+  {
+   "word": "FONCE",
+   "start": 19.98,
+   "end": 20.58
+  }
+ ],
+ "durationSec": 20.767,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,246 @@
+{
+ "words": [
+  {
+   "word": "Ta",
+   "start": 0.06,
+   "end": 0.068
+  },
+  {
+   "word": "barbe",
+   "start": 0.119,
+   "end": 0.339
+  },
+  {
+   "word": "ressemble",
+   "start": 0.39,
+   "end": 0.678
+  },
+  {
+   "word": "à",
+   "start": 0.712,
+   "end": 0.746
+  },
+  {
+   "word": "une",
+   "start": 0.78,
+   "end": 0.881
+  },
+  {
+   "word": "pelouse",
+   "start": 0.898,
+   "end": 1.153
+  },
+  {
+   "word": "pas",
+   "start": 1.169,
+   "end": 1.22
+  },
+  {
+   "word": "tondue",
+   "start": 1.254,
+   "end": 1.627
+  },
+  {
+   "word": "frérot",
+   "start": 1.65,
+   "end": 1.831
+  },
+  {
+   "word": "Le",
+   "start": 2.029,
+   "end": 2.044
+  },
+  {
+   "word": "Philips",
+   "start": 2.095,
+   "end": 2.451
+  },
+  {
+   "word": "OneBlade",
+   "start": 2.502,
+   "end": 2.858
+  },
+  {
+   "word": "trois",
+   "start": 2.881,
+   "end": 2.994
+  },
+  {
+   "word": "cent",
+   "start": 3.021,
+   "end": 3.129
+  },
+  {
+   "word": "soixante",
+   "start": 3.174,
+   "end": 3.537
+  },
+  {
+   "word": "avec",
+   "start": 3.604,
+   "end": 3.875
+  },
+  {
+   "word": "l'appli",
+   "start": 3.892,
+   "end": 4.214
+  },
+  {
+   "word": "tu",
+   "start": 4.371,
+   "end": 4.382
+  },
+  {
+   "word": "testes",
+   "start": 4.436,
+   "end": 4.721
+  },
+  {
+   "word": "des",
+   "start": 4.738,
+   "end": 4.789
+  },
+  {
+   "word": "styles",
+   "start": 4.828,
+   "end": 5.06
+  },
+  {
+   "word": "de",
+   "start": 5.083,
+   "end": 5.128
+  },
+  {
+   "word": "barbe",
+   "start": 5.162,
+   "end": 5.399
+  },
+  {
+   "word": "en",
+   "start": 5.422,
+   "end": 5.467
+  },
+  {
+   "word": "direct",
+   "start": 5.515,
+   "end": 6.077
+  },
+  {
+   "word": "et",
+   "start": 6.1,
+   "end": 6.145
+  },
+  {
+   "word": "elle",
+   "start": 6.158,
+   "end": 6.212
+  },
+  {
+   "word": "te",
+   "start": 6.257,
+   "end": 6.348
+  },
+  {
+   "word": "guide",
+   "start": 6.382,
+   "end": 6.551
+  },
+  {
+   "word": "pas",
+   "start": 6.619,
+   "end": 6.823
+  },
+  {
+   "word": "à",
+   "start": 6.856,
+   "end": 6.89
+  },
+  {
+   "word": "pas",
+   "start": 6.924,
+   "end": 7.094
+  },
+  {
+   "word": "lame",
+   "start": 7.301,
+   "end": 7.311
+  },
+  {
+   "word": "de",
+   "start": 7.356,
+   "end": 7.446
+  },
+  {
+   "word": "rechange",
+   "start": 7.491,
+   "end": 7.921
+  },
+  {
+   "word": "peigne",
+   "start": 8.011,
+   "end": 8.328
+  },
+  {
+   "word": "corps",
+   "start": 8.384,
+   "end": 8.87
+  },
+  {
+   "word": "sabot",
+   "start": 8.904,
+   "end": 9.073
+  },
+  {
+   "word": "réglable",
+   "start": 9.096,
+   "end": 9.48
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 9.693,
+   "end": 9.964
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 10.003,
+   "end": 10.643
+  },
+  {
+   "word": "avec",
+   "start": 10.696,
+   "end": 10.913
+  },
+  {
+   "word": "les",
+   "start": 10.93,
+   "end": 10.981
+  },
+  {
+   "word": "coupons",
+   "start": 11.023,
+   "end": 11.591
+  },
+  {
+   "word": "panier",
+   "start": 11.625,
+   "end": 11.794
+  },
+  {
+   "word": "orange",
+   "start": 11.853,
+   "end": 12.608
+  },
+  {
+   "word": "FONCE",
+   "start": 12.642,
+   "end": 13.015
+  }
+ ],
+ "durationSec": 13.218,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 5
+ }
+}

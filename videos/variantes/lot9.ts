@@ -1,0 +1,30 @@
+/** Lot 9 (29/11) : configs construites depuis lot9-specs.ts (blocs) + timings. */
+import {fromBlocks} from '../../src/lib/blocks';
+import {JACKETS} from '../../src/lib/variant';
+import {SPECS, PRODUCTS} from './lot9-specs';
+import t_carpal_ouatte from '../../public/videos/carpal-ouatte/timings.json';
+import t_carpal_voyant from '../../public/videos/carpal-voyant/timings.json';
+import t_carpal_valide from '../../public/videos/carpal-valide/timings.json';
+import t_carpal_garage from '../../public/videos/carpal-garage/timings.json';
+import t_carpal_occasion from '../../public/videos/carpal-occasion/timings.json';
+import t_frisia_ouatte from '../../public/videos/frisia-ouatte/timings.json';
+import t_frisia_acide from '../../public/videos/frisia-acide/timings.json';
+import t_frisia_film from '../../public/videos/frisia-film/timings.json';
+import t_frisia_valide from '../../public/videos/frisia-valide/timings.json';
+import t_frisia_astuce from '../../public/videos/frisia-astuce/timings.json';
+import t_ob_ouatte from '../../public/videos/ob-ouatte/timings.json';
+import t_ob_barbe from '../../public/videos/ob-barbe/timings.json';
+import t_ob_classement from '../../public/videos/ob-classement/timings.json';
+import t_ob_batterie from '../../public/videos/ob-batterie/timings.json';
+import t_ob_noel from '../../public/videos/ob-noel/timings.json';
+import t_tb_ouatte from '../../public/videos/tb-ouatte/timings.json';
+import t_tb_salle from '../../public/videos/tb-salle/timings.json';
+import t_tb_valide from '../../public/videos/tb-valide/timings.json';
+import t_tb_sommeil from '../../public/videos/tb-sommeil/timings.json';
+import t_tb_telephone from '../../public/videos/tb-telephone/timings.json';
+const T = {'carpal-ouatte': t_carpal_ouatte, 'carpal-voyant': t_carpal_voyant, 'carpal-valide': t_carpal_valide, 'carpal-garage': t_carpal_garage, 'carpal-occasion': t_carpal_occasion, 'frisia-ouatte': t_frisia_ouatte, 'frisia-acide': t_frisia_acide, 'frisia-film': t_frisia_film, 'frisia-valide': t_frisia_valide, 'frisia-astuce': t_frisia_astuce, 'ob-ouatte': t_ob_ouatte, 'ob-barbe': t_ob_barbe, 'ob-classement': t_ob_classement, 'ob-batterie': t_ob_batterie, 'ob-noel': t_ob_noel, 'tb-ouatte': t_tb_ouatte, 'tb-salle': t_tb_salle, 'tb-valide': t_tb_valide, 'tb-sommeil': t_tb_sommeil, 'tb-telephone': t_tb_telephone};
+const mk = (id: keyof typeof T) => {
+  const s = SPECS[id];
+  return fromBlocks({id, timings: T[id], ...PRODUCTS[s.p], jacket: JACKETS[s.jacket % 3], blocks: s.blocks});
+};
+export const L9 = Object.fromEntries((Object.keys(T) as (keyof typeof T)[]).map((id) => [id, mk(id)]));

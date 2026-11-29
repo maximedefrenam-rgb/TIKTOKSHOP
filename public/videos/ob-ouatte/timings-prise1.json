@@ -1,0 +1,231 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.122,
+   "end": 0.949
+  },
+  {
+   "word": "le",
+   "start": 0.994,
+   "end": 1.085
+  },
+  {
+   "word": "OneBlade",
+   "start": 1.136,
+   "end": 1.492
+  },
+  {
+   "word": "de",
+   "start": 1.514,
+   "end": 1.559
+  },
+  {
+   "word": "Philips",
+   "start": 1.61,
+   "end": 1.966
+  },
+  {
+   "word": "à",
+   "start": 2.0,
+   "end": 2.034
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 2.068,
+   "end": 2.508
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 2.528,
+   "end": 3.356
+  },
+  {
+   "word": "normalement",
+   "start": 3.696,
+   "end": 4.008
+  },
+  {
+   "word": "cinquante",
+   "start": 4.075,
+   "end": 4.482
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 4.521,
+   "end": 5.499
+  },
+  {
+   "word": "le",
+   "start": 5.522,
+   "end": 5.567
+  },
+  {
+   "word": "plus",
+   "start": 5.608,
+   "end": 5.77
+  },
+  {
+   "word": "bas",
+   "start": 5.804,
+   "end": 5.906
+  },
+  {
+   "word": "sur",
+   "start": 5.957,
+   "end": 6.109
+  },
+  {
+   "word": "trente",
+   "start": 6.16,
+   "end": 6.381
+  },
+  {
+   "word": "jours",
+   "start": 6.425,
+   "end": 6.991
+  },
+  {
+   "word": "visage",
+   "start": 7.175,
+   "end": 7.331
+  },
+  {
+   "word": "et",
+   "start": 7.353,
+   "end": 7.398
+  },
+  {
+   "word": "corps",
+   "start": 7.443,
+   "end": 7.737
+  },
+  {
+   "word": "lame",
+   "start": 7.819,
+   "end": 8.144
+  },
+  {
+   "word": "de",
+   "start": 8.167,
+   "end": 8.212
+  },
+  {
+   "word": "rechange",
+   "start": 8.28,
+   "end": 8.856
+  },
+  {
+   "word": "peigne",
+   "start": 8.913,
+   "end": 9.161
+  },
+  {
+   "word": "corps",
+   "start": 9.218,
+   "end": 9.703
+  },
+  {
+   "word": "sabot",
+   "start": 9.76,
+   "end": 10.042
+  },
+  {
+   "word": "réglable",
+   "start": 10.065,
+   "end": 10.788
+  },
+  {
+   "word": "et",
+   "start": 10.947,
+   "end": 10.964
+  },
+  {
+   "word": "il",
+   "start": 10.974,
+   "end": 10.992
+  },
+  {
+   "word": "se",
+   "start": 11.059,
+   "end": 11.195
+  },
+  {
+   "word": "connecte",
+   "start": 11.22,
+   "end": 11.466
+  },
+  {
+   "word": "en",
+   "start": 11.489,
+   "end": 11.534
+  },
+  {
+   "word": "Bluetooth",
+   "start": 11.568,
+   "end": 11.873
+  },
+  {
+   "word": "à",
+   "start": 11.907,
+   "end": 11.94
+  },
+  {
+   "word": "l'appli",
+   "start": 11.941,
+   "end": 12.28
+  },
+  {
+   "word": "livraison",
+   "start": 12.451,
+   "end": 12.748
+  },
+  {
+   "word": "gratuite",
+   "start": 12.8,
+   "end": 13.493
+  },
+  {
+   "word": "Black",
+   "start": 13.538,
+   "end": 13.764
+  },
+  {
+   "word": "Friday",
+   "start": 13.823,
+   "end": 14.171
+  },
+  {
+   "word": "jusqu'au",
+   "start": 14.205,
+   "end": 14.51
+  },
+  {
+   "word": "trente",
+   "start": 14.527,
+   "end": 15.053
+  },
+  {
+   "word": "panier",
+   "start": 15.087,
+   "end": 15.324
+  },
+  {
+   "word": "orange",
+   "start": 15.372,
+   "end": 16.002
+  },
+  {
+   "word": "FONCE",
+   "start": 16.103,
+   "end": 16.476
+  }
+ ],
+ "durationSec": 16.588,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 1
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.144,
+   "end": 0.48
+  },
+  {
+   "word": "tu",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "word": "vas",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "word": "encore",
+   "start": 0.914,
+   "end": 1.12
+  },
+  {
+   "word": "à",
+   "start": 1.16,
+   "end": 1.2
+  },
+  {
+   "word": "la",
+   "start": 1.227,
+   "end": 1.28
+  },
+  {
+   "word": "salle",
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "word": "avec",
+   "start": 1.552,
+   "end": 1.68
+  },
+  {
+   "word": "ton",
+   "start": 1.72,
+   "end": 1.84
+  },
+  {
+   "word": "téléphone",
+   "start": 1.88,
+   "end": 2.24
+  },
+  {
+   "word": "dans",
+   "start": 2.256,
+   "end": 2.32
+  },
+  {
+   "word": "la",
+   "start": 2.373,
+   "end": 2.48
+  },
+  {
+   "word": "main",
+   "start": 2.512,
+   "end": 2.64
+  },
+  {
+   "word": "la",
+   "start": 3.418,
+   "end": 3.445
+  },
+  {
+   "word": "montre",
+   "start": 3.493,
+   "end": 3.765
+  },
+  {
+   "word": "Toobur",
+   "start": 3.845,
+   "end": 4.405
+  },
+  {
+   "word": "tu",
+   "start": 4.592,
+   "end": 4.965
+  },
+  {
+   "word": "gères",
+   "start": 5.005,
+   "end": 5.205
+  },
+  {
+   "word": "ta",
+   "start": 5.258,
+   "end": 5.365
+  },
+  {
+   "word": "musique",
+   "start": 5.405,
+   "end": 5.685
+  },
+  {
+   "word": "depuis",
+   "start": 5.731,
+   "end": 6.005
+  },
+  {
+   "word": "ton",
+   "start": 6.045,
+   "end": 6.165
+  },
+  {
+   "word": "poignet",
+   "start": 6.218,
+   "end": 6.645
+  },
+  {
+   "word": "pas",
+   "start": 7.256,
+   "end": 7.456
+  },
+  {
+   "word": "calories",
+   "start": 7.554,
+   "end": 8.656
+  },
+  {
+   "word": "distance",
+   "start": 8.718,
+   "end": 9.296
+  },
+  {
+   "word": "plus",
+   "start": 9.392,
+   "end": 9.776
+  },
+  {
+   "word": "de",
+   "start": 9.856,
+   "end": 10.016
+  },
+  {
+   "word": "cent",
+   "start": 10.064,
+   "end": 10.256
+  },
+  {
+   "word": "modes",
+   "start": 10.296,
+   "end": 10.496
+  },
+  {
+   "word": "sport",
+   "start": 10.563,
+   "end": 11.296
+  },
+  {
+   "word": "et",
+   "start": 11.365,
+   "end": 11.376
+  },
+  {
+   "word": "ta",
+   "start": 11.429,
+   "end": 11.536
+  },
+  {
+   "word": "fréquence",
+   "start": 11.563,
+   "end": 11.856
+  },
+  {
+   "word": "cardiaque",
+   "start": 11.904,
+   "end": 12.336
+  },
+  {
+   "word": "en",
+   "start": 12.416,
+   "end": 12.576
+  },
+  {
+   "word": "direct",
+   "start": 12.645,
+   "end": 13.456
+  },
+  {
+   "word": "vingt-trois",
+   "start": 13.672,
+   "end": 13.937
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 13.982,
+   "end": 14.896
+  },
+  {
+   "word": "avec",
+   "start": 14.928,
+   "end": 15.056
+  },
+  {
+   "word": "les",
+   "start": 15.096,
+   "end": 15.216
+  },
+  {
+   "word": "coupons",
+   "start": 15.256,
+   "end": 15.936
+  },
+  {
+   "word": "panier",
+   "start": 15.996,
+   "end": 16.256
+  },
+  {
+   "word": "orange",
+   "start": 16.313,
+   "end": 17.136
+  },
+  {
+   "word": "FONCE",
+   "start": 17.216,
+   "end": 17.696
+  }
+ ],
+ "durationSec": 17.868,
+ "model": "eleven_v3"
+}

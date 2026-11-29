@@ -1,0 +1,251 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.22,
+   "end": 0.56
+  },
+  {
+   "word": "un",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "scanner",
+   "start": 0.69,
+   "end": 1.04
+  },
+  {
+   "word": "auto",
+   "start": 1.104,
+   "end": 1.36
+  },
+  {
+   "word": "à",
+   "start": 1.4,
+   "end": 1.44
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 1.52,
+   "end": 1.92
+  },
+  {
+   "word": "balles",
+   "start": 1.98,
+   "end": 2.64
+  },
+  {
+   "word": "mais",
+   "start": 2.672,
+   "end": 2.8
+  },
+  {
+   "word": "qui",
+   "start": 2.84,
+   "end": 2.96
+  },
+  {
+   "word": "a",
+   "start": 3,
+   "end": 3.04
+  },
+  {
+   "word": "validé",
+   "start": 3.093,
+   "end": 3.44
+  },
+  {
+   "word": "ce",
+   "start": 3.467,
+   "end": 3.52
+  },
+  {
+   "word": "prix",
+   "start": 3.568,
+   "end": 3.76
+  },
+  {
+   "word": "quatre",
+   "start": 4.463,
+   "end": 4.48
+  },
+  {
+   "word": "virgule",
+   "start": 4.54,
+   "end": 4.8
+  },
+  {
+   "word": "quatre",
+   "start": 4.834,
+   "end": 5.04
+  },
+  {
+   "word": "étoiles",
+   "start": 5.12,
+   "end": 5.92
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 5.96,
+   "end": 6.4
+  },
+  {
+   "word": "mille",
+   "start": 6.44,
+   "end": 6.56
+  },
+  {
+   "word": "vendus",
+   "start": 6.624,
+   "end": 7.36
+  },
+  {
+   "word": "troisième",
+   "start": 7.4,
+   "end": 7.84
+  },
+  {
+   "word": "au",
+   "start": 7.867,
+   "end": 7.92
+  },
+  {
+   "word": "classement",
+   "start": 7.954,
+   "end": 8.24
+  },
+  {
+   "word": "des",
+   "start": 8.28,
+   "end": 8.4
+  },
+  {
+   "word": "ventes",
+   "start": 8.448,
+   "end": 9.2
+  },
+  {
+   "word": "six",
+   "start": 9.331,
+   "end": 9.451
+  },
+  {
+   "word": "fonctions",
+   "start": 9.491,
+   "end": 9.771
+  },
+  {
+   "word": "d'entretien",
+   "start": 9.811,
+   "end": 10.731
+  },
+  {
+   "word": "vidange",
+   "start": 10.811,
+   "end": 11.571
+  },
+  {
+   "word": "batterie",
+   "start": 11.6,
+   "end": 11.931
+  },
+  {
+   "word": "frein",
+   "start": 11.971,
+   "end": 12.171
+  },
+  {
+   "word": "de",
+   "start": 12.198,
+   "end": 12.251
+  },
+  {
+   "word": "parking",
+   "start": 12.311,
+   "end": 12.811
+  },
+  {
+   "word": "et",
+   "start": 13.278,
+   "end": 13.291
+  },
+  {
+   "word": "ça",
+   "start": 13.344,
+   "end": 13.451
+  },
+  {
+   "word": "tient",
+   "start": 13.531,
+   "end": 13.771
+  },
+  {
+   "word": "dans",
+   "start": 13.787,
+   "end": 13.851
+  },
+  {
+   "word": "la",
+   "start": 13.878,
+   "end": 13.931
+  },
+  {
+   "word": "paume",
+   "start": 14.011,
+   "end": 14.331
+  },
+  {
+   "word": "de",
+   "start": 14.358,
+   "end": 14.411
+  },
+  {
+   "word": "ta",
+   "start": 14.464,
+   "end": 14.571
+  },
+  {
+   "word": "main",
+   "start": 14.603,
+   "end": 15.451
+  },
+  {
+   "word": "Black",
+   "start": 15.63,
+   "end": 15.697
+  },
+  {
+   "word": "Friday",
+   "start": 15.754,
+   "end": 16.097
+  },
+  {
+   "word": "jusqu'au",
+   "start": 16.137,
+   "end": 16.497
+  },
+  {
+   "word": "trente",
+   "start": 16.517,
+   "end": 17.137
+  },
+  {
+   "word": "panier",
+   "start": 17.197,
+   "end": 17.457
+  },
+  {
+   "word": "orange",
+   "start": 17.526,
+   "end": 18.417
+  },
+  {
+   "word": "FONCE",
+   "start": 18.497,
+   "end": 18.897
+  }
+ ],
+ "durationSec": 19.148,
+ "model": "eleven_v3"
+}

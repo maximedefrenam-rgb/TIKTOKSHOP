@@ -1,0 +1,221 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.127,
+   "end": 0.407
+  },
+  {
+   "word": "le",
+   "start": 0.475,
+   "end": 0.61
+  },
+  {
+   "word": "deuxième",
+   "start": 0.664,
+   "end": 1.017
+  },
+  {
+   "word": "au",
+   "start": 1.04,
+   "end": 1.085
+  },
+  {
+   "word": "classement",
+   "start": 1.124,
+   "end": 1.492
+  },
+  {
+   "word": "des",
+   "start": 1.508,
+   "end": 1.559
+  },
+  {
+   "word": "ventes",
+   "start": 1.586,
+   "end": 1.763
+  },
+  {
+   "word": "à",
+   "start": 1.797,
+   "end": 1.831
+  },
+  {
+   "word": "trente",
+   "start": 1.864,
+   "end": 2.034
+  },
+  {
+   "word": "balles",
+   "start": 2.085,
+   "end": 2.305
+  },
+  {
+   "word": "vingt-deux",
+   "start": 2.632,
+   "end": 2.808
+  },
+  {
+   "word": "mille",
+   "start": 2.842,
+   "end": 2.944
+  },
+  {
+   "word": "sept",
+   "start": 2.985,
+   "end": 3.147
+  },
+  {
+   "word": "cents",
+   "start": 3.17,
+   "end": 3.283
+  },
+  {
+   "word": "vendus",
+   "start": 3.324,
+   "end": 3.961
+  },
+  {
+   "word": "quatre",
+   "start": 3.99,
+   "end": 4.164
+  },
+  {
+   "word": "virgule",
+   "start": 4.198,
+   "end": 4.368
+  },
+  {
+   "word": "cinq",
+   "start": 4.436,
+   "end": 4.571
+  },
+  {
+   "word": "étoiles",
+   "start": 4.673,
+   "end": 5.317
+  },
+  {
+   "word": "visage",
+   "start": 5.563,
+   "end": 5.656
+  },
+  {
+   "word": "et",
+   "start": 5.701,
+   "end": 5.791
+  },
+  {
+   "word": "corps",
+   "start": 5.848,
+   "end": 6.232
+  },
+  {
+   "word": "avec",
+   "start": 6.252,
+   "end": 6.334
+  },
+  {
+   "word": "peigne",
+   "start": 6.379,
+   "end": 6.605
+  },
+  {
+   "word": "corps",
+   "start": 6.662,
+   "end": 6.944
+  },
+  {
+   "word": "et",
+   "start": 6.967,
+   "end": 7.012
+  },
+  {
+   "word": "protection",
+   "start": 7.061,
+   "end": 7.554
+  },
+  {
+   "word": "peau",
+   "start": 7.599,
+   "end": 7.825
+  },
+  {
+   "word": "boutique",
+   "start": 7.973,
+   "end": 8.213
+  },
+  {
+   "word": "officielle",
+   "start": 8.258,
+   "end": 8.62
+  },
+  {
+   "word": "Philips",
+   "start": 8.671,
+   "end": 9.366
+  },
+  {
+   "word": "le",
+   "start": 9.49,
+   "end": 9.501
+  },
+  {
+   "word": "plus",
+   "start": 9.556,
+   "end": 9.773
+  },
+  {
+   "word": "bas",
+   "start": 9.823,
+   "end": 9.976
+  },
+  {
+   "word": "sur",
+   "start": 10.027,
+   "end": 10.179
+  },
+  {
+   "word": "trente",
+   "start": 10.213,
+   "end": 10.383
+  },
+  {
+   "word": "jours",
+   "start": 10.428,
+   "end": 10.79
+  },
+  {
+   "word": "livraison",
+   "start": 10.84,
+   "end": 11.196
+  },
+  {
+   "word": "gratuite",
+   "start": 11.241,
+   "end": 11.671
+  },
+  {
+   "word": "panier",
+   "start": 11.756,
+   "end": 12.145
+  },
+  {
+   "word": "orange",
+   "start": 12.194,
+   "end": 12.756
+  },
+  {
+   "word": "FONCE",
+   "start": 12.857,
+   "end": 13.298
+  }
+ ],
+ "durationSec": 13.479,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 2
+ }
+}

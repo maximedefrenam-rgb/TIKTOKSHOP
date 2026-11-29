@@ -1,0 +1,181 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.15,
+   "end": 1.2
+  },
+  {
+   "word": "une",
+   "start": 1.26,
+   "end": 1.44
+  },
+  {
+   "word": "montre",
+   "start": 1.472,
+   "end": 1.68
+  },
+  {
+   "word": "connectée",
+   "start": 1.74,
+   "end": 2.24
+  },
+  {
+   "word": "à",
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "word": "vingt-trois",
+   "start": 2.52,
+   "end": 3.04
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 3.063,
+   "end": 4.12
+  },
+  {
+   "word": "tu",
+   "start": 4.551,
+   "end": 4.56
+  },
+  {
+   "word": "décroches",
+   "start": 4.62,
+   "end": 5.04
+  },
+  {
+   "word": "tes",
+   "start": 5.06,
+   "end": 5.12
+  },
+  {
+   "word": "appels",
+   "start": 5.18,
+   "end": 5.6
+  },
+  {
+   "word": "direct",
+   "start": 5.669,
+   "end": 6.08
+  },
+  {
+   "word": "au",
+   "start": 6.107,
+   "end": 6.16
+  },
+  {
+   "word": "poignet",
+   "start": 6.187,
+   "end": 7.04
+  },
+  {
+   "word": "plus",
+   "start": 7.243,
+   "end": 7.286
+  },
+  {
+   "word": "de",
+   "start": 7.313,
+   "end": 7.366
+  },
+  {
+   "word": "cent",
+   "start": 7.43,
+   "end": 7.686
+  },
+  {
+   "word": "modes",
+   "start": 7.726,
+   "end": 7.926
+  },
+  {
+   "word": "sport",
+   "start": 7.993,
+   "end": 8.566
+  },
+  {
+   "word": "le",
+   "start": 8.619,
+   "end": 8.726
+  },
+  {
+   "word": "sommeil",
+   "start": 8.786,
+   "end": 9.526
+  },
+  {
+   "word": "le",
+   "start": 9.553,
+   "end": 9.606
+  },
+  {
+   "word": "cardio",
+   "start": 9.675,
+   "end": 10.566
+  },
+  {
+   "word": "deuxième",
+   "start": 10.774,
+   "end": 11.046
+  },
+  {
+   "word": "au",
+   "start": 11.073,
+   "end": 11.126
+  },
+  {
+   "word": "classement",
+   "start": 11.172,
+   "end": 11.526
+  },
+  {
+   "word": "des",
+   "start": 11.546,
+   "end": 11.606
+  },
+  {
+   "word": "ventes",
+   "start": 11.654,
+   "end": 12.406
+  },
+  {
+   "word": "Black",
+   "start": 12.613,
+   "end": 12.646
+  },
+  {
+   "word": "Friday",
+   "start": 12.703,
+   "end": 13.046
+  },
+  {
+   "word": "jusqu'au",
+   "start": 13.086,
+   "end": 13.486
+  },
+  {
+   "word": "trente",
+   "start": 13.516,
+   "end": 13.846
+  },
+  {
+   "word": "panier",
+   "start": 13.946,
+   "end": 14.406
+  },
+  {
+   "word": "orange",
+   "start": 14.475,
+   "end": 15.206
+  },
+  {
+   "word": "FONCE",
+   "start": 15.286,
+   "end": 15.766
+  }
+ ],
+ "durationSec": 15.961,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,191 @@
+{
+ "words": [
+  {
+   "word": "Vingt-trois",
+   "start": 0.127,
+   "end": 0.508
+  },
+  {
+   "word": "balles",
+   "start": 0.534,
+   "end": 0.678
+  },
+  {
+   "word": "la",
+   "start": 0.701,
+   "end": 0.746
+  },
+  {
+   "word": "montre",
+   "start": 0.773,
+   "end": 1.017
+  },
+  {
+   "word": "connectée",
+   "start": 1.059,
+   "end": 1.695
+  },
+  {
+   "word": "mais",
+   "start": 1.736,
+   "end": 1.898
+  },
+  {
+   "word": "qui",
+   "start": 1.932,
+   "end": 2.034
+  },
+  {
+   "word": "a",
+   "start": 2.102,
+   "end": 2.169
+  },
+  {
+   "word": "validé",
+   "start": 2.203,
+   "end": 2.441
+  },
+  {
+   "word": "ce",
+   "start": 2.486,
+   "end": 2.576
+  },
+  {
+   "word": "prix",
+   "start": 2.617,
+   "end": 2.78
+  },
+  {
+   "word": "grand",
+   "start": 3.081,
+   "end": 3.124
+  },
+  {
+   "word": "écran",
+   "start": 3.191,
+   "end": 3.463
+  },
+  {
+   "word": "un",
+   "start": 3.508,
+   "end": 3.598
+  },
+  {
+   "word": "virgule",
+   "start": 3.649,
+   "end": 4.005
+  },
+  {
+   "word": "quatre-vingt-trois",
+   "start": 4.024,
+   "end": 4.412
+  },
+  {
+   "word": "pouces",
+   "start": 4.463,
+   "end": 5.09
+  },
+  {
+   "word": "appels",
+   "start": 5.251,
+   "end": 5.505
+  },
+  {
+   "word": "notifications",
+   "start": 5.548,
+   "end": 6.183
+  },
+  {
+   "word": "assistant",
+   "start": 6.23,
+   "end": 6.658
+  },
+  {
+   "word": "vocal",
+   "start": 6.725,
+   "end": 7.132
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 7.347,
+   "end": 7.72
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 7.739,
+   "end": 8.331
+  },
+  {
+   "word": "et",
+   "start": 8.478,
+   "end": 8.93
+  },
+  {
+   "word": "vingt-trois",
+   "start": 9.032,
+   "end": 9.473
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 9.492,
+   "end": 10.015
+  },
+  {
+   "word": "avec",
+   "start": 10.083,
+   "end": 10.354
+  },
+  {
+   "word": "les",
+   "start": 10.388,
+   "end": 10.489
+  },
+  {
+   "word": "coupons",
+   "start": 10.523,
+   "end": 11.371
+  },
+  {
+   "word": "Black",
+   "start": 11.546,
+   "end": 11.574
+  },
+  {
+   "word": "Friday",
+   "start": 11.623,
+   "end": 11.913
+  },
+  {
+   "word": "jusqu'au",
+   "start": 11.947,
+   "end": 12.184
+  },
+  {
+   "word": "trente",
+   "start": 12.235,
+   "end": 12.862
+  },
+  {
+   "word": "panier",
+   "start": 12.896,
+   "end": 13.066
+  },
+  {
+   "word": "orange",
+   "start": 13.114,
+   "end": 13.676
+  },
+  {
+   "word": "FONCE",
+   "start": 13.744,
+   "end": 14.083
+  }
+ ],
+ "durationSec": 14.237,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 3
+ }
+}

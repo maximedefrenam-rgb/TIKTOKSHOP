@@ -1,0 +1,226 @@
+{
+ "words": [
+  {
+   "word": "Petite",
+   "start": 0.238,
+   "end": 0.271
+  },
+  {
+   "word": "astuce",
+   "start": 0.322,
+   "end": 0.678
+  },
+  {
+   "word": "pour",
+   "start": 0.719,
+   "end": 0.881
+  },
+  {
+   "word": "pas",
+   "start": 0.949,
+   "end": 1.153
+  },
+  {
+   "word": "payer",
+   "start": 1.209,
+   "end": 1.492
+  },
+  {
+   "word": "la",
+   "start": 1.514,
+   "end": 1.559
+  },
+  {
+   "word": "livraison",
+   "start": 1.593,
+   "end": 1.966
+  },
+  {
+   "word": "de",
+   "start": 1.989,
+   "end": 2.034
+  },
+  {
+   "word": "tes",
+   "start": 2.085,
+   "end": 2.237
+  },
+  {
+   "word": "bonbons",
+   "start": 2.271,
+   "end": 2.508
+  },
+  {
+   "word": "livraison",
+   "start": 2.726,
+   "end": 2.963
+  },
+  {
+   "word": "gratuite",
+   "start": 3.0,
+   "end": 3.302
+  },
+  {
+   "word": "dès",
+   "start": 3.37,
+   "end": 3.573
+  },
+  {
+   "word": "vingt",
+   "start": 3.641,
+   "end": 3.777
+  },
+  {
+   "word": "euros",
+   "start": 3.81,
+   "end": 3.98
+  },
+  {
+   "word": "de",
+   "start": 4.003,
+   "end": 4.048
+  },
+  {
+   "word": "commande",
+   "start": 4.085,
+   "end": 4.726
+  },
+  {
+   "word": "et",
+   "start": 4.884,
+   "end": 4.902
+  },
+  {
+   "word": "au-delà",
+   "start": 4.911,
+   "end": 5.132
+  },
+  {
+   "word": "de",
+   "start": 5.155,
+   "end": 5.2
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 5.268,
+   "end": 5.607
+  },
+  {
+   "word": "euros",
+   "start": 5.652,
+   "end": 6.149
+  },
+  {
+   "word": "moins",
+   "start": 6.183,
+   "end": 6.353
+  },
+  {
+   "word": "vingt",
+   "start": 6.421,
+   "end": 6.556
+  },
+  {
+   "word": "pour",
+   "start": 6.597,
+   "end": 6.76
+  },
+  {
+   "word": "cent",
+   "start": 6.787,
+   "end": 7.438
+  },
+  {
+   "word": "donc",
+   "start": 7.564,
+   "end": 7.573
+  },
+  {
+   "word": "tu",
+   "start": 7.618,
+   "end": 7.709
+  },
+  {
+   "word": "fais",
+   "start": 7.736,
+   "end": 7.844
+  },
+  {
+   "word": "ton",
+   "start": 7.878,
+   "end": 7.98
+  },
+  {
+   "word": "stock",
+   "start": 8.014,
+   "end": 8.183
+  },
+  {
+   "word": "de",
+   "start": 8.228,
+   "end": 8.319
+  },
+  {
+   "word": "Tétines",
+   "start": 8.387,
+   "end": 8.658
+  },
+  {
+   "word": "Bleues",
+   "start": 8.692,
+   "end": 8.861
+  },
+  {
+   "word": "framboise",
+   "start": 8.902,
+   "end": 9.268
+  },
+  {
+   "word": "acide",
+   "start": 9.313,
+   "end": 9.946
+  },
+  {
+   "word": "Black",
+   "start": 10.121,
+   "end": 10.149
+  },
+  {
+   "word": "Friday",
+   "start": 10.198,
+   "end": 10.488
+  },
+  {
+   "word": "jusqu'au",
+   "start": 10.522,
+   "end": 10.76
+  },
+  {
+   "word": "trente",
+   "start": 10.81,
+   "end": 11.37
+  },
+  {
+   "word": "panier",
+   "start": 11.404,
+   "end": 11.641
+  },
+  {
+   "word": "orange",
+   "start": 11.689,
+   "end": 12.319
+  },
+  {
+   "word": "FONCE",
+   "start": 12.353,
+   "end": 12.726
+  }
+ ],
+ "durationSec": 12.904,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 1
+ }
+}

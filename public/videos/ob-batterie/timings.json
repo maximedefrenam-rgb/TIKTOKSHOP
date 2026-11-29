@@ -1,0 +1,256 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.059,
+   "end": 0.068
+  },
+  {
+   "word": "rasoir",
+   "start": 0.119,
+   "end": 0.407
+  },
+  {
+   "word": "te",
+   "start": 0.452,
+   "end": 0.542
+  },
+  {
+   "word": "lâche",
+   "start": 0.576,
+   "end": 0.814
+  },
+  {
+   "word": "en",
+   "start": 0.858,
+   "end": 0.949
+  },
+  {
+   "word": "plein",
+   "start": 0.983,
+   "end": 1.153
+  },
+  {
+   "word": "milieu",
+   "start": 1.181,
+   "end": 1.356
+  },
+  {
+   "word": "de",
+   "start": 1.379,
+   "end": 1.424
+  },
+  {
+   "word": "la",
+   "start": 1.447,
+   "end": 1.492
+  },
+  {
+   "word": "joue",
+   "start": 1.525,
+   "end": 1.763
+  },
+  {
+   "word": "putain",
+   "start": 1.78,
+   "end": 1.966
+  },
+  {
+   "word": "Le",
+   "start": 2.155,
+   "end": 2.17
+  },
+  {
+   "word": "OneBlade",
+   "start": 2.238,
+   "end": 2.645
+  },
+  {
+   "word": "trois",
+   "start": 2.679,
+   "end": 2.848
+  },
+  {
+   "word": "cent",
+   "start": 2.875,
+   "end": 2.984
+  },
+  {
+   "word": "soixante",
+   "start": 3.029,
+   "end": 3.391
+  },
+  {
+   "word": "t'affiche",
+   "start": 3.56,
+   "end": 4.001
+  },
+  {
+   "word": "les",
+   "start": 4.035,
+   "end": 4.136
+  },
+  {
+   "word": "minutes",
+   "start": 4.17,
+   "end": 4.407
+  },
+  {
+   "word": "qui",
+   "start": 4.424,
+   "end": 4.475
+  },
+  {
+   "word": "te",
+   "start": 4.52,
+   "end": 4.611
+  },
+  {
+   "word": "restent",
+   "start": 4.652,
+   "end": 4.95
+  },
+  {
+   "word": "sur",
+   "start": 4.967,
+   "end": 5.018
+  },
+  {
+   "word": "l'appli",
+   "start": 5.052,
+   "end": 5.696
+  },
+  {
+   "word": "et",
+   "start": 5.854,
+   "end": 5.872
+  },
+  {
+   "word": "il",
+   "start": 5.881,
+   "end": 5.899
+  },
+  {
+   "word": "te",
+   "start": 5.944,
+   "end": 6.035
+  },
+  {
+   "word": "prévient",
+   "start": 6.085,
+   "end": 6.374
+  },
+  {
+   "word": "quand",
+   "start": 6.396,
+   "end": 6.509
+  },
+  {
+   "word": "ta",
+   "start": 6.532,
+   "end": 6.577
+  },
+  {
+   "word": "lame",
+   "start": 6.618,
+   "end": 6.78
+  },
+  {
+   "word": "fatigue",
+   "start": 6.823,
+   "end": 7.526
+  },
+  {
+   "word": "lame",
+   "start": 7.712,
+   "end": 7.73
+  },
+  {
+   "word": "de",
+   "start": 7.752,
+   "end": 7.797
+  },
+  {
+   "word": "rechange",
+   "start": 7.865,
+   "end": 8.34
+  },
+  {
+   "word": "déjà",
+   "start": 8.38,
+   "end": 8.543
+  },
+  {
+   "word": "dans",
+   "start": 8.557,
+   "end": 8.611
+  },
+  {
+   "word": "la",
+   "start": 8.656,
+   "end": 8.746
+  },
+  {
+   "word": "boîte",
+   "start": 8.769,
+   "end": 9.289
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 9.519,
+   "end": 9.696
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 9.735,
+   "end": 10.509
+  },
+  {
+   "word": "au",
+   "start": 10.554,
+   "end": 10.645
+  },
+  {
+   "word": "lieu",
+   "start": 10.672,
+   "end": 10.78
+  },
+  {
+   "word": "de",
+   "start": 10.848,
+   "end": 10.984
+  },
+  {
+   "word": "cinquante",
+   "start": 11.001,
+   "end": 11.255
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 11.294,
+   "end": 12.317
+  },
+  {
+   "word": "panier",
+   "start": 12.374,
+   "end": 12.611
+  },
+  {
+   "word": "orange",
+   "start": 12.669,
+   "end": 13.289
+  },
+  {
+   "word": "FONCE",
+   "start": 13.357,
+   "end": 13.763
+  }
+ ],
+ "durationSec": 13.976,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 2
+ }
+}
