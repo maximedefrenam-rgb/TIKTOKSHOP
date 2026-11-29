@@ -2,250 +2,310 @@
  "words": [
   {
    "word": "Tu",
-   "start": 0.047,
-   "end": 0.065
+   "start": 0.063,
+   "end": 0.073
   },
   {
    "word": "sais",
-   "start": 0.092,
-   "end": 0.2
+   "start": 0.116,
+   "end": 0.291
   },
   {
    "word": "pas",
-   "start": 0.234,
-   "end": 0.336
+   "start": 0.327,
+   "end": 0.436
   },
   {
    "word": "quoi",
-   "start": 0.363,
-   "end": 0.472
+   "start": 0.465,
+   "end": 0.582
   },
   {
    "word": "offrir",
-   "start": 0.505,
-   "end": 0.743
+   "start": 0.618,
+   "end": 0.873
   },
   {
    "word": "à",
-   "start": 0.777,
-   "end": 0.811
+   "start": 0.909,
+   "end": 0.945
   },
   {
    "word": "ton",
-   "start": 0.827,
-   "end": 0.878
+   "start": 0.982,
+   "end": 1.091
   },
   {
    "word": "mec",
-   "start": 0.929,
-   "end": 1.082
+   "start": 1.127,
+   "end": 1.236
   },
   {
    "word": "pour",
-   "start": 1.109,
-   "end": 1.217
+   "start": 1.265,
+   "end": 1.382
   },
   {
    "word": "Noël",
-   "start": 1.262,
-   "end": 1.421
+   "start": 1.43,
+   "end": 1.6
   },
   {
    "word": "Arrête",
-   "start": 1.588,
-   "end": 1.897
+   "start": 1.784,
+   "end": 2.047
   },
   {
    "word": "de",
-   "start": 1.92,
-   "end": 1.965
+   "start": 2.071,
+   "end": 2.119
   },
   {
    "word": "chercher",
-   "start": 1.992,
-   "end": 2.304
+   "start": 2.163,
+   "end": 2.483
   },
   {
    "word": "le",
-   "start": 2.514,
-   "end": 2.524
+   "start": 2.735,
+   "end": 2.745
   },
   {
    "word": "Philips",
-   "start": 2.575,
-   "end": 2.93
+   "start": 2.791,
+   "end": 3.109
   },
   {
    "word": "OneBlade",
-   "start": 2.981,
-   "end": 3.337
+   "start": 3.163,
+   "end": 3.545
   },
   {
    "word": "trois",
-   "start": 3.36,
-   "end": 3.473
+   "start": 3.581,
+   "end": 3.763
   },
   {
    "word": "cent",
-   "start": 3.5,
-   "end": 3.608
+   "start": 3.792,
+   "end": 3.909
   },
   {
    "word": "soixante",
-   "start": 3.653,
-   "end": 4.151
+   "start": 3.957,
+   "end": 4.636
   },
   {
    "word": "visage",
-   "start": 4.202,
-   "end": 4.49
+   "start": 4.691,
+   "end": 4.927
   },
   {
    "word": "et",
-   "start": 4.513,
-   "end": 4.558
+   "start": 4.951,
+   "end": 5.0
   },
   {
    "word": "corps",
-   "start": 4.603,
-   "end": 5.1
+   "start": 5.048,
+   "end": 5.363
   },
   {
    "word": "dans",
-   "start": 5.222,
-   "end": 5.236
+   "start": 5.558,
+   "end": 5.573
   },
   {
    "word": "la",
-   "start": 5.258,
-   "end": 5.303
+   "start": 5.597,
+   "end": 5.645
   },
   {
    "word": "boîte",
-   "start": 5.348,
-   "end": 5.71
+   "start": 5.718,
+   "end": 6.373
   },
   {
    "word": "lame",
-   "start": 5.791,
-   "end": 6.117
+   "start": 6.416,
+   "end": 6.591
   },
   {
    "word": "de",
-   "start": 6.162,
-   "end": 6.253
+   "start": 6.615,
+   "end": 6.663
   },
   {
    "word": "rechange",
-   "start": 6.297,
-   "end": 6.727
+   "start": 6.736,
+   "end": 7.245
   },
   {
    "word": "peigne",
-   "start": 6.818,
-   "end": 7.134
+   "start": 7.366,
+   "end": 7.754
   },
   {
    "word": "corps",
-   "start": 7.191,
-   "end": 7.541
+   "start": 7.815,
+   "end": 8.191
   },
   {
    "word": "sabot",
-   "start": 7.619,
-   "end": 8.015
+   "start": 8.288,
+   "end": 8.773
   },
   {
    "word": "réglable",
-   "start": 8.06,
-   "end": 8.761
+   "start": 8.797,
+   "end": 9.209
   },
   {
-   "word": "vingt-neuf",
-   "start": 8.991,
-   "end": 9.236
-  },
-  {
-   "word": "quatre-vingt-dix-neuf",
-   "start": 9.275,
-   "end": 9.914
+   "word": "et",
+   "start": 9.345,
+   "end": 9.357
   },
   {
    "word": "avec",
-   "start": 9.954,
-   "end": 10.117
+   "start": 9.401,
+   "end": 9.575
   },
   {
-   "word": "les",
-   "start": 10.151,
-   "end": 10.253
+   "word": "l'appli",
+   "start": 9.612,
+   "end": 10.085
   },
   {
-   "word": "coupons",
-   "start": 10.286,
-   "end": 10.863
+   "word": "il",
+   "start": 10.109,
+   "end": 10.157
   },
   {
-   "word": "au",
-   "start": 10.886,
-   "end": 10.93
+   "word": "le",
+   "start": 10.205,
+   "end": 10.303
   },
   {
-   "word": "lieu",
-   "start": 10.958,
-   "end": 11.066
+   "word": "guide",
+   "start": 10.339,
+   "end": 10.521
   },
   {
-   "word": "de",
-   "start": 11.134,
-   "end": 11.269
+   "word": "pas",
+   "start": 10.575,
+   "end": 10.739
   },
   {
-   "word": "cinquante",
-   "start": 11.303,
-   "end": 11.608
+   "word": "à",
+   "start": 10.775,
+   "end": 10.812
+  },
+  {
+   "word": "pas",
+   "start": 10.848,
+   "end": 10.957
+  },
+  {
+   "word": "pour",
+   "start": 10.986,
+   "end": 11.103
+  },
+  {
+   "word": "sa",
+   "start": 11.151,
+   "end": 11.248
+  },
+  {
+   "word": "barbe",
+   "start": 11.285,
+   "end": 12.048
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 12.295,
+   "end": 12.557
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 11.637,
-   "end": 12.693
+   "start": 12.588,
+   "end": 13.357
+  },
+  {
+   "word": "avec",
+   "start": 13.386,
+   "end": 13.503
+  },
+  {
+   "word": "les",
+   "start": 13.521,
+   "end": 13.575
+  },
+  {
+   "word": "coupons",
+   "start": 13.621,
+   "end": 14.085
+  },
+  {
+   "word": "au",
+   "start": 14.109,
+   "end": 14.157
+  },
+  {
+   "word": "lieu",
+   "start": 14.186,
+   "end": 14.303
+  },
+  {
+   "word": "de",
+   "start": 14.375,
+   "end": 14.521
+  },
+  {
+   "word": "cinquante",
+   "start": 14.557,
+   "end": 14.885
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 14.926,
+   "end": 16.12
   },
   {
    "word": "livré",
-   "start": 12.871,
-   "end": 13.032
+   "start": 16.219,
+   "end": 16.419
   },
   {
    "word": "avant",
-   "start": 13.077,
-   "end": 13.303
+   "start": 16.48,
+   "end": 16.783
   },
   {
    "word": "Noël",
-   "start": 13.348,
-   "end": 13.981
+   "start": 16.855,
+   "end": 17.219
   },
   {
    "word": "panier",
-   "start": 14.015,
-   "end": 14.253
+   "start": 17.328,
+   "end": 17.728
   },
   {
    "word": "orange",
-   "start": 14.301,
-   "end": 15.066
+   "start": 17.791,
+   "end": 18.455
   },
   {
    "word": "FONCE",
-   "start": 15.134,
-   "end": 15.541
+   "start": 18.528,
+   "end": 18.892
   }
  ],
- "durationSec": 15.778,
+ "durationSec": 19.069,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.1,
   "cuts": 4
  }
 }

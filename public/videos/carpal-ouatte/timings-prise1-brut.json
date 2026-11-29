@@ -3,61 +3,61 @@
   {
    "word": "Ouatte-de-fuck",
    "start": 0.15,
-   "end": 1.44
+   "end": 1.2
   },
   {
    "word": "trente",
-   "start": 1.48,
-   "end": 1.68
+   "start": 1.24,
+   "end": 1.52
   },
   {
    "word": "balles",
-   "start": 1.74,
-   "end": 2
+   "start": 1.56,
+   "end": 1.76
   },
   {
    "word": "pour",
-   "start": 2.032,
-   "end": 2.16
+   "start": 1.792,
+   "end": 1.92
   },
   {
    "word": "scanner",
-   "start": 2.23,
-   "end": 2.72
+   "start": 1.96,
+   "end": 2.24
   },
   {
    "word": "TOUTE",
-   "start": 2.76,
-   "end": 3.08
+   "start": 2.4,
+   "end": 2.76
   },
   {
    "word": "ta",
-   "start": 3.12,
-   "end": 3.2
+   "start": 2.8,
+   "end": 2.88
   },
   {
    "word": "voiture",
-   "start": 3.25,
-   "end": 3.6
+   "start": 2.94,
+   "end": 3.36
   },
   {
    "word": "Le",
-   "start": 4.547,
-   "end": 4.56
+   "start": 4.227,
+   "end": 4.24
   },
   {
    "word": "Topdon",
-   "start": 4.64,
-   "end": 4.96
+   "start": 4.32,
+   "end": 4.72
   },
   {
    "word": "CarPal",
-   "start": 5.04,
-   "end": 5.52
+   "start": 4.78,
+   "end": 5.28
   },
   {
    "word": "tu",
-   "start": 5.6,
+   "start": 5.44,
    "end": 5.76
   },
   {
@@ -72,165 +72,230 @@
   },
   {
    "word": "sur",
-   "start": 6.2,
-   "end": 6.32
+   "start": 6.18,
+   "end": 6.24
   },
   {
    "word": "la",
-   "start": 6.347,
-   "end": 6.4
+   "start": 6.267,
+   "end": 6.32
   },
   {
    "word": "prise",
-   "start": 6.44,
-   "end": 6.64
+   "start": 6.36,
+   "end": 6.56
   },
   {
    "word": "OBD",
-   "start": 6.68,
+   "start": 6.64,
+   "end": 7.04
+  },
+  {
+   "word": "et",
+   "start": 7.147,
    "end": 7.36
   },
   {
-   "word": "et",
-   "start": 7.387,
-   "end": 7.44
-  },
-  {
    "word": "ton",
-   "start": 7.48,
-   "end": 7.6
+   "start": 7.4,
+   "end": 7.52
   },
   {
    "word": "téléphone",
-   "start": 7.64,
-   "end": 8
+   "start": 7.56,
+   "end": 7.92
   },
   {
    "word": "devient",
-   "start": 8.06,
-   "end": 8.32
+   "start": 7.96,
+   "end": 8.16
   },
   {
    "word": "un",
-   "start": 8.347,
-   "end": 8.4
+   "start": 8.187,
+   "end": 8.24
   },
   {
    "word": "scanner",
-   "start": 8.46,
-   "end": 8.96
+   "start": 8.3,
+   "end": 8.8
   },
   {
    "word": "moteur",
-   "start": 9.637,
-   "end": 9.92
+   "start": 9.477,
+   "end": 9.76
   },
   {
    "word": "boîte",
-   "start": 10,
-   "end": 10.48
+   "start": 9.84,
+   "end": 10.32
   },
   {
    "word": "ABS",
-   "start": 10.62,
-   "end": 11.12
+   "start": 10.46,
+   "end": 10.96
   },
   {
    "word": "airbag",
-   "start": 11.18,
-   "end": 11.68
+   "start": 11.02,
+   "end": 11.6
   },
   {
    "word": "clim",
-   "start": 11.744,
-   "end": 12.08
+   "start": 11.664,
+   "end": 12
   },
   {
-   "word": "trente-sept",
-   "start": 12.705,
-   "end": 13.08
+   "word": "plus",
+   "start": 12.448,
+   "end": 12.48
   },
   {
-   "word": "quarante-neuf",
-   "start": 13.104,
-   "end": 13.521
+   "word": "de",
+   "start": 12.507,
+   "end": 12.56
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 12.629,
+   "end": 13.36
+  },
+  {
+   "word": "marques",
+   "start": 13.4,
+   "end": 13.92
   },
   {
    "word": "et",
-   "start": 13.707,
-   "end": 14.08
+   "start": 13.947,
+   "end": 14
   },
   {
-   "word": "vingt-neuf",
-   "start": 14.16,
-   "end": 14.64
+   "word": "plus",
+   "start": 14.048,
+   "end": 14.24
   },
   {
-   "word": "quatre-vingt-dix-neuf",
-   "start": 14.663,
-   "end": 15.36
+   "word": "de",
+   "start": 14.293,
+   "end": 14.4
   },
   {
-   "word": "avec",
-   "start": 15.392,
+   "word": "dix",
+   "start": 14.52,
+   "end": 14.72
+  },
+  {
+   "word": "mille",
+   "start": 14.76,
+   "end": 14.88
+  },
+  {
+   "word": "modèles",
+   "start": 14.94,
    "end": 15.52
   },
   {
+   "word": "selon",
+   "start": 15.56,
+   "end": 15.76
+  },
+  {
+   "word": "la",
+   "start": 15.787,
+   "end": 15.84
+  },
+  {
+   "word": "marque",
+   "start": 15.886,
+   "end": 16.24
+  },
+  {
+   "word": "trente-sept",
+   "start": 17.025,
+   "end": 17.281
+  },
+  {
+   "word": "quarante-neuf",
+   "start": 17.328,
+   "end": 18.16
+  },
+  {
+   "word": "et",
+   "start": 18.267,
+   "end": 18.48
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 18.56,
+   "end": 18.96
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 19.006,
+   "end": 19.84
+  },
+  {
+   "word": "avec",
+   "start": 19.872,
+   "end": 20
+  },
+  {
    "word": "les",
-   "start": 15.54,
-   "end": 15.6
+   "start": 20.02,
+   "end": 20.08
   },
   {
    "word": "coupons",
-   "start": 15.64,
-   "end": 16
-  },
-  {
-   "word": "livraison",
-   "start": 16.625,
-   "end": 16.96
-  },
-  {
-   "word": "gratuite",
-   "start": 17.004,
-   "end": 17.76
-  },
-  {
-   "word": "Black",
-   "start": 17.8,
-   "end": 18
-  },
-  {
-   "word": "Friday",
-   "start": 18.057,
-   "end": 18.4
-  },
-  {
-   "word": "jusqu'au",
-   "start": 18.44,
-   "end": 18.8
-  },
-  {
-   "word": "trente",
-   "start": 18.82,
-   "end": 19.36
-  },
-  {
-   "word": "panier",
-   "start": 19.42,
-   "end": 19.68
-  },
-  {
-   "word": "orange",
-   "start": 19.749,
+   "start": 20.12,
    "end": 20.48
   },
   {
+   "word": "livraison",
+   "start": 21.4,
+   "end": 21.68
+  },
+  {
+   "word": "gratuite",
+   "start": 21.742,
+   "end": 22.4
+  },
+  {
+   "word": "Black",
+   "start": 22.44,
+   "end": 22.64
+  },
+  {
+   "word": "Friday",
+   "start": 22.686,
+   "end": 22.96
+  },
+  {
+   "word": "jusqu'au",
+   "start": 23,
+   "end": 23.28
+  },
+  {
+   "word": "trente",
+   "start": 23.32,
+   "end": 23.68
+  },
+  {
+   "word": "panier",
+   "start": 23.82,
+   "end": 24.4
+  },
+  {
+   "word": "orange",
+   "start": 24.457,
+   "end": 24.88
+  },
+  {
    "word": "FONCE",
-   "start": 20.6,
-   "end": 21.04
+   "start": 25.16,
+   "end": 25.76
   }
  ],
- "durationSec": 21.238,
+ "durationSec": 25.966,
  "model": "eleven_v3"
 }

@@ -2,255 +2,355 @@
  "words": [
   {
    "word": "Ton",
-   "start": 0.059,
-   "end": 0.068
+   "start": 0.083,
+   "end": 0.093
   },
   {
    "word": "rasoir",
-   "start": 0.119,
-   "end": 0.407
+   "start": 0.127,
+   "end": 0.432
   },
   {
    "word": "te",
-   "start": 0.452,
-   "end": 0.542
+   "start": 0.455,
+   "end": 0.5
   },
   {
    "word": "lâche",
-   "start": 0.576,
-   "end": 0.814
+   "start": 0.534,
+   "end": 0.771
   },
   {
    "word": "en",
-   "start": 0.858,
-   "end": 0.949
+   "start": 0.816,
+   "end": 0.906
   },
   {
    "word": "plein",
-   "start": 0.983,
-   "end": 1.153
+   "start": 0.929,
+   "end": 1.042
   },
   {
    "word": "milieu",
-   "start": 1.181,
-   "end": 1.356
+   "start": 1.081,
+   "end": 1.313
   },
   {
    "word": "de",
-   "start": 1.379,
-   "end": 1.424
+   "start": 1.336,
+   "end": 1.381
   },
   {
    "word": "la",
-   "start": 1.447,
-   "end": 1.492
+   "start": 1.404,
+   "end": 1.449
   },
   {
    "word": "joue",
-   "start": 1.525,
-   "end": 1.763
+   "start": 1.5,
+   "end": 1.788
   },
   {
    "word": "putain",
-   "start": 1.78,
-   "end": 1.966
+   "start": 1.805,
+   "end": 1.923
   },
   {
    "word": "Le",
-   "start": 2.155,
-   "end": 2.17
+   "start": 2.181,
+   "end": 2.192
   },
   {
    "word": "OneBlade",
-   "start": 2.238,
-   "end": 2.645
+   "start": 2.26,
+   "end": 2.599
   },
   {
    "word": "trois",
-   "start": 2.679,
-   "end": 2.848
+   "start": 2.633,
+   "end": 2.802
   },
   {
    "word": "cent",
-   "start": 2.875,
-   "end": 2.984
+   "start": 2.816,
+   "end": 2.87
   },
   {
    "word": "soixante",
-   "start": 3.029,
-   "end": 3.391
+   "start": 2.915,
+   "end": 3.277
   },
   {
    "word": "t'affiche",
-   "start": 3.56,
-   "end": 4.001
+   "start": 3.446,
+   "end": 3.887
   },
   {
    "word": "les",
-   "start": 4.035,
-   "end": 4.136
+   "start": 3.921,
+   "end": 4.023
   },
   {
    "word": "minutes",
-   "start": 4.17,
-   "end": 4.407
+   "start": 4.048,
+   "end": 4.226
   },
   {
    "word": "qui",
-   "start": 4.424,
-   "end": 4.475
+   "start": 4.26,
+   "end": 4.362
   },
   {
    "word": "te",
-   "start": 4.52,
-   "end": 4.611
+   "start": 4.385,
+   "end": 4.429
   },
   {
    "word": "restent",
-   "start": 4.652,
-   "end": 4.95
+   "start": 4.47,
+   "end": 4.768
   },
   {
    "word": "sur",
-   "start": 4.967,
-   "end": 5.018
+   "start": 4.802,
+   "end": 4.903
   },
   {
    "word": "l'appli",
-   "start": 5.052,
-   "end": 5.696
+   "start": 4.904,
+   "end": 5.243
   },
   {
    "word": "et",
-   "start": 5.854,
-   "end": 5.872
+   "start": 5.333,
+   "end": 5.344
   },
   {
    "word": "il",
-   "start": 5.881,
-   "end": 5.899
+   "start": 5.367,
+   "end": 5.412
   },
   {
    "word": "te",
-   "start": 5.944,
-   "end": 6.035
+   "start": 5.48,
+   "end": 5.616
   },
   {
    "word": "prévient",
-   "start": 6.085,
-   "end": 6.374
+   "start": 5.65,
+   "end": 5.887
   },
   {
    "word": "quand",
-   "start": 6.396,
-   "end": 6.509
+   "start": 5.91,
+   "end": 6.022
   },
   {
    "word": "ta",
-   "start": 6.532,
-   "end": 6.577
+   "start": 6.067,
+   "end": 6.158
   },
   {
    "word": "lame",
-   "start": 6.618,
-   "end": 6.78
+   "start": 6.185,
+   "end": 6.294
   },
   {
    "word": "fatigue",
-   "start": 6.823,
-   "end": 7.526
+   "start": 6.336,
+   "end": 6.7
   },
   {
    "word": "lame",
-   "start": 7.712,
-   "end": 7.73
+   "start": 6.888,
+   "end": 6.942
   },
   {
    "word": "de",
-   "start": 7.752,
-   "end": 7.797
+   "start": 6.987,
+   "end": 7.078
   },
   {
    "word": "rechange",
-   "start": 7.865,
-   "end": 8.34
+   "start": 7.123,
+   "end": 7.485
   },
   {
    "word": "déjà",
-   "start": 8.38,
-   "end": 8.543
+   "start": 7.525,
+   "end": 7.688
   },
   {
    "word": "dans",
-   "start": 8.557,
-   "end": 8.611
+   "start": 7.702,
+   "end": 7.756
   },
   {
    "word": "la",
-   "start": 8.656,
-   "end": 8.746
+   "start": 7.779,
+   "end": 7.824
   },
   {
    "word": "boîte",
-   "start": 8.769,
-   "end": 9.289
+   "start": 7.869,
+   "end": 8.502
+  },
+  {
+   "word": "visage",
+   "start": 8.68,
+   "end": 8.841
+  },
+  {
+   "word": "et",
+   "start": 8.863,
+   "end": 8.908
+  },
+  {
+   "word": "corps",
+   "start": 8.953,
+   "end": 9.349
+  },
+  {
+   "word": "avec",
+   "start": 9.383,
+   "end": 9.519
+  },
+  {
+   "word": "peigne",
+   "start": 9.563,
+   "end": 9.79
+  },
+  {
+   "word": "corps",
+   "start": 9.835,
+   "end": 10.061
+  },
+  {
+   "word": "et",
+   "start": 10.106,
+   "end": 10.197
+  },
+  {
+   "word": "protection",
+   "start": 10.24,
+   "end": 10.671
+  },
+  {
+   "word": "peau",
+   "start": 10.694,
+   "end": 10.874
+  },
+  {
+   "word": "quatre",
+   "start": 11.01,
+   "end": 11.025
+  },
+  {
+   "word": "virgule",
+   "start": 11.075,
+   "end": 11.296
+  },
+  {
+   "word": "cinq",
+   "start": 11.363,
+   "end": 11.499
+  },
+  {
+   "word": "étoiles",
+   "start": 11.567,
+   "end": 12.177
+  },
+  {
+   "word": "vingt-deux",
+   "start": 12.211,
+   "end": 12.449
+  },
+  {
+   "word": "mille",
+   "start": 12.516,
+   "end": 12.686
+  },
+  {
+   "word": "sept",
+   "start": 12.706,
+   "end": 12.787
+  },
+  {
+   "word": "cents",
+   "start": 12.81,
+   "end": 12.923
+  },
+  {
+   "word": "vendus",
+   "start": 12.963,
+   "end": 13.872
   },
   {
    "word": "vingt-neuf",
-   "start": 9.519,
-   "end": 9.696
+   "start": 13.947,
+   "end": 14.219
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 9.735,
-   "end": 10.509
+   "start": 14.247,
+   "end": 14.897
   },
   {
    "word": "au",
-   "start": 10.554,
-   "end": 10.645
+   "start": 14.964,
+   "end": 15.1
   },
   {
    "word": "lieu",
-   "start": 10.672,
-   "end": 10.78
+   "start": 15.127,
+   "end": 15.236
   },
   {
    "word": "de",
-   "start": 10.848,
-   "end": 10.984
+   "start": 15.303,
+   "end": 15.439
   },
   {
    "word": "cinquante",
-   "start": 11.001,
-   "end": 11.255
+   "start": 15.473,
+   "end": 15.71
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 11.294,
-   "end": 12.317
+   "start": 15.739,
+   "end": 16.727
+  },
+  {
+   "word": "livraison",
+   "start": 16.778,
+   "end": 17.134
+  },
+  {
+   "word": "gratuite",
+   "start": 17.171,
+   "end": 17.812
   },
   {
    "word": "panier",
-   "start": 12.374,
-   "end": 12.611
+   "start": 17.846,
+   "end": 18.015
   },
   {
    "word": "orange",
-   "start": 12.669,
-   "end": 13.289
+   "start": 18.063,
+   "end": 18.693
   },
   {
    "word": "FONCE",
-   "start": 13.357,
-   "end": 13.763
+   "start": 18.761,
+   "end": 19.168
   }
  ],
- "durationSec": 13.976,
+ "durationSec": 19.331,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
   "tempo": 1.18,
-  "cuts": 2
+  "cuts": 5
  }
 }

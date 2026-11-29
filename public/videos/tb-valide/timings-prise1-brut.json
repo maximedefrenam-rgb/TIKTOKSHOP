@@ -2,185 +2,245 @@
  "words": [
   {
    "word": "Vingt-trois",
-   "start": 0.15,
-   "end": 0.6
+   "start": 0.072,
+   "end": 0.52
   },
   {
    "word": "balles",
-   "start": 0.63,
-   "end": 0.8
+   "start": 0.55,
+   "end": 0.72
   },
   {
    "word": "la",
-   "start": 0.827,
-   "end": 0.88
+   "start": 0.747,
+   "end": 0.8
   },
   {
    "word": "montre",
-   "start": 0.912,
-   "end": 1.2
+   "start": 0.848,
+   "end": 1.12
   },
   {
    "word": "connectée",
-   "start": 1.25,
+   "start": 1.17,
    "end": 2
   },
   {
    "word": "mais",
-   "start": 2.048,
-   "end": 2.24
+   "start": 2.032,
+   "end": 2.16
   },
   {
    "word": "qui",
-   "start": 2.28,
-   "end": 2.4
+   "start": 2.2,
+   "end": 2.32
   },
   {
    "word": "a",
-   "start": 2.48,
-   "end": 2.56
+   "start": 2.36,
+   "end": 2.4
   },
   {
    "word": "validé",
-   "start": 2.6,
-   "end": 2.88
+   "start": 2.453,
+   "end": 2.8
   },
   {
    "word": "ce",
-   "start": 2.933,
-   "end": 3.04
+   "start": 2.853,
+   "end": 2.96
   },
   {
    "word": "prix",
-   "start": 3.088,
-   "end": 3.28
+   "start": 3.008,
+   "end": 3.2
   },
   {
    "word": "grand",
-   "start": 4.27,
-   "end": 4.32
+   "start": 4.03,
+   "end": 4.08
   },
   {
    "word": "écran",
-   "start": 4.4,
-   "end": 4.72
+   "start": 4.16,
+   "end": 4.48
   },
   {
    "word": "un",
-   "start": 4.773,
-   "end": 4.88
+   "start": 4.56,
+   "end": 4.72
   },
   {
    "word": "virgule",
-   "start": 4.94,
-   "end": 5.36
+   "start": 4.8,
+   "end": 5.12
   },
   {
    "word": "quatre-vingt-trois",
-   "start": 5.383,
-   "end": 5.84
+   "start": 5.166,
+   "end": 5.76
   },
   {
    "word": "pouces",
-   "start": 5.9,
-   "end": 6.64
+   "start": 5.82,
+   "end": 6.24
   },
   {
    "word": "appels",
-   "start": 6.83,
-   "end": 7.13
+   "start": 6.72,
+   "end": 7.41
   },
   {
    "word": "notifications",
-   "start": 7.181,
+   "start": 7.441,
    "end": 7.93
   },
   {
    "word": "assistant",
-   "start": 7.986,
-   "end": 8.49
+   "start": 7.994,
+   "end": 8.57
   },
   {
    "word": "vocal",
-   "start": 8.57,
+   "start": 8.637,
    "end": 9.05
   },
   {
-   "word": "vingt-neuf",
-   "start": 9.736,
-   "end": 10.176
+   "word": "plus",
+   "start": 9.572,
+   "end": 9.615
   },
   {
-   "word": "quatre-vingt-dix-neuf",
-   "start": 10.199,
-   "end": 10.897
+   "word": "de",
+   "start": 9.668,
+   "end": 9.775
+  },
+  {
+   "word": "cent",
+   "start": 9.839,
+   "end": 10.095
+  },
+  {
+   "word": "modes",
+   "start": 10.148,
+   "end": 10.415
+  },
+  {
+   "word": "sport",
+   "start": 10.482,
+   "end": 10.975
+  },
+  {
+   "word": "le",
+   "start": 11.082,
+   "end": 11.295
+  },
+  {
+   "word": "sommeil",
+   "start": 11.375,
+   "end": 11.855
+  },
+  {
+   "word": "le",
+   "start": 11.882,
+   "end": 11.935
+  },
+  {
+   "word": "cardio",
+   "start": 12.004,
+   "end": 12.495
   },
   {
    "word": "et",
-   "start": 11.163,
-   "end": 11.696
+   "start": 12.548,
+   "end": 12.655
   },
   {
-   "word": "vingt-trois",
-   "start": 11.816,
-   "end": 12.336
+   "word": "la",
+   "start": 12.682,
+   "end": 12.735
+  },
+  {
+   "word": "météo",
+   "start": 12.795,
+   "end": 13.215
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 13.942,
+   "end": 14.342
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 12.359,
-   "end": 12.976
+   "start": 14.376,
+   "end": 15.502
+  },
+  {
+   "word": "et",
+   "start": 15.622,
+   "end": 15.862
+  },
+  {
+   "word": "vingt-trois",
+   "start": 15.942,
+   "end": 16.502
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 16.525,
+   "end": 17.142
   },
   {
    "word": "avec",
-   "start": 13.056,
-   "end": 13.376
+   "start": 17.222,
+   "end": 17.542
   },
   {
    "word": "les",
-   "start": 13.416,
-   "end": 13.536
+   "start": 17.562,
+   "end": 17.622
   },
   {
    "word": "coupons",
-   "start": 13.576,
-   "end": 14.576
+   "start": 17.672,
+   "end": 18.662
   },
   {
    "word": "Black",
-   "start": 14.783,
-   "end": 14.816
+   "start": 18.869,
+   "end": 18.902
   },
   {
    "word": "Friday",
-   "start": 14.873,
-   "end": 15.216
+   "start": 18.959,
+   "end": 19.302
   },
   {
    "word": "jusqu'au",
-   "start": 15.256,
-   "end": 15.536
+   "start": 19.355,
+   "end": 19.624
   },
   {
    "word": "trente",
-   "start": 15.596,
-   "end": 16.336
+   "start": 19.683,
+   "end": 20.423
   },
   {
    "word": "panier",
-   "start": 16.376,
-   "end": 16.576
+   "start": 20.463,
+   "end": 20.743
   },
   {
    "word": "orange",
-   "start": 16.633,
-   "end": 17.296
+   "start": 20.8,
+   "end": 21.623
   },
   {
    "word": "FONCE",
-   "start": 17.376,
-   "end": 17.776
+   "start": 21.663,
+   "end": 22.103
   }
  ],
- "durationSec": 17.946,
+ "durationSec": 22.282,
  "model": "eleven_v3"
 }

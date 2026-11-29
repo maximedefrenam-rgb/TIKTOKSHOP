@@ -2,255 +2,325 @@
  "words": [
   {
    "word": "Wesh",
-   "start": 0.153,
-   "end": 0.441
+   "start": 0.122,
+   "end": 0.475
   },
   {
    "word": "un",
-   "start": 0.464,
-   "end": 0.509
+   "start": 0.497,
+   "end": 0.542
   },
   {
    "word": "scanner",
-   "start": 0.551,
-   "end": 0.848
+   "start": 0.585,
+   "end": 0.881
   },
   {
    "word": "auto",
-   "start": 0.902,
-   "end": 1.119
+   "start": 0.922,
+   "end": 1.085
   },
   {
    "word": "à",
-   "start": 1.153,
-   "end": 1.187
+   "start": 1.119,
+   "end": 1.153
   },
   {
    "word": "vingt-neuf",
-   "start": 1.255,
-   "end": 1.594
+   "start": 1.186,
+   "end": 1.525
   },
   {
    "word": "balles",
-   "start": 1.645,
-   "end": 2.204
+   "start": 1.551,
+   "end": 1.966
   },
   {
    "word": "mais",
-   "start": 2.231,
-   "end": 2.339
+   "start": 1.993,
+   "end": 2.102
   },
   {
    "word": "qui",
-   "start": 2.373,
-   "end": 2.475
+   "start": 2.136,
+   "end": 2.237
   },
   {
    "word": "a",
-   "start": 2.509,
-   "end": 2.543
+   "start": 2.271,
+   "end": 2.305
   },
   {
    "word": "validé",
-   "start": 2.588,
-   "end": 2.882
+   "start": 2.35,
+   "end": 2.644
   },
   {
    "word": "ce",
-   "start": 2.905,
-   "end": 2.95
+   "start": 2.667,
+   "end": 2.712
   },
   {
    "word": "prix",
-   "start": 2.99,
-   "end": 3.153
+   "start": 2.739,
+   "end": 2.847
   },
   {
    "word": "quatre",
-   "start": 3.349,
-   "end": 3.364
+   "start": 3.067,
+   "end": 3.082
   },
   {
    "word": "virgule",
-   "start": 3.415,
-   "end": 3.635
+   "start": 3.133,
+   "end": 3.353
   },
   {
    "word": "quatre",
-   "start": 3.664,
-   "end": 3.838
+   "start": 3.382,
+   "end": 3.556
   },
   {
    "word": "étoiles",
-   "start": 3.906,
-   "end": 4.584
+   "start": 3.624,
+   "end": 4.167
   },
   {
    "word": "vingt-cinq",
-   "start": 4.618,
-   "end": 4.991
+   "start": 4.2,
+   "end": 4.506
   },
   {
    "word": "mille",
-   "start": 5.025,
-   "end": 5.127
+   "start": 4.539,
+   "end": 4.641
   },
   {
    "word": "vendus",
-   "start": 5.181,
-   "end": 5.804
+   "start": 4.695,
+   "end": 5.251
   },
   {
    "word": "troisième",
-   "start": 5.838,
-   "end": 6.211
+   "start": 5.302,
+   "end": 5.658
   },
   {
    "word": "au",
-   "start": 6.234,
-   "end": 6.279
+   "start": 5.681,
+   "end": 5.726
   },
   {
    "word": "classement",
-   "start": 6.308,
-   "end": 6.55
+   "start": 5.755,
+   "end": 6.065
   },
   {
    "word": "des",
-   "start": 6.584,
-   "end": 6.686
+   "start": 6.082,
+   "end": 6.133
   },
   {
    "word": "ventes",
-   "start": 6.727,
-   "end": 7.364
+   "start": 6.173,
+   "end": 6.607
   },
   {
    "word": "six",
-   "start": 7.475,
-   "end": 7.577
+   "start": 6.802,
+   "end": 6.811
   },
   {
    "word": "fonctions",
-   "start": 7.61,
-   "end": 7.848
+   "start": 6.861,
+   "end": 7.217
   },
   {
    "word": "d'entretien",
-   "start": 7.882,
-   "end": 8.661
+   "start": 7.234,
+   "end": 7.692
   },
   {
    "word": "vidange",
-   "start": 8.729,
-   "end": 9.373
+   "start": 7.828,
+   "end": 8.709
   },
   {
    "word": "batterie",
-   "start": 9.398,
-   "end": 9.678
+   "start": 8.738,
+   "end": 9.048
   },
   {
    "word": "frein",
-   "start": 9.712,
-   "end": 9.882
+   "start": 9.116,
+   "end": 9.387
   },
   {
    "word": "de",
-   "start": 9.904,
-   "end": 9.949
+   "start": 9.41,
+   "end": 9.455
   },
   {
    "word": "parking",
-   "start": 10.0,
-   "end": 10.424
+   "start": 9.497,
+   "end": 10.268
+  },
+  {
+   "word": "il",
+   "start": 10.386,
+   "end": 10.404
+  },
+  {
+   "word": "lit",
+   "start": 10.489,
+   "end": 10.743
+  },
+  {
+   "word": "ET",
+   "start": 10.788,
+   "end": 10.878
+  },
+  {
+   "word": "efface",
+   "start": 10.963,
+   "end": 11.285
+  },
+  {
+   "word": "les",
+   "start": 11.319,
+   "end": 11.421
+  },
+  {
+   "word": "codes",
+   "start": 11.444,
+   "end": 11.556
+  },
+  {
+   "word": "défaut",
+   "start": 11.607,
+   "end": 12.167
+  },
+  {
+   "word": "Bluetooth",
+   "start": 12.522,
+   "end": 12.641
+  },
+  {
+   "word": "sur",
+   "start": 12.692,
+   "end": 12.844
+  },
+  {
+   "word": "Android",
+   "start": 12.887,
+   "end": 13.183
   },
   {
    "word": "et",
-   "start": 10.522,
-   "end": 10.533
+   "start": 13.228,
+   "end": 13.319
+  },
+  {
+   "word": "iPhone",
+   "start": 13.367,
+   "end": 13.726
+  },
+  {
+   "word": "et",
+   "start": 13.869,
+   "end": 13.88
   },
   {
    "word": "ça",
-   "start": 10.578,
-   "end": 10.669
+   "start": 13.925,
+   "end": 14.015
   },
   {
    "word": "tient",
-   "start": 10.737,
-   "end": 10.94
+   "start": 14.049,
+   "end": 14.219
   },
   {
    "word": "dans",
-   "start": 10.953,
-   "end": 11.008
+   "start": 14.232,
+   "end": 14.286
   },
   {
    "word": "la",
-   "start": 11.031,
-   "end": 11.076
+   "start": 14.309,
+   "end": 14.354
   },
   {
    "word": "paume",
-   "start": 11.143,
-   "end": 11.415
+   "start": 14.422,
+   "end": 14.625
   },
   {
    "word": "de",
-   "start": 11.437,
-   "end": 11.482
+   "start": 14.648,
+   "end": 14.693
   },
   {
    "word": "ta",
-   "start": 11.527,
-   "end": 11.618
+   "start": 14.738,
+   "end": 14.829
   },
   {
    "word": "main",
-   "start": 11.645,
-   "end": 12.364
+   "start": 14.856,
+   "end": 15.439
+  },
+  {
+   "word": "livraison",
+   "start": 15.547,
+   "end": 15.853
+  },
+  {
+   "word": "gratuite",
+   "start": 15.897,
+   "end": 16.463
   },
   {
    "word": "Black",
-   "start": 12.515,
-   "end": 12.572
+   "start": 16.497,
+   "end": 16.666
   },
   {
    "word": "Friday",
-   "start": 12.62,
-   "end": 12.911
+   "start": 16.714,
+   "end": 17.005
   },
   {
    "word": "jusqu'au",
-   "start": 12.945,
-   "end": 13.25
+   "start": 17.039,
+   "end": 17.344
   },
   {
    "word": "trente",
-   "start": 13.267,
-   "end": 13.792
+   "start": 17.361,
+   "end": 17.615
   },
   {
    "word": "panier",
-   "start": 13.843,
-   "end": 14.064
+   "start": 17.717,
+   "end": 18.09
   },
   {
    "word": "orange",
-   "start": 14.122,
-   "end": 14.877
+   "start": 18.158,
+   "end": 18.836
   },
   {
    "word": "FONCE",
-   "start": 14.945,
-   "end": 15.284
+   "start": 18.903,
+   "end": 19.175
   }
  ],
- "durationSec": 15.491,
+ "durationSec": 19.357,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
   "tempo": 1.18,
-  "cuts": 4
+  "cuts": 2
  }
 }

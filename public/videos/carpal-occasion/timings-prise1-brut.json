@@ -2,240 +2,295 @@
  "words": [
   {
    "word": "Tu",
-   "start": 0.139,
-   "end": 0.16
+   "start": 0.069,
+   "end": 0.08
   },
   {
    "word": "achètes",
-   "start": 0.22,
-   "end": 0.56
+   "start": 0.14,
+   "end": 0.48
   },
   {
    "word": "une",
-   "start": 0.58,
-   "end": 0.64
+   "start": 0.5,
+   "end": 0.56
   },
   {
    "word": "voiture",
-   "start": 0.68,
-   "end": 0.96
+   "start": 0.6,
+   "end": 0.88
   },
   {
    "word": "d'occasion",
-   "start": 1,
+   "start": 0.92,
    "end": 1.44
   },
   {
    "word": "sans",
-   "start": 1.488,
-   "end": 1.68
-  },
-  {
-   "word": "la",
-   "start": 1.707,
+   "start": 1.504,
    "end": 1.76
   },
   {
+   "word": "la",
+   "start": 1.787,
+   "end": 1.84
+  },
+  {
    "word": "scanner",
-   "start": 1.82,
+   "start": 1.89,
    "end": 2.24
   },
   {
    "word": "T'es",
-   "start": 2.64,
-   "end": 2.8
+   "start": 2.707,
+   "end": 2.96
   },
   {
    "word": "malade",
-   "start": 2.84,
-   "end": 3.2
+   "start": 3,
+   "end": 3.28
   },
   {
    "word": "Branche",
-   "start": 4.053,
-   "end": 4.24
+   "start": 4.147,
+   "end": 4.4
   },
   {
    "word": "le",
-   "start": 4.267,
-   "end": 4.32
+   "start": 4.427,
+   "end": 4.48
   },
   {
    "word": "CarPal",
-   "start": 4.38,
-   "end": 4.8
+   "start": 4.54,
+   "end": 4.96
   },
   {
    "word": "sur",
-   "start": 4.82,
-   "end": 4.88
-  },
-  {
-   "word": "la",
-   "start": 4.933,
+   "start": 4.98,
    "end": 5.04
   },
   {
+   "word": "la",
+   "start": 5.067,
+   "end": 5.12
+  },
+  {
    "word": "prise",
-   "start": 5.08,
-   "end": 5.28
+   "start": 5.173,
+   "end": 5.44
   },
   {
    "word": "OBD",
-   "start": 5.32,
-   "end": 6.08
+   "start": 5.48,
+   "end": 6.16
   },
   {
    "word": "scan",
-   "start": 6.144,
-   "end": 6.4
+   "start": 6.24,
+   "end": 6.56
   },
   {
    "word": "complet",
-   "start": 6.45,
-   "end": 6.8
-  },
-  {
-   "word": "sur",
-   "start": 6.84,
+   "start": 6.61,
    "end": 6.96
   },
   {
+   "word": "sur",
+   "start": 7,
+   "end": 7.12
+  },
+  {
    "word": "ton",
-   "start": 6.98,
-   "end": 7.04
+   "start": 7.16,
+   "end": 7.28
   },
   {
    "word": "téléphone",
-   "start": 7.088,
-   "end": 8.079
+   "start": 7.328,
+   "end": 8.24
   },
   {
    "word": "plus",
-   "start": 8.182,
-   "end": 8.246
+   "start": 8.42,
+   "end": 8.484
   },
   {
    "word": "de",
-   "start": 8.326,
-   "end": 8.486
+   "start": 8.537,
+   "end": 8.644
   },
   {
    "word": "quatre-vingt-dix",
-   "start": 8.532,
-   "end": 9.126
+   "start": 8.701,
+   "end": 9.484
   },
   {
    "word": "marques",
-   "start": 9.166,
-   "end": 9.766
+   "start": 9.514,
+   "end": 10.004
   },
   {
    "word": "plus",
-   "start": 9.814,
-   "end": 10.006
+   "start": 10.036,
+   "end": 10.164
   },
   {
    "word": "de",
-   "start": 10.086,
-   "end": 10.246
+   "start": 10.271,
+   "end": 10.484
   },
   {
    "word": "dix",
-   "start": 10.286,
-   "end": 10.366
+   "start": 10.524,
+   "end": 10.644
   },
   {
    "word": "mille",
-   "start": 10.386,
-   "end": 10.486
+   "start": 10.684,
+   "end": 10.804
   },
   {
    "word": "modèles",
-   "start": 10.546,
-   "end": 11.445
+   "start": 10.864,
+   "end": 11.684
   },
   {
    "word": "codes",
-   "start": 11.579,
-   "end": 11.612
+   "start": 11.895,
+   "end": 11.928
   },
   {
    "word": "défaut",
-   "start": 11.712,
-   "end": 12.172
+   "start": 12.008,
+   "end": 12.608
   },
   {
    "word": "gravité",
-   "start": 12.236,
-   "end": 12.812
+   "start": 12.648,
+   "end": 13.368
   },
   {
    "word": "guide",
-   "start": 12.852,
-   "end": 13.052
+   "start": 13.408,
+   "end": 13.608
   },
   {
    "word": "de",
-   "start": 13.079,
-   "end": 13.132
+   "start": 13.661,
+   "end": 13.768
   },
   {
    "word": "réparation",
-   "start": 13.185,
-   "end": 14.332
+   "start": 13.821,
+   "end": 14.728
+  },
+  {
+   "word": "et",
+   "start": 14.875,
+   "end": 14.888
+  },
+  {
+   "word": "six",
+   "start": 14.968,
+   "end": 15.208
+  },
+  {
+   "word": "fonctions",
+   "start": 15.248,
+   "end": 15.688
+  },
+  {
+   "word": "d'entretien",
+   "start": 15.728,
+   "end": 16.168
+  },
+  {
+   "word": "en",
+   "start": 16.195,
+   "end": 16.248
+  },
+  {
+   "word": "plus",
+   "start": 16.328,
+   "end": 16.728
+  },
+  {
+   "word": "vidange",
+   "start": 16.888,
+   "end": 17.768
+  },
+  {
+   "word": "batterie",
+   "start": 17.848,
+   "end": 18.648
+  },
+  {
+   "word": "frein",
+   "start": 18.688,
+   "end": 18.848
+  },
+  {
+   "word": "de",
+   "start": 18.861,
+   "end": 18.888
+  },
+  {
+   "word": "parking",
+   "start": 18.938,
+   "end": 20.088
   },
   {
    "word": "vingt-neuf",
-   "start": 14.404,
-   "end": 14.892
+   "start": 20.238,
+   "end": 20.568
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 14.915,
-   "end": 15.532
+   "start": 20.602,
+   "end": 21.528
   },
   {
    "word": "avec",
-   "start": 15.612,
-   "end": 15.932
+   "start": 21.576,
+   "end": 21.768
   },
   {
    "word": "les",
-   "start": 15.972,
-   "end": 16.092
+   "start": 21.808,
+   "end": 21.928
   },
   {
    "word": "coupons",
-   "start": 16.132,
-   "end": 16.732
+   "start": 21.968,
+   "end": 22.568
   },
   {
    "word": "livraison",
-   "start": 16.812,
-   "end": 17.292
+   "start": 22.628,
+   "end": 23.048
   },
   {
    "word": "gratuite",
-   "start": 17.345,
-   "end": 18.092
+   "start": 23.101,
+   "end": 23.848
   },
   {
    "word": "panier",
-   "start": 18.152,
-   "end": 18.412
+   "start": 23.888,
+   "end": 24.088
   },
   {
    "word": "orange",
-   "start": 18.481,
-   "end": 19.212
+   "start": 24.145,
+   "end": 24.568
   },
   {
    "word": "FONCE",
-   "start": 19.292,
-   "end": 19.772
+   "start": 24.888,
+   "end": 25.608
   }
  ],
- "durationSec": 20.193,
+ "durationSec": 25.731,
  "model": "eleven_v3"
 }

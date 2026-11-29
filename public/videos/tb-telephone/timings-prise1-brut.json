@@ -2,62 +2,62 @@
  "words": [
   {
    "word": "Arrête",
-   "start": 0.204,
-   "end": 0.4
-  },
-  {
-   "word": "de",
-   "start": 0.427,
+   "start": 0.275,
    "end": 0.48
   },
   {
+   "word": "de",
+   "start": 0.507,
+   "end": 0.56
+  },
+  {
    "word": "sortir",
-   "start": 0.544,
-   "end": 0.88
+   "start": 0.608,
+   "end": 0.96
   },
   {
    "word": "ton",
-   "start": 0.92,
+   "start": 0.98,
    "end": 1.04
   },
   {
    "word": "téléphone",
-   "start": 1.08,
-   "end": 1.44
+   "start": 1.088,
+   "end": 1.52
   },
   {
    "word": "toutes",
-   "start": 1.474,
-   "end": 1.68
-  },
-  {
-   "word": "les",
-   "start": 1.7,
+   "start": 1.554,
    "end": 1.76
   },
   {
+   "word": "les",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
    "word": "deux",
-   "start": 1.808,
-   "end": 2
+   "start": 1.952,
+   "end": 2.08
   },
   {
    "word": "minutes",
-   "start": 2.05,
-   "end": 2.48
+   "start": 2.13,
+   "end": 2.6
   },
   {
    "word": "putain",
-   "start": 2.52,
+   "start": 2.63,
    "end": 2.96
   },
   {
    "word": "tes",
-   "start": 3.745,
-   "end": 3.76
+   "start": 3.665,
+   "end": 3.68
   },
   {
    "word": "notifs",
-   "start": 3.82,
+   "start": 3.74,
    "end": 4.16
   },
   {
@@ -72,12 +72,12 @@
   },
   {
    "word": "sur",
-   "start": 4.74,
-   "end": 4.8
+   "start": 4.76,
+   "end": 4.88
   },
   {
    "word": "ta",
-   "start": 4.853,
+   "start": 4.907,
    "end": 4.96
   },
   {
@@ -97,12 +97,12 @@
   },
   {
    "word": "tes",
-   "start": 6.123,
-   "end": 6.243
+   "start": 6.103,
+   "end": 6.163
   },
   {
    "word": "appels",
-   "start": 6.283,
+   "start": 6.223,
    "end": 6.963
   },
   {
@@ -123,21 +123,21 @@
   {
    "word": "alarme",
    "start": 7.563,
-   "end": 7.843
+   "end": 7.803
   },
   {
    "word": "à",
-   "start": 7.883,
-   "end": 7.923
+   "start": 7.823,
+   "end": 7.843
   },
   {
    "word": "la",
-   "start": 7.95,
-   "end": 8.003
+   "start": 7.87,
+   "end": 7.923
   },
   {
    "word": "voix",
-   "start": 8.03,
+   "start": 7.976,
    "end": 8.723
   },
   {
@@ -152,90 +152,190 @@
   },
   {
    "word": "tu",
-   "start": 8.99,
-   "end": 9.043
+   "start": 9.016,
+   "end": 9.123
   },
   {
    "word": "paumes",
-   "start": 9.096,
-   "end": 9.363
-  },
-  {
-   "word": "ton",
-   "start": 9.383,
+   "start": 9.203,
    "end": 9.443
   },
   {
+   "word": "ton",
+   "start": 9.483,
+   "end": 9.603
+  },
+  {
    "word": "téléphone",
-   "start": 9.491,
-   "end": 10.403
+   "start": 9.651,
+   "end": 10.483
   },
   {
    "word": "elle",
-   "start": 10.435,
-   "end": 10.563
+   "start": 10.515,
+   "end": 10.643
   },
   {
    "word": "t'aide",
-   "start": 10.603,
-   "end": 10.803
-  },
-  {
-   "word": "à",
-   "start": 10.823,
-   "end": 10.843
-  },
-  {
-   "word": "le",
-   "start": 10.856,
+   "start": 10.723,
    "end": 10.883
   },
   {
+   "word": "à",
+   "start": 10.923,
+   "end": 10.963
+  },
+  {
+   "word": "le",
+   "start": 10.99,
+   "end": 11.043
+  },
+  {
    "word": "retrouver",
-   "start": 10.931,
-   "end": 11.363
+   "start": 11.091,
+   "end": 12.083
+  },
+  {
+   "word": "la",
+   "start": 12.225,
+   "end": 12.243
+  },
+  {
+   "word": "musique",
+   "start": 12.293,
+   "end": 12.723
+  },
+  {
+   "word": "l'appareil",
+   "start": 12.803,
+   "end": 13.203
+  },
+  {
+   "word": "photo",
+   "start": 13.27,
+   "end": 13.683
+  },
+  {
+   "word": "tu",
+   "start": 13.816,
+   "end": 14.083
+  },
+  {
+   "word": "contrôles",
+   "start": 14.123,
+   "end": 14.643
+  },
+  {
+   "word": "tout",
+   "start": 14.675,
+   "end": 14.803
+  },
+  {
+   "word": "depuis",
+   "start": 14.837,
+   "end": 15.043
+  },
+  {
+   "word": "ton",
+   "start": 15.083,
+   "end": 15.203
+  },
+  {
+   "word": "poignet",
+   "start": 15.23,
+   "end": 16.243
+  },
+  {
+   "word": "écran",
+   "start": 16.388,
+   "end": 16.568
+  },
+  {
+   "word": "d'un",
+   "start": 16.648,
+   "end": 16.808
+  },
+  {
+   "word": "virgule",
+   "start": 16.868,
+   "end": 17.128
+  },
+  {
+   "word": "quatre-vingt-trois",
+   "start": 17.174,
+   "end": 17.808
+  },
+  {
+   "word": "pouces",
+   "start": 17.838,
+   "end": 18.328
+  },
+  {
+   "word": "deuxième",
+   "start": 18.392,
+   "end": 18.808
+  },
+  {
+   "word": "au",
+   "start": 18.835,
+   "end": 18.888
+  },
+  {
+   "word": "classement",
+   "start": 18.922,
+   "end": 19.288
+  },
+  {
+   "word": "des",
+   "start": 19.308,
+   "end": 19.368
+  },
+  {
+   "word": "ventes",
+   "start": 19.416,
+   "end": 20.168
   },
   {
    "word": "vingt-trois",
-   "start": 12.151,
-   "end": 12.644
+   "start": 20.318,
+   "end": 20.649
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 12.667,
-   "end": 13.444
+   "start": 20.694,
+   "end": 21.528
   },
   {
    "word": "avec",
-   "start": 13.476,
-   "end": 13.604
+   "start": 21.56,
+   "end": 21.688
   },
   {
    "word": "les",
-   "start": 13.644,
-   "end": 13.764
+   "start": 21.708,
+   "end": 21.768
   },
   {
    "word": "coupons",
-   "start": 13.804,
-   "end": 14.404
+   "start": 21.818,
+   "end": 22.568
   },
   {
    "word": "panier",
-   "start": 14.464,
-   "end": 14.724
+   "start": 22.628,
+   "end": 22.888
   },
   {
    "word": "orange",
-   "start": 14.793,
-   "end": 15.524
+   "start": 22.957,
+   "end": 23.848
   },
   {
    "word": "FONCE",
-   "start": 15.644,
-   "end": 16.244
+   "start": 23.928,
+   "end": 24.408
   }
  ],
- "durationSec": 16.431,
+ "durationSec": 24.764,
  "model": "eleven_v3"
 }

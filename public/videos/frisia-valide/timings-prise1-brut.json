@@ -7,57 +7,57 @@
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 0.217,
-   "end": 1.041
+   "start": 0.206,
+   "end": 0.961
   },
   {
    "word": "les",
-   "start": 1.1,
-   "end": 1.28
+   "start": 1.02,
+   "end": 1.2
   },
   {
    "word": "bonbons",
-   "start": 1.32,
-   "end": 1.6
+   "start": 1.24,
+   "end": 1.52
   },
   {
    "word": "numéro",
-   "start": 1.657,
-   "end": 2
+   "start": 1.566,
+   "end": 1.84
   },
   {
    "word": "un",
-   "start": 2.08,
-   "end": 2.24
+   "start": 1.92,
+   "end": 2.08
   },
   {
    "word": "des",
-   "start": 2.3,
-   "end": 2.48
+   "start": 2.12,
+   "end": 2.24
   },
   {
    "word": "ventes",
-   "start": 2.528,
-   "end": 2.96
+   "start": 2.304,
+   "end": 2.72
   },
   {
    "word": "qui",
-   "start": 3,
-   "end": 3.12
+   "start": 2.76,
+   "end": 2.88
   },
   {
    "word": "a",
-   "start": 3.16,
-   "end": 3.2
+   "start": 2.96,
+   "end": 3.04
   },
   {
    "word": "validé",
-   "start": 3.253,
-   "end": 3.6
+   "start": 3.08,
+   "end": 3.44
   },
   {
    "word": "premier",
-   "start": 4.508,
+   "start": 4.472,
    "end": 4.56
   },
   {
@@ -68,31 +68,31 @@
   {
    "word": "classement",
    "start": 4.686,
-   "end": 5.36
+   "end": 5.52
   },
   {
    "word": "vingt-deux",
-   "start": 5.44,
-   "end": 5.88
+   "start": 5.56,
+   "end": 5.92
   },
   {
    "word": "mille",
-   "start": 5.9,
-   "end": 6
+   "start": 5.96,
+   "end": 6.08
   },
   {
    "word": "vendus",
-   "start": 6.064,
-   "end": 6.72
+   "start": 6.128,
+   "end": 6.88
   },
   {
    "word": "quatre",
-   "start": 6.754,
-   "end": 6.96
+   "start": 6.903,
+   "end": 7.04
   },
   {
    "word": "virgule",
-   "start": 7.02,
+   "start": 7.08,
    "end": 7.28
   },
   {
@@ -103,89 +103,174 @@
   {
    "word": "étoiles",
    "start": 7.6,
-   "end": 8
+   "end": 8.28
   },
   {
    "word": "framboise",
-   "start": 8.459,
-   "end": 9.12
+   "start": 8.768,
+   "end": 9.28
   },
   {
    "word": "bleu",
-   "start": 9.16,
-   "end": 9.6
-  },
-  {
-   "word": "et",
-   "start": 9.653,
+   "start": 9.36,
    "end": 9.76
   },
   {
+   "word": "et",
+   "start": 9.893,
+   "end": 10.16
+  },
+  {
    "word": "ACIDE",
-   "start": 9.92,
-   "end": 10.56
+   "start": 10.32,
+   "end": 11.04
   },
   {
-   "word": "expédié",
-   "start": 11.235,
-   "end": 11.52
+   "word": "t'en",
+   "start": 11.531,
+   "end": 11.611
   },
   {
-   "word": "depuis",
-   "start": 11.543,
-   "end": 11.68
+   "word": "prends",
+   "start": 11.638,
+   "end": 11.891
   },
   {
-   "word": "la",
-   "start": 11.733,
-   "end": 11.84
+   "word": "une",
+   "start": 11.921,
+   "end": 12.091
   },
   {
-   "word": "France",
-   "start": 11.897,
-   "end": 12.56
+   "word": "et",
+   "start": 12.198,
+   "end": 12.411
   },
   {
-   "word": "livraison",
-   "start": 12.77,
-   "end": 13.04
+   "word": "tu",
+   "start": 12.464,
+   "end": 12.571
   },
   {
-   "word": "gratuite",
-   "start": 13.093,
-   "end": 13.52
+   "word": "peux",
+   "start": 12.619,
+   "end": 12.811
   },
   {
-   "word": "dès",
-   "start": 13.58,
-   "end": 13.76
+   "word": "plus",
+   "start": 12.843,
+   "end": 12.971
+  },
+  {
+   "word": "t'arrêter",
+   "start": 13.051,
+   "end": 13.611
+  },
+  {
+   "word": "et",
+   "start": 14.158,
+   "end": 14.171
+  },
+  {
+   "word": "moins",
+   "start": 14.211,
+   "end": 14.411
   },
   {
    "word": "vingt",
-   "start": 13.8,
-   "end": 13.92
+   "start": 14.491,
+   "end": 14.651
+  },
+  {
+   "word": "pour",
+   "start": 14.699,
+   "end": 14.891
+  },
+  {
+   "word": "cent",
+   "start": 14.939,
+   "end": 15.131
+  },
+  {
+   "word": "au-delà",
+   "start": 15.211,
+   "end": 15.611
+  },
+  {
+   "word": "de",
+   "start": 15.638,
+   "end": 15.691
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 15.731,
+   "end": 16.011
   },
   {
    "word": "euros",
-   "start": 13.973,
-   "end": 14.64
+   "start": 16.064,
+   "end": 16.811
+  },
+  {
+   "word": "expédié",
+   "start": 17.072,
+   "end": 17.412
+  },
+  {
+   "word": "depuis",
+   "start": 17.429,
+   "end": 17.532
+  },
+  {
+   "word": "la",
+   "start": 17.559,
+   "end": 17.612
+  },
+  {
+   "word": "France",
+   "start": 17.681,
+   "end": 18.492
+  },
+  {
+   "word": "livraison",
+   "start": 18.678,
+   "end": 18.978
+  },
+  {
+   "word": "gratuite",
+   "start": 19.049,
+   "end": 19.618
+  },
+  {
+   "word": "dès",
+   "start": 19.678,
+   "end": 19.858
+  },
+  {
+   "word": "vingt",
+   "start": 19.938,
+   "end": 20.098
+  },
+  {
+   "word": "euros",
+   "start": 20.151,
+   "end": 20.818
   },
   {
    "word": "panier",
-   "start": 14.68,
-   "end": 14.96
+   "start": 20.858,
+   "end": 21.138
   },
   {
    "word": "orange",
-   "start": 15.029,
-   "end": 15.76
+   "start": 21.207,
+   "end": 22.018
   },
   {
    "word": "FONCE",
-   "start": 15.84,
-   "end": 16.24
+   "start": 22.138,
+   "end": 22.658
   }
  ],
- "durationSec": 16.431,
+ "durationSec": 22.753,
  "model": "eleven_v3"
 }

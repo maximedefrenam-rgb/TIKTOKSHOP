@@ -2,245 +2,370 @@
  "words": [
   {
    "word": "Ton",
-   "start": 0.074,
-   "end": 0.095
+   "start": 0.082,
+   "end": 0.101
   },
   {
    "word": "voyant",
-   "start": 0.129,
-   "end": 0.298
+   "start": 0.132,
+   "end": 0.29
   },
   {
    "word": "moteur",
-   "start": 0.339,
-   "end": 0.569
+   "start": 0.327,
+   "end": 0.542
   },
   {
    "word": "s'allume",
-   "start": 0.603,
-   "end": 0.908
+   "start": 0.573,
+   "end": 0.857
   },
   {
    "word": "et",
-   "start": 0.953,
-   "end": 1.044
+   "start": 0.941,
+   "end": 1.108
   },
   {
    "word": "tu",
-   "start": 1.112,
-   "end": 1.247
+   "start": 1.171,
+   "end": 1.297
   },
   {
    "word": "paniques",
-   "start": 1.281,
-   "end": 1.518
+   "start": 1.329,
+   "end": 1.549
   },
   {
    "word": "comme",
-   "start": 1.541,
-   "end": 1.654
+   "start": 1.571,
+   "end": 1.675
   },
   {
    "word": "un",
-   "start": 1.677,
-   "end": 1.722
+   "start": 1.697,
+   "end": 1.738
   },
   {
    "word": "con",
-   "start": 1.773,
-   "end": 1.925
+   "start": 1.786,
+   "end": 1.927
   },
   {
-   "word": "Branche",
-   "start": 2.094,
-   "end": 2.275
-  },
-  {
-   "word": "le",
-   "start": 2.297,
-   "end": 2.342
-  },
-  {
-   "word": "CarPal",
-   "start": 2.393,
-   "end": 2.817
-  },
-  {
-   "word": "il",
-   "start": 2.908,
-   "end": 3.088
-  },
-  {
-   "word": "lit",
-   "start": 3.122,
-   "end": 3.224
-  },
-  {
-   "word": "le",
-   "start": 3.247,
-   "end": 3.292
-  },
-  {
-   "word": "code",
-   "start": 3.332,
-   "end": 3.495
-  },
-  {
-   "word": "défaut",
-   "start": 3.546,
-   "end": 3.834
-  },
-  {
-   "word": "direct",
-   "start": 3.882,
-   "end": 4.173
-  },
-  {
-   "word": "sur",
-   "start": 4.207,
-   "end": 4.308
-  },
-  {
-   "word": "ton",
-   "start": 4.325,
-   "end": 4.376
-  },
-  {
-   "word": "téléphone",
-   "start": 4.424,
-   "end": 4.919
-  },
-  {
-   "word": "il",
-   "start": 5.011,
-   "end": 5.056
-  },
-  {
-   "word": "t'affiche",
-   "start": 5.09,
-   "end": 5.463
-  },
-  {
-   "word": "la",
-   "start": 5.508,
-   "end": 5.599
-  },
-  {
-   "word": "gravité",
-   "start": 5.639,
-   "end": 6.073
-  },
-  {
-   "word": "et",
-   "start": 6.141,
-   "end": 6.21
-  },
-  {
-   "word": "le",
-   "start": 6.255,
-   "end": 6.346
-  },
-  {
-   "word": "guide",
-   "start": 6.38,
-   "end": 6.549
+   "word": "Avant",
+   "start": 2.085,
+   "end": 2.225
   },
   {
    "word": "de",
-   "start": 6.572,
-   "end": 6.617
+   "start": 2.247,
+   "end": 2.288
   },
   {
-   "word": "réparation",
-   "start": 6.64,
-   "end": 7.159
+   "word": "foncer",
+   "start": 2.32,
+   "end": 2.603
   },
   {
-   "word": "et",
-   "start": 7.325,
-   "end": 7.348
+   "word": "au",
+   "start": 2.625,
+   "end": 2.666
   },
   {
-   "word": "il",
-   "start": 7.359,
-   "end": 7.382
+   "word": "garage",
+   "start": 2.711,
+   "end": 3.296
   },
   {
-   "word": "peut",
-   "start": 7.409,
-   "end": 7.517
+   "word": "regarde",
+   "start": 3.344,
+   "end": 3.611
   },
   {
-   "word": "effacer",
-   "start": 7.551,
-   "end": 7.789
+   "word": "déjà",
+   "start": 3.662,
+   "end": 3.863
+  },
+  {
+   "word": "ce",
+   "start": 3.905,
+   "end": 3.989
+  },
+  {
+   "word": "qu'elle",
+   "start": 4.01,
+   "end": 4.115
+  },
+  {
+   "word": "a",
+   "start": 4.178,
+   "end": 4.336
+  },
+  {
+   "word": "ta",
+   "start": 4.367,
+   "end": 4.43
+  },
+  {
+   "word": "caisse",
+   "start": 4.472,
+   "end": 5.06
+  },
+  {
+   "word": "Branche",
+   "start": 5.173,
+   "end": 5.314
   },
   {
    "word": "le",
-   "start": 7.811,
-   "end": 7.856
+   "start": 5.355,
+   "end": 5.44
+  },
+  {
+   "word": "CarPal",
+   "start": 5.471,
+   "end": 6.133
+  },
+  {
+   "word": "il",
+   "start": 6.174,
+   "end": 6.259
+  },
+  {
+   "word": "lit",
+   "start": 6.29,
+   "end": 6.385
+  },
+  {
+   "word": "le",
+   "start": 6.426,
+   "end": 6.51
   },
   {
    "word": "code",
-   "start": 7.911,
-   "end": 8.534
+   "start": 6.548,
+   "end": 6.699
+  },
+  {
+   "word": "défaut",
+   "start": 6.747,
+   "end": 7.014
+  },
+  {
+   "word": "direct",
+   "start": 7.069,
+   "end": 7.392
+  },
+  {
+   "word": "sur",
+   "start": 7.424,
+   "end": 7.518
+  },
+  {
+   "word": "ton",
+   "start": 7.534,
+   "end": 7.581
+  },
+  {
+   "word": "téléphone",
+   "start": 7.619,
+   "end": 8.022
+  },
+  {
+   "word": "il",
+   "start": 8.153,
+   "end": 8.174
+  },
+  {
+   "word": "t'affiche",
+   "start": 8.206,
+   "end": 8.552
+  },
+  {
+   "word": "la",
+   "start": 8.573,
+   "end": 8.615
+  },
+  {
+   "word": "gravité",
+   "start": 8.653,
+   "end": 9.245
+  },
+  {
+   "word": "et",
+   "start": 9.308,
+   "end": 9.434
+  },
+  {
+   "word": "le",
+   "start": 9.455,
+   "end": 9.497
+  },
+  {
+   "word": "guide",
+   "start": 9.528,
+   "end": 9.686
+  },
+  {
+   "word": "de",
+   "start": 9.707,
+   "end": 9.749
+  },
+  {
+   "word": "réparation",
+   "start": 9.791,
+   "end": 10.568
+  },
+  {
+   "word": "et",
+   "start": 10.704,
+   "end": 10.725
+  },
+  {
+   "word": "il",
+   "start": 10.735,
+   "end": 10.757
+  },
+  {
+   "word": "peut",
+   "start": 10.794,
+   "end": 10.946
+  },
+  {
+   "word": "effacer",
+   "start": 11.009,
+   "end": 11.324
+  },
+  {
+   "word": "le",
+   "start": 11.345,
+   "end": 11.387
+  },
+  {
+   "word": "code",
+   "start": 11.45,
+   "end": 12.017
+  },
+  {
+   "word": "plus",
+   "start": 12.184,
+   "end": 12.206
+  },
+  {
+   "word": "six",
+   "start": 12.253,
+   "end": 12.394
+  },
+  {
+   "word": "fonctions",
+   "start": 12.426,
+   "end": 12.646
+  },
+  {
+   "word": "d'entretien",
+   "start": 12.662,
+   "end": 13.087
+  },
+  {
+   "word": "vidange",
+   "start": 13.198,
+   "end": 13.843
+  },
+  {
+   "word": "batterie",
+   "start": 13.898,
+   "end": 14.473
+  },
+  {
+   "word": "frein",
+   "start": 14.489,
+   "end": 14.599
+  },
+  {
+   "word": "de",
+   "start": 14.62,
+   "end": 14.662
+  },
+  {
+   "word": "parking",
+   "start": 14.702,
+   "end": 15.418
   },
   {
    "word": "vingt-neuf",
-   "start": 8.661,
-   "end": 8.975
+   "start": 15.632,
+   "end": 15.922
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 8.989,
-   "end": 9.619
+   "start": 15.94,
+   "end": 16.489
   },
   {
    "word": "avec",
-   "start": 9.646,
-   "end": 9.755
+   "start": 16.514,
+   "end": 16.615
   },
   {
    "word": "les",
-   "start": 9.772,
-   "end": 9.822
+   "start": 16.631,
+   "end": 16.678
   },
   {
    "word": "coupons",
-   "start": 9.865,
-   "end": 10.365
+   "start": 16.717,
+   "end": 17.245
   },
   {
    "word": "livraison",
-   "start": 10.416,
-   "end": 10.772
+   "start": 17.292,
+   "end": 17.623
   },
   {
    "word": "gratuite",
-   "start": 10.817,
-   "end": 11.314
+   "start": 17.657,
+   "end": 18.316
+  },
+  {
+   "word": "Black",
+   "start": 18.347,
+   "end": 18.505
+  },
+  {
+   "word": "Friday",
+   "start": 18.55,
+   "end": 18.82
+  },
+  {
+   "word": "jusqu'au",
+   "start": 18.861,
+   "end": 19.198
+  },
+  {
+   "word": "trente",
+   "start": 19.213,
+   "end": 19.45
   },
   {
    "word": "panier",
-   "start": 11.365,
-   "end": 11.585
+   "start": 19.56,
+   "end": 19.954
   },
   {
    "word": "orange",
-   "start": 11.633,
-   "end": 12.263
+   "start": 19.998,
+   "end": 20.331
   },
   {
    "word": "FONCE",
-   "start": 12.331,
-   "end": 12.738
+   "start": 20.52,
+   "end": 21.024
   }
  ],
- "durationSec": 12.904,
+ "durationSec": 21.264,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
-  "cuts": 5
+  "tempo": 1.27,
+  "cuts": 3
  }
 }

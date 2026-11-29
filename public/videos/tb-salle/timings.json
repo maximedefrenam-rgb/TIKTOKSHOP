@@ -2,235 +2,300 @@
  "words": [
   {
    "word": "Wesh",
-   "start": 0.096,
-   "end": 0.381
+   "start": 0.136,
+   "end": 0.582
   },
   {
    "word": "tu",
-   "start": 0.449,
-   "end": 0.585
+   "start": 0.606,
+   "end": 0.655
   },
   {
    "word": "vas",
-   "start": 0.618,
-   "end": 0.72
+   "start": 0.691,
+   "end": 0.8
   },
   {
    "word": "encore",
-   "start": 0.749,
-   "end": 0.924
+   "start": 0.831,
+   "end": 1.018
   },
   {
    "word": "à",
-   "start": 0.957,
-   "end": 0.991
+   "start": 1.055,
+   "end": 1.091
   },
   {
    "word": "la",
-   "start": 1.014,
-   "end": 1.059
+   "start": 1.115,
+   "end": 1.164
   },
   {
    "word": "salle",
-   "start": 1.093,
-   "end": 1.263
+   "start": 1.2,
+   "end": 1.382
   },
   {
    "word": "avec",
-   "start": 1.29,
-   "end": 1.398
+   "start": 1.411,
+   "end": 1.527
   },
   {
    "word": "ton",
-   "start": 1.432,
-   "end": 1.534
+   "start": 1.545,
+   "end": 1.6
   },
   {
    "word": "téléphone",
-   "start": 1.568,
-   "end": 1.873
+   "start": 1.644,
+   "end": 2.036
   },
   {
    "word": "dans",
-   "start": 1.886,
-   "end": 1.941
+   "start": 2.065,
+   "end": 2.182
   },
   {
    "word": "la",
-   "start": 1.985,
-   "end": 2.076
+   "start": 2.206,
+   "end": 2.255
   },
   {
    "word": "main",
-   "start": 2.103,
-   "end": 2.212
+   "start": 2.284,
+   "end": 2.4
   },
   {
    "word": "la",
-   "start": 2.376,
-   "end": 2.399
+   "start": 2.697,
+   "end": 2.761
   },
   {
    "word": "montre",
-   "start": 2.439,
-   "end": 2.67
+   "start": 2.781,
+   "end": 2.931
   },
   {
    "word": "Toobur",
-   "start": 2.738,
-   "end": 3.212
+   "start": 2.98,
+   "end": 3.659
   },
   {
    "word": "tu",
-   "start": 3.371,
-   "end": 3.687
+   "start": 3.683,
+   "end": 3.731
   },
   {
    "word": "gères",
-   "start": 3.721,
-   "end": 3.89
+   "start": 3.804,
+   "end": 4.022
   },
   {
    "word": "ta",
-   "start": 3.935,
-   "end": 4.026
+   "start": 4.047,
+   "end": 4.095
   },
   {
    "word": "musique",
-   "start": 4.06,
-   "end": 4.297
+   "start": 4.131,
+   "end": 4.386
   },
   {
    "word": "depuis",
-   "start": 4.336,
-   "end": 4.568
+   "start": 4.417,
+   "end": 4.604
   },
   {
    "word": "ton",
-   "start": 4.602,
-   "end": 4.704
+   "start": 4.659,
+   "end": 4.822
   },
   {
    "word": "poignet",
-   "start": 4.749,
-   "end": 5.11
+   "start": 4.847,
+   "end": 5.55
   },
   {
    "word": "pas",
-   "start": 5.185,
-   "end": 5.354
+   "start": 5.669,
+   "end": 6.032
   },
   {
    "word": "calories",
-   "start": 5.438,
-   "end": 6.371
+   "start": 6.061,
+   "end": 6.505
   },
   {
    "word": "distance",
-   "start": 6.424,
-   "end": 6.914
+   "start": 6.553,
+   "end": 7.014
   },
   {
    "word": "plus",
-   "start": 6.995,
-   "end": 7.321
+   "start": 7.072,
+   "end": 7.305
   },
   {
    "word": "de",
-   "start": 7.388,
-   "end": 7.524
+   "start": 7.378,
+   "end": 7.523
   },
   {
    "word": "cent",
-   "start": 7.565,
-   "end": 7.727
+   "start": 7.567,
+   "end": 7.741
   },
   {
    "word": "modes",
-   "start": 7.761,
-   "end": 7.931
+   "start": 7.778,
+   "end": 7.96
   },
   {
    "word": "sport",
-   "start": 7.988,
-   "end": 8.609
+   "start": 8.021,
+   "end": 8.687
   },
   {
    "word": "et",
-   "start": 8.667,
-   "end": 8.677
+   "start": 8.857,
+   "end": 8.876
   },
   {
    "word": "ta",
-   "start": 8.721,
-   "end": 8.812
+   "start": 8.886,
+   "end": 8.905
   },
   {
    "word": "fréquence",
-   "start": 8.835,
-   "end": 9.083
+   "start": 8.953,
+   "end": 9.269
   },
   {
    "word": "cardiaque",
-   "start": 9.124,
-   "end": 9.49
+   "start": 9.312,
+   "end": 9.705
   },
   {
    "word": "en",
-   "start": 9.558,
-   "end": 9.693
+   "start": 9.778,
+   "end": 9.923
   },
   {
    "word": "direct",
-   "start": 9.752,
-   "end": 10.439
+   "start": 9.975,
+   "end": 10.723
+  },
+  {
+   "word": "chrono",
+   "start": 11.045,
+   "end": 11.232
+  },
+  {
+   "word": "minuteur",
+   "start": 11.284,
+   "end": 11.814
+  },
+  {
+   "word": "et",
+   "start": 11.887,
+   "end": 11.961
+  },
+  {
+   "word": "rappel",
+   "start": 12.005,
+   "end": 12.325
+  },
+  {
+   "word": "quand",
+   "start": 12.35,
+   "end": 12.471
+  },
+  {
+   "word": "tu",
+   "start": 12.495,
+   "end": 12.543
+  },
+  {
+   "word": "restes",
+   "start": 12.572,
+   "end": 12.761
+  },
+  {
+   "word": "trop",
+   "start": 12.791,
+   "end": 12.907
+  },
+  {
+   "word": "assis",
+   "start": 12.943,
+   "end": 13.634
   },
   {
    "word": "vingt-trois",
-   "start": 10.622,
-   "end": 10.847
+   "start": 13.831,
+   "end": 14.071
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 10.885,
-   "end": 11.66
+   "start": 14.101,
+   "end": 14.725
   },
   {
    "word": "avec",
-   "start": 11.687,
-   "end": 11.795
+   "start": 14.769,
+   "end": 14.943
   },
   {
    "word": "les",
-   "start": 11.829,
-   "end": 11.931
+   "start": 14.98,
+   "end": 15.089
   },
   {
    "word": "coupons",
-   "start": 11.965,
-   "end": 12.541
+   "start": 15.116,
+   "end": 15.671
+  },
+  {
+   "word": "Black",
+   "start": 15.707,
+   "end": 15.889
+  },
+  {
+   "word": "Friday",
+   "start": 15.951,
+   "end": 16.325
+  },
+  {
+   "word": "jusqu'au",
+   "start": 16.361,
+   "end": 16.616
+  },
+  {
+   "word": "trente",
+   "start": 16.652,
+   "end": 17.271
   },
   {
    "word": "panier",
-   "start": 12.592,
-   "end": 12.812
+   "start": 17.307,
+   "end": 17.489
   },
   {
    "word": "orange",
-   "start": 12.86,
-   "end": 13.558
+   "start": 17.541,
+   "end": 18.071
   },
   {
    "word": "FONCE",
-   "start": 13.626,
-   "end": 14.032
+   "start": 18.18,
+   "end": 18.58
   }
  ],
- "durationSec": 14.211,
+ "durationSec": 18.834,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.1,
   "cuts": 3
  }
 }

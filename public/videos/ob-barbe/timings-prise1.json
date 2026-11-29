@@ -2,245 +2,340 @@
  "words": [
   {
    "word": "Ta",
-   "start": 0.06,
-   "end": 0.068
+   "start": 0.126,
+   "end": 0.136
   },
   {
    "word": "barbe",
-   "start": 0.119,
-   "end": 0.339
+   "start": 0.169,
+   "end": 0.407
   },
   {
    "word": "ressemble",
-   "start": 0.39,
-   "end": 0.678
-  },
-  {
-   "word": "à",
-   "start": 0.712,
+   "start": 0.458,
    "end": 0.746
   },
   {
-   "word": "une",
+   "word": "à",
    "start": 0.78,
-   "end": 0.881
+   "end": 0.814
+  },
+  {
+   "word": "une",
+   "start": 0.847,
+   "end": 0.949
   },
   {
    "word": "pelouse",
-   "start": 0.898,
-   "end": 1.153
-  },
-  {
-   "word": "pas",
-   "start": 1.169,
+   "start": 0.983,
    "end": 1.22
   },
   {
-   "word": "tondue",
+   "word": "pas",
    "start": 1.254,
-   "end": 1.627
+   "end": 1.356
+  },
+  {
+   "word": "tondue",
+   "start": 1.39,
+   "end": 1.763
   },
   {
    "word": "frérot",
-   "start": 1.65,
-   "end": 1.831
+   "start": 1.786,
+   "end": 2.034
   },
   {
    "word": "Le",
-   "start": 2.029,
-   "end": 2.044
+   "start": 2.23,
+   "end": 2.241
   },
   {
    "word": "Philips",
-   "start": 2.095,
-   "end": 2.451
+   "start": 2.284,
+   "end": 2.58
   },
   {
    "word": "OneBlade",
-   "start": 2.502,
-   "end": 2.858
+   "start": 2.631,
+   "end": 2.987
   },
   {
    "word": "trois",
-   "start": 2.881,
-   "end": 2.994
+   "start": 3.01,
+   "end": 3.123
   },
   {
    "word": "cent",
-   "start": 3.021,
-   "end": 3.129
+   "start": 3.15,
+   "end": 3.258
   },
   {
    "word": "soixante",
-   "start": 3.174,
-   "end": 3.537
+   "start": 3.303,
+   "end": 3.801
   },
   {
    "word": "avec",
-   "start": 3.604,
-   "end": 3.875
+   "start": 3.841,
+   "end": 4.004
   },
   {
    "word": "l'appli",
-   "start": 3.892,
-   "end": 4.214
+   "start": 4.021,
+   "end": 4.343
   },
   {
    "word": "tu",
-   "start": 4.371,
-   "end": 4.382
+   "start": 4.495,
+   "end": 4.518
   },
   {
    "word": "testes",
-   "start": 4.436,
-   "end": 4.721
+   "start": 4.572,
+   "end": 4.857
   },
   {
    "word": "des",
-   "start": 4.738,
-   "end": 4.789
+   "start": 4.874,
+   "end": 4.925
   },
   {
    "word": "styles",
-   "start": 4.828,
-   "end": 5.06
+   "start": 4.973,
+   "end": 5.264
   },
   {
    "word": "de",
-   "start": 5.083,
-   "end": 5.128
+   "start": 5.287,
+   "end": 5.332
   },
   {
    "word": "barbe",
-   "start": 5.162,
-   "end": 5.399
+   "start": 5.383,
+   "end": 5.603
   },
   {
    "word": "en",
-   "start": 5.422,
-   "end": 5.467
+   "start": 5.648,
+   "end": 5.738
   },
   {
    "word": "direct",
-   "start": 5.515,
-   "end": 6.077
+   "start": 5.806,
+   "end": 6.484
   },
   {
    "word": "et",
-   "start": 6.1,
-   "end": 6.145
+   "start": 6.507,
+   "end": 6.552
   },
   {
    "word": "elle",
-   "start": 6.158,
-   "end": 6.212
+   "start": 6.566,
+   "end": 6.62
   },
   {
    "word": "te",
-   "start": 6.257,
-   "end": 6.348
+   "start": 6.665,
+   "end": 6.755
   },
   {
    "word": "guide",
-   "start": 6.382,
-   "end": 6.551
+   "start": 6.8,
+   "end": 7.027
   },
   {
    "word": "pas",
-   "start": 6.619,
-   "end": 6.823
+   "start": 7.077,
+   "end": 7.23
   },
   {
    "word": "à",
-   "start": 6.856,
-   "end": 6.89
+   "start": 7.298,
+   "end": 7.366
   },
   {
    "word": "pas",
-   "start": 6.924,
-   "end": 7.094
+   "start": 7.399,
+   "end": 7.569
   },
   {
    "word": "lame",
-   "start": 7.301,
-   "end": 7.311
+   "start": 7.763,
+   "end": 7.799
   },
   {
    "word": "de",
-   "start": 7.356,
-   "end": 7.446
+   "start": 7.822,
+   "end": 7.867
   },
   {
    "word": "rechange",
-   "start": 7.491,
-   "end": 7.921
+   "start": 7.935,
+   "end": 8.477
   },
   {
    "word": "peigne",
-   "start": 8.011,
-   "end": 8.328
+   "start": 8.522,
+   "end": 8.748
   },
   {
    "word": "corps",
-   "start": 8.384,
-   "end": 8.87
+   "start": 8.805,
+   "end": 9.223
   },
   {
    "word": "sabot",
-   "start": 8.904,
-   "end": 9.073
+   "start": 9.257,
+   "end": 9.426
   },
   {
    "word": "réglable",
-   "start": 9.096,
-   "end": 9.48
+   "start": 9.449,
+   "end": 10.172
+  },
+  {
+   "word": "et",
+   "start": 10.285,
+   "end": 10.294
+  },
+  {
+   "word": "l'appli",
+   "start": 10.301,
+   "end": 10.579
+  },
+  {
+   "word": "te",
+   "start": 10.624,
+   "end": 10.714
+  },
+  {
+   "word": "prévient",
+   "start": 10.765,
+   "end": 11.053
+  },
+  {
+   "word": "quand",
+   "start": 11.076,
+   "end": 11.189
+  },
+  {
+   "word": "ta",
+   "start": 11.212,
+   "end": 11.257
+  },
+  {
+   "word": "lame",
+   "start": 11.284,
+   "end": 11.392
+  },
+  {
+   "word": "fatigue",
+   "start": 11.435,
+   "end": 12.138
+  },
+  {
+   "word": "boutique",
+   "start": 12.398,
+   "end": 12.478
+  },
+  {
+   "word": "officielle",
+   "start": 12.512,
+   "end": 12.817
+  },
+  {
+   "word": "Philips",
+   "start": 12.859,
+   "end": 13.359
+  },
+  {
+   "word": "le",
+   "start": 13.404,
+   "end": 13.495
+  },
+  {
+   "word": "plus",
+   "start": 13.522,
+   "end": 13.631
+  },
+  {
+   "word": "bas",
+   "start": 13.664,
+   "end": 13.766
+  },
+  {
+   "word": "sur",
+   "start": 13.8,
+   "end": 13.902
+  },
+  {
+   "word": "trente",
+   "start": 13.919,
+   "end": 14.037
+  },
+  {
+   "word": "jours",
+   "start": 14.082,
+   "end": 14.58
   },
   {
    "word": "vingt-neuf",
-   "start": 9.693,
-   "end": 9.964
+   "start": 14.81,
+   "end": 14.987
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 10.003,
-   "end": 10.643
+   "start": 15.015,
+   "end": 15.597
   },
   {
    "word": "avec",
-   "start": 10.696,
-   "end": 10.913
+   "start": 15.637,
+   "end": 15.8
   },
   {
    "word": "les",
-   "start": 10.93,
-   "end": 10.981
+   "start": 15.834,
+   "end": 15.936
   },
   {
    "word": "coupons",
-   "start": 11.023,
-   "end": 11.591
+   "start": 15.97,
+   "end": 16.41
+  },
+  {
+   "word": "livraison",
+   "start": 16.461,
+   "end": 16.817
+  },
+  {
+   "word": "gratuite",
+   "start": 16.862,
+   "end": 17.495
   },
   {
    "word": "panier",
-   "start": 11.625,
-   "end": 11.794
+   "start": 17.529,
+   "end": 17.766
   },
   {
    "word": "orange",
-   "start": 11.853,
-   "end": 12.608
+   "start": 17.814,
+   "end": 18.444
   },
   {
    "word": "FONCE",
-   "start": 12.642,
-   "end": 13.015
+   "start": 18.512,
+   "end": 18.919
   }
  ],
- "durationSec": 13.218,
+ "durationSec": 19.017,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
   "tempo": 1.18,
-  "cuts": 5
+  "cuts": 3
  }
 }

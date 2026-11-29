@@ -2,210 +2,275 @@
  "words": [
   {
    "word": "T'as",
-   "start": 0.079,
-   "end": 0.223
+   "start": 0.064,
+   "end": 0.214
   },
   {
    "word": "VRAIMENT",
-   "start": 0.257,
-   "end": 0.562
+   "start": 0.25,
+   "end": 0.643
   },
   {
    "word": "dormi",
-   "start": 0.616,
-   "end": 0.969
+   "start": 0.686,
+   "end": 0.929
   },
   {
    "word": "combien",
-   "start": 0.996,
-   "end": 1.24
+   "start": 0.986,
+   "end": 1.357
   },
   {
    "word": "cette",
-   "start": 1.274,
-   "end": 1.443
+   "start": 1.393,
+   "end": 1.571
   },
   {
    "word": "nuit",
-   "start": 1.484,
-   "end": 1.714
+   "start": 1.614,
+   "end": 1.857
   },
   {
    "word": "toi",
-   "start": 1.765,
-   "end": 1.918
+   "start": 1.911,
+   "end": 2.071
   },
   {
    "word": "La",
-   "start": 2.148,
-   "end": 2.159
+   "start": 2.268,
+   "end": 2.279
   },
   {
    "word": "montre",
-   "start": 2.2,
-   "end": 2.431
+   "start": 2.322,
+   "end": 2.565
   },
   {
    "word": "Toobur",
-   "start": 2.453,
-   "end": 2.837
+   "start": 2.612,
+   "end": 2.994
   },
   {
    "word": "analyse",
-   "start": 2.888,
-   "end": 3.244
+   "start": 3.056,
+   "end": 3.494
   },
   {
    "word": "ton",
-   "start": 3.278,
-   "end": 3.38
+   "start": 3.529,
+   "end": 3.637
   },
   {
    "word": "sommeil",
-   "start": 3.414,
-   "end": 3.583
-  },
-  {
-   "word": "en",
-   "start": 3.628,
-   "end": 3.719
-  },
-  {
-   "word": "quatre",
-   "start": 3.747,
+   "start": 3.672,
    "end": 3.922
   },
   {
+   "word": "en",
+   "start": 3.97,
+   "end": 4.065
+  },
+  {
+   "word": "quatre",
+   "start": 4.095,
+   "end": 4.279
+  },
+  {
    "word": "phases",
-   "start": 3.961,
-   "end": 4.261
+   "start": 4.33,
+   "end": 4.708
   },
   {
    "word": "léger",
-   "start": 4.474,
-   "end": 4.896
+   "start": 4.959,
+   "end": 5.19
   },
   {
    "word": "profond",
-   "start": 4.95,
-   "end": 5.506
+   "start": 5.318,
+   "end": 5.975
   },
   {
    "word": "paradoxal",
-   "start": 5.557,
-   "end": 6.116
+   "start": 6.074,
+   "end": 7.118
   },
   {
    "word": "éveillé",
-   "start": 6.286,
-   "end": 7.066
+   "start": 7.225,
+   "end": 7.975
   },
   {
    "word": "plus",
-   "start": 7.237,
-   "end": 7.269
+   "start": 8.161,
+   "end": 8.19
   },
   {
    "word": "le",
-   "start": 7.314,
-   "end": 7.405
+   "start": 8.237,
+   "end": 8.333
   },
   {
    "word": "réveil",
-   "start": 7.449,
-   "end": 7.743
+   "start": 8.357,
+   "end": 8.69
   },
   {
    "word": "et",
-   "start": 7.924,
-   "end": 8.286
+   "start": 8.767,
+   "end": 8.792
   },
   {
    "word": "le",
-   "start": 8.309,
-   "end": 8.354
+   "start": 8.84,
+   "end": 8.935
   },
   {
    "word": "rappel",
-   "start": 8.394,
-   "end": 8.693
+   "start": 8.964,
+   "end": 9.221
   },
   {
    "word": "pour",
-   "start": 8.72,
-   "end": 8.828
+   "start": 9.249,
+   "end": 9.364
   },
   {
    "word": "boire",
-   "start": 8.873,
-   "end": 9.032
+   "start": 9.411,
+   "end": 9.578
   },
   {
    "word": "de",
-   "start": 9.055,
-   "end": 9.099
+   "start": 9.602,
+   "end": 9.649
   },
   {
    "word": "l'eau",
-   "start": 9.133,
-   "end": 9.642
+   "start": 9.685,
+   "end": 10.292
+  },
+  {
+   "word": "et",
+   "start": 10.459,
+   "end": 10.478
+  },
+  {
+   "word": "en",
+   "start": 10.488,
+   "end": 10.506
+  },
+  {
+   "word": "journée",
+   "start": 10.542,
+   "end": 11.078
+  },
+  {
+   "word": "cardio",
+   "start": 11.149,
+   "end": 11.792
+  },
+  {
+   "word": "pas",
+   "start": 11.828,
+   "end": 12.006
+  },
+  {
+   "word": "et",
+   "start": 12.084,
+   "end": 12.143
+  },
+  {
+   "word": "plus",
+   "start": 12.186,
+   "end": 12.357
+  },
+  {
+   "word": "de",
+   "start": 12.381,
+   "end": 12.429
+  },
+  {
+   "word": "cent",
+   "start": 12.5,
+   "end": 12.786
+  },
+  {
+   "word": "modes",
+   "start": 12.822,
+   "end": 13.0
+  },
+  {
+   "word": "sport",
+   "start": 13.06,
+   "end": 13.857
   },
   {
    "word": "vingt-trois",
-   "start": 9.769,
-   "end": 10.184
+   "start": 13.991,
+   "end": 14.286
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 10.204,
-   "end": 10.93
+   "start": 14.316,
+   "end": 15.072
   },
   {
    "word": "avec",
-   "start": 10.971,
-   "end": 11.133
+   "start": 15.1,
+   "end": 15.215
   },
   {
    "word": "les",
-   "start": 11.15,
-   "end": 11.201
+   "start": 15.232,
+   "end": 15.286
   },
   {
    "word": "coupons",
-   "start": 11.243,
-   "end": 11.743
+   "start": 15.331,
+   "end": 15.857
+  },
+  {
+   "word": "Black",
+   "start": 15.905,
+   "end": 16.143
+  },
+  {
+   "word": "Friday",
+   "start": 16.194,
+   "end": 16.5
   },
   {
    "word": "jusqu'au",
-   "start": 11.777,
-   "end": 12.016
+   "start": 16.536,
+   "end": 16.893
   },
   {
    "word": "trente",
-   "start": 12.066,
-   "end": 12.693
+   "start": 16.92,
+   "end": 17.215
   },
   {
    "word": "panier",
-   "start": 12.727,
-   "end": 12.896
+   "start": 17.304,
+   "end": 17.643
   },
   {
    "word": "orange",
-   "start": 12.944,
-   "end": 13.506
+   "start": 17.694,
+   "end": 18.286
   },
   {
    "word": "FONCE",
-   "start": 13.574,
-   "end": 13.981
+   "start": 18.357,
+   "end": 18.715
   }
  ],
- "durationSec": 14.237,
+ "durationSec": 18.991,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
-  "cuts": 4
+  "tempo": 1.12,
+  "cuts": 5
  }
 }

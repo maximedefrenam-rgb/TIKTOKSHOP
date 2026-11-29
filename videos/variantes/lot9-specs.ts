@@ -213,6 +213,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B('[excited] tu décroches tes appels direct au poignet,', big('TES APPELS\nAU POIGNET 📞', 190)),
     B("[enthusiastic] tes notifs et ta musique aussi, sur un grand écran d'un virgule quatre-vingt-trois pouces,", two('NOTIFS · MUSIQUE', 'ÉCRAN 1,83 POUCE', 'écran', 140, 150)),
     B('[enthusiastic] plus de cent modes sport, le sommeil, le cardio,', cut([['100+ MODES SPORT', undefined, 'cent'], ['SOMMEIL', undefined, 'sommeil'], ['FRÉQUENCE CARDIAQUE', undefined, 'cardio']])),
+    B("[mischievously] et si tu paumes ton téléphone, elle t'aide à le retrouver,", big('TROUVE TON\nTÉLÉPHONE 🔎', 190)),
     B('[amazed] deuxième au classement des ventes,', big('2E AU CLASSEMENT\nDES VENTES 🏆', 160)),
     B("[shouting] Black Friday jusqu'au trente, panier orange, FONCE !", cta([["BLACK FRIDAY · JUSQU'AU 30/11", 'Black']])),
   ]},

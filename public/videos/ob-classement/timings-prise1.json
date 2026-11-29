@@ -3,219 +3,314 @@
   {
    "word": "Wesh",
    "start": 0.127,
-   "end": 0.407
+   "end": 0.542
   },
   {
    "word": "le",
-   "start": 0.475,
-   "end": 0.61
+   "start": 0.61,
+   "end": 0.746
   },
   {
    "word": "deuxième",
-   "start": 0.664,
-   "end": 1.017
-  },
-  {
-   "word": "au",
-   "start": 1.04,
+   "start": 0.786,
    "end": 1.085
   },
   {
+   "word": "au",
+   "start": 1.13,
+   "end": 1.22
+  },
+  {
    "word": "classement",
-   "start": 1.124,
+   "start": 1.249,
    "end": 1.492
   },
   {
    "word": "des",
-   "start": 1.508,
-   "end": 1.559
+   "start": 1.525,
+   "end": 1.627
   },
   {
    "word": "ventes",
-   "start": 1.586,
-   "end": 1.763
-  },
-  {
-   "word": "à",
-   "start": 1.797,
+   "start": 1.654,
    "end": 1.831
   },
   {
-   "word": "trente",
+   "word": "à",
    "start": 1.864,
-   "end": 2.034
+   "end": 1.898
+  },
+  {
+   "word": "trente",
+   "start": 1.932,
+   "end": 2.102
   },
   {
    "word": "balles",
-   "start": 2.085,
-   "end": 2.305
+   "start": 2.136,
+   "end": 2.373
   },
   {
    "word": "vingt-deux",
-   "start": 2.632,
-   "end": 2.808
+   "start": 2.671,
+   "end": 2.915
   },
   {
    "word": "mille",
-   "start": 2.842,
-   "end": 2.944
+   "start": 2.949,
+   "end": 3.051
   },
   {
    "word": "sept",
-   "start": 2.985,
-   "end": 3.147
+   "start": 3.105,
+   "end": 3.322
   },
   {
    "word": "cents",
-   "start": 3.17,
-   "end": 3.283
+   "start": 3.345,
+   "end": 3.457
   },
   {
    "word": "vendus",
-   "start": 3.324,
-   "end": 3.961
+   "start": 3.512,
+   "end": 4.203
   },
   {
    "word": "quatre",
-   "start": 3.99,
-   "end": 4.164
+   "start": 4.232,
+   "end": 4.407
   },
   {
    "word": "virgule",
-   "start": 4.198,
-   "end": 4.368
+   "start": 4.457,
+   "end": 4.746
   },
   {
    "word": "cinq",
-   "start": 4.436,
-   "end": 4.571
+   "start": 4.779,
+   "end": 4.881
   },
   {
    "word": "étoiles",
-   "start": 4.673,
-   "end": 5.317
+   "start": 4.949,
+   "end": 5.491
   },
   {
    "word": "visage",
-   "start": 5.563,
-   "end": 5.656
+   "start": 5.805,
+   "end": 5.966
   },
   {
    "word": "et",
-   "start": 5.701,
-   "end": 5.791
+   "start": 5.989,
+   "end": 6.034
   },
   {
    "word": "corps",
-   "start": 5.848,
-   "end": 6.232
+   "start": 6.079,
+   "end": 6.373
   },
   {
    "word": "avec",
-   "start": 6.252,
-   "end": 6.334
+   "start": 6.454,
+   "end": 6.779
   },
   {
    "word": "peigne",
-   "start": 6.379,
-   "end": 6.605
+   "start": 6.847,
+   "end": 7.118
   },
   {
    "word": "corps",
-   "start": 6.662,
-   "end": 6.944
+   "start": 7.163,
+   "end": 7.39
   },
   {
    "word": "et",
-   "start": 6.967,
-   "end": 7.012
+   "start": 7.457,
+   "end": 7.593
   },
   {
    "word": "protection",
-   "start": 7.061,
-   "end": 7.554
+   "start": 7.63,
+   "end": 8.0
   },
   {
    "word": "peau",
-   "start": 7.599,
-   "end": 7.825
+   "start": 8.045,
+   "end": 8.61
   },
   {
-   "word": "boutique",
-   "start": 7.973,
-   "end": 8.213
-  },
-  {
-   "word": "officielle",
-   "start": 8.258,
-   "end": 8.62
-  },
-  {
-   "word": "Philips",
-   "start": 8.671,
-   "end": 9.366
-  },
-  {
-   "word": "le",
-   "start": 9.49,
-   "end": 9.501
-  },
-  {
-   "word": "plus",
-   "start": 9.556,
-   "end": 9.773
-  },
-  {
-   "word": "bas",
-   "start": 9.823,
-   "end": 9.976
+   "word": "et",
+   "start": 8.716,
+   "end": 8.784
   },
   {
    "word": "sur",
-   "start": 10.027,
-   "end": 10.179
+   "start": 8.809,
+   "end": 8.885
+  },
+  {
+   "word": "l'appli",
+   "start": 8.902,
+   "end": 9.224
+  },
+  {
+   "word": "tu",
+   "start": 9.267,
+   "end": 9.373
+  },
+  {
+   "word": "testes",
+   "start": 9.414,
+   "end": 9.644
+  },
+  {
+   "word": "des",
+   "start": 9.678,
+   "end": 9.78
+  },
+  {
+   "word": "styles",
+   "start": 9.819,
+   "end": 10.051
+  },
+  {
+   "word": "de",
+   "start": 10.074,
+   "end": 10.119
+  },
+  {
+   "word": "barbe",
+   "start": 10.153,
+   "end": 10.39
+  },
+  {
+   "word": "en",
+   "start": 10.413,
+   "end": 10.458
+  },
+  {
+   "word": "direct",
+   "start": 10.506,
+   "end": 11.204
+  },
+  {
+   "word": "cinquante",
+   "start": 11.319,
+   "end": 11.543
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 11.582,
+   "end": 12.492
+  },
+  {
+   "word": "et",
+   "start": 12.537,
+   "end": 12.627
+  },
+  {
+   "word": "vingt-neuf",
+   "start": 12.695,
+   "end": 13.034
+  },
+  {
+   "word": "quatre-vingt-dix-neuf",
+   "start": 13.073,
+   "end": 13.712
+  },
+  {
+   "word": "avec",
+   "start": 13.753,
+   "end": 13.915
+  },
+  {
+   "word": "les",
+   "start": 13.932,
+   "end": 13.983
+  },
+  {
+   "word": "coupons",
+   "start": 14.026,
+   "end": 14.661
+  },
+  {
+   "word": "boutique",
+   "start": 14.94,
+   "end": 15.0
+  },
+  {
+   "word": "officielle",
+   "start": 15.045,
+   "end": 15.407
+  },
+  {
+   "word": "Philips",
+   "start": 15.475,
+   "end": 16.424
+  },
+  {
+   "word": "le",
+   "start": 16.549,
+   "end": 16.56
+  },
+  {
+   "word": "plus",
+   "start": 16.614,
+   "end": 16.831
+  },
+  {
+   "word": "bas",
+   "start": 16.882,
+   "end": 17.034
+  },
+  {
+   "word": "sur",
+   "start": 17.102,
+   "end": 17.305
   },
   {
    "word": "trente",
-   "start": 10.213,
-   "end": 10.383
+   "start": 17.356,
+   "end": 17.577
   },
   {
    "word": "jours",
-   "start": 10.428,
-   "end": 10.79
+   "start": 17.621,
+   "end": 18.187
   },
   {
    "word": "livraison",
-   "start": 10.84,
-   "end": 11.196
+   "start": 18.238,
+   "end": 18.593
   },
   {
    "word": "gratuite",
-   "start": 11.241,
-   "end": 11.671
+   "start": 18.638,
+   "end": 19.339
   },
   {
    "word": "panier",
-   "start": 11.756,
-   "end": 12.145
+   "start": 19.39,
+   "end": 19.61
   },
   {
    "word": "orange",
-   "start": 12.194,
-   "end": 12.756
+   "start": 19.659,
+   "end": 20.017
   },
   {
    "word": "FONCE",
-   "start": 12.857,
-   "end": 13.298
+   "start": 20.288,
+   "end": 20.899
   }
  ],
- "durationSec": 13.479,
+ "durationSec": 21.107,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
   "tempo": 1.18,
-  "cuts": 2
+  "cuts": 3
  }
 }

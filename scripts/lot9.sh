@@ -10,6 +10,7 @@ case "${1:-}" in
     npm run -s eleven:test
     for id in $IDS; do
       [ -f public/videos/$id/timings.json ] && { echo "= $id déjà fait"; continue; }
+      rm -f public/videos/$id/voix-prise1-brut.mp3 public/videos/$id/timings-prise1-brut.json
       npm run -s tts -- --video $id --take 1
       python3 scripts/tighten.py --video $id --take 1
       node scripts/choose-take.mjs $id 1

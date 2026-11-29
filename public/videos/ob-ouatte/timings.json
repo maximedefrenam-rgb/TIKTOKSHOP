@@ -2,230 +2,275 @@
  "words": [
   {
    "word": "Ouatte-de-fuck",
-   "start": 0.122,
-   "end": 0.949
+   "start": 0.088,
+   "end": 0.843
   },
   {
    "word": "le",
-   "start": 0.994,
-   "end": 1.085
+   "start": 0.865,
+   "end": 0.91
   },
   {
    "word": "OneBlade",
-   "start": 1.136,
-   "end": 1.492
+   "start": 0.978,
+   "end": 1.385
   },
   {
    "word": "de",
-   "start": 1.514,
-   "end": 1.559
+   "start": 1.43,
+   "end": 1.521
   },
   {
    "word": "Philips",
-   "start": 1.61,
-   "end": 1.966
+   "start": 1.563,
+   "end": 1.86
   },
   {
    "word": "à",
-   "start": 2.0,
-   "end": 2.034
+   "start": 1.927,
+   "end": 1.995
   },
   {
    "word": "vingt-neuf",
-   "start": 2.068,
-   "end": 2.508
+   "start": 2.029,
+   "end": 2.334
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 2.528,
-   "end": 3.356
+   "start": 2.373,
+   "end": 3.046
   },
   {
    "word": "normalement",
-   "start": 3.696,
-   "end": 4.008
+   "start": 3.286,
+   "end": 3.665
   },
   {
    "word": "cinquante",
-   "start": 4.075,
-   "end": 4.482
+   "start": 3.699,
+   "end": 4.004
   },
   {
    "word": "quatre-vingt-dix-neuf",
-   "start": 4.521,
-   "end": 5.499
+   "start": 4.033,
+   "end": 4.92
   },
   {
    "word": "le",
-   "start": 5.522,
-   "end": 5.567
+   "start": 5.021,
+   "end": 5.225
   },
   {
    "word": "plus",
-   "start": 5.608,
-   "end": 5.77
+   "start": 5.252,
+   "end": 5.36
   },
   {
    "word": "bas",
-   "start": 5.804,
-   "end": 5.906
+   "start": 5.394,
+   "end": 5.496
   },
   {
    "word": "sur",
-   "start": 5.957,
-   "end": 6.109
+   "start": 5.53,
+   "end": 5.631
   },
   {
    "word": "trente",
-   "start": 6.16,
-   "end": 6.381
+   "start": 5.665,
+   "end": 5.835
   },
   {
    "word": "jours",
-   "start": 6.425,
-   "end": 6.991
+   "start": 5.88,
+   "end": 6.581
   },
   {
    "word": "visage",
-   "start": 7.175,
-   "end": 7.331
+   "start": 6.764,
+   "end": 6.92
   },
   {
    "word": "et",
-   "start": 7.353,
-   "end": 7.398
+   "start": 6.943,
+   "end": 6.988
   },
   {
    "word": "corps",
-   "start": 7.443,
-   "end": 7.737
+   "start": 7.033,
+   "end": 7.327
   },
   {
    "word": "lame",
-   "start": 7.819,
-   "end": 8.144
+   "start": 7.395,
+   "end": 7.666
   },
   {
    "word": "de",
-   "start": 8.167,
-   "end": 8.212
+   "start": 7.689,
+   "end": 7.734
   },
   {
    "word": "rechange",
-   "start": 8.28,
-   "end": 8.856
+   "start": 7.802,
+   "end": 8.412
   },
   {
    "word": "peigne",
-   "start": 8.913,
-   "end": 9.161
+   "start": 8.435,
+   "end": 8.615
   },
   {
    "word": "corps",
-   "start": 9.218,
-   "end": 9.703
+   "start": 8.672,
+   "end": 9.192
   },
   {
    "word": "sabot",
-   "start": 9.76,
-   "end": 10.042
+   "start": 9.231,
+   "end": 9.429
   },
   {
    "word": "réglable",
-   "start": 10.065,
-   "end": 10.788
+   "start": 9.474,
+   "end": 9.903
+  },
+  {
+   "word": "quatre",
+   "start": 10.051,
+   "end": 10.079
+  },
+  {
+   "word": "virgule",
+   "start": 10.13,
+   "end": 10.351
+  },
+  {
+   "word": "cinq",
+   "start": 10.418,
+   "end": 10.554
+  },
+  {
+   "word": "étoiles",
+   "start": 10.622,
+   "end": 11.232
+  },
+  {
+   "word": "vingt-deux",
+   "start": 11.266,
+   "end": 11.537
+  },
+  {
+   "word": "mille",
+   "start": 11.554,
+   "end": 11.639
+  },
+  {
+   "word": "sept",
+   "start": 11.679,
+   "end": 11.842
+  },
+  {
+   "word": "cents",
+   "start": 11.865,
+   "end": 11.978
+  },
+  {
+   "word": "vendus",
+   "start": 12.032,
+   "end": 12.859
   },
   {
    "word": "et",
-   "start": 10.947,
-   "end": 10.964
+   "start": 12.918,
+   "end": 12.927
   },
   {
    "word": "il",
-   "start": 10.974,
-   "end": 10.992
+   "start": 12.972,
+   "end": 13.063
   },
   {
    "word": "se",
-   "start": 11.059,
-   "end": 11.195
+   "start": 13.107,
+   "end": 13.198
   },
   {
    "word": "connecte",
-   "start": 11.22,
-   "end": 11.466
+   "start": 13.232,
+   "end": 13.537
   },
   {
    "word": "en",
-   "start": 11.489,
-   "end": 11.534
+   "start": 13.56,
+   "end": 13.605
   },
   {
    "word": "Bluetooth",
-   "start": 11.568,
-   "end": 11.873
+   "start": 13.646,
+   "end": 14.012
   },
   {
    "word": "à",
-   "start": 11.907,
-   "end": 11.94
+   "start": 14.046,
+   "end": 14.079
   },
   {
    "word": "l'appli",
-   "start": 11.941,
-   "end": 12.28
+   "start": 14.096,
+   "end": 14.418
   },
   {
    "word": "livraison",
-   "start": 12.451,
-   "end": 12.748
+   "start": 14.603,
+   "end": 14.832
   },
   {
    "word": "gratuite",
-   "start": 12.8,
-   "end": 13.493
+   "start": 14.884,
+   "end": 15.51
   },
   {
    "word": "Black",
-   "start": 13.538,
-   "end": 13.764
+   "start": 15.544,
+   "end": 15.713
   },
   {
    "word": "Friday",
-   "start": 13.823,
-   "end": 14.171
+   "start": 15.762,
+   "end": 16.052
   },
   {
    "word": "jusqu'au",
-   "start": 14.205,
-   "end": 14.51
+   "start": 16.086,
+   "end": 16.323
   },
   {
    "word": "trente",
-   "start": 14.527,
-   "end": 15.053
+   "start": 16.357,
+   "end": 16.934
   },
   {
    "word": "panier",
-   "start": 15.087,
-   "end": 15.324
+   "start": 16.967,
+   "end": 17.137
   },
   {
    "word": "orange",
-   "start": 15.372,
-   "end": 16.002
+   "start": 17.195,
+   "end": 17.883
   },
   {
    "word": "FONCE",
-   "start": 16.103,
-   "end": 16.476
+   "start": 17.951,
+   "end": 18.29
   }
  ],
- "durationSec": 16.588,
+ "durationSec": 18.469,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
   "tempo": 1.18,
-  "cuts": 1
+  "cuts": 4
  }
 }
