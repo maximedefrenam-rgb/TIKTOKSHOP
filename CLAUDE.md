@@ -185,6 +185,9 @@ scène `photo` (photos d'usage dans `public/videos/photos/`), prix total estomp�
    **Description : JAMAIS de classement** (« n°1 des ventes en France », « 4e au classement »…), consigne utilisateur.
    Nombre de ventes et note OK. Dans la vidéo elle-même, un classement est OK s'il est réel (fiche / marque).
 3. Rappel : cocher « contenu généré par IA » et rattacher le produit au moment de publier.
+4. **À chaque livraison (consigne utilisateur du 29/11)** : dans le message de livraison, redonner TOUTES les descriptions
+   dans le MÊME ORDRE que l'envoi des vidéos, une par bloc de code (description + hashtags dans le même bloc),
+   précédée du nom de la vidéo, pour copier-coller direct dans les brouillons TikTok.
 
 ## Suivi
 `suivi.md` : date, produit, format, accroche, version. Colonnes vues / ventes / remarques laissées vides.
