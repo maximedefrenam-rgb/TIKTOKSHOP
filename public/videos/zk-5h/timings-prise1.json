@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "C'est",
+   "start": 0.099,
+   "end": 0.175
+  },
+  {
+   "word": "une",
+   "start": 0.209,
+   "end": 0.311
+  },
+  {
+   "word": "blague",
+   "start": 0.334,
+   "end": 0.65
+  },
+  {
+   "word": "Réveil",
+   "start": 0.809,
+   "end": 1.081
+  },
+  {
+   "word": "à",
+   "start": 1.148,
+   "end": 1.216
+  },
+  {
+   "word": "cinq",
+   "start": 1.25,
+   "end": 1.42
+  },
+  {
+   "word": "heures",
+   "start": 1.448,
+   "end": 1.623
+  },
+  {
+   "word": "pour",
+   "start": 1.636,
+   "end": 1.691
+  },
+  {
+   "word": "le",
+   "start": 1.736,
+   "end": 1.826
+  },
+  {
+   "word": "taf",
+   "start": 1.86,
+   "end": 2.165
+  },
+  {
+   "word": "et",
+   "start": 2.233,
+   "end": 2.331
+  },
+  {
+   "word": "la",
+   "start": 2.354,
+   "end": 2.399
+  },
+  {
+   "word": "salle",
+   "start": 2.444,
+   "end": 2.67
+  },
+  {
+   "word": "après",
+   "start": 2.704,
+   "end": 2.874
+  },
+  {
+   "word": "Un",
+   "start": 3.081,
+   "end": 3.092
+  },
+  {
+   "word": "ZAP",
+   "start": 3.193,
+   "end": 3.363
+  },
+  {
+   "word": "cerise",
+   "start": 3.414,
+   "end": 3.702
+  },
+  {
+   "word": "noire",
+   "start": 3.747,
+   "end": 3.973
+  },
+  {
+   "word": "dans",
+   "start": 3.987,
+   "end": 4.041
+  },
+  {
+   "word": "la",
+   "start": 4.064,
+   "end": 4.109
+  },
+  {
+   "word": "poche",
+   "start": 4.176,
+   "end": 4.38
+  },
+  {
+   "word": "de",
+   "start": 4.403,
+   "end": 4.448
+  },
+  {
+   "word": "ton",
+   "start": 4.498,
+   "end": 4.651
+  },
+  {
+   "word": "bleu",
+   "start": 4.668,
+   "end": 4.753
+  },
+  {
+   "word": "de",
+   "start": 4.764,
+   "end": 4.787
+  },
+  {
+   "word": "travail",
+   "start": 4.829,
+   "end": 5.193
+  },
+  {
+   "word": "cent",
+   "start": 5.488,
+   "end": 5.502
+  },
+  {
+   "word": "milligrammes",
+   "start": 5.529,
+   "end": 5.976
+  },
+  {
+   "word": "de",
+   "start": 5.999,
+   "end": 6.044
+  },
+  {
+   "word": "caféine",
+   "start": 6.112,
+   "end": 6.586
+  },
+  {
+   "word": "l'énergie",
+   "start": 6.756,
+   "end": 7.264
+  },
+  {
+   "word": "qui",
+   "start": 7.298,
+   "end": 7.4
+  },
+  {
+   "word": "monte",
+   "start": 7.441,
+   "end": 8.078
+  },
+  {
+   "word": "elle-théanine",
+   "start": 8.204,
+   "end": 8.688
+  },
+  {
+   "word": "et",
+   "start": 8.711,
+   "end": 8.756
+  },
+  {
+   "word": "vitamines",
+   "start": 8.807,
+   "end": 9.163
+  },
+  {
+   "word": "B",
+   "start": 9.264,
+   "end": 9.434
+  },
+  {
+   "word": "fabriqué",
+   "start": 9.519,
+   "end": 10.044
+  },
+  {
+   "word": "en",
+   "start": 10.089,
+   "end": 10.18
+  },
+  {
+   "word": "Suède",
+   "start": 10.225,
+   "end": 10.858
+  },
+  {
+   "word": "deux",
+   "start": 10.98,
+   "end": 10.993
+  },
+  {
+   "word": "boîtes",
+   "start": 11.038,
+   "end": 11.264
+  },
+  {
+   "word": "de",
+   "start": 11.287,
+   "end": 11.332
+  },
+  {
+   "word": "dix-huit",
+   "start": 11.366,
+   "end": 11.942
+  },
+  {
+   "word": "et",
+   "start": 11.965,
+   "end": 12.01
+  },
+  {
+   "word": "le",
+   "start": 12.055,
+   "end": 12.146
+  },
+  {
+   "word": "prix",
+   "start": 12.186,
+   "end": 12.349
+  },
+  {
+   "word": "est",
+   "start": 12.4,
+   "end": 12.553
+  },
+  {
+   "word": "barré",
+   "start": 12.593,
+   "end": 12.891
+  },
+  {
+   "word": "panier",
+   "start": 13.017,
+   "end": 13.135
+  },
+  {
+   "word": "orange",
+   "start": 13.194,
+   "end": 13.813
+  },
+  {
+   "word": "t'as",
+   "start": 13.847,
+   "end": 14.017
+  },
+  {
+   "word": "plus",
+   "start": 14.044,
+   "end": 14.152
+  },
+  {
+   "word": "d'excuse",
+   "start": 14.186,
+   "end": 14.559
+  },
+  {
+   "word": "pour",
+   "start": 14.573,
+   "end": 14.627
+  },
+  {
+   "word": "sauter",
+   "start": 14.672,
+   "end": 14.898
+  },
+  {
+   "word": "ta",
+   "start": 14.943,
+   "end": 15.034
+  },
+  {
+   "word": "séance",
+   "start": 15.078,
+   "end": 15.373
+  }
+ ],
+ "durationSec": 15.491,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 6
+ }
+}

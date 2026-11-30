@@ -1,0 +1,276 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.123,
+   "end": 0.136
+  },
+  {
+   "word": "mais",
+   "start": 0.163,
+   "end": 0.271
+  },
+  {
+   "word": "allô",
+   "start": 0.305,
+   "end": 0.542
+  },
+  {
+   "word": "ton",
+   "start": 0.576,
+   "end": 0.678
+  },
+  {
+   "word": "calendrier",
+   "start": 0.707,
+   "end": 1.085
+  },
+  {
+   "word": "de",
+   "start": 1.108,
+   "end": 1.153
+  },
+  {
+   "word": "l'Avent",
+   "start": 1.169,
+   "end": 1.39
+  },
+  {
+   "word": "c'est",
+   "start": 1.407,
+   "end": 1.492
+  },
+  {
+   "word": "encore",
+   "start": 1.52,
+   "end": 1.695
+  },
+  {
+   "word": "du",
+   "start": 1.718,
+   "end": 1.763
+  },
+  {
+   "word": "chocolat",
+   "start": 1.802,
+   "end": 2.102
+  },
+  {
+   "word": "dégueu",
+   "start": 2.147,
+   "end": 2.373
+  },
+  {
+   "word": "Moi",
+   "start": 2.62,
+   "end": 2.695
+  },
+  {
+   "word": "c'est",
+   "start": 2.763,
+   "end": 2.967
+  },
+  {
+   "word": "trente-six",
+   "start": 2.984,
+   "end": 3.238
+  },
+  {
+   "word": "sachets",
+   "start": 3.279,
+   "end": 3.577
+  },
+  {
+   "word": "ZAP",
+   "start": 3.611,
+   "end": 3.78
+  },
+  {
+   "word": "cerise",
+   "start": 3.814,
+   "end": 4.051
+  },
+  {
+   "word": "noire",
+   "start": 4.074,
+   "end": 4.526
+  },
+  {
+   "word": "ça",
+   "start": 4.549,
+   "end": 4.594
+  },
+  {
+   "word": "couvre",
+   "start": 4.645,
+   "end": 4.933
+  },
+  {
+   "word": "tout",
+   "start": 4.973,
+   "end": 5.136
+  },
+  {
+   "word": "décembre",
+   "start": 5.187,
+   "end": 5.814
+  },
+  {
+   "word": "cent",
+   "start": 5.994,
+   "end": 6.021
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.062,
+   "end": 6.428
+  },
+  {
+   "word": "de",
+   "start": 6.451,
+   "end": 6.495
+  },
+  {
+   "word": "caféine",
+   "start": 6.55,
+   "end": 6.902
+  },
+  {
+   "word": "par",
+   "start": 6.936,
+   "end": 7.038
+  },
+  {
+   "word": "sachet",
+   "start": 7.079,
+   "end": 7.648
+  },
+  {
+   "word": "plus",
+   "start": 7.689,
+   "end": 7.851
+  },
+  {
+   "word": "qu'un",
+   "start": 7.862,
+   "end": 7.919
+  },
+  {
+   "word": "expresso",
+   "start": 7.962,
+   "end": 8.462
+  },
+  {
+   "word": "elle-théanine",
+   "start": 8.538,
+   "end": 9.135
+  },
+  {
+   "word": "vitamines",
+   "start": 9.169,
+   "end": 9.541
+  },
+  {
+   "word": "B",
+   "start": 9.609,
+   "end": 9.745
+  },
+  {
+   "word": "goût",
+   "start": 9.835,
+   "end": 10.084
+  },
+  {
+   "word": "cerise",
+   "start": 10.135,
+   "end": 10.423
+  },
+  {
+   "word": "noire",
+   "start": 10.468,
+   "end": 10.762
+  },
+  {
+   "word": "et",
+   "start": 10.868,
+   "end": 10.879
+  },
+  {
+   "word": "en",
+   "start": 10.901,
+   "end": 10.946
+  },
+  {
+   "word": "ce",
+   "start": 10.991,
+   "end": 11.082
+  },
+  {
+   "word": "moment",
+   "start": 11.111,
+   "end": 11.489
+  },
+  {
+   "word": "le",
+   "start": 11.534,
+   "end": 11.624
+  },
+  {
+   "word": "prix",
+   "start": 11.679,
+   "end": 11.895
+  },
+  {
+   "word": "est",
+   "start": 11.912,
+   "end": 11.963
+  },
+  {
+   "word": "barré",
+   "start": 12.018,
+   "end": 12.777
+  },
+  {
+   "word": "panier",
+   "start": 12.955,
+   "end": 13.048
+  },
+  {
+   "word": "orange",
+   "start": 13.096,
+   "end": 13.455
+  },
+  {
+   "word": "et",
+   "start": 13.536,
+   "end": 13.606
+  },
+  {
+   "word": "ouvre",
+   "start": 13.673,
+   "end": 13.945
+  },
+  {
+   "word": "ta",
+   "start": 13.99,
+   "end": 14.08
+  },
+  {
+   "word": "première",
+   "start": 14.111,
+   "end": 14.351
+  },
+  {
+   "word": "case",
+   "start": 14.406,
+   "end": 14.623
+  }
+ ],
+ "durationSec": 14.785,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}

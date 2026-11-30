@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "C'est",
+   "start": 0.15,
+   "end": 0.24
+  },
+  {
+   "word": "une",
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "word": "blague",
+   "start": 0.427,
+   "end": 0.8
+  },
+  {
+   "word": "Réveil",
+   "start": 1.36,
+   "end": 1.68
+  },
+  {
+   "word": "à",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "word": "cinq",
+   "start": 1.88,
+   "end": 2.08
+  },
+  {
+   "word": "heures",
+   "start": 2.114,
+   "end": 2.32
+  },
+  {
+   "word": "pour",
+   "start": 2.336,
+   "end": 2.4
+  },
+  {
+   "word": "le",
+   "start": 2.453,
+   "end": 2.56
+  },
+  {
+   "word": "taf",
+   "start": 2.6,
+   "end": 2.96
+  },
+  {
+   "word": "et",
+   "start": 3.093,
+   "end": 3.36
+  },
+  {
+   "word": "la",
+   "start": 3.387,
+   "end": 3.44
+  },
+  {
+   "word": "salle",
+   "start": 3.493,
+   "end": 3.76
+  },
+  {
+   "word": "après",
+   "start": 3.8,
+   "end": 4
+  },
+  {
+   "word": "Un",
+   "start": 4.947,
+   "end": 4.96
+  },
+  {
+   "word": "ZAP",
+   "start": 5.08,
+   "end": 5.28
+  },
+  {
+   "word": "cerise",
+   "start": 5.34,
+   "end": 5.68
+  },
+  {
+   "word": "noire",
+   "start": 5.733,
+   "end": 6
+  },
+  {
+   "word": "dans",
+   "start": 6.016,
+   "end": 6.08
+  },
+  {
+   "word": "la",
+   "start": 6.107,
+   "end": 6.16
+  },
+  {
+   "word": "poche",
+   "start": 6.24,
+   "end": 6.48
+  },
+  {
+   "word": "de",
+   "start": 6.507,
+   "end": 6.56
+  },
+  {
+   "word": "ton",
+   "start": 6.62,
+   "end": 6.8
+  },
+  {
+   "word": "bleu",
+   "start": 6.82,
+   "end": 6.92
+  },
+  {
+   "word": "de",
+   "start": 6.933,
+   "end": 6.96
+  },
+  {
+   "word": "travail",
+   "start": 7.01,
+   "end": 7.44
+  },
+  {
+   "word": "cent",
+   "start": 8.144,
+   "end": 8.16
+  },
+  {
+   "word": "milligrammes",
+   "start": 8.192,
+   "end": 8.72
+  },
+  {
+   "word": "de",
+   "start": 8.747,
+   "end": 8.8
+  },
+  {
+   "word": "caféine",
+   "start": 8.88,
+   "end": 9.44
+  },
+  {
+   "word": "l'énergie",
+   "start": 9.64,
+   "end": 10.24
+  },
+  {
+   "word": "qui",
+   "start": 10.28,
+   "end": 10.4
+  },
+  {
+   "word": "monte",
+   "start": 10.448,
+   "end": 11.2
+  },
+  {
+   "word": "elle-théanine",
+   "start": 11.349,
+   "end": 11.92
+  },
+  {
+   "word": "et",
+   "start": 11.947,
+   "end": 12
+  },
+  {
+   "word": "vitamines",
+   "start": 12.06,
+   "end": 12.48
+  },
+  {
+   "word": "B",
+   "start": 12.6,
+   "end": 12.8
+  },
+  {
+   "word": "fabriqué",
+   "start": 12.9,
+   "end": 13.52
+  },
+  {
+   "word": "en",
+   "start": 13.573,
+   "end": 13.68
+  },
+  {
+   "word": "Suède",
+   "start": 13.733,
+   "end": 14.48
+  },
+  {
+   "word": "deux",
+   "start": 14.624,
+   "end": 14.64
+  },
+  {
+   "word": "boîtes",
+   "start": 14.693,
+   "end": 14.96
+  },
+  {
+   "word": "de",
+   "start": 14.987,
+   "end": 15.04
+  },
+  {
+   "word": "dix-huit",
+   "start": 15.08,
+   "end": 15.76
+  },
+  {
+   "word": "et",
+   "start": 15.787,
+   "end": 15.84
+  },
+  {
+   "word": "le",
+   "start": 15.893,
+   "end": 16
+  },
+  {
+   "word": "prix",
+   "start": 16.048,
+   "end": 16.24
+  },
+  {
+   "word": "est",
+   "start": 16.3,
+   "end": 16.48
+  },
+  {
+   "word": "barré",
+   "start": 16.528,
+   "end": 16.88
+  },
+  {
+   "word": "panier",
+   "start": 17.626,
+   "end": 17.766
+  },
+  {
+   "word": "orange",
+   "start": 17.835,
+   "end": 18.566
+  },
+  {
+   "word": "t'as",
+   "start": 18.606,
+   "end": 18.806
+  },
+  {
+   "word": "plus",
+   "start": 18.838,
+   "end": 18.966
+  },
+  {
+   "word": "d'excuse",
+   "start": 19.006,
+   "end": 19.446
+  },
+  {
+   "word": "pour",
+   "start": 19.462,
+   "end": 19.526
+  },
+  {
+   "word": "sauter",
+   "start": 19.579,
+   "end": 19.846
+  },
+  {
+   "word": "ta",
+   "start": 19.899,
+   "end": 20.006
+  },
+  {
+   "word": "séance",
+   "start": 20.059,
+   "end": 20.406
+  }
+ ],
+ "durationSec": 20.506,
+ "model": "eleven_v3"
+}
