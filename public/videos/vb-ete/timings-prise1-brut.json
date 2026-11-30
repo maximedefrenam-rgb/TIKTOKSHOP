@@ -1,0 +1,276 @@
+{
+ "words": [
+  {
+   "word": "J'hallucine",
+   "start": 0.15,
+   "end": 1.12
+  },
+  {
+   "word": "ton",
+   "start": 1.16,
+   "end": 1.28
+  },
+  {
+   "word": "bronzage",
+   "start": 1.307,
+   "end": 1.76
+  },
+  {
+   "word": "de",
+   "start": 1.787,
+   "end": 1.84
+  },
+  {
+   "word": "l'été",
+   "start": 1.88,
+   "end": 2.08
+  },
+  {
+   "word": "est",
+   "start": 2.12,
+   "end": 2.24
+  },
+  {
+   "word": "parti",
+   "start": 2.293,
+   "end": 2.56
+  },
+  {
+   "word": "avec",
+   "start": 2.592,
+   "end": 2.72
+  },
+  {
+   "word": "tes",
+   "start": 2.76,
+   "end": 2.88
+  },
+  {
+   "word": "vacances",
+   "start": 2.92,
+   "end": 3.36
+  },
+  {
+   "word": "Et",
+   "start": 4.309,
+   "end": 4.32
+  },
+  {
+   "word": "le",
+   "start": 4.347,
+   "end": 4.4
+  },
+  {
+   "word": "soleil",
+   "start": 4.464,
+   "end": 5.28
+  },
+  {
+   "word": "tu",
+   "start": 5.307,
+   "end": 5.36
+  },
+  {
+   "word": "le",
+   "start": 5.387,
+   "end": 5.44
+  },
+  {
+   "word": "reverras",
+   "start": 5.493,
+   "end": 5.84
+  },
+  {
+   "word": "en",
+   "start": 5.893,
+   "end": 6
+  },
+  {
+   "word": "avril",
+   "start": 6.08,
+   "end": 6.64
+  },
+  {
+   "word": "au",
+   "start": 6.667,
+   "end": 6.72
+  },
+  {
+   "word": "mieux",
+   "start": 6.773,
+   "end": 7.68
+  },
+  {
+   "word": "autobronzant",
+   "start": 7.947,
+   "end": 8.32
+  },
+  {
+   "word": "Vitavea",
+   "start": 8.38,
+   "end": 9.28
+  },
+  {
+   "word": "hâle",
+   "start": 9.32,
+   "end": 9.52
+  },
+  {
+   "word": "naturel",
+   "start": 9.577,
+   "end": 10.08
+  },
+  {
+   "word": "et",
+   "start": 10.133,
+   "end": 10.24
+  },
+  {
+   "word": "uniforme",
+   "start": 10.3,
+   "end": 10.96
+  },
+  {
+   "word": "sans",
+   "start": 10.992,
+   "end": 11.12
+  },
+  {
+   "word": "soleil",
+   "start": 11.184,
+   "end": 12
+  },
+  {
+   "word": "une",
+   "start": 12.071,
+   "end": 12.08
+  },
+  {
+   "word": "gélule",
+   "start": 12.16,
+   "end": 12.4
+  },
+  {
+   "word": "par",
+   "start": 12.44,
+   "end": 12.56
+  },
+  {
+   "word": "jour",
+   "start": 12.64,
+   "end": 13.04
+  },
+  {
+   "word": "soixante",
+   "start": 13.093,
+   "end": 13.44
+  },
+  {
+   "word": "gélules",
+   "start": 13.48,
+   "end": 14.08
+  },
+  {
+   "word": "deux",
+   "start": 14.096,
+   "end": 14.16
+  },
+  {
+   "word": "mois",
+   "start": 14.208,
+   "end": 14.4
+  },
+  {
+   "word": "de",
+   "start": 14.427,
+   "end": 14.48
+  },
+  {
+   "word": "cure",
+   "start": 14.544,
+   "end": 15.2
+  },
+  {
+   "word": "et",
+   "start": 15.347,
+   "end": 15.36
+  },
+  {
+   "word": "le",
+   "start": 15.387,
+   "end": 15.44
+  },
+  {
+   "word": "prix",
+   "start": 15.504,
+   "end": 15.76
+  },
+  {
+   "word": "est",
+   "start": 15.8,
+   "end": 15.92
+  },
+  {
+   "word": "barré",
+   "start": 15.968,
+   "end": 16.48
+  },
+  {
+   "word": "regarde",
+   "start": 16.54,
+   "end": 17.36
+  },
+  {
+   "word": "produit",
+   "start": 17.69,
+   "end": 17.76
+  },
+  {
+   "word": "en",
+   "start": 17.813,
+   "end": 17.92
+  },
+  {
+   "word": "France",
+   "start": 17.977,
+   "end": 18.4
+  },
+  {
+   "word": "panier",
+   "start": 18.44,
+   "end": 18.72
+  },
+  {
+   "word": "orange",
+   "start": 18.777,
+   "end": 19.2
+  },
+  {
+   "word": "et",
+   "start": 19.333,
+   "end": 19.6
+  },
+  {
+   "word": "garde",
+   "start": 19.66,
+   "end": 19.92
+  },
+  {
+   "word": "l'été",
+   "start": 19.96,
+   "end": 20.32
+  },
+  {
+   "word": "toute",
+   "start": 20.373,
+   "end": 20.64
+  },
+  {
+   "word": "l'année",
+   "start": 20.68,
+   "end": 20.96
+  }
+ ],
+ "durationSec": 21.316,
+ "model": "eleven_v3"
+}
