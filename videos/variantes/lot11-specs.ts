@@ -162,7 +162,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
 
   /* ============================== ZAP CERISE NOIRE ×5 (100 mg) */
   'zc-moule': {p: 'zapc', jacket: 2, blocks: [
-    B("[shouting] Ouatte-de-fuck, lundi matin, et t'as l'énergie d'une moule ?!", hook("LUNDI MATIN,\nÉNERGIE D'UNE MOULE ?! 🦪", 130)),
+    B("[shouting] Ouatte-de-fuck, lundi matin, et t'as l'énergie d'une moule ?!", hook("ÉNERGIE\nD'UNE MOULE ?! 🦪", 170)),
     B('[excited] Un sachet ZAP cerise noire, sous la lèvre,', two('ZAP CERISE NOIRE', 'SOUS LA LÈVRE', 'lèvre', 140, 140)),
     B("[amazed] cent milligrammes de caféine, plus qu'un expresso,", ZCCMP('cent', 'expresso')),
     B("[mischievously] pas de tasse, pas de shaker, ça tient dans ta poche de jogging,", big('0 TASSE · 0 SHAKER\nDANS TA POCHE 🏃', 130)),
@@ -234,7 +234,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B('[shouting] panier orange, et oublie la machine !', cta([['OUBLIE LA MACHINE ☕', 'oublie']], WARN150)),
   ]},
   'zm-ski': {p: 'zapm', jacket: 1, blocks: [
-    B("[shouting] J'hallucine, première descente à neuf heures, et t'es encore dans le gaz ?!", hook('SKI À 9 H,\nENCORE DANS LE GAZ ?! ⛷️', 140)),
+    B("[shouting] J'hallucine, première descente à neuf heures, et t'es encore dans le gaz ?!", hook('SKI À 9 H,\nDANS LE GAZ ?! ⛷️', 170)),
     B('[excited] Un ZAP menthe verte dans la poche de ta veste,', two('ZAP MENTHE VERTE', 'DANS TA POCHE', 'poche', 140, 140)),
     B('[amazed] cent cinquante milligrammes, zéro thermos,', big('150 MG\n0 THERMOS', 200)),
     B("[mischievously] tu le glisses sous la lèvre direct sur le télésiège, goût menthe verte,", big('SOUS LA LÈVRE\nSUR LE TÉLÉSIÈGE 🚡', 140)),
