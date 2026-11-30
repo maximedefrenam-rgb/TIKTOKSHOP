@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "J'hallucine",
+   "start": 0.067,
+   "end": 0.889
+  },
+  {
+   "word": "t'as",
+   "start": 0.923,
+   "end": 1.025
+  },
+  {
+   "word": "la",
+   "start": 1.048,
+   "end": 1.093
+  },
+  {
+   "word": "même",
+   "start": 1.12,
+   "end": 1.228
+  },
+  {
+   "word": "couleur",
+   "start": 1.262,
+   "end": 1.5
+  },
+  {
+   "word": "que",
+   "start": 1.533,
+   "end": 1.635
+  },
+  {
+   "word": "ton",
+   "start": 1.669,
+   "end": 1.771
+  },
+  {
+   "word": "pull",
+   "start": 1.811,
+   "end": 1.974
+  },
+  {
+   "word": "blanc",
+   "start": 2.008,
+   "end": 2.178
+  },
+  {
+   "word": "L'autobronzant",
+   "start": 2.298,
+   "end": 2.783
+  },
+  {
+   "word": "Vitavea",
+   "start": 2.834,
+   "end": 3.393
+  },
+  {
+   "word": "c'est",
+   "start": 3.427,
+   "end": 3.529
+  },
+  {
+   "word": "en",
+   "start": 3.597,
+   "end": 3.732
+  },
+  {
+   "word": "gélules",
+   "start": 3.766,
+   "end": 4.071
+  },
+  {
+   "word": "hâle",
+   "start": 4.158,
+   "end": 4.26
+  },
+  {
+   "word": "naturel",
+   "start": 4.319,
+   "end": 4.735
+  },
+  {
+   "word": "et",
+   "start": 4.758,
+   "end": 4.803
+  },
+  {
+   "word": "uniforme",
+   "start": 4.853,
+   "end": 5.345
+  },
+  {
+   "word": "sans",
+   "start": 5.372,
+   "end": 5.48
+  },
+  {
+   "word": "soleil",
+   "start": 5.521,
+   "end": 5.887
+  },
+  {
+   "word": "une",
+   "start": 6.046,
+   "end": 6.071
+  },
+  {
+   "word": "gélule",
+   "start": 6.105,
+   "end": 6.342
+  },
+  {
+   "word": "par",
+   "start": 6.376,
+   "end": 6.478
+  },
+  {
+   "word": "jour",
+   "start": 6.532,
+   "end": 6.952
+  },
+  {
+   "word": "et",
+   "start": 6.975,
+   "end": 7.02
+  },
+  {
+   "word": "ça",
+   "start": 7.065,
+   "end": 7.156
+  },
+  {
+   "word": "fait",
+   "start": 7.197,
+   "end": 7.359
+  },
+  {
+   "word": "deux",
+   "start": 7.373,
+   "end": 7.427
+  },
+  {
+   "word": "mois",
+   "start": 7.454,
+   "end": 7.563
+  },
+  {
+   "word": "de",
+   "start": 7.586,
+   "end": 7.63
+  },
+  {
+   "word": "cure",
+   "start": 7.671,
+   "end": 8.105
+  },
+  {
+   "word": "et",
+   "start": 8.208,
+   "end": 8.222
+  },
+  {
+   "word": "y",
+   "start": 8.234,
+   "end": 8.245
+  },
+  {
+   "word": "a",
+   "start": 8.279,
+   "end": 8.313
+  },
+  {
+   "word": "une",
+   "start": 8.347,
+   "end": 8.448
+  },
+  {
+   "word": "grosse",
+   "start": 8.497,
+   "end": 8.787
+  },
+  {
+   "word": "réduction",
+   "start": 8.832,
+   "end": 9.194
+  },
+  {
+   "word": "dessus",
+   "start": 9.235,
+   "end": 9.736
+  },
+  {
+   "word": "effets",
+   "start": 9.838,
+   "end": 9.94
+  },
+  {
+   "word": "visibles",
+   "start": 9.991,
+   "end": 10.347
+  },
+  {
+   "word": "dès",
+   "start": 10.38,
+   "end": 10.482
+  },
+  {
+   "word": "le",
+   "start": 10.505,
+   "end": 10.55
+  },
+  {
+   "word": "premier",
+   "start": 10.584,
+   "end": 10.821
+  },
+  {
+   "word": "mois",
+   "start": 10.848,
+   "end": 10.957
+  },
+  {
+   "word": "de",
+   "start": 10.98,
+   "end": 11.024
+  },
+  {
+   "word": "cure",
+   "start": 11.079,
+   "end": 11.397
+  },
+  {
+   "word": "selon",
+   "start": 11.414,
+   "end": 11.499
+  },
+  {
+   "word": "la",
+   "start": 11.522,
+   "end": 11.567
+  },
+  {
+   "word": "marque",
+   "start": 11.615,
+   "end": 12.245
+  },
+  {
+   "word": "panier",
+   "start": 12.423,
+   "end": 12.516
+  },
+  {
+   "word": "orange",
+   "start": 12.555,
+   "end": 13.058
+  },
+  {
+   "word": "et",
+   "start": 13.081,
+   "end": 13.126
+  },
+  {
+   "word": "garde",
+   "start": 13.177,
+   "end": 13.397
+  },
+  {
+   "word": "ton",
+   "start": 13.431,
+   "end": 13.533
+  },
+  {
+   "word": "pull",
+   "start": 13.574,
+   "end": 13.736
+  }
+ ],
+ "durationSec": 13.897,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}
