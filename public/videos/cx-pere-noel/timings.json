@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.115,
+   "end": 0.136
+  },
+  {
+   "word": "mais",
+   "start": 0.149,
+   "end": 0.203
+  },
+  {
+   "word": "allô",
+   "start": 0.237,
+   "end": 0.542
+  },
+  {
+   "word": "t'as",
+   "start": 0.644,
+   "end": 0.687
+  },
+  {
+   "word": "mis",
+   "start": 0.72,
+   "end": 0.822
+  },
+  {
+   "word": "quoi",
+   "start": 0.849,
+   "end": 0.957
+  },
+  {
+   "word": "sur",
+   "start": 0.974,
+   "end": 1.025
+  },
+  {
+   "word": "ta",
+   "start": 1.07,
+   "end": 1.161
+  },
+  {
+   "word": "liste",
+   "start": 1.184,
+   "end": 1.296
+  },
+  {
+   "word": "au",
+   "start": 1.319,
+   "end": 1.364
+  },
+  {
+   "word": "Père",
+   "start": 1.398,
+   "end": 1.5
+  },
+  {
+   "word": "Noël",
+   "start": 1.545,
+   "end": 1.839
+  },
+  {
+   "word": "des",
+   "start": 1.856,
+   "end": 1.907
+  },
+  {
+   "word": "chaussettes",
+   "start": 1.929,
+   "end": 2.313
+  },
+  {
+   "word": "Mets",
+   "start": 2.481,
+   "end": 2.535
+  },
+  {
+   "word": "de",
+   "start": 2.558,
+   "end": 2.603
+  },
+  {
+   "word": "la",
+   "start": 2.626,
+   "end": 2.67
+  },
+  {
+   "word": "créatine",
+   "start": 2.721,
+   "end": 3.213
+  },
+  {
+   "word": "frérot",
+   "start": 3.236,
+   "end": 3.823
+  },
+  {
+   "word": "OstroVit",
+   "start": 3.891,
+   "end": 4.569
+  },
+  {
+   "word": "cent",
+   "start": 4.623,
+   "end": 4.84
+  },
+  {
+   "word": "doses",
+   "start": 4.885,
+   "end": 5.45
+  },
+  {
+   "word": "ultra",
+   "start": 5.679,
+   "end": 5.721
+  },
+  {
+   "word": "micronisée",
+   "start": 5.78,
+   "end": 6.433
+  },
+  {
+   "word": "goût",
+   "start": 6.467,
+   "end": 6.603
+  },
+  {
+   "word": "citron",
+   "start": 6.654,
+   "end": 7.348
+  },
+  {
+   "word": "trois",
+   "start": 7.444,
+   "end": 7.557
+  },
+  {
+   "word": "grammes",
+   "start": 7.602,
+   "end": 7.862
+  },
+  {
+   "word": "de",
+   "start": 7.873,
+   "end": 7.896
+  },
+  {
+   "word": "créatine",
+   "start": 7.947,
+   "end": 8.303
+  },
+  {
+   "word": "par",
+   "start": 8.354,
+   "end": 8.506
+  },
+  {
+   "word": "jour",
+   "start": 8.547,
+   "end": 8.709
+  },
+  {
+   "word": "augmentent",
+   "start": 8.752,
+   "end": 9.116
+  },
+  {
+   "word": "la",
+   "start": 9.139,
+   "end": 9.184
+  },
+  {
+   "word": "performance",
+   "start": 9.224,
+   "end": 9.659
+  },
+  {
+   "word": "physique",
+   "start": 9.696,
+   "end": 9.998
+  },
+  {
+   "word": "lors",
+   "start": 10.065,
+   "end": 10.337
+  },
+  {
+   "word": "d'exercices",
+   "start": 10.37,
+   "end": 10.879
+  },
+  {
+   "word": "courts",
+   "start": 10.927,
+   "end": 11.286
+  },
+  {
+   "word": "intenses",
+   "start": 11.337,
+   "end": 11.693
+  },
+  {
+   "word": "et",
+   "start": 11.737,
+   "end": 11.828
+  },
+  {
+   "word": "répétés",
+   "start": 11.873,
+   "end": 12.709
+  },
+  {
+   "word": "et",
+   "start": 12.768,
+   "end": 12.777
+  },
+  {
+   "word": "le",
+   "start": 12.8,
+   "end": 12.845
+  },
+  {
+   "word": "prix",
+   "start": 12.886,
+   "end": 13.048
+  },
+  {
+   "word": "est",
+   "start": 13.065,
+   "end": 13.116
+  },
+  {
+   "word": "barré",
+   "start": 13.157,
+   "end": 13.455
+  },
+  {
+   "word": "regarde",
+   "start": 13.489,
+   "end": 14.133
+  },
+  {
+   "word": "panier",
+   "start": 14.248,
+   "end": 14.337
+  },
+  {
+   "word": "orange",
+   "start": 14.395,
+   "end": 15.082
+  },
+  {
+   "word": "et",
+   "start": 15.105,
+   "end": 15.15
+  },
+  {
+   "word": "tu",
+   "start": 15.195,
+   "end": 15.286
+  },
+  {
+   "word": "te",
+   "start": 15.309,
+   "end": 15.354
+  },
+  {
+   "word": "l'offres",
+   "start": 15.37,
+   "end": 15.625
+  },
+  {
+   "word": "toi-même",
+   "start": 15.676,
+   "end": 16.099
+  }
+ ],
+ "durationSec": 16.196,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 2
+ }
+}

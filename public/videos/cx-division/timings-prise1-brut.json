@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Attends",
+   "start": 0.136,
+   "end": 0.24
+  },
+  {
+   "word": "attends",
+   "start": 0.28,
+   "end": 0.96
+  },
+  {
+   "word": "on",
+   "start": 1.013,
+   "end": 1.12
+  },
+  {
+   "word": "divise",
+   "start": 1.18,
+   "end": 1.6
+  },
+  {
+   "word": "le",
+   "start": 1.627,
+   "end": 1.68
+  },
+  {
+   "word": "prix",
+   "start": 1.744,
+   "end": 2
+  },
+  {
+   "word": "de",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "ce",
+   "start": 2.133,
+   "end": 2.24
+  },
+  {
+   "word": "sachet",
+   "start": 2.288,
+   "end": 2.64
+  },
+  {
+   "word": "par",
+   "start": 2.68,
+   "end": 2.8
+  },
+  {
+   "word": "cent",
+   "start": 2.88,
+   "end": 3.2
+  },
+  {
+   "word": "Le",
+   "start": 4.148,
+   "end": 4.161
+  },
+  {
+   "word": "sachet",
+   "start": 4.225,
+   "end": 4.561
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.641,
+   "end": 5.361
+  },
+  {
+   "word": "trois",
+   "start": 5.414,
+   "end": 5.681
+  },
+  {
+   "word": "cents",
+   "start": 5.708,
+   "end": 5.841
+  },
+  {
+   "word": "grammes",
+   "start": 5.894,
+   "end": 6.241
+  },
+  {
+   "word": "divisé",
+   "start": 6.348,
+   "end": 6.961
+  },
+  {
+   "word": "par",
+   "start": 7.021,
+   "end": 7.201
+  },
+  {
+   "word": "cent",
+   "start": 7.249,
+   "end": 7.441
+  },
+  {
+   "word": "doses",
+   "start": 7.508,
+   "end": 7.921
+  },
+  {
+   "word": "voilà",
+   "start": 8.628,
+   "end": 8.881
+  },
+  {
+   "word": "ce",
+   "start": 8.934,
+   "end": 9.041
+  },
+  {
+   "word": "que",
+   "start": 9.081,
+   "end": 9.201
+  },
+  {
+   "word": "te",
+   "start": 9.254,
+   "end": 9.361
+  },
+  {
+   "word": "coûte",
+   "start": 9.414,
+   "end": 9.601
+  },
+  {
+   "word": "ta",
+   "start": 9.708,
+   "end": 9.921
+  },
+  {
+   "word": "dose",
+   "start": 9.969,
+   "end": 10.161
+  },
+  {
+   "word": "de",
+   "start": 10.214,
+   "end": 10.321
+  },
+  {
+   "word": "créatine",
+   "start": 10.361,
+   "end": 11.601
+  },
+  {
+   "word": "trois",
+   "start": 11.779,
+   "end": 11.846
+  },
+  {
+   "word": "grammes",
+   "start": 11.886,
+   "end": 12.166
+  },
+  {
+   "word": "de",
+   "start": 12.193,
+   "end": 12.246
+  },
+  {
+   "word": "créatine",
+   "start": 12.306,
+   "end": 12.726
+  },
+  {
+   "word": "par",
+   "start": 12.786,
+   "end": 12.966
+  },
+  {
+   "word": "jour",
+   "start": 13.03,
+   "end": 13.286
+  },
+  {
+   "word": "augmentent",
+   "start": 13.366,
+   "end": 14.006
+  },
+  {
+   "word": "la",
+   "start": 14.033,
+   "end": 14.086
+  },
+  {
+   "word": "performance",
+   "start": 14.133,
+   "end": 14.646
+  },
+  {
+   "word": "physique",
+   "start": 14.69,
+   "end": 15.046
+  },
+  {
+   "word": "lors",
+   "start": 15.126,
+   "end": 15.446
+  },
+  {
+   "word": "d'exercices",
+   "start": 15.486,
+   "end": 16.086
+  },
+  {
+   "word": "courts",
+   "start": 16.132,
+   "end": 16.726
+  },
+  {
+   "word": "intenses",
+   "start": 16.786,
+   "end": 17.286
+  },
+  {
+   "word": "et",
+   "start": 17.393,
+   "end": 17.606
+  },
+  {
+   "word": "répétés",
+   "start": 17.659,
+   "end": 18.806
+  },
+  {
+   "word": "ultra",
+   "start": 19.207,
+   "end": 19.29
+  },
+  {
+   "word": "micronisée",
+   "start": 19.347,
+   "end": 20.25
+  },
+  {
+   "word": "deux",
+   "start": 20.298,
+   "end": 20.49
+  },
+  {
+   "word": "cents",
+   "start": 20.53,
+   "end": 20.73
+  },
+  {
+   "word": "mesh",
+   "start": 20.81,
+   "end": 21.61
+  },
+  {
+   "word": "trois",
+   "start": 21.637,
+   "end": 21.77
+  },
+  {
+   "word": "grammes",
+   "start": 21.81,
+   "end": 22.09
+  },
+  {
+   "word": "par",
+   "start": 22.13,
+   "end": 22.25
+  },
+  {
+   "word": "dose",
+   "start": 22.314,
+   "end": 22.65
+  },
+  {
+   "word": "boutique",
+   "start": 23.253,
+   "end": 23.537
+  },
+  {
+   "word": "officielle",
+   "start": 23.59,
+   "end": 24.377
+  },
+  {
+   "word": "panier",
+   "start": 24.447,
+   "end": 24.737
+  },
+  {
+   "word": "orange",
+   "start": 24.794,
+   "end": 25.217
+  },
+  {
+   "word": "FONCE",
+   "start": 25.497,
+   "end": 26.177
+  }
+ ],
+ "durationSec": 26.279,
+ "model": "eleven_v3"
+}
