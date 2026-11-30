@@ -79,7 +79,7 @@ export type ProductKey = keyof typeof PRODUCTS;
 
 /* ------------------------------------------------------------------ crème de riz (aliment) */
 const RAVIS = (wR = 'quatre', wS = 'neuf') => avis(4.5, 746, 8959, wR, wS);
-const RGLU = (w1 = 'vingt-trois', w2 = 'zéro', w3?: [string, string]) => cut([['23 G DE GLUCIDES', 'par dose de 30 g', w1], ['0 G DE SUCRES', undefined, w2],
+const RGLU = (w1 = 'vingt-trois', w2 = 'zéro', w3?: [string, string]) => cut([['23 G DE GLUCIDES', undefined, w1], ['0 G DE SUCRES', undefined, w2],
   ...(w3 ? [[w3[0], undefined, w3[1]] as [string, string | undefined, string]] : [])], 'lid');
 const RRECETTE = cut([['50 G DE CRÈME DE RIZ', undefined, 'cinquante'], ['+ 30 G DE WHEY', undefined, 'trente'], ['+ 200 ML DE LAIT', undefined, 'deux']], 'lid');
 
