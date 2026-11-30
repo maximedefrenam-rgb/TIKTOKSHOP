@@ -1,0 +1,276 @@
+{
+ "words": [
+  {
+   "word": "J'hallucine",
+   "start": 0.136,
+   "end": 1.12
+  },
+  {
+   "word": "tu",
+   "start": 1.173,
+   "end": 1.28
+  },
+  {
+   "word": "fais",
+   "start": 1.296,
+   "end": 1.36
+  },
+  {
+   "word": "une",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "word": "prise",
+   "start": 1.56,
+   "end": 1.76
+  },
+  {
+   "word": "de",
+   "start": 1.813,
+   "end": 1.92
+  },
+  {
+   "word": "masse",
+   "start": 1.973,
+   "end": 2.24
+  },
+  {
+   "word": "et",
+   "start": 2.293,
+   "end": 2.4
+  },
+  {
+   "word": "tu",
+   "start": 2.453,
+   "end": 2.56
+  },
+  {
+   "word": "sautes",
+   "start": 2.613,
+   "end": 2.8
+  },
+  {
+   "word": "le",
+   "start": 2.827,
+   "end": 2.88
+  },
+  {
+   "word": "petit-déj",
+   "start": 2.92,
+   "end": 3.44
+  },
+  {
+   "word": "Regarde",
+   "start": 4.66,
+   "end": 4.88
+  },
+  {
+   "word": "ce",
+   "start": 4.907,
+   "end": 4.96
+  },
+  {
+   "word": "qui",
+   "start": 4.98,
+   "end": 5.04
+  },
+  {
+   "word": "est",
+   "start": 5.06,
+   "end": 5.12
+  },
+  {
+   "word": "écrit",
+   "start": 5.173,
+   "end": 5.44
+  },
+  {
+   "word": "sur",
+   "start": 5.46,
+   "end": 5.52
+  },
+  {
+   "word": "l'emballage",
+   "start": 5.56,
+   "end": 6
+  },
+  {
+   "word": "prise",
+   "start": 6.68,
+   "end": 6.88
+  },
+  {
+   "word": "de",
+   "start": 6.907,
+   "end": 6.96
+  },
+  {
+   "word": "poids",
+   "start": 7.013,
+   "end": 7.36
+  },
+  {
+   "word": "sans",
+   "start": 7.472,
+   "end": 7.92
+  },
+  {
+   "word": "sucres",
+   "start": 7.98,
+   "end": 8.32
+  },
+  {
+   "word": "faible",
+   "start": 8.507,
+   "end": 8.96
+  },
+  {
+   "word": "en",
+   "start": 8.987,
+   "end": 9.04
+  },
+  {
+   "word": "matières",
+   "start": 9.08,
+   "end": 9.36
+  },
+  {
+   "word": "grasses",
+   "start": 9.4,
+   "end": 10.08
+  },
+  {
+   "word": "la",
+   "start": 10.303,
+   "end": 10.321
+  },
+  {
+   "word": "crème",
+   "start": 10.401,
+   "end": 10.721
+  },
+  {
+   "word": "de",
+   "start": 10.774,
+   "end": 10.881
+  },
+  {
+   "word": "riz",
+   "start": 10.921,
+   "end": 11.041
+  },
+  {
+   "word": "Nutrimea",
+   "start": 11.101,
+   "end": 11.761
+  },
+  {
+   "word": "saveur",
+   "start": 11.857,
+   "end": 12.321
+  },
+  {
+   "word": "biscuit",
+   "start": 12.385,
+   "end": 13.281
+  },
+  {
+   "word": "deux",
+   "start": 13.313,
+   "end": 13.441
+  },
+  {
+   "word": "kilos",
+   "start": 13.501,
+   "end": 14.321
+  },
+  {
+   "word": "soixante-six",
+   "start": 14.863,
+   "end": 15.521
+  },
+  {
+   "word": "doses",
+   "start": 15.588,
+   "end": 16.001
+  },
+  {
+   "word": "et",
+   "start": 16.188,
+   "end": 16.561
+  },
+  {
+   "word": "une",
+   "start": 16.581,
+   "end": 16.641
+  },
+  {
+   "word": "réduction",
+   "start": 16.721,
+   "end": 17.201
+  },
+  {
+   "word": "dessus",
+   "start": 17.249,
+   "end": 17.601
+  },
+  {
+   "word": "presque",
+   "start": 18.449,
+   "end": 18.641
+  },
+  {
+   "word": "neuf",
+   "start": 18.721,
+   "end": 19.041
+  },
+  {
+   "word": "mille",
+   "start": 19.121,
+   "end": 19.281
+  },
+  {
+   "word": "vendus",
+   "start": 19.345,
+   "end": 19.761
+  },
+  {
+   "word": "boutique",
+   "start": 19.859,
+   "end": 20.641
+  },
+  {
+   "word": "officielle",
+   "start": 20.708,
+   "end": 21.441
+  },
+  {
+   "word": "panier",
+   "start": 22.107,
+   "end": 22.327
+  },
+  {
+   "word": "orange",
+   "start": 22.396,
+   "end": 23.287
+  },
+  {
+   "word": "et",
+   "start": 23.34,
+   "end": 23.447
+  },
+  {
+   "word": "va",
+   "start": 23.554,
+   "end": 23.767
+  },
+  {
+   "word": "manger",
+   "start": 23.847,
+   "end": 24.087
+  }
+ ],
+ "durationSec": 24.189,
+ "model": "eleven_v3"
+}

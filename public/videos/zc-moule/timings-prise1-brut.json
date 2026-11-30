@@ -1,0 +1,211 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.144,
+   "end": 0.88
+  },
+  {
+   "word": "lundi",
+   "start": 0.92,
+   "end": 1.2
+  },
+  {
+   "word": "matin",
+   "start": 1.26,
+   "end": 1.6
+  },
+  {
+   "word": "et",
+   "start": 1.627,
+   "end": 1.68
+  },
+  {
+   "word": "t'as",
+   "start": 1.72,
+   "end": 1.84
+  },
+  {
+   "word": "l'énergie",
+   "start": 1.88,
+   "end": 2.24
+  },
+  {
+   "word": "d'une",
+   "start": 2.28,
+   "end": 2.4
+  },
+  {
+   "word": "moule",
+   "start": 2.44,
+   "end": 2.64
+  },
+  {
+   "word": "Un",
+   "start": 3.347,
+   "end": 3.36
+  },
+  {
+   "word": "sachet",
+   "start": 3.424,
+   "end": 3.76
+  },
+  {
+   "word": "ZAP",
+   "start": 3.84,
+   "end": 4
+  },
+  {
+   "word": "cerise",
+   "start": 4.08,
+   "end": 4.4
+  },
+  {
+   "word": "noire",
+   "start": 4.453,
+   "end": 4.88
+  },
+  {
+   "word": "sous",
+   "start": 4.912,
+   "end": 5.04
+  },
+  {
+   "word": "la",
+   "start": 5.067,
+   "end": 5.12
+  },
+  {
+   "word": "lèvre",
+   "start": 5.2,
+   "end": 5.52
+  },
+  {
+   "word": "cent",
+   "start": 6.18,
+   "end": 6.244
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.26,
+   "end": 6.644
+  },
+  {
+   "word": "de",
+   "start": 6.671,
+   "end": 6.724
+  },
+  {
+   "word": "caféine",
+   "start": 6.788,
+   "end": 7.364
+  },
+  {
+   "word": "plus",
+   "start": 7.412,
+   "end": 7.604
+  },
+  {
+   "word": "qu'un",
+   "start": 7.631,
+   "end": 7.924
+  },
+  {
+   "word": "expresso",
+   "start": 7.954,
+   "end": 8.324
+  },
+  {
+   "word": "avec",
+   "start": 8.863,
+   "end": 8.884
+  },
+  {
+   "word": "de",
+   "start": 8.937,
+   "end": 9.044
+  },
+  {
+   "word": "la",
+   "start": 9.071,
+   "end": 9.124
+  },
+  {
+   "word": "elle-théanine",
+   "start": 9.172,
+   "end": 9.844
+  },
+  {
+   "word": "et",
+   "start": 9.897,
+   "end": 10.004
+  },
+  {
+   "word": "des",
+   "start": 10.044,
+   "end": 10.164
+  },
+  {
+   "word": "vitamines",
+   "start": 10.204,
+   "end": 10.564
+  },
+  {
+   "word": "B",
+   "start": 10.644,
+   "end": 10.804
+  },
+  {
+   "word": "trente-six",
+   "start": 11.429,
+   "end": 11.764
+  },
+  {
+   "word": "sachets",
+   "start": 11.812,
+   "end": 12.564
+  },
+  {
+   "word": "et",
+   "start": 12.591,
+   "end": 12.644
+  },
+  {
+   "word": "regarde",
+   "start": 12.704,
+   "end": 13.044
+  },
+  {
+   "word": "ce",
+   "start": 13.097,
+   "end": 13.204
+  },
+  {
+   "word": "prix",
+   "start": 13.236,
+   "end": 13.364
+  },
+  {
+   "word": "barré",
+   "start": 13.396,
+   "end": 13.684
+  },
+  {
+   "word": "panier",
+   "start": 14.389,
+   "end": 14.564
+  },
+  {
+   "word": "orange",
+   "start": 14.621,
+   "end": 15.364
+  },
+  {
+   "word": "FONCE",
+   "start": 15.404,
+   "end": 15.844
+  }
+ ],
+ "durationSec": 15.961,
+ "model": "eleven_v3"
+}
