@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.21,
+   "end": 0.24
+  },
+  {
+   "word": "mais",
+   "start": 0.272,
+   "end": 0.4
+  },
+  {
+   "word": "allô",
+   "start": 0.44,
+   "end": 0.88
+  },
+  {
+   "word": "quarante",
+   "start": 0.912,
+   "end": 1.2
+  },
+  {
+   "word": "minutes",
+   "start": 1.25,
+   "end": 1.6
+  },
+  {
+   "word": "de",
+   "start": 1.653,
+   "end": 1.76
+  },
+  {
+   "word": "RER",
+   "start": 1.84,
+   "end": 2.16
+  },
+  {
+   "word": "bondé",
+   "start": 2.224,
+   "end": 2.56
+  },
+  {
+   "word": "avant",
+   "start": 2.6,
+   "end": 2.8
+  },
+  {
+   "word": "ta",
+   "start": 2.853,
+   "end": 2.96
+  },
+  {
+   "word": "séance",
+   "start": 3.013,
+   "end": 3.36
+  },
+  {
+   "word": "Un",
+   "start": 3.973,
+   "end": 4
+  },
+  {
+   "word": "ZAP",
+   "start": 4.08,
+   "end": 4.32
+  },
+  {
+   "word": "cerise",
+   "start": 4.38,
+   "end": 4.72
+  },
+  {
+   "word": "noire",
+   "start": 4.747,
+   "end": 5.04
+  },
+  {
+   "word": "sous",
+   "start": 5.072,
+   "end": 5.2
+  },
+  {
+   "word": "la",
+   "start": 5.227,
+   "end": 5.28
+  },
+  {
+   "word": "lèvre",
+   "start": 5.32,
+   "end": 5.6
+  },
+  {
+   "word": "pendant",
+   "start": 5.63,
+   "end": 5.84
+  },
+  {
+   "word": "le",
+   "start": 5.867,
+   "end": 5.92
+  },
+  {
+   "word": "trajet",
+   "start": 5.984,
+   "end": 6.72
+  },
+  {
+   "word": "cent",
+   "start": 6.901,
+   "end": 6.965
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.997,
+   "end": 7.485
+  },
+  {
+   "word": "de",
+   "start": 7.498,
+   "end": 7.525
+  },
+  {
+   "word": "caféine",
+   "start": 7.605,
+   "end": 8.165
+  },
+  {
+   "word": "l'énergie",
+   "start": 8.285,
+   "end": 8.805
+  },
+  {
+   "word": "qui",
+   "start": 8.845,
+   "end": 8.965
+  },
+  {
+   "word": "monte",
+   "start": 9.029,
+   "end": 9.765
+  },
+  {
+   "word": "zéro",
+   "start": 9.971,
+   "end": 10.005
+  },
+  {
+   "word": "gobelet",
+   "start": 10.085,
+   "end": 10.725
+  },
+  {
+   "word": "zéro",
+   "start": 10.765,
+   "end": 10.885
+  },
+  {
+   "word": "canette",
+   "start": 10.965,
+   "end": 11.685
+  },
+  {
+   "word": "ça",
+   "start": 11.738,
+   "end": 11.845
+  },
+  {
+   "word": "tient",
+   "start": 11.925,
+   "end": 12.085
+  },
+  {
+   "word": "dans",
+   "start": 12.117,
+   "end": 12.245
+  },
+  {
+   "word": "ta",
+   "start": 12.298,
+   "end": 12.405
+  },
+  {
+   "word": "poche",
+   "start": 12.432,
+   "end": 12.565
+  },
+  {
+   "word": "de",
+   "start": 12.592,
+   "end": 12.645
+  },
+  {
+   "word": "jogging",
+   "start": 12.705,
+   "end": 13.445
+  },
+  {
+   "word": "trente-six",
+   "start": 13.59,
+   "end": 13.845
+  },
+  {
+   "word": "sachets",
+   "start": 13.909,
+   "end": 14.565
+  },
+  {
+   "word": "et",
+   "start": 14.592,
+   "end": 14.645
+  },
+  {
+   "word": "le",
+   "start": 14.672,
+   "end": 14.725
+  },
+  {
+   "word": "prix",
+   "start": 14.789,
+   "end": 15.045
+  },
+  {
+   "word": "est",
+   "start": 15.085,
+   "end": 15.205
+  },
+  {
+   "word": "barré",
+   "start": 15.253,
+   "end": 15.525
+  },
+  {
+   "word": "en",
+   "start": 15.552,
+   "end": 15.605
+  },
+  {
+   "word": "ce",
+   "start": 15.658,
+   "end": 15.765
+  },
+  {
+   "word": "moment",
+   "start": 15.799,
+   "end": 16.405
+  },
+  {
+   "word": "panier",
+   "start": 16.615,
+   "end": 16.725
+  },
+  {
+   "word": "orange",
+   "start": 16.794,
+   "end": 17.445
+  },
+  {
+   "word": "et",
+   "start": 17.498,
+   "end": 17.605
+  },
+  {
+   "word": "descends",
+   "start": 17.653,
+   "end": 18.005
+  },
+  {
+   "word": "à",
+   "start": 18.045,
+   "end": 18.085
+  },
+  {
+   "word": "ta",
+   "start": 18.112,
+   "end": 18.165
+  },
+  {
+   "word": "station",
+   "start": 18.225,
+   "end": 18.645
+  }
+ ],
+ "durationSec": 18.756,
+ "model": "eleven_v3"
+}
