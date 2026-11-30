@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Arrête",
+   "start": 0.275,
+   "end": 0.48
+  },
+  {
+   "word": "tout",
+   "start": 0.512,
+   "end": 0.96
+  },
+  {
+   "word": "tu",
+   "start": 0.987,
+   "end": 1.04
+  },
+  {
+   "word": "te",
+   "start": 1.093,
+   "end": 1.2
+  },
+  {
+   "word": "tapes",
+   "start": 1.253,
+   "end": 1.52
+  },
+  {
+   "word": "deux",
+   "start": 1.536,
+   "end": 1.6
+  },
+  {
+   "word": "cafés",
+   "start": 1.7,
+   "end": 2.12
+  },
+  {
+   "word": "avant",
+   "start": 2.14,
+   "end": 2.24
+  },
+  {
+   "word": "chaque",
+   "start": 2.263,
+   "end": 2.4
+  },
+  {
+   "word": "séance",
+   "start": 2.453,
+   "end": 2.88
+  },
+  {
+   "word": "Un",
+   "start": 3.893,
+   "end": 3.936
+  },
+  {
+   "word": "seul",
+   "start": 3.949,
+   "end": 4
+  },
+  {
+   "word": "ZAP",
+   "start": 4.08,
+   "end": 4.32
+  },
+  {
+   "word": "menthe",
+   "start": 4.352,
+   "end": 4.56
+  },
+  {
+   "word": "verte",
+   "start": 4.613,
+   "end": 4.96
+  },
+  {
+   "word": "cent",
+   "start": 5.04,
+   "end": 5.36
+  },
+  {
+   "word": "cinquante",
+   "start": 5.4,
+   "end": 5.76
+  },
+  {
+   "word": "milligrammes",
+   "start": 5.792,
+   "end": 6.32
+  },
+  {
+   "word": "sous",
+   "start": 6.869,
+   "end": 6.88
+  },
+  {
+   "word": "la",
+   "start": 6.933,
+   "end": 7.04
+  },
+  {
+   "word": "lèvre",
+   "start": 7.08,
+   "end": 7.36
+  },
+  {
+   "word": "zéro",
+   "start": 7.6,
+   "end": 8
+  },
+  {
+   "word": "tasse",
+   "start": 8.08,
+   "end": 8.48
+  },
+  {
+   "word": "direct",
+   "start": 8.594,
+   "end": 9.28
+  },
+  {
+   "word": "dans",
+   "start": 9.328,
+   "end": 9.52
+  },
+  {
+   "word": "ton",
+   "start": 9.54,
+   "end": 9.6
+  },
+  {
+   "word": "sac",
+   "start": 9.66,
+   "end": 9.84
+  },
+  {
+   "word": "de",
+   "start": 9.867,
+   "end": 9.92
+  },
+  {
+   "word": "salle",
+   "start": 9.973,
+   "end": 10.64
+  },
+  {
+   "word": "goût",
+   "start": 10.787,
+   "end": 10.88
+  },
+  {
+   "word": "menthe",
+   "start": 10.896,
+   "end": 11.04
+  },
+  {
+   "word": "verte",
+   "start": 11.107,
+   "end": 11.76
+  },
+  {
+   "word": "avec",
+   "start": 11.824,
+   "end": 12.08
+  },
+  {
+   "word": "de",
+   "start": 12.133,
+   "end": 12.24
+  },
+  {
+   "word": "la",
+   "start": 12.267,
+   "end": 12.32
+  },
+  {
+   "word": "elle-théanine",
+   "start": 12.384,
+   "end": 13.2
+  },
+  {
+   "word": "et",
+   "start": 13.253,
+   "end": 13.36
+  },
+  {
+   "word": "des",
+   "start": 13.38,
+   "end": 13.44
+  },
+  {
+   "word": "vitamines",
+   "start": 13.5,
+   "end": 13.92
+  },
+  {
+   "word": "B",
+   "start": 14,
+   "end": 14.64
+  },
+  {
+   "word": "deux",
+   "start": 14.742,
+   "end": 14.806
+  },
+  {
+   "word": "boîtes",
+   "start": 14.859,
+   "end": 15.126
+  },
+  {
+   "word": "de",
+   "start": 15.153,
+   "end": 15.206
+  },
+  {
+   "word": "dix-huit",
+   "start": 15.246,
+   "end": 15.926
+  },
+  {
+   "word": "et",
+   "start": 15.953,
+   "end": 16.006
+  },
+  {
+   "word": "le",
+   "start": 16.033,
+   "end": 16.086
+  },
+  {
+   "word": "prix",
+   "start": 16.15,
+   "end": 16.406
+  },
+  {
+   "word": "est",
+   "start": 16.446,
+   "end": 16.566
+  },
+  {
+   "word": "barré",
+   "start": 16.598,
+   "end": 17.366
+  },
+  {
+   "word": "panier",
+   "start": 17.576,
+   "end": 17.686
+  },
+  {
+   "word": "orange",
+   "start": 17.755,
+   "end": 18.486
+  },
+  {
+   "word": "FONCE",
+   "start": 18.526,
+   "end": 19.046
+  }
+ ],
+ "durationSec": 19.409,
+ "model": "eleven_v3"
+}
