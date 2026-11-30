@@ -1,0 +1,316 @@
+{
+ "words": [
+  {
+   "word": "Arrête",
+   "start": 0.159,
+   "end": 0.333
+  },
+  {
+   "word": "de",
+   "start": 0.356,
+   "end": 0.401
+  },
+  {
+   "word": "bouffer",
+   "start": 0.418,
+   "end": 0.672
+  },
+  {
+   "word": "des",
+   "start": 0.689,
+   "end": 0.74
+  },
+  {
+   "word": "pâtes",
+   "start": 0.774,
+   "end": 0.943
+  },
+  {
+   "word": "nature",
+   "start": 1.002,
+   "end": 1.35
+  },
+  {
+   "word": "à",
+   "start": 1.452,
+   "end": 1.553
+  },
+  {
+   "word": "sept",
+   "start": 1.58,
+   "end": 1.689
+  },
+  {
+   "word": "heures",
+   "start": 1.718,
+   "end": 1.892
+  },
+  {
+   "word": "du",
+   "start": 1.915,
+   "end": 1.96
+  },
+  {
+   "word": "mat'",
+   "start": 1.994,
+   "end": 2.163
+  },
+  {
+   "word": "pour",
+   "start": 2.191,
+   "end": 2.299
+  },
+  {
+   "word": "ta",
+   "start": 2.344,
+   "end": 2.435
+  },
+  {
+   "word": "prise",
+   "start": 2.469,
+   "end": 2.638
+  },
+  {
+   "word": "de",
+   "start": 2.661,
+   "end": 2.706
+  },
+  {
+   "word": "masse",
+   "start": 2.751,
+   "end": 2.977
+  },
+  {
+   "word": "putain",
+   "start": 3.011,
+   "end": 3.316
+  },
+  {
+   "word": "La",
+   "start": 3.563,
+   "end": 3.586
+  },
+  {
+   "word": "crème",
+   "start": 3.654,
+   "end": 3.857
+  },
+  {
+   "word": "de",
+   "start": 3.902,
+   "end": 3.993
+  },
+  {
+   "word": "riz",
+   "start": 4.027,
+   "end": 4.128
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.162,
+   "end": 4.671
+  },
+  {
+   "word": "saveur",
+   "start": 4.711,
+   "end": 4.942
+  },
+  {
+   "word": "biscuit",
+   "start": 4.982,
+   "end": 5.62
+  },
+  {
+   "word": "cinquante",
+   "start": 5.814,
+   "end": 6.03
+  },
+  {
+   "word": "grammes",
+   "start": 6.064,
+   "end": 6.64
+  },
+  {
+   "word": "trente",
+   "start": 6.674,
+   "end": 6.843
+  },
+  {
+   "word": "grammes",
+   "start": 6.877,
+   "end": 7.115
+  },
+  {
+   "word": "de",
+   "start": 7.138,
+   "end": 7.182
+  },
+  {
+   "word": "whey",
+   "start": 7.216,
+   "end": 7.793
+  },
+  {
+   "word": "deux",
+   "start": 7.806,
+   "end": 7.86
+  },
+  {
+   "word": "cents",
+   "start": 7.883,
+   "end": 7.996
+  },
+  {
+   "word": "millilitres",
+   "start": 8.037,
+   "end": 8.471
+  },
+  {
+   "word": "de",
+   "start": 8.493,
+   "end": 8.538
+  },
+  {
+   "word": "lait",
+   "start": 8.583,
+   "end": 9.013
+  },
+  {
+   "word": "à",
+   "start": 9.081,
+   "end": 9.149
+  },
+  {
+   "word": "feu",
+   "start": 9.182,
+   "end": 9.284
+  },
+  {
+   "word": "doux",
+   "start": 9.318,
+   "end": 9.894
+  },
+  {
+   "word": "vingt-trois",
+   "start": 10.01,
+   "end": 10.369
+  },
+  {
+   "word": "grammes",
+   "start": 10.392,
+   "end": 10.572
+  },
+  {
+   "word": "de",
+   "start": 10.595,
+   "end": 10.64
+  },
+  {
+   "word": "glucides",
+   "start": 10.681,
+   "end": 10.979
+  },
+  {
+   "word": "par",
+   "start": 11.013,
+   "end": 11.115
+  },
+  {
+   "word": "dose",
+   "start": 11.182,
+   "end": 11.521
+  },
+  {
+   "word": "et",
+   "start": 11.576,
+   "end": 11.669
+  },
+  {
+   "word": "zéro",
+   "start": 11.771,
+   "end": 12.076
+  },
+  {
+   "word": "sucre",
+   "start": 12.144,
+   "end": 12.754
+  },
+  {
+   "word": "deux",
+   "start": 12.944,
+   "end": 12.957
+  },
+  {
+   "word": "kilos",
+   "start": 13.008,
+   "end": 13.635
+  },
+  {
+   "word": "soixante-six",
+   "start": 13.658,
+   "end": 14.042
+  },
+  {
+   "word": "doses",
+   "start": 14.087,
+   "end": 14.517
+  },
+  {
+   "word": "avec",
+   "start": 14.557,
+   "end": 14.72
+  },
+  {
+   "word": "une",
+   "start": 14.754,
+   "end": 14.855
+  },
+  {
+   "word": "réduction",
+   "start": 14.9,
+   "end": 15.262
+  },
+  {
+   "word": "dessus",
+   "start": 15.303,
+   "end": 15.94
+  },
+  {
+   "word": "panier",
+   "start": 16.068,
+   "end": 16.254
+  },
+  {
+   "word": "orange",
+   "start": 16.302,
+   "end": 16.864
+  },
+  {
+   "word": "et",
+   "start": 16.909,
+   "end": 17.0
+  },
+  {
+   "word": "range",
+   "start": 17.057,
+   "end": 17.339
+  },
+  {
+   "word": "tes",
+   "start": 17.373,
+   "end": 17.474
+  },
+  {
+   "word": "pâtes",
+   "start": 17.508,
+   "end": 17.746
+  }
+ ],
+ "durationSec": 17.92,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}

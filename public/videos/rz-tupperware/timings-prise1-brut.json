@@ -1,0 +1,276 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.56
+  },
+  {
+   "word": "ton",
+   "start": 0.66,
+   "end": 0.96
+  },
+  {
+   "word": "petit-déj",
+   "start": 1,
+   "end": 1.44
+  },
+  {
+   "word": "de",
+   "start": 1.467,
+   "end": 1.52
+  },
+  {
+   "word": "prise",
+   "start": 1.573,
+   "end": 1.84
+  },
+  {
+   "word": "de",
+   "start": 1.867,
+   "end": 1.92
+  },
+  {
+   "word": "masse",
+   "start": 1.973,
+   "end": 2.48
+  },
+  {
+   "word": "c'est",
+   "start": 2.52,
+   "end": 2.64
+  },
+  {
+   "word": "du",
+   "start": 2.667,
+   "end": 2.72
+  },
+  {
+   "word": "riz",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "word": "froid",
+   "start": 3,
+   "end": 3.2
+  },
+  {
+   "word": "dans",
+   "start": 3.232,
+   "end": 3.36
+  },
+  {
+   "word": "un",
+   "start": 3.387,
+   "end": 3.44
+  },
+  {
+   "word": "Tupperware",
+   "start": 3.52,
+   "end": 4.16
+  },
+  {
+   "word": "Frérot",
+   "start": 5.253,
+   "end": 5.92
+  },
+  {
+   "word": "la",
+   "start": 6.053,
+   "end": 6.32
+  },
+  {
+   "word": "crème",
+   "start": 6.373,
+   "end": 6.56
+  },
+  {
+   "word": "de",
+   "start": 6.613,
+   "end": 6.72
+  },
+  {
+   "word": "riz",
+   "start": 6.76,
+   "end": 6.96
+  },
+  {
+   "word": "ça",
+   "start": 6.987,
+   "end": 7.04
+  },
+  {
+   "word": "existe",
+   "start": 7.12,
+   "end": 8
+  },
+  {
+   "word": "Nutrimea",
+   "start": 8.146,
+   "end": 8.806
+  },
+  {
+   "word": "saveur",
+   "start": 8.854,
+   "end": 9.126
+  },
+  {
+   "word": "biscuit",
+   "start": 9.19,
+   "end": 9.686
+  },
+  {
+   "word": "avec",
+   "start": 9.798,
+   "end": 10.246
+  },
+  {
+   "word": "ta",
+   "start": 10.299,
+   "end": 10.406
+  },
+  {
+   "word": "whey",
+   "start": 10.466,
+   "end": 10.726
+  },
+  {
+   "word": "et",
+   "start": 10.779,
+   "end": 10.886
+  },
+  {
+   "word": "ton",
+   "start": 10.946,
+   "end": 11.126
+  },
+  {
+   "word": "lait",
+   "start": 11.153,
+   "end": 11.366
+  },
+  {
+   "word": "cent",
+   "start": 11.939,
+   "end": 11.943
+  },
+  {
+   "word": "six",
+   "start": 12.002,
+   "end": 12.182
+  },
+  {
+   "word": "calories",
+   "start": 12.235,
+   "end": 12.662
+  },
+  {
+   "word": "et",
+   "start": 12.769,
+   "end": 12.982
+  },
+  {
+   "word": "vingt-trois",
+   "start": 13.022,
+   "end": 13.422
+  },
+  {
+   "word": "grammes",
+   "start": 13.442,
+   "end": 13.622
+  },
+  {
+   "word": "de",
+   "start": 13.675,
+   "end": 13.782
+  },
+  {
+   "word": "glucides",
+   "start": 13.814,
+   "end": 14.022
+  },
+  {
+   "word": "par",
+   "start": 14.062,
+   "end": 14.182
+  },
+  {
+   "word": "dose",
+   "start": 14.246,
+   "end": 14.982
+  },
+  {
+   "word": "et",
+   "start": 15.051,
+   "end": 15.062
+  },
+  {
+   "word": "le",
+   "start": 15.089,
+   "end": 15.142
+  },
+  {
+   "word": "prix",
+   "start": 15.206,
+   "end": 15.462
+  },
+  {
+   "word": "est",
+   "start": 15.542,
+   "end": 15.782
+  },
+  {
+   "word": "barré",
+   "start": 15.83,
+   "end": 16.182
+  },
+  {
+   "word": "en",
+   "start": 16.209,
+   "end": 16.262
+  },
+  {
+   "word": "ce",
+   "start": 16.289,
+   "end": 16.342
+  },
+  {
+   "word": "moment",
+   "start": 16.376,
+   "end": 16.902
+  },
+  {
+   "word": "panier",
+   "start": 17.112,
+   "end": 17.302
+  },
+  {
+   "word": "orange",
+   "start": 17.359,
+   "end": 18.022
+  },
+  {
+   "word": "et",
+   "start": 18.049,
+   "end": 18.102
+  },
+  {
+   "word": "jette",
+   "start": 18.222,
+   "end": 18.502
+  },
+  {
+   "word": "ton",
+   "start": 18.542,
+   "end": 18.662
+  },
+  {
+   "word": "Tupperware",
+   "start": 18.702,
+   "end": 19.222
+  }
+ ],
+ "durationSec": 19.566,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,261 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.075,
+   "end": 0.965
+  },
+  {
+   "word": "t'as",
+   "start": 0.999,
+   "end": 1.101
+  },
+  {
+   "word": "vu",
+   "start": 1.146,
+   "end": 1.236
+  },
+  {
+   "word": "le",
+   "start": 1.259,
+   "end": 1.304
+  },
+  {
+   "word": "prix",
+   "start": 1.345,
+   "end": 1.508
+  },
+  {
+   "word": "de",
+   "start": 1.53,
+   "end": 1.575
+  },
+  {
+   "word": "la",
+   "start": 1.598,
+   "end": 1.643
+  },
+  {
+   "word": "dose",
+   "start": 1.684,
+   "end": 1.846
+  },
+  {
+   "word": "de",
+   "start": 1.869,
+   "end": 1.914
+  },
+  {
+   "word": "crème",
+   "start": 1.959,
+   "end": 2.118
+  },
+  {
+   "word": "de",
+   "start": 2.163,
+   "end": 2.253
+  },
+  {
+   "word": "riz",
+   "start": 2.287,
+   "end": 2.457
+  },
+  {
+   "word": "Nutrimea",
+   "start": 2.758,
+   "end": 3.195
+  },
+  {
+   "word": "saveur",
+   "start": 3.236,
+   "end": 3.467
+  },
+  {
+   "word": "biscuit",
+   "start": 3.521,
+   "end": 4.009
+  },
+  {
+   "word": "deux",
+   "start": 4.023,
+   "end": 4.077
+  },
+  {
+   "word": "kilos",
+   "start": 4.145,
+   "end": 4.755
+  },
+  {
+   "word": "soixante-six",
+   "start": 4.8,
+   "end": 5.229
+  },
+  {
+   "word": "doses",
+   "start": 5.286,
+   "end": 5.84
+  },
+  {
+   "word": "et",
+   "start": 5.945,
+   "end": 6.013
+  },
+  {
+   "word": "en",
+   "start": 6.047,
+   "end": 6.115
+  },
+  {
+   "word": "plus",
+   "start": 6.156,
+   "end": 6.386
+  },
+  {
+   "word": "le",
+   "start": 6.409,
+   "end": 6.454
+  },
+  {
+   "word": "prix",
+   "start": 6.495,
+   "end": 6.657
+  },
+  {
+   "word": "est",
+   "start": 6.691,
+   "end": 6.793
+  },
+  {
+   "word": "barré",
+   "start": 6.834,
+   "end": 7.132
+  },
+  {
+   "word": "regarde-moi",
+   "start": 7.166,
+   "end": 7.471
+  },
+  {
+   "word": "ça",
+   "start": 7.539,
+   "end": 7.742
+  },
+  {
+   "word": "vingt-trois",
+   "start": 7.93,
+   "end": 8.308
+  },
+  {
+   "word": "grammes",
+   "start": 8.325,
+   "end": 8.478
+  },
+  {
+   "word": "de",
+   "start": 8.501,
+   "end": 8.546
+  },
+  {
+   "word": "glucides",
+   "start": 8.6,
+   "end": 8.885
+  },
+  {
+   "word": "par",
+   "start": 8.919,
+   "end": 9.02
+  },
+  {
+   "word": "dose",
+   "start": 9.074,
+   "end": 9.563
+  },
+  {
+   "word": "zéro",
+   "start": 9.63,
+   "end": 9.834
+  },
+  {
+   "word": "sucre",
+   "start": 9.902,
+   "end": 10.376
+  },
+  {
+   "word": "vegan",
+   "start": 10.444,
+   "end": 11.19
+  },
+  {
+   "word": "quatre",
+   "start": 11.364,
+   "end": 11.393
+  },
+  {
+   "word": "virgule",
+   "start": 11.427,
+   "end": 11.664
+  },
+  {
+   "word": "cinq",
+   "start": 11.698,
+   "end": 11.8
+  },
+  {
+   "word": "étoiles",
+   "start": 11.902,
+   "end": 12.478
+  },
+  {
+   "word": "presque",
+   "start": 12.519,
+   "end": 12.817
+  },
+  {
+   "word": "neuf",
+   "start": 12.862,
+   "end": 13.088
+  },
+  {
+   "word": "mille",
+   "start": 13.156,
+   "end": 13.291
+  },
+  {
+   "word": "vendus",
+   "start": 13.346,
+   "end": 14.105
+  },
+  {
+   "word": "boutique",
+   "start": 14.384,
+   "end": 14.444
+  },
+  {
+   "word": "officielle",
+   "start": 14.489,
+   "end": 14.986
+  },
+  {
+   "word": "panier",
+   "start": 15.088,
+   "end": 15.461
+  },
+  {
+   "word": "orange",
+   "start": 15.519,
+   "end": 16.139
+  },
+  {
+   "word": "FONCE",
+   "start": 16.241,
+   "end": 16.749
+  }
+ ],
+ "durationSec": 16.927,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 3
+ }
+}
