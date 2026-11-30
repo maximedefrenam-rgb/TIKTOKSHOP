@@ -2,280 +2,280 @@
  "words": [
   {
    "word": "Attends",
-   "start": 0.11,
-   "end": 0.203
+   "start": 0.129,
+   "end": 0.237
   },
   {
    "word": "attends",
-   "start": 0.237,
-   "end": 0.746
+   "start": 0.277,
+   "end": 0.871
   },
   {
    "word": "tu",
-   "start": 0.768,
-   "end": 0.813
+   "start": 0.898,
+   "end": 0.95
   },
   {
    "word": "bois",
-   "start": 0.868,
-   "end": 1.085
+   "start": 1.014,
+   "end": 1.267
   },
   {
    "word": "ton",
-   "start": 1.118,
-   "end": 1.22
+   "start": 1.307,
+   "end": 1.426
   },
   {
    "word": "café",
-   "start": 1.274,
-   "end": 1.491
+   "start": 1.489,
+   "end": 1.742
   },
   {
    "word": "en",
-   "start": 1.536,
-   "end": 1.627
+   "start": 1.795,
+   "end": 1.901
   },
   {
    "word": "conduisant",
-   "start": 1.661,
-   "end": 2.034
+   "start": 1.94,
+   "end": 2.376
   },
   {
    "word": "et",
-   "start": 2.057,
-   "end": 2.102
+   "start": 2.403,
+   "end": 2.455
   },
   {
    "word": "t'en",
-   "start": 2.135,
-   "end": 2.237
+   "start": 2.495,
+   "end": 2.614
   },
   {
    "word": "mets",
-   "start": 2.271,
-   "end": 2.441
+   "start": 2.653,
+   "end": 2.851
   },
   {
    "word": "partout",
-   "start": 2.481,
-   "end": 2.712
+   "start": 2.899,
+   "end": 3.168
   },
   {
    "word": "dans",
-   "start": 2.739,
-   "end": 2.847
+   "start": 3.2,
+   "end": 3.327
   },
   {
    "word": "ta",
-   "start": 2.892,
-   "end": 2.983
+   "start": 3.379,
+   "end": 3.485
   },
   {
    "word": "caisse",
-   "start": 3.006,
-   "end": 3.254
+   "start": 3.512,
+   "end": 3.802
   },
   {
    "word": "ZAP",
-   "start": 3.431,
-   "end": 3.575
+   "start": 4.008,
+   "end": 4.177
   },
   {
    "word": "cerise",
-   "start": 3.609,
-   "end": 3.846
+   "start": 4.216,
+   "end": 4.494
   },
   {
    "word": "noire",
-   "start": 3.891,
-   "end": 4.321
+   "start": 4.546,
+   "end": 5.048
   },
   {
    "word": "un",
-   "start": 4.344,
-   "end": 4.389
+   "start": 5.075,
+   "end": 5.127
   },
   {
    "word": "sachet",
-   "start": 4.443,
-   "end": 4.999
+   "start": 5.191,
+   "end": 5.84
   },
   {
    "word": "zéro",
-   "start": 5.066,
-   "end": 5.202
+   "start": 5.919,
+   "end": 6.078
   },
   {
    "word": "gobelet",
-   "start": 5.27,
-   "end": 5.812
+   "start": 6.157,
+   "end": 6.791
   },
   {
    "word": "zéro",
-   "start": 5.88,
-   "end": 6.016
+   "start": 6.87,
+   "end": 7.028
   },
   {
    "word": "tache",
-   "start": 6.083,
-   "end": 6.694
+   "start": 7.107,
+   "end": 7.82
   },
   {
    "word": "cent",
-   "start": 6.816,
-   "end": 6.829
+   "start": 7.963,
+   "end": 7.979
   },
   {
    "word": "milligrammes",
-   "start": 6.856,
-   "end": 7.236
+   "start": 8.01,
+   "end": 8.454
   },
   {
    "word": "de",
-   "start": 7.259,
-   "end": 7.304
+   "start": 8.481,
+   "end": 8.533
   },
   {
    "word": "caféine",
-   "start": 7.372,
-   "end": 7.914
+   "start": 8.612,
+   "end": 9.246
   },
   {
    "word": "et",
-   "start": 7.959,
-   "end": 8.05
+   "start": 9.298,
+   "end": 9.404
   },
   {
    "word": "un",
-   "start": 8.072,
-   "end": 8.117
+   "start": 9.431,
+   "end": 9.484
   },
   {
    "word": "expresso",
-   "start": 8.168,
-   "end": 8.795
+   "start": 9.543,
+   "end": 10.276
   },
   {
    "word": "c'est",
-   "start": 8.829,
-   "end": 8.999
+   "start": 10.315,
+   "end": 10.513
   },
   {
    "word": "environ",
-   "start": 9.033,
-   "end": 9.27
+   "start": 10.553,
+   "end": 10.83
   },
   {
    "word": "quatre-vingts",
-   "start": 9.299,
-   "end": 9.88
+   "start": 10.864,
+   "end": 11.543
   },
   {
    "word": "goût",
-   "start": 10.135,
-   "end": 10.151
+   "start": 11.841,
+   "end": 11.86
   },
   {
    "word": "cerise",
-   "start": 10.202,
-   "end": 10.49
+   "start": 11.919,
+   "end": 12.256
   },
   {
    "word": "noire",
-   "start": 10.535,
-   "end": 10.829
+   "start": 12.308,
+   "end": 12.652
   },
   {
    "word": "discret",
-   "start": 10.914,
-   "end": 11.711
-  },
-  {
-   "word": "dans",
-   "start": 11.751,
-   "end": 11.914
-  },
-  {
-   "word": "ta",
-   "start": 11.959,
-   "end": 12.05
-  },
-  {
-   "word": "poche",
-   "start": 12.094,
-   "end": 12.727
-  },
-  {
-   "word": "trente-six",
-   "start": 12.817,
-   "end": 13.139
-  },
-  {
-   "word": "sachets",
-   "start": 13.18,
+   "start": 12.751,
    "end": 13.682
   },
   {
+   "word": "dans",
+   "start": 13.729,
+   "end": 13.919
+  },
+  {
+   "word": "ta",
+   "start": 13.972,
+   "end": 14.078
+  },
+  {
+   "word": "poche",
+   "start": 14.13,
+   "end": 14.87
+  },
+  {
+   "word": "trente-six",
+   "start": 14.975,
+   "end": 15.351
+  },
+  {
+   "word": "sachets",
+   "start": 15.398,
+   "end": 15.985
+  },
+  {
    "word": "et",
-   "start": 13.727,
-   "end": 13.817
+   "start": 16.037,
+   "end": 16.143
   },
   {
    "word": "le",
-   "start": 13.84,
-   "end": 13.885
+   "start": 16.17,
+   "end": 16.222
   },
   {
    "word": "prix",
-   "start": 13.926,
-   "end": 14.089
+   "start": 16.27,
+   "end": 16.46
   },
   {
    "word": "est",
-   "start": 14.122,
-   "end": 14.224
+   "start": 16.499,
+   "end": 16.618
   },
   {
    "word": "barré",
-   "start": 14.251,
-   "end": 14.495
+   "start": 16.65,
+   "end": 16.935
   },
   {
    "word": "en",
-   "start": 14.518,
-   "end": 14.563
+   "start": 16.962,
+   "end": 17.014
   },
   {
    "word": "ce",
-   "start": 14.586,
-   "end": 14.631
+   "start": 17.041,
+   "end": 17.094
   },
   {
    "word": "moment",
-   "start": 14.67,
-   "end": 15.309
+   "start": 17.139,
+   "end": 17.886
   },
   {
    "word": "panier",
-   "start": 15.487,
-   "end": 15.58
+   "start": 18.094,
+   "end": 18.202
   },
   {
    "word": "orange",
-   "start": 15.639,
-   "end": 16.19
+   "start": 18.271,
+   "end": 18.915
   },
   {
    "word": "FONCE",
-   "start": 16.258,
-   "end": 16.665
+   "start": 18.994,
+   "end": 19.47
   }
  ],
- "durationSec": 16.771,
+ "durationSec": 19.592,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.01,
   "cuts": 2
  }
 }

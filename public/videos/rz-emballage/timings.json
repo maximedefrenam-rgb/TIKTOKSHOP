@@ -2,280 +2,280 @@
  "words": [
   {
    "word": "J'hallucine",
-   "start": 0.115,
-   "end": 0.949
+   "start": 0.124,
+   "end": 1.018
   },
   {
    "word": "tu",
-   "start": 0.994,
-   "end": 1.085
+   "start": 1.066,
+   "end": 1.164
   },
   {
    "word": "fais",
-   "start": 1.098,
-   "end": 1.153
+   "start": 1.178,
+   "end": 1.236
   },
   {
    "word": "une",
-   "start": 1.186,
-   "end": 1.288
+   "start": 1.273,
+   "end": 1.382
   },
   {
    "word": "prise",
-   "start": 1.322,
-   "end": 1.492
+   "start": 1.418,
+   "end": 1.6
   },
   {
    "word": "de",
-   "start": 1.536,
-   "end": 1.627
+   "start": 1.648,
+   "end": 1.745
   },
   {
    "word": "masse",
-   "start": 1.672,
-   "end": 1.898
+   "start": 1.794,
+   "end": 2.036
   },
   {
    "word": "et",
-   "start": 1.943,
-   "end": 2.034
+   "start": 2.085,
+   "end": 2.182
   },
   {
    "word": "tu",
-   "start": 2.079,
-   "end": 2.169
+   "start": 2.23,
+   "end": 2.327
   },
   {
    "word": "sautes",
-   "start": 2.214,
-   "end": 2.373
+   "start": 2.375,
+   "end": 2.545
   },
   {
    "word": "le",
-   "start": 2.396,
-   "end": 2.441
+   "start": 2.57,
+   "end": 2.618
   },
   {
    "word": "petit-déj",
-   "start": 2.475,
-   "end": 2.915
+   "start": 2.655,
+   "end": 3.127
   },
   {
    "word": "Regarde",
-   "start": 3.215,
-   "end": 3.401
+   "start": 3.449,
+   "end": 3.649
   },
   {
    "word": "ce",
-   "start": 3.424,
-   "end": 3.469
+   "start": 3.673,
+   "end": 3.721
   },
   {
    "word": "qui",
-   "start": 3.486,
-   "end": 3.537
+   "start": 3.74,
+   "end": 3.794
   },
   {
    "word": "est",
-   "start": 3.554,
-   "end": 3.605
+   "start": 3.812,
+   "end": 3.867
   },
   {
    "word": "écrit",
-   "start": 3.65,
-   "end": 3.876
+   "start": 3.915,
+   "end": 4.158
   },
   {
    "word": "sur",
-   "start": 3.893,
-   "end": 3.944
+   "start": 4.176,
+   "end": 4.231
   },
   {
    "word": "l'emballage",
-   "start": 3.978,
-   "end": 4.35
+   "start": 4.267,
+   "end": 4.667
   },
   {
    "word": "prise",
-   "start": 4.547,
-   "end": 4.717
+   "start": 4.878,
+   "end": 5.06
   },
   {
    "word": "de",
-   "start": 4.739,
-   "end": 4.784
+   "start": 5.084,
+   "end": 5.132
   },
   {
    "word": "poids",
-   "start": 4.829,
-   "end": 5.123
+   "start": 5.181,
+   "end": 5.496
   },
   {
    "word": "sans",
-   "start": 5.218,
-   "end": 5.598
+   "start": 5.598,
+   "end": 6.005
   },
   {
    "word": "sucres",
-   "start": 5.649,
-   "end": 5.937
+   "start": 6.06,
+   "end": 6.369
   },
   {
    "word": "faible",
-   "start": 6.095,
-   "end": 6.479
+   "start": 6.539,
+   "end": 6.951
   },
   {
    "word": "en",
-   "start": 6.502,
-   "end": 6.547
+   "start": 6.975,
+   "end": 7.023
   },
   {
    "word": "matières",
-   "start": 6.581,
-   "end": 6.818
+   "start": 7.06,
+   "end": 7.314
   },
   {
    "word": "grasses",
-   "start": 6.852,
-   "end": 7.428
+   "start": 7.351,
+   "end": 7.969
   },
   {
    "word": "la",
-   "start": 7.617,
-   "end": 7.633
+   "start": 8.171,
+   "end": 8.188
   },
   {
    "word": "crème",
-   "start": 7.7,
-   "end": 7.972
+   "start": 8.261,
+   "end": 8.551
   },
   {
    "word": "de",
-   "start": 8.017,
-   "end": 8.107
+   "start": 8.6,
+   "end": 8.697
   },
   {
    "word": "riz",
-   "start": 8.141,
-   "end": 8.243
+   "start": 8.733,
+   "end": 8.842
   },
   {
    "word": "Nutrimea",
-   "start": 8.294,
-   "end": 8.853
+   "start": 8.897,
+   "end": 9.497
   },
   {
    "word": "saveur",
-   "start": 8.934,
-   "end": 9.328
+   "start": 9.584,
+   "end": 10.006
   },
   {
    "word": "biscuit",
-   "start": 9.382,
-   "end": 10.141
+   "start": 10.064,
+   "end": 10.879
   },
   {
    "word": "deux",
-   "start": 10.168,
-   "end": 10.277
+   "start": 10.908,
+   "end": 11.024
   },
   {
    "word": "kilos",
-   "start": 10.328,
-   "end": 11.023
+   "start": 11.079,
+   "end": 11.824
   },
   {
    "word": "soixante-six",
-   "start": 11.482,
-   "end": 12.039
+   "start": 12.317,
+   "end": 12.915
   },
   {
    "word": "doses",
-   "start": 12.096,
-   "end": 12.446
+   "start": 12.976,
+   "end": 13.351
   },
   {
    "word": "et",
-   "start": 12.521,
-   "end": 12.576
+   "start": 13.432,
+   "end": 13.491
   },
   {
    "word": "une",
-   "start": 12.593,
-   "end": 12.644
+   "start": 13.509,
+   "end": 13.564
   },
   {
    "word": "réduction",
-   "start": 12.712,
-   "end": 13.119
+   "start": 13.636,
+   "end": 14.073
   },
   {
    "word": "dessus",
-   "start": 13.159,
-   "end": 13.458
+   "start": 14.116,
+   "end": 14.436
   },
   {
    "word": "presque",
-   "start": 13.762,
-   "end": 13.925
+   "start": 14.763,
+   "end": 14.938
   },
   {
    "word": "neuf",
-   "start": 13.993,
-   "end": 14.264
+   "start": 15.011,
+   "end": 15.301
   },
   {
    "word": "mille",
-   "start": 14.332,
-   "end": 14.467
+   "start": 15.374,
+   "end": 15.52
   },
   {
    "word": "vendus",
-   "start": 14.522,
-   "end": 14.874
+   "start": 15.578,
+   "end": 15.956
   },
   {
    "word": "boutique",
-   "start": 14.957,
-   "end": 15.62
+   "start": 16.045,
+   "end": 16.756
   },
   {
    "word": "officielle",
-   "start": 15.677,
-   "end": 16.298
+   "start": 16.817,
+   "end": 17.483
   },
   {
    "word": "panier",
-   "start": 16.405,
-   "end": 16.591
+   "start": 17.598,
+   "end": 17.798
   },
   {
    "word": "orange",
-   "start": 16.65,
-   "end": 17.405
+   "start": 17.86,
+   "end": 18.67
   },
   {
    "word": "et",
-   "start": 17.45,
-   "end": 17.54
+   "start": 18.719,
+   "end": 18.816
   },
   {
    "word": "va",
-   "start": 17.631,
-   "end": 17.811
+   "start": 18.913,
+   "end": 19.107
   },
   {
    "word": "manger",
-   "start": 17.879,
-   "end": 18.083
+   "start": 19.18,
+   "end": 19.398
   }
  ],
- "durationSec": 18.181,
+ "durationSec": 19.513,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.1,
   "cuts": 5
  }
 }

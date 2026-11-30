@@ -2,285 +2,285 @@
  "words": [
   {
    "word": "Frérot",
-   "start": 0.081,
-   "end": 0.431
+   "start": 0.096,
+   "end": 0.509
   },
   {
    "word": "vingt",
-   "start": 0.465,
-   "end": 0.567
+   "start": 0.549,
+   "end": 0.669
   },
   {
    "word": "minutes",
-   "start": 0.601,
-   "end": 0.838
+   "start": 0.709,
+   "end": 0.989
   },
   {
    "word": "de",
-   "start": 0.861,
-   "end": 0.906
+   "start": 1.016,
+   "end": 1.069
   },
   {
    "word": "queue",
-   "start": 0.94,
-   "end": 1.109
+   "start": 1.109,
+   "end": 1.309
   },
   {
    "word": "au",
-   "start": 1.132,
-   "end": 1.177
+   "start": 1.336,
+   "end": 1.389
   },
   {
    "word": "café",
-   "start": 1.231,
-   "end": 1.448
+   "start": 1.453,
+   "end": 1.709
   },
   {
    "word": "de",
-   "start": 1.471,
-   "end": 1.516
+   "start": 1.736,
+   "end": 1.789
   },
   {
    "word": "la",
-   "start": 1.539,
-   "end": 1.584
+   "start": 1.816,
+   "end": 1.869
   },
   {
    "word": "fac",
-   "start": 1.652,
-   "end": 1.957
+   "start": 1.949,
+   "end": 2.309
   },
   {
    "word": "sérieux",
-   "start": 1.974,
-   "end": 2.126
+   "start": 2.329,
+   "end": 2.509
   },
   {
    "word": "Moi",
-   "start": 2.339,
-   "end": 2.418
+   "start": 2.76,
+   "end": 2.853
   },
   {
    "word": "j'ai",
-   "start": 2.452,
-   "end": 2.553
+   "start": 2.893,
+   "end": 3.013
   },
   {
    "word": "un",
-   "start": 2.576,
-   "end": 2.621
+   "start": 3.04,
+   "end": 3.093
   },
   {
    "word": "ZAP",
-   "start": 2.689,
-   "end": 2.892
+   "start": 3.173,
+   "end": 3.413
   },
   {
    "word": "cerise",
-   "start": 2.926,
-   "end": 3.164
+   "start": 3.453,
+   "end": 3.733
   },
   {
    "word": "noire",
-   "start": 3.208,
-   "end": 3.435
+   "start": 3.786,
+   "end": 4.053
   },
   {
    "word": "dans",
-   "start": 3.448,
-   "end": 3.503
+   "start": 4.069,
+   "end": 4.133
   },
   {
    "word": "la",
-   "start": 3.525,
-   "end": 3.57
+   "start": 4.16,
+   "end": 4.213
   },
   {
    "word": "poche",
-   "start": 3.638,
-   "end": 4.248
+   "start": 4.293,
+   "end": 5.013
   },
   {
    "word": "cent",
-   "start": 4.438,
-   "end": 4.452
+   "start": 5.237,
+   "end": 5.253
   },
   {
    "word": "milligrammes",
-   "start": 4.492,
-   "end": 4.926
+   "start": 5.301,
+   "end": 5.813
   },
   {
    "word": "de",
-   "start": 4.949,
-   "end": 4.994
+   "start": 5.84,
+   "end": 5.893
   },
   {
    "word": "caféine",
-   "start": 5.048,
-   "end": 5.536
+   "start": 5.957,
+   "end": 6.533
   },
   {
    "word": "sous",
-   "start": 5.591,
-   "end": 5.808
+   "start": 6.597,
+   "end": 6.853
   },
   {
    "word": "la",
-   "start": 5.83,
-   "end": 5.875
+   "start": 6.88,
+   "end": 6.933
   },
   {
    "word": "lèvre",
-   "start": 5.909,
-   "end": 6.486
+   "start": 6.973,
+   "end": 7.653
   },
   {
    "word": "zéro",
-   "start": 6.553,
-   "end": 6.757
+   "start": 7.733,
+   "end": 7.973
   },
   {
    "word": "tasse",
-   "start": 6.825,
-   "end": 7.231
+   "start": 8.053,
+   "end": 8.533
   },
   {
    "word": "elle-théanine",
-   "start": 7.387,
-   "end": 8.015
+   "start": 8.717,
+   "end": 9.458
   },
   {
    "word": "et",
-   "start": 8.083,
-   "end": 8.219
+   "start": 9.538,
+   "end": 9.698
   },
   {
    "word": "vitamines",
-   "start": 8.27,
-   "end": 8.693
+   "start": 9.758,
+   "end": 10.258
   },
   {
    "word": "B",
-   "start": 8.795,
-   "end": 9.1
+   "start": 10.378,
+   "end": 10.738
   },
   {
    "word": "goût",
-   "start": 9.168,
-   "end": 9.371
+   "start": 10.818,
+   "end": 11.058
   },
   {
    "word": "cerise",
-   "start": 9.422,
-   "end": 9.71
+   "start": 11.118,
+   "end": 11.458
   },
   {
    "word": "noire",
-   "start": 9.755,
-   "end": 10.117
+   "start": 11.511,
+   "end": 11.938
   },
   {
    "word": "fabriqué",
-   "start": 10.236,
-   "end": 10.795
+   "start": 12.078,
+   "end": 12.738
   },
   {
    "word": "en",
-   "start": 10.84,
-   "end": 10.931
+   "start": 12.791,
+   "end": 12.898
   },
   {
    "word": "Suède",
-   "start": 10.976,
-   "end": 11.575
+   "start": 12.951,
+   "end": 13.658
   },
   {
    "word": "deux",
-   "start": 11.934,
-   "end": 11.948
+   "start": 14.082,
+   "end": 14.098
   },
   {
    "word": "boîtes",
-   "start": 11.992,
-   "end": 12.219
+   "start": 14.151,
+   "end": 14.418
   },
   {
    "word": "de",
-   "start": 12.242,
-   "end": 12.287
+   "start": 14.445,
+   "end": 14.498
   },
   {
    "word": "dix-huit",
-   "start": 12.32,
-   "end": 12.897
+   "start": 14.538,
+   "end": 15.218
   },
   {
    "word": "et",
-   "start": 12.92,
-   "end": 12.964
+   "start": 15.245,
+   "end": 15.298
   },
   {
    "word": "une",
-   "start": 12.998,
-   "end": 13.1
+   "start": 15.338,
+   "end": 15.458
   },
   {
    "word": "vraie",
-   "start": 13.134,
-   "end": 13.303
+   "start": 15.498,
+   "end": 15.698
   },
   {
    "word": "réduction",
-   "start": 13.326,
-   "end": 13.642
+   "start": 15.725,
+   "end": 16.098
   },
   {
    "word": "dessus",
-   "start": 13.67,
-   "end": 14.253
+   "start": 16.13,
+   "end": 16.818
   },
   {
    "word": "panier",
-   "start": 14.368,
-   "end": 14.524
+   "start": 16.954,
+   "end": 17.138
   },
   {
    "word": "orange",
-   "start": 14.572,
-   "end": 14.931
+   "start": 17.195,
+   "end": 17.618
   },
   {
    "word": "et",
-   "start": 14.998,
-   "end": 15.104
+   "start": 17.698,
+   "end": 17.822
   },
   {
    "word": "sors",
-   "start": 15.171,
-   "end": 15.375
+   "start": 17.902,
+   "end": 18.142
   },
   {
    "word": "de",
-   "start": 15.398,
-   "end": 15.443
+   "start": 18.169,
+   "end": 18.222
   },
   {
    "word": "la",
-   "start": 15.466,
-   "end": 15.51
+   "start": 18.249,
+   "end": 18.302
   },
   {
    "word": "queue",
-   "start": 15.544,
-   "end": 15.714
+   "start": 18.342,
+   "end": 18.542
   }
  ],
- "durationSec": 15.83,
+ "durationSec": 18.651,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.0,
   "cuts": 4
  }
 }

@@ -1,0 +1,271 @@
+{
+ "words": [
+  {
+   "word": "C'est",
+   "start": 0.092,
+   "end": 0.182
+  },
+  {
+   "word": "une",
+   "start": 0.222,
+   "end": 0.342
+  },
+  {
+   "word": "blague",
+   "start": 0.395,
+   "end": 0.662
+  },
+  {
+   "word": "Crème",
+   "start": 0.863,
+   "end": 1.342
+  },
+  {
+   "word": "sérum",
+   "start": 1.475,
+   "end": 2.302
+  },
+  {
+   "word": "masque",
+   "start": 2.362,
+   "end": 2.862
+  },
+  {
+   "word": "et",
+   "start": 2.915,
+   "end": 3.022
+  },
+  {
+   "word": "toujours",
+   "start": 3.058,
+   "end": 3.342
+  },
+  {
+   "word": "le",
+   "start": 3.369,
+   "end": 3.422
+  },
+  {
+   "word": "teint",
+   "start": 3.475,
+   "end": 3.662
+  },
+  {
+   "word": "gris",
+   "start": 3.71,
+   "end": 3.902
+  },
+  {
+   "word": "Ajoute",
+   "start": 4.146,
+   "end": 4.324
+  },
+  {
+   "word": "UNE",
+   "start": 4.484,
+   "end": 4.724
+  },
+  {
+   "word": "gélule",
+   "start": 4.764,
+   "end": 5.044
+  },
+  {
+   "word": "par",
+   "start": 5.084,
+   "end": 5.204
+  },
+  {
+   "word": "jour",
+   "start": 5.284,
+   "end": 5.764
+  },
+  {
+   "word": "autobronzant",
+   "start": 6.051,
+   "end": 6.404
+  },
+  {
+   "word": "Vitavea",
+   "start": 6.464,
+   "end": 7.364
+  },
+  {
+   "word": "hâle",
+   "start": 7.444,
+   "end": 7.684
+  },
+  {
+   "word": "naturel",
+   "start": 7.753,
+   "end": 8.244
+  },
+  {
+   "word": "et",
+   "start": 8.271,
+   "end": 8.324
+  },
+  {
+   "word": "uniforme",
+   "start": 8.394,
+   "end": 9.044
+  },
+  {
+   "word": "sans",
+   "start": 9.108,
+   "end": 9.364
+  },
+  {
+   "word": "soleil",
+   "start": 9.412,
+   "end": 9.844
+  },
+  {
+   "word": "tous",
+   "start": 9.988,
+   "end": 10.004
+  },
+  {
+   "word": "types",
+   "start": 10.044,
+   "end": 10.244
+  },
+  {
+   "word": "de",
+   "start": 10.271,
+   "end": 10.324
+  },
+  {
+   "word": "peau",
+   "start": 10.377,
+   "end": 10.924
+  },
+  {
+   "word": "produit",
+   "start": 10.959,
+   "end": 11.204
+  },
+  {
+   "word": "en",
+   "start": 11.231,
+   "end": 11.284
+  },
+  {
+   "word": "France",
+   "start": 11.341,
+   "end": 11.764
+  },
+  {
+   "word": "soixante",
+   "start": 12.074,
+   "end": 12.287
+  },
+  {
+   "word": "gélules",
+   "start": 12.367,
+   "end": 12.767
+  },
+  {
+   "word": "et",
+   "start": 12.874,
+   "end": 13.087
+  },
+  {
+   "word": "le",
+   "start": 13.114,
+   "end": 13.167
+  },
+  {
+   "word": "prix",
+   "start": 13.215,
+   "end": 13.407
+  },
+  {
+   "word": "est",
+   "start": 13.447,
+   "end": 13.567
+  },
+  {
+   "word": "barré",
+   "start": 13.599,
+   "end": 14.366
+  },
+  {
+   "word": "effets",
+   "start": 14.435,
+   "end": 14.695
+  },
+  {
+   "word": "visibles",
+   "start": 14.755,
+   "end": 15.175
+  },
+  {
+   "word": "dès",
+   "start": 15.215,
+   "end": 15.335
+  },
+  {
+   "word": "le",
+   "start": 15.388,
+   "end": 15.495
+  },
+  {
+   "word": "premier",
+   "start": 15.525,
+   "end": 15.735
+  },
+  {
+   "word": "mois",
+   "start": 15.767,
+   "end": 15.895
+  },
+  {
+   "word": "de",
+   "start": 15.922,
+   "end": 15.975
+  },
+  {
+   "word": "cure",
+   "start": 16.039,
+   "end": 16.375
+  },
+  {
+   "word": "selon",
+   "start": 16.415,
+   "end": 16.615
+  },
+  {
+   "word": "la",
+   "start": 16.642,
+   "end": 16.695
+  },
+  {
+   "word": "marque",
+   "start": 16.741,
+   "end": 17.095
+  },
+  {
+   "word": "panier",
+   "start": 17.255,
+   "end": 17.43
+  },
+  {
+   "word": "orange",
+   "start": 17.487,
+   "end": 18.15
+  },
+  {
+   "word": "FONCE",
+   "start": 18.23,
+   "end": 18.71
+  }
+ ],
+ "durationSec": 18.887,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 6
+ }
+}

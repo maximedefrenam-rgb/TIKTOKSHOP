@@ -2,285 +2,285 @@
  "words": [
   {
    "word": "J'hallucine",
-   "start": 0.069,
-   "end": 0.552
+   "start": 0.081,
+   "end": 0.651
   },
   {
    "word": "trois",
-   "start": 0.643,
-   "end": 1.094
+   "start": 0.758,
+   "end": 1.291
   },
   {
    "word": "ans",
-   "start": 1.145,
-   "end": 1.298
+   "start": 1.351,
+   "end": 1.531
   },
   {
    "word": "de",
-   "start": 1.321,
-   "end": 1.365
+   "start": 1.558,
+   "end": 1.611
   },
   {
    "word": "salle",
-   "start": 1.399,
-   "end": 1.569
+   "start": 1.651,
+   "end": 1.851
   },
   {
    "word": "et",
-   "start": 1.614,
-   "end": 1.704
+   "start": 1.904,
+   "end": 2.011
   },
   {
    "word": "t'as",
-   "start": 1.738,
-   "end": 1.908
+   "start": 2.051,
+   "end": 2.251
   },
   {
    "word": "jamais",
-   "start": 1.937,
-   "end": 2.111
+   "start": 2.285,
+   "end": 2.491
   },
   {
    "word": "pris",
-   "start": 2.152,
-   "end": 2.315
+   "start": 2.539,
+   "end": 2.731
   },
   {
    "word": "de",
-   "start": 2.337,
-   "end": 2.382
+   "start": 2.758,
+   "end": 2.811
   },
   {
    "word": "créatine",
-   "start": 2.416,
-   "end": 2.789
+   "start": 2.851,
+   "end": 3.291
   },
   {
    "word": "trois",
-   "start": 3.008,
-   "end": 3.045
+   "start": 3.549,
+   "end": 3.593
   },
   {
    "word": "grammes",
-   "start": 3.079,
-   "end": 3.316
+   "start": 3.633,
+   "end": 3.913
   },
   {
    "word": "de",
-   "start": 3.339,
-   "end": 3.384
+   "start": 3.94,
+   "end": 3.993
   },
   {
    "word": "créatine",
-   "start": 3.418,
-   "end": 3.723
+   "start": 4.033,
+   "end": 4.393
   },
   {
    "word": "par",
-   "start": 3.757,
-   "end": 3.858
+   "start": 4.433,
+   "end": 4.553
   },
   {
    "word": "jour",
-   "start": 3.913,
-   "end": 4.13
+   "start": 4.617,
+   "end": 4.873
   },
   {
    "word": "augmentent",
-   "start": 4.206,
-   "end": 4.808
+   "start": 4.963,
+   "end": 5.673
   },
   {
    "word": "la",
-   "start": 4.83,
-   "end": 4.875
+   "start": 5.7,
+   "end": 5.753
   },
   {
    "word": "performance",
-   "start": 4.909,
-   "end": 5.282
+   "start": 5.793,
+   "end": 6.233
   },
   {
    "word": "physique",
-   "start": 5.313,
-   "end": 5.553
+   "start": 6.269,
+   "end": 6.553
   },
   {
    "word": "lors",
-   "start": 5.58,
-   "end": 5.689
+   "start": 6.585,
+   "end": 6.713
   },
   {
    "word": "d'exercices",
-   "start": 5.723,
-   "end": 6.231
+   "start": 6.753,
+   "end": 7.353
   },
   {
    "word": "courts",
-   "start": 6.27,
-   "end": 6.774
+   "start": 7.399,
+   "end": 7.993
   },
   {
    "word": "intenses",
-   "start": 6.825,
-   "end": 7.248
+   "start": 8.053,
+   "end": 8.553
   },
   {
    "word": "et",
-   "start": 7.339,
-   "end": 7.519
+   "start": 8.66,
+   "end": 8.873
   },
   {
    "word": "répétés",
-   "start": 7.564,
-   "end": 8.469
+   "start": 8.926,
+   "end": 9.993
   },
   {
    "word": "OstroVit",
-   "start": 8.639,
-   "end": 9.08
+   "start": 10.194,
+   "end": 10.714
   },
   {
    "word": "cent",
-   "start": 9.161,
-   "end": 9.486
+   "start": 10.81,
+   "end": 11.194
   },
   {
    "word": "doses",
-   "start": 9.531,
-   "end": 9.758
+   "start": 11.247,
+   "end": 11.514
   },
   {
    "word": "dans",
-   "start": 9.785,
-   "end": 9.893
+   "start": 11.546,
+   "end": 11.674
   },
   {
    "word": "un",
-   "start": 9.961,
-   "end": 10.097
+   "start": 11.754,
+   "end": 11.914
   },
   {
    "word": "seul",
-   "start": 10.137,
-   "end": 10.3
+   "start": 11.962,
+   "end": 12.154
   },
   {
    "word": "sachet",
-   "start": 10.341,
-   "end": 10.978
+   "start": 12.202,
+   "end": 12.954
   },
   {
    "word": "ultra",
-   "start": 11.221,
-   "end": 11.249
+   "start": 13.241,
+   "end": 13.274
   },
   {
    "word": "micronisée",
-   "start": 11.288,
-   "end": 11.791
+   "start": 13.32,
+   "end": 13.914
   },
   {
    "word": "et",
-   "start": 11.867,
-   "end": 11.873
+   "start": 14.003,
+   "end": 14.01
   },
   {
    "word": "cinq",
-   "start": 11.975,
-   "end": 12.212
+   "start": 14.13,
+   "end": 14.41
   },
   {
    "word": "goûts",
-   "start": 12.257,
-   "end": 12.392
+   "start": 14.463,
+   "end": 14.623
   },
   {
    "word": "au",
-   "start": 12.4,
-   "end": 12.415
+   "start": 14.632,
+   "end": 14.65
   },
   {
    "word": "choix",
-   "start": 12.46,
-   "end": 13.093
+   "start": 14.703,
+   "end": 15.45
   },
   {
    "word": "et",
-   "start": 13.147,
-   "end": 13.157
+   "start": 15.514,
+   "end": 15.525
   },
   {
    "word": "y",
-   "start": 13.163,
-   "end": 13.17
+   "start": 15.533,
+   "end": 15.541
   },
   {
    "word": "a",
-   "start": 13.204,
-   "end": 13.238
+   "start": 15.581,
+   "end": 15.621
   },
   {
    "word": "une",
-   "start": 13.255,
-   "end": 13.306
+   "start": 15.641,
+   "end": 15.701
   },
   {
    "word": "réduction",
-   "start": 13.329,
-   "end": 13.645
+   "start": 15.728,
+   "end": 16.101
   },
   {
    "word": "dessus",
-   "start": 13.685,
-   "end": 13.916
+   "start": 16.149,
+   "end": 16.421
   },
   {
    "word": "en",
-   "start": 13.939,
-   "end": 13.984
+   "start": 16.448,
+   "end": 16.501
   },
   {
    "word": "ce",
-   "start": 14.007,
-   "end": 14.051
+   "start": 16.528,
+   "end": 16.581
   },
   {
    "word": "moment",
-   "start": 14.08,
-   "end": 14.729
+   "start": 16.615,
+   "end": 17.381
   },
   {
    "word": "panier",
-   "start": 14.845,
-   "end": 14.933
+   "start": 17.517,
+   "end": 17.621
   },
   {
    "word": "orange",
-   "start": 14.981,
-   "end": 15.475
+   "start": 17.678,
+   "end": 18.261
   },
   {
    "word": "t'as",
-   "start": 15.509,
-   "end": 15.679
+   "start": 18.301,
+   "end": 18.501
   },
   {
    "word": "plus",
-   "start": 15.706,
-   "end": 15.814
+   "start": 18.533,
+   "end": 18.661
   },
   {
    "word": "d'excuse",
-   "start": 15.848,
-   "end": 16.221
+   "start": 18.701,
+   "end": 19.141
   }
  ],
- "durationSec": 16.483,
+ "durationSec": 19.435,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.0,
   "cuts": 5
  }
 }

@@ -1,0 +1,35 @@
+/** Lot 11 (30/11) : configs construites depuis lot11-specs.ts (blocs) + timings. */
+import {fromBlocks} from '../../src/lib/blocks';
+import {JACKETS} from '../../src/lib/variant';
+import {SPECS, PRODUCTS} from './lot11-specs';
+import t_rz_ouatte from '../../public/videos/rz-ouatte/timings.json';
+import t_rz_pates from '../../public/videos/rz-pates/timings.json';
+import t_rz_kilos from '../../public/videos/rz-kilos/timings.json';
+import t_rz_tupperware from '../../public/videos/rz-tupperware/timings.json';
+import t_rz_emballage from '../../public/videos/rz-emballage/timings.json';
+import t_zc_moule from '../../public/videos/zc-moule/timings.json';
+import t_zc_prix from '../../public/videos/zc-prix/timings.json';
+import t_zc_voiture from '../../public/videos/zc-voiture/timings.json';
+import t_zc_froid from '../../public/videos/zc-froid/timings.json';
+import t_zc_queue from '../../public/videos/zc-queue/timings.json';
+import t_zm_ouatte from '../../public/videos/zm-ouatte/timings.json';
+import t_zm_haleine from '../../public/videos/zm-haleine/timings.json';
+import t_zm_machine from '../../public/videos/zm-machine/timings.json';
+import t_zm_ski from '../../public/videos/zm-ski/timings.json';
+import t_zm_deuxcafes from '../../public/videos/zm-deuxcafes/timings.json';
+import t_cx_ouatte from '../../public/videos/cx-ouatte/timings.json';
+import t_cx_pere_noel from '../../public/videos/cx-pere-noel/timings.json';
+import t_cx_division from '../../public/videos/cx-division/timings.json';
+import t_cx_troisans from '../../public/videos/cx-troisans/timings.json';
+import t_cx_citron from '../../public/videos/cx-citron/timings.json';
+import t_vt_neons from '../../public/videos/vt-neons/timings.json';
+import t_vt_navet from '../../public/videos/vt-navet/timings.json';
+import t_vt_prix from '../../public/videos/vt-prix/timings.json';
+import t_vt_pull from '../../public/videos/vt-pull/timings.json';
+import t_vt_routine from '../../public/videos/vt-routine/timings.json';
+const T = {'rz-ouatte': t_rz_ouatte, 'rz-pates': t_rz_pates, 'rz-kilos': t_rz_kilos, 'rz-tupperware': t_rz_tupperware, 'rz-emballage': t_rz_emballage, 'zc-moule': t_zc_moule, 'zc-prix': t_zc_prix, 'zc-voiture': t_zc_voiture, 'zc-froid': t_zc_froid, 'zc-queue': t_zc_queue, 'zm-ouatte': t_zm_ouatte, 'zm-haleine': t_zm_haleine, 'zm-machine': t_zm_machine, 'zm-ski': t_zm_ski, 'zm-deuxcafes': t_zm_deuxcafes, 'cx-ouatte': t_cx_ouatte, 'cx-pere-noel': t_cx_pere_noel, 'cx-division': t_cx_division, 'cx-troisans': t_cx_troisans, 'cx-citron': t_cx_citron, 'vt-neons': t_vt_neons, 'vt-navet': t_vt_navet, 'vt-prix': t_vt_prix, 'vt-pull': t_vt_pull, 'vt-routine': t_vt_routine};
+const mk = (id: keyof typeof T) => {
+  const s = SPECS[id];
+  return fromBlocks({id, timings: T[id], ...PRODUCTS[s.p], jacket: JACKETS[s.jacket % 3], blocks: s.blocks});
+};
+export const L11 = Object.fromEntries((Object.keys(T) as (keyof typeof T)[]).map((id) => [id, mk(id)]));

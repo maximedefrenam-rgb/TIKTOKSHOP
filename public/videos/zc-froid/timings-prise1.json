@@ -2,315 +2,315 @@
  "words": [
   {
    "word": "Nan",
-   "start": 0.058,
-   "end": 0.068
+   "start": 0.068,
+   "end": 0.08
   },
   {
    "word": "mais",
-   "start": 0.095,
-   "end": 0.203
+   "start": 0.112,
+   "end": 0.24
   },
   {
    "word": "allô",
-   "start": 0.237,
-   "end": 0.542
+   "start": 0.28,
+   "end": 0.64
   },
   {
    "word": "il",
-   "start": 0.565,
-   "end": 0.61
+   "start": 0.667,
+   "end": 0.72
   },
   {
    "word": "fait",
-   "start": 0.651,
-   "end": 0.814
+   "start": 0.768,
+   "end": 0.96
   },
   {
    "word": "moins",
-   "start": 0.847,
-   "end": 1.017
+   "start": 1.0,
+   "end": 1.2
   },
   {
    "word": "deux",
-   "start": 1.044,
-   "end": 1.153
+   "start": 1.232,
+   "end": 1.36
   },
   {
    "word": "dehors",
-   "start": 1.197,
-   "end": 1.424
+   "start": 1.413,
+   "end": 1.68
   },
   {
    "word": "et",
-   "start": 1.447,
-   "end": 1.492
+   "start": 1.707,
+   "end": 1.76
   },
   {
    "word": "faut",
-   "start": 1.532,
-   "end": 1.695
+   "start": 1.808,
+   "end": 2.0
   },
   {
    "word": "aller",
-   "start": 1.718,
-   "end": 1.831
+   "start": 2.027,
+   "end": 2.16
   },
   {
    "word": "à",
-   "start": 1.864,
-   "end": 1.898
+   "start": 2.2,
+   "end": 2.24
   },
   {
    "word": "la",
-   "start": 1.921,
-   "end": 1.966
+   "start": 2.267,
+   "end": 2.32
   },
   {
    "word": "salle",
-   "start": 2.023,
-   "end": 2.305
+   "start": 2.387,
+   "end": 2.72
   },
   {
    "word": "Un",
-   "start": 2.484,
-   "end": 2.515
+   "start": 2.931,
+   "end": 2.967
   },
   {
    "word": "ZAP",
-   "start": 2.582,
-   "end": 2.786
+   "start": 3.047,
+   "end": 3.287
   },
   {
    "word": "cerise",
-   "start": 2.82,
-   "end": 3.057
+   "start": 3.327,
+   "end": 3.607
   },
   {
    "word": "noire",
-   "start": 3.08,
-   "end": 3.26
+   "start": 3.634,
+   "end": 3.847
   },
   {
    "word": "avant",
-   "start": 3.283,
-   "end": 3.396
+   "start": 3.874,
+   "end": 4.007
   },
   {
    "word": "de",
-   "start": 3.419,
-   "end": 3.464
+   "start": 4.034,
+   "end": 4.087
   },
   {
    "word": "sortir",
-   "start": 3.505,
-   "end": 3.871
-  },
-  {
-   "word": "cent",
-   "start": 4.147,
-   "end": 4.16
-  },
-  {
-   "word": "milligrammes",
-   "start": 4.201,
+   "start": 4.135,
    "end": 4.567
   },
   {
+   "word": "cent",
+   "start": 4.893,
+   "end": 4.909
+  },
+  {
+   "word": "milligrammes",
+   "start": 4.957,
+   "end": 5.389
+  },
+  {
    "word": "de",
-   "start": 4.59,
-   "end": 4.635
+   "start": 5.416,
+   "end": 5.469
   },
   {
    "word": "caféine",
-   "start": 4.703,
-   "end": 5.381
+   "start": 5.549,
+   "end": 6.349
   },
   {
    "word": "l'énergie",
-   "start": 5.414,
-   "end": 5.855
+   "start": 6.389,
+   "end": 6.909
   },
   {
    "word": "qui",
-   "start": 5.872,
-   "end": 5.923
+   "start": 6.929,
+   "end": 6.989
   },
   {
    "word": "monte",
-   "start": 5.991,
-   "end": 6.533
+   "start": 7.069,
+   "end": 7.709
   },
   {
    "word": "elle-théanine",
-   "start": 6.637,
-   "end": 7.356
+   "start": 7.832,
+   "end": 8.68
   },
   {
    "word": "vitamines",
-   "start": 7.407,
-   "end": 7.763
+   "start": 8.74,
+   "end": 9.16
   },
   {
    "word": "B",
-   "start": 7.864,
-   "end": 8.034
+   "start": 9.28,
+   "end": 9.48
   },
   {
    "word": "fabriqué",
-   "start": 8.119,
-   "end": 8.576
+   "start": 9.58,
+   "end": 10.12
   },
   {
    "word": "en",
-   "start": 8.599,
-   "end": 8.644
+   "start": 10.147,
+   "end": 10.2
   },
   {
    "word": "Suède",
-   "start": 8.735,
-   "end": 9.39
+   "start": 10.307,
+   "end": 11.08
   },
   {
    "word": "pas",
-   "start": 9.45,
-   "end": 9.458
+   "start": 11.151,
+   "end": 11.16
   },
   {
    "word": "de",
-   "start": 9.481,
-   "end": 9.525
+   "start": 11.187,
+   "end": 11.24
   },
   {
    "word": "thermos",
-   "start": 9.582,
-   "end": 10.136
+   "start": 11.307,
+   "end": 11.96
   },
   {
    "word": "pas",
-   "start": 10.153,
-   "end": 10.203
+   "start": 11.98,
+   "end": 12.04
   },
   {
    "word": "de",
-   "start": 10.226,
-   "end": 10.271
+   "start": 12.067,
+   "end": 12.12
   },
   {
    "word": "shaker",
-   "start": 10.316,
-   "end": 10.746
+   "start": 12.173,
+   "end": 12.68
   },
   {
    "word": "il",
-   "start": 10.814,
-   "end": 10.93
+   "start": 12.76,
+   "end": 12.897
   },
   {
    "word": "tient",
-   "start": 10.964,
-   "end": 11.133
+   "start": 12.937,
+   "end": 13.137
   },
   {
    "word": "dans",
-   "start": 11.147,
-   "end": 11.201
+   "start": 13.153,
+   "end": 13.217
   },
   {
    "word": "la",
-   "start": 11.246,
-   "end": 11.337
+   "start": 13.27,
+   "end": 13.377
   },
   {
    "word": "poche",
-   "start": 11.382,
-   "end": 11.54
+   "start": 13.43,
+   "end": 13.617
   },
   {
    "word": "de",
-   "start": 11.585,
-   "end": 11.676
+   "start": 13.67,
+   "end": 13.777
   },
   {
    "word": "ton",
-   "start": 11.71,
-   "end": 11.811
+   "start": 13.817,
+   "end": 13.937
   },
   {
    "word": "manteau",
-   "start": 11.845,
-   "end": 12.557
+   "start": 13.977,
+   "end": 14.817
   },
   {
    "word": "trente-six",
-   "start": 12.68,
-   "end": 12.964
+   "start": 14.962,
+   "end": 15.297
   },
   {
    "word": "sachets",
-   "start": 13.005,
-   "end": 13.472
+   "start": 15.345,
+   "end": 15.897
   },
   {
    "word": "avec",
-   "start": 13.506,
-   "end": 13.642
+   "start": 15.937,
+   "end": 16.097
   },
   {
    "word": "le",
-   "start": 13.665,
-   "end": 13.71
+   "start": 16.124,
+   "end": 16.177
   },
   {
    "word": "prix",
-   "start": 13.75,
-   "end": 13.913
+   "start": 16.225,
+   "end": 16.417
   },
   {
    "word": "barré",
-   "start": 13.954,
-   "end": 14.523
+   "start": 16.465,
+   "end": 17.137
   },
   {
    "word": "panier",
-   "start": 14.681,
-   "end": 14.799
+   "start": 17.323,
+   "end": 17.463
   },
   {
    "word": "orange",
-   "start": 14.858,
-   "end": 15.274
+   "start": 17.532,
+   "end": 18.023
   },
   {
    "word": "et",
-   "start": 15.342,
-   "end": 15.444
+   "start": 18.103,
+   "end": 18.224
   },
   {
    "word": "file",
-   "start": 15.498,
-   "end": 15.715
+   "start": 18.288,
+   "end": 18.544
   },
   {
    "word": "à",
-   "start": 15.749,
-   "end": 15.783
+   "start": 18.584,
+   "end": 18.624
   },
   {
    "word": "la",
-   "start": 15.806,
-   "end": 15.85
+   "start": 18.651,
+   "end": 18.704
   },
   {
    "word": "salle",
-   "start": 15.907,
-   "end": 16.189
+   "start": 18.771,
+   "end": 19.104
   }
  ],
- "durationSec": 16.353,
+ "durationSec": 19.278,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.0,
   "cuts": 4
  }
 }

@@ -2,300 +2,300 @@
  "words": [
   {
    "word": "Wesh",
-   "start": 0.145,
-   "end": 0.467
+   "start": 0.169,
+   "end": 0.545
   },
   {
    "word": "qui",
-   "start": 0.492,
-   "end": 0.568
+   "start": 0.575,
+   "end": 0.664
   },
   {
    "word": "a",
-   "start": 0.636,
-   "end": 0.704
+   "start": 0.743,
+   "end": 0.822
   },
   {
    "word": "validé",
-   "start": 0.738,
-   "end": 0.975
+   "start": 0.862,
+   "end": 1.139
   },
   {
    "word": "ce",
-   "start": 1.02,
-   "end": 1.111
+   "start": 1.192,
+   "end": 1.298
   },
   {
    "word": "prix",
-   "start": 1.165,
-   "end": 1.382
+   "start": 1.361,
+   "end": 1.615
   },
   {
    "word": "pour",
-   "start": 1.396,
-   "end": 1.45
+   "start": 1.63,
+   "end": 1.694
   },
   {
    "word": "un",
-   "start": 1.495,
-   "end": 1.585
+   "start": 1.746,
+   "end": 1.852
   },
   {
    "word": "sachet",
-   "start": 1.612,
-   "end": 1.789
+   "start": 1.884,
+   "end": 2.09
   },
   {
    "word": "de",
-   "start": 1.812,
-   "end": 1.857
+   "start": 2.117,
+   "end": 2.169
   },
   {
    "word": "caféine",
-   "start": 1.911,
-   "end": 2.263
+   "start": 2.232,
+   "end": 2.644
   },
   {
    "word": "ZAP",
-   "start": 2.519,
-   "end": 2.689
+   "start": 2.943,
+   "end": 3.141
   },
   {
    "word": "cerise",
-   "start": 2.723,
-   "end": 2.96
+   "start": 3.181,
+   "end": 3.458
   },
   {
    "word": "noire",
-   "start": 3.005,
-   "end": 3.435
+   "start": 3.511,
+   "end": 4.013
   },
   {
    "word": "deux",
-   "start": 3.448,
-   "end": 3.502
+   "start": 4.029,
+   "end": 4.092
   },
   {
    "word": "boîtes",
-   "start": 3.547,
-   "end": 3.706
+   "start": 4.144,
+   "end": 4.33
   },
   {
    "word": "de",
-   "start": 3.751,
-   "end": 3.841
+   "start": 4.382,
+   "end": 4.488
   },
   {
    "word": "dix-huit",
-   "start": 3.875,
-   "end": 4.407
+   "start": 4.528,
+   "end": 5.148
   },
   {
    "word": "tu",
-   "start": 4.644,
-   "end": 4.655
+   "start": 5.426,
+   "end": 5.438
   },
   {
    "word": "prends",
-   "start": 4.678,
-   "end": 4.824
+   "start": 5.465,
+   "end": 5.636
   },
   {
    "word": "le",
-   "start": 4.835,
-   "end": 4.858
+   "start": 5.649,
+   "end": 5.676
   },
   {
    "word": "prix",
-   "start": 4.899,
-   "end": 5.333
+   "start": 5.724,
+   "end": 6.231
   },
   {
    "word": "tu",
-   "start": 5.356,
-   "end": 5.401
+   "start": 6.257,
+   "end": 6.31
   },
   {
    "word": "divises",
-   "start": 5.435,
-   "end": 5.672
+   "start": 6.349,
+   "end": 6.627
   },
   {
    "word": "par",
-   "start": 5.689,
-   "end": 5.74
+   "start": 6.646,
+   "end": 6.706
   },
   {
    "word": "trente-six",
-   "start": 5.774,
-   "end": 6.485
+   "start": 6.745,
+   "end": 7.577
   },
   {
    "word": "et",
-   "start": 6.508,
-   "end": 6.553
+   "start": 7.604,
+   "end": 7.656
   },
   {
    "word": "voilà",
-   "start": 6.598,
-   "end": 7.163
+   "start": 7.709,
+   "end": 8.369
   },
   {
    "word": "cent",
-   "start": 7.357,
-   "end": 7.367
+   "start": 8.596,
+   "end": 8.607
   },
   {
    "word": "milligrammes",
-   "start": 7.394,
-   "end": 7.774
+   "start": 8.638,
+   "end": 9.082
   },
   {
    "word": "de",
-   "start": 7.796,
-   "end": 7.841
+   "start": 9.109,
+   "end": 9.161
   },
   {
    "word": "caféine",
-   "start": 7.896,
-   "end": 8.18
+   "start": 9.225,
+   "end": 9.557
   },
   {
    "word": "par",
-   "start": 8.214,
-   "end": 8.316
+   "start": 9.597,
+   "end": 9.716
   },
   {
    "word": "sachet",
-   "start": 8.37,
-   "end": 8.926
+   "start": 9.779,
+   "end": 10.429
   },
   {
    "word": "fabriqué",
-   "start": 8.96,
-   "end": 9.265
+   "start": 10.468,
+   "end": 10.825
   },
   {
    "word": "en",
-   "start": 9.31,
-   "end": 9.401
+   "start": 10.877,
+   "end": 10.983
   },
   {
    "word": "Suède",
-   "start": 9.446,
-   "end": 10.011
+   "start": 11.035,
+   "end": 11.696
   },
   {
    "word": "l'énergie",
-   "start": 10.126,
-   "end": 10.418
+   "start": 11.831,
+   "end": 12.171
   },
   {
    "word": "qui",
-   "start": 10.435,
-   "end": 10.485
+   "start": 12.191,
+   "end": 12.25
   },
   {
    "word": "monte",
-   "start": 10.54,
-   "end": 10.96
+   "start": 12.314,
+   "end": 12.805
   },
   {
    "word": "goût",
-   "start": 11.005,
-   "end": 11.163
+   "start": 12.857,
+   "end": 13.042
   },
   {
    "word": "cerise",
-   "start": 11.214,
-   "end": 11.502
+   "start": 13.102,
+   "end": 13.438
   },
   {
    "word": "noire",
-   "start": 11.525,
-   "end": 11.841
+   "start": 13.465,
+   "end": 13.835
   },
   {
    "word": "sous",
-   "start": 11.996,
-   "end": 12.006
+   "start": 14.016,
+   "end": 14.027
   },
   {
    "word": "la",
-   "start": 12.051,
-   "end": 12.141
+   "start": 14.079,
+   "end": 14.185
   },
   {
    "word": "lèvre",
-   "start": 12.175,
-   "end": 12.548
+   "start": 14.225,
+   "end": 14.66
   },
   {
    "word": "discret",
-   "start": 12.599,
-   "end": 13.023
+   "start": 14.72,
+   "end": 15.215
   },
   {
    "word": "avec",
-   "start": 13.118,
-   "end": 13.497
+   "start": 15.326,
+   "end": 15.769
   },
   {
    "word": "de",
-   "start": 13.542,
-   "end": 13.633
+   "start": 15.822,
+   "end": 15.928
   },
   {
    "word": "la",
-   "start": 13.656,
-   "end": 13.701
+   "start": 15.954,
+   "end": 16.007
   },
   {
    "word": "elle-théanine",
-   "start": 13.755,
-   "end": 14.446
+   "start": 16.07,
+   "end": 16.878
   },
   {
    "word": "et",
-   "start": 14.491,
-   "end": 14.582
+   "start": 16.931,
+   "end": 17.036
   },
   {
    "word": "des",
-   "start": 14.599,
-   "end": 14.65
+   "start": 17.056,
+   "end": 17.116
   },
   {
    "word": "vitamines",
-   "start": 14.701,
-   "end": 15.057
+   "start": 17.175,
+   "end": 17.591
   },
   {
    "word": "B",
-   "start": 15.124,
-   "end": 15.26
+   "start": 17.67,
+   "end": 17.829
   },
   {
    "word": "panier",
-   "start": 15.404,
-   "end": 15.497
+   "start": 17.996,
+   "end": 18.105
   },
   {
    "word": "orange",
-   "start": 15.555,
-   "end": 16.107
+   "start": 18.174,
+   "end": 18.818
   },
   {
    "word": "FONCE",
-   "start": 16.175,
-   "end": 16.514
+   "start": 18.897,
+   "end": 19.293
   }
  ],
- "durationSec": 16.692,
+ "durationSec": 19.487,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.01,
   "cuts": 4
  }
 }

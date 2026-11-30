@@ -249,6 +249,32 @@ import {config as l10_crx_sucrant} from './crx-sucrant/config';
 import {config as l10_crx_santa} from './crx-santa/config';
 import {config as l10_crx_mesh} from './crx-mesh/config';
 
+import {config as l11_rz_ouatte} from './rz-ouatte/config';
+import {config as l11_rz_pates} from './rz-pates/config';
+import {config as l11_rz_kilos} from './rz-kilos/config';
+import {config as l11_rz_tupperware} from './rz-tupperware/config';
+import {config as l11_rz_emballage} from './rz-emballage/config';
+import {config as l11_zc_moule} from './zc-moule/config';
+import {config as l11_zc_prix} from './zc-prix/config';
+import {config as l11_zc_voiture} from './zc-voiture/config';
+import {config as l11_zc_froid} from './zc-froid/config';
+import {config as l11_zc_queue} from './zc-queue/config';
+import {config as l11_zm_ouatte} from './zm-ouatte/config';
+import {config as l11_zm_haleine} from './zm-haleine/config';
+import {config as l11_zm_machine} from './zm-machine/config';
+import {config as l11_zm_ski} from './zm-ski/config';
+import {config as l11_zm_deuxcafes} from './zm-deuxcafes/config';
+import {config as l11_cx_ouatte} from './cx-ouatte/config';
+import {config as l11_cx_pere_noel} from './cx-pere-noel/config';
+import {config as l11_cx_division} from './cx-division/config';
+import {config as l11_cx_troisans} from './cx-troisans/config';
+import {config as l11_cx_citron} from './cx-citron/config';
+import {config as l11_vt_neons} from './vt-neons/config';
+import {config as l11_vt_navet} from './vt-navet/config';
+import {config as l11_vt_prix} from './vt-prix/config';
+import {config as l11_vt_pull} from './vt-pull/config';
+import {config as l11_vt_routine} from './vt-routine/config';
+
 export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAutobronzant, creatineBraquage, zapSnus, vitaveaPromo, novomaDonne, novomaSquat, zapCreve, lashileFleurs, lashileBaddies, medicubePointsNoirs, medicubePromo, karacareCasquette, karacareFilles, nucleverFace, nucleverSommeil,
   v_creatine_coach, v_creatine_kebab, v_creatine_serie, v_zap_poubelle, v_zap_cardio, v_zap_poche, v_vitavea_fantome, v_vitavea_dubai, v_vitavea_uv, v_novoma_genoux, v_novoma_28000, v_novoma_3en1, v_lashile_casse, v_lashile_meuf, v_lashile_bonbons, v_medicube_ton_nez, v_medicube_coreenne, v_medicube_miroir, v_karacare_salaire, v_karacare_paille, v_karacare_elu, v_nuclever_oreiller, v_nuclever_stress, v_nuclever_55000,
   v_windboss_resine, v_windboss_centimes, v_topdon_voyant, v_topdon_coupons, v_granions_shaker, v_granions_athletes, v_granions_shampoing, v_granions_80cts, v_meelito_prix, v_meelito_rein,
@@ -261,4 +287,5 @@ export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAu
   l8_zapm_dimanche, l8_zapm_2expressos, l8_zapm_terrasse, l8_zapm_legday, l8_zapm_partiels, l8_zapm_trajet, l8_zapm_72, l8_zapm_frais, l8_zapm_valide, l8_zapm_jogging, l8_zapc_gout, l8_zapc_camp, l8_zapc_reveil, l8_zapc_shaker, l8_zapc_bureau, l8_zapc_ouatte, l8_nuc_plusbas, l8_nuc_gourde, l8_nuc_taf, l8_nuc_routine, l8_nuc_etoi, l8_nuc_valide, l8_nuc_rince, l8_nuc_enchaine, l8_trio_dimanche, l8_trio_coreens, l8_trio_coupons, l8_trio_cadeau, l8_trio_2700, l8_duo_dimanche, l8_duo_pots, l8_duo_attends, l8_duo_glass, l8_duo_pad17, l8_top_dimanche, l8_top_efface, l8_top_mainsvides, l8_top_hiver, l8_top_daron, l8_top_valide, l8_top_ecran, l8_pack_findimanche, l8_pack_colis, l8_pack_5880, l8_pack_stock, l8_pack_salle, l8_pack_potesalle, l8_pack_separement,
   l8_top_dernier, l8_top_garage3, l8_duo_dernier, l8_zapm_dernier, l8_pack_dernier,
   l9_carpal_ouatte, l9_carpal_voyant, l9_carpal_valide, l9_carpal_garage, l9_carpal_occasion, l9_frisia_ouatte, l9_frisia_acide, l9_frisia_film, l9_frisia_valide, l9_frisia_astuce, l9_ob_ouatte, l9_ob_barbe, l9_ob_classement, l9_ob_batterie, l9_ob_noel, l9_tb_ouatte, l9_tb_salle, l9_tb_valide, l9_tb_sommeil, l9_tb_telephone,
-  l10_cp_noel, l10_cp_vidange, l10_cp_airbag, l10_cp_permis, l10_obx_reveillon, l10_obx_daron, l10_obx_3jours, l10_obx_corps, l10_obx_moustache, l10_tbx_frere, l10_tbx_assis, l10_tbx_cardio, l10_tbx_eau, l10_tbx_photo, l10_zx_nuit, l10_zx_famille, l10_zx_machine, l10_zx_team, l10_pk_janvier, l10_pk_creapure, l10_pk_5mois, l10_pk_avis, l10_crx_sucrant, l10_crx_santa, l10_crx_mesh];
+  l10_cp_noel, l10_cp_vidange, l10_cp_airbag, l10_cp_permis, l10_obx_reveillon, l10_obx_daron, l10_obx_3jours, l10_obx_corps, l10_obx_moustache, l10_tbx_frere, l10_tbx_assis, l10_tbx_cardio, l10_tbx_eau, l10_tbx_photo, l10_zx_nuit, l10_zx_famille, l10_zx_machine, l10_zx_team, l10_pk_janvier, l10_pk_creapure, l10_pk_5mois, l10_pk_avis, l10_crx_sucrant, l10_crx_santa, l10_crx_mesh,
+  l11_rz_ouatte, l11_rz_pates, l11_rz_kilos, l11_rz_tupperware, l11_rz_emballage, l11_zc_moule, l11_zc_prix, l11_zc_voiture, l11_zc_froid, l11_zc_queue, l11_zm_ouatte, l11_zm_haleine, l11_zm_machine, l11_zm_ski, l11_zm_deuxcafes, l11_cx_ouatte, l11_cx_pere_noel, l11_cx_division, l11_cx_troisans, l11_cx_citron, l11_vt_neons, l11_vt_navet, l11_vt_prix, l11_vt_pull, l11_vt_routine];

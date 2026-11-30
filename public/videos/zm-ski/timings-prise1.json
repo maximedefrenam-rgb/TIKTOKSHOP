@@ -2,300 +2,300 @@
  "words": [
   {
    "word": "J'hallucine",
-   "start": 0.115,
-   "end": 0.937
+   "start": 0.13,
+   "end": 1.063
   },
   {
    "word": "première",
-   "start": 0.974,
-   "end": 1.276
+   "start": 1.105,
+   "end": 1.448
   },
   {
    "word": "descente",
-   "start": 1.31,
-   "end": 1.615
+   "start": 1.486,
+   "end": 1.832
   },
   {
    "word": "à",
-   "start": 1.649,
-   "end": 1.683
+   "start": 1.871,
+   "end": 1.909
   },
   {
    "word": "neuf",
-   "start": 1.705,
-   "end": 1.818
+   "start": 1.935,
+   "end": 2.063
   },
   {
    "word": "heures",
-   "start": 1.847,
-   "end": 2.225
+   "start": 2.096,
+   "end": 2.524
   },
   {
    "word": "et",
-   "start": 2.248,
-   "end": 2.293
+   "start": 2.55,
+   "end": 2.601
   },
   {
    "word": "t'es",
-   "start": 2.327,
-   "end": 2.428
+   "start": 2.64,
+   "end": 2.755
   },
   {
    "word": "encore",
-   "start": 2.467,
-   "end": 2.7
+   "start": 2.799,
+   "end": 3.063
   },
   {
    "word": "dans",
-   "start": 2.713,
-   "end": 2.767
+   "start": 3.078,
+   "end": 3.14
   },
   {
    "word": "le",
-   "start": 2.79,
-   "end": 2.835
+   "start": 3.166,
+   "end": 3.217
   },
   {
    "word": "gaz",
-   "start": 2.92,
-   "end": 3.174
+   "start": 3.313,
+   "end": 3.601
   },
   {
    "word": "Un",
-   "start": 3.375,
-   "end": 3.384
+   "start": 3.829,
+   "end": 3.84
   },
   {
    "word": "ZAP",
-   "start": 3.486,
-   "end": 3.723
+   "start": 3.955,
+   "end": 4.224
   },
   {
    "word": "menthe",
-   "start": 3.75,
-   "end": 3.926
+   "start": 4.255,
+   "end": 4.455
   },
   {
    "word": "verte",
-   "start": 3.971,
-   "end": 4.198
+   "start": 4.506,
+   "end": 4.763
   },
   {
    "word": "dans",
-   "start": 4.225,
-   "end": 4.333
+   "start": 4.793,
+   "end": 4.917
   },
   {
    "word": "la",
-   "start": 4.356,
-   "end": 4.401
+   "start": 4.943,
+   "end": 4.993
   },
   {
    "word": "poche",
-   "start": 4.446,
-   "end": 4.604
+   "start": 5.044,
+   "end": 5.224
   },
   {
    "word": "de",
-   "start": 4.627,
-   "end": 4.672
+   "start": 5.25,
+   "end": 5.301
   },
   {
    "word": "ta",
-   "start": 4.717,
-   "end": 4.808
+   "start": 5.352,
+   "end": 5.455
   },
   {
    "word": "veste",
-   "start": 4.842,
-   "end": 5.418
+   "start": 5.493,
+   "end": 6.147
   },
   {
    "word": "cent",
-   "start": 5.54,
-   "end": 5.554
+   "start": 6.286,
+   "end": 6.301
   },
   {
    "word": "cinquante",
-   "start": 5.604,
-   "end": 5.96
+   "start": 6.359,
+   "end": 6.763
   },
   {
    "word": "milligrammes",
-   "start": 5.987,
-   "end": 6.571
+   "start": 6.793,
+   "end": 7.455
   },
   {
    "word": "zéro",
-   "start": 6.638,
-   "end": 6.774
+   "start": 7.532,
+   "end": 7.686
   },
   {
    "word": "thermos",
-   "start": 6.819,
-   "end": 7.316
+   "start": 7.737,
+   "end": 8.301
   },
   {
    "word": "tu",
-   "start": 7.422,
-   "end": 7.432
+   "start": 8.422,
+   "end": 8.432
   },
   {
    "word": "le",
-   "start": 7.455,
-   "end": 7.5
+   "start": 8.458,
+   "end": 8.509
   },
   {
    "word": "glisses",
-   "start": 7.544,
-   "end": 7.839
+   "start": 8.56,
+   "end": 8.894
   },
   {
    "word": "sous",
-   "start": 7.866,
-   "end": 7.974
+   "start": 8.924,
+   "end": 9.048
   },
   {
    "word": "la",
-   "start": 7.997,
-   "end": 8.042
+   "start": 9.074,
+   "end": 9.124
   },
   {
    "word": "lèvre",
-   "start": 8.11,
-   "end": 8.381
+   "start": 9.201,
+   "end": 9.509
   },
   {
    "word": "direct",
-   "start": 8.449,
-   "end": 8.855
+   "start": 9.586,
+   "end": 10.048
   },
   {
    "word": "sur",
-   "start": 8.872,
-   "end": 8.923
+   "start": 10.067,
+   "end": 10.124
   },
   {
    "word": "le",
-   "start": 8.968,
-   "end": 9.059
+   "start": 10.175,
+   "end": 10.278
   },
   {
    "word": "télésiège",
-   "start": 9.093,
-   "end": 9.805
+   "start": 10.317,
+   "end": 11.124
   },
   {
    "word": "goût",
-   "start": 9.872,
-   "end": 10.076
+   "start": 11.201,
+   "end": 11.432
   },
   {
    "word": "menthe",
-   "start": 10.089,
-   "end": 10.279
+   "start": 11.448,
+   "end": 11.663
   },
   {
    "word": "verte",
-   "start": 10.324,
-   "end": 10.822
+   "start": 11.714,
+   "end": 12.278
   },
   {
    "word": "elle-théanine",
-   "start": 10.948,
-   "end": 11.567
+   "start": 12.422,
+   "end": 13.124
   },
   {
    "word": "vitamines",
-   "start": 11.601,
-   "end": 11.974
+   "start": 13.163,
+   "end": 13.586
   },
   {
    "word": "B",
-   "start": 12.042,
-   "end": 12.178
+   "start": 13.663,
+   "end": 13.817
   },
   {
    "word": "fabriqué",
-   "start": 12.262,
-   "end": 12.72
+   "start": 13.913,
+   "end": 14.432
   },
   {
    "word": "en",
-   "start": 12.765,
-   "end": 12.855
+   "start": 14.483,
+   "end": 14.586
   },
   {
    "word": "Suède",
-   "start": 12.9,
-   "end": 13.466
+   "start": 14.637,
+   "end": 15.278
   },
   {
    "word": "trente-six",
-   "start": 13.589,
-   "end": 13.805
+   "start": 15.418,
+   "end": 15.663
   },
   {
    "word": "sachets",
-   "start": 13.859,
-   "end": 14.279
+   "start": 15.724,
+   "end": 16.201
   },
   {
    "word": "avec",
-   "start": 14.347,
-   "end": 14.618
+   "start": 16.278,
+   "end": 16.586
   },
   {
    "word": "une",
-   "start": 14.635,
-   "end": 14.686
+   "start": 16.605,
+   "end": 16.663
   },
   {
    "word": "réduction",
-   "start": 14.731,
-   "end": 15.228
+   "start": 16.714,
+   "end": 17.278
   },
   {
    "word": "panier",
-   "start": 15.36,
-   "end": 15.453
+   "start": 17.427,
+   "end": 17.533
   },
   {
    "word": "orange",
-   "start": 15.511,
-   "end": 15.927
+   "start": 17.599,
+   "end": 18.071
   },
   {
    "word": "et",
-   "start": 15.995,
-   "end": 16.03
+   "start": 18.148,
+   "end": 18.188
   },
   {
    "word": "go",
-   "start": 16.143,
-   "end": 16.369
+   "start": 18.316,
+   "end": 18.573
   },
   {
    "word": "sur",
-   "start": 16.403,
-   "end": 16.505
+   "start": 18.611,
+   "end": 18.726
   },
   {
    "word": "les",
-   "start": 16.539,
-   "end": 16.64
+   "start": 18.765,
+   "end": 18.88
   },
   {
    "word": "pistes",
-   "start": 16.681,
-   "end": 16.911
+   "start": 18.926,
+   "end": 19.188
   }
  ],
- "durationSec": 17.11,
+ "durationSec": 19.383,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.04,
   "cuts": 5
  }
 }

@@ -2,305 +2,305 @@
  "words": [
   {
    "word": "C'est",
-   "start": 0.061,
-   "end": 0.136
+   "start": 0.064,
+   "end": 0.142
   },
   {
    "word": "une",
-   "start": 0.169,
-   "end": 0.271
+   "start": 0.177,
+   "end": 0.283
   },
   {
    "word": "blague",
-   "start": 0.294,
-   "end": 0.542
+   "start": 0.307,
+   "end": 0.566
   },
   {
    "word": "De",
-   "start": 0.646,
-   "end": 0.697
+   "start": 0.675,
+   "end": 0.728
   },
   {
    "word": "la",
-   "start": 0.72,
-   "end": 0.765
+   "start": 0.752,
+   "end": 0.799
   },
   {
    "word": "créatine",
-   "start": 0.816,
-   "end": 1.172
+   "start": 0.852,
+   "end": 1.224
   },
   {
    "word": "goût",
-   "start": 1.217,
-   "end": 1.375
+   "start": 1.271,
+   "end": 1.436
   },
   {
    "word": "CITRON",
-   "start": 1.426,
-   "end": 1.782
+   "start": 1.489,
+   "end": 1.861
   },
   {
    "word": "OstroVit",
-   "start": 2.072,
-   "end": 2.394
+   "start": 2.164,
+   "end": 2.5
   },
   {
    "word": "citron",
-   "start": 2.445,
-   "end": 2.801
+   "start": 2.553,
+   "end": 2.925
   },
   {
    "word": "et",
-   "start": 2.859,
-   "end": 2.909
+   "start": 2.986,
+   "end": 3.038
   },
   {
    "word": "si",
-   "start": 2.954,
-   "end": 3.045
+   "start": 3.085,
+   "end": 3.18
   },
   {
    "word": "t'aimes",
-   "start": 3.079,
-   "end": 3.316
+   "start": 3.215,
+   "end": 3.463
   },
   {
    "word": "pas",
-   "start": 3.333,
-   "end": 3.723
+   "start": 3.481,
+   "end": 3.888
   },
   {
    "word": "y",
-   "start": 3.757,
-   "end": 3.791
+   "start": 3.923,
+   "end": 3.958
   },
   {
    "word": "a",
-   "start": 3.825,
-   "end": 3.859
+   "start": 3.994,
+   "end": 4.029
   },
   {
    "word": "naturel",
-   "start": 3.907,
-   "end": 4.401
+   "start": 4.08,
+   "end": 4.596
   },
   {
    "word": "pomme",
-   "start": 4.435,
-   "end": 4.604
+   "start": 4.631,
+   "end": 4.808
   },
   {
    "word": "verte",
-   "start": 4.661,
-   "end": 5.011
+   "start": 4.867,
+   "end": 5.233
   },
   {
    "word": "mangue",
-   "start": 5.052,
-   "end": 5.418
+   "start": 5.275,
+   "end": 5.658
   },
   {
    "word": "melon",
-   "start": 5.452,
-   "end": 5.757
+   "start": 5.693,
+   "end": 6.012
   },
   {
    "word": "trois",
-   "start": 5.897,
-   "end": 5.954
+   "start": 6.158,
+   "end": 6.217
   },
   {
    "word": "grammes",
-   "start": 5.999,
-   "end": 6.293
+   "start": 6.264,
+   "end": 6.571
   },
   {
    "word": "par",
-   "start": 6.327,
-   "end": 6.428
+   "start": 6.607,
+   "end": 6.713
   },
   {
    "word": "dose",
-   "start": 6.496,
-   "end": 6.971
+   "start": 6.784,
+   "end": 7.279
   },
   {
    "word": "cent",
-   "start": 7.025,
-   "end": 7.242
+   "start": 7.336,
+   "end": 7.562
   },
   {
    "word": "doses",
-   "start": 7.276,
-   "end": 7.445
+   "start": 7.598,
+   "end": 7.775
   },
   {
    "word": "dans",
-   "start": 7.459,
-   "end": 7.513
+   "start": 7.789,
+   "end": 7.846
   },
   {
    "word": "le",
-   "start": 7.536,
-   "end": 7.581
+   "start": 7.87,
+   "end": 7.916
   },
   {
    "word": "sachet",
-   "start": 7.635,
-   "end": 7.988
+   "start": 7.973,
+   "end": 8.341
   },
   {
    "word": "trois",
-   "start": 8.137,
-   "end": 8.174
+   "start": 8.497,
+   "end": 8.536
   },
   {
    "word": "grammes",
-   "start": 8.219,
-   "end": 8.513
+   "start": 8.583,
+   "end": 8.89
   },
   {
    "word": "de",
-   "start": 8.536,
-   "end": 8.581
+   "start": 8.914,
+   "end": 8.96
   },
   {
    "word": "créatine",
-   "start": 8.632,
-   "end": 9.055
+   "start": 9.014,
+   "end": 9.456
   },
   {
    "word": "par",
-   "start": 9.089,
-   "end": 9.191
+   "start": 9.491,
+   "end": 9.598
   },
   {
    "word": "jour",
-   "start": 9.259,
-   "end": 9.53
+   "start": 9.668,
+   "end": 9.952
   },
   {
    "word": "augmentent",
-   "start": 9.598,
-   "end": 10.106
+   "start": 10.022,
+   "end": 10.553
   },
   {
    "word": "la",
-   "start": 10.117,
-   "end": 10.14
+   "start": 10.565,
+   "end": 10.589
   },
   {
    "word": "performance",
-   "start": 10.185,
-   "end": 10.682
+   "start": 10.636,
+   "end": 11.155
   },
   {
    "word": "physique",
-   "start": 10.72,
-   "end": 11.021
+   "start": 11.194,
+   "end": 11.509
   },
   {
    "word": "lors",
-   "start": 11.049,
-   "end": 11.157
+   "start": 11.537,
+   "end": 11.651
   },
   {
    "word": "d'exercices",
-   "start": 11.191,
-   "end": 11.699
+   "start": 11.686,
+   "end": 12.217
   },
   {
    "word": "courts",
-   "start": 11.738,
-   "end": 12.174
+   "start": 12.258,
+   "end": 12.713
   },
   {
    "word": "intenses",
-   "start": 12.225,
-   "end": 12.649
+   "start": 12.766,
+   "end": 13.208
   },
   {
    "word": "et",
-   "start": 12.693,
-   "end": 12.784
+   "start": 13.255,
+   "end": 13.35
   },
   {
    "word": "répétés",
-   "start": 12.829,
-   "end": 13.733
+   "start": 13.397,
+   "end": 14.341
   },
   {
    "word": "et",
-   "start": 13.854,
-   "end": 13.869
+   "start": 14.467,
+   "end": 14.483
   },
   {
    "word": "en",
-   "start": 13.892,
-   "end": 13.937
+   "start": 14.506,
+   "end": 14.553
   },
   {
    "word": "ce",
-   "start": 13.982,
-   "end": 14.072
+   "start": 14.6,
+   "end": 14.695
   },
   {
    "word": "moment",
-   "start": 14.111,
-   "end": 14.682
+   "start": 14.736,
+   "end": 15.332
   },
   {
    "word": "le",
-   "start": 14.727,
-   "end": 14.818
+   "start": 15.379,
+   "end": 15.474
   },
   {
    "word": "prix",
-   "start": 14.872,
-   "end": 15.089
+   "start": 15.53,
+   "end": 15.757
   },
   {
    "word": "est",
-   "start": 15.123,
-   "end": 15.225
+   "start": 15.792,
+   "end": 15.899
   },
   {
    "word": "barré",
-   "start": 15.293,
-   "end": 16.174
+   "start": 15.969,
+   "end": 16.89
   },
   {
    "word": "boutique",
-   "start": 16.453,
-   "end": 16.513
+   "start": 17.181,
+   "end": 17.244
   },
   {
    "word": "officielle",
-   "start": 16.558,
-   "end": 17.191
+   "start": 17.291,
+   "end": 17.952
   },
   {
    "word": "panier",
-   "start": 17.225,
-   "end": 17.462
+   "start": 17.987,
+   "end": 18.235
   },
   {
    "word": "orange",
-   "start": 17.51,
-   "end": 18.072
+   "start": 18.285,
+   "end": 18.872
   },
   {
    "word": "FONCE",
-   "start": 18.14,
-   "end": 18.479
+   "start": 18.943,
+   "end": 19.297
   }
  ],
- "durationSec": 18.651,
+ "durationSec": 19.487,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.13,
   "cuts": 5
  }
 }

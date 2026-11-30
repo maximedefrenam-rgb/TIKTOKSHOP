@@ -2,305 +2,305 @@
  "words": [
   {
    "word": "Nan",
-   "start": 0.123,
-   "end": 0.136
+   "start": 0.145,
+   "end": 0.16
   },
   {
    "word": "mais",
-   "start": 0.176,
-   "end": 0.339
+   "start": 0.208,
+   "end": 0.4
   },
   {
    "word": "allô",
-   "start": 0.39,
-   "end": 0.678
+   "start": 0.46,
+   "end": 0.8
   },
   {
    "word": "les",
-   "start": 0.712,
-   "end": 0.814
+   "start": 0.84,
+   "end": 0.96
   },
   {
    "word": "photos",
-   "start": 0.842,
-   "end": 1.017
+   "start": 0.994,
+   "end": 1.2
   },
   {
    "word": "de",
-   "start": 1.04,
-   "end": 1.085
+   "start": 1.227,
+   "end": 1.28
   },
   {
    "word": "famille",
-   "start": 1.11,
-   "end": 1.288
+   "start": 1.31,
+   "end": 1.52
   },
   {
    "word": "à",
-   "start": 1.356,
-   "end": 1.424
+   "start": 1.6,
+   "end": 1.68
   },
   {
    "word": "Noël",
-   "start": 1.447,
-   "end": 1.627
+   "start": 1.707,
+   "end": 1.92
   },
   {
    "word": "avec",
-   "start": 1.654,
-   "end": 1.763
+   "start": 1.952,
+   "end": 2.08
   },
   {
    "word": "ton",
-   "start": 1.797,
-   "end": 1.898
+   "start": 2.12,
+   "end": 2.24
   },
   {
    "word": "teint",
-   "start": 1.943,
-   "end": 2.102
+   "start": 2.293,
+   "end": 2.48
   },
   {
    "word": "de",
-   "start": 2.125,
-   "end": 2.169
+   "start": 2.507,
+   "end": 2.56
   },
   {
    "word": "navet",
-   "start": 2.22,
-   "end": 2.508
+   "start": 2.62,
+   "end": 2.96
   },
   {
    "word": "Cette",
-   "start": 2.747,
-   "end": 2.765
+   "start": 3.241,
+   "end": 3.263
   },
   {
    "word": "année",
-   "start": 2.799,
-   "end": 3.172
+   "start": 3.303,
+   "end": 3.743
   },
   {
    "word": "tu",
-   "start": 3.217,
-   "end": 3.308
+   "start": 3.796,
+   "end": 3.903
   },
   {
    "word": "prends",
-   "start": 3.331,
-   "end": 3.511
+   "start": 3.93,
+   "end": 4.143
   },
   {
    "word": "les",
-   "start": 3.528,
-   "end": 3.579
+   "start": 4.163,
+   "end": 4.223
   },
   {
    "word": "devants",
-   "start": 3.613,
-   "end": 4.189
+   "start": 4.263,
+   "end": 4.943
   },
   {
    "word": "autobronzant",
-   "start": 4.471,
-   "end": 4.799
+   "start": 5.276,
+   "end": 5.663
   },
   {
    "word": "Vitavea",
-   "start": 4.85,
-   "end": 5.613
+   "start": 5.723,
+   "end": 6.623
   },
   {
    "word": "une",
-   "start": 5.647,
-   "end": 5.748
+   "start": 6.663,
+   "end": 6.783
   },
   {
    "word": "gélule",
-   "start": 5.816,
-   "end": 6.02
+   "start": 6.863,
+   "end": 7.103
   },
   {
    "word": "par",
-   "start": 6.054,
-   "end": 6.155
+   "start": 7.143,
+   "end": 7.263
   },
   {
    "word": "jour",
-   "start": 6.21,
-   "end": 6.698
+   "start": 7.327,
+   "end": 7.903
   },
   {
    "word": "effets",
-   "start": 6.816,
-   "end": 6.901
+   "start": 8.043,
+   "end": 8.143
   },
   {
    "word": "visibles",
-   "start": 6.935,
-   "end": 7.24
+   "start": 8.183,
+   "end": 8.543
   },
   {
    "word": "dès",
-   "start": 7.274,
-   "end": 7.376
+   "start": 8.583,
+   "end": 8.703
   },
   {
    "word": "le",
-   "start": 7.398,
-   "end": 7.443
+   "start": 8.73,
+   "end": 8.783
   },
   {
    "word": "premier",
-   "start": 7.477,
-   "end": 7.715
+   "start": 8.823,
+   "end": 9.103
   },
   {
    "word": "mois",
-   "start": 7.742,
-   "end": 7.85
+   "start": 9.135,
+   "end": 9.263
   },
   {
    "word": "de",
-   "start": 7.873,
-   "end": 7.918
+   "start": 9.29,
+   "end": 9.343
   },
   {
    "word": "cure",
-   "start": 7.959,
-   "end": 8.189
+   "start": 9.391,
+   "end": 9.663
   },
   {
    "word": "selon",
-   "start": 8.212,
-   "end": 8.325
+   "start": 9.69,
+   "end": 9.823
   },
   {
    "word": "la",
-   "start": 8.37,
-   "end": 8.46
+   "start": 9.876,
+   "end": 9.983
   },
   {
    "word": "marque",
-   "start": 8.499,
-   "end": 9.138
+   "start": 10.029,
+   "end": 10.783
   },
   {
    "word": "hâle",
-   "start": 9.238,
-   "end": 9.351
+   "start": 10.901,
+   "end": 11.034
   },
   {
    "word": "naturel",
-   "start": 9.41,
-   "end": 9.826
+   "start": 11.103,
+   "end": 11.594
   },
   {
    "word": "et",
-   "start": 9.871,
-   "end": 9.961
+   "start": 11.647,
+   "end": 11.754
   },
   {
    "word": "uniforme",
-   "start": 10.029,
-   "end": 10.639
+   "start": 11.834,
+   "end": 12.554
   },
   {
    "word": "sans",
-   "start": 10.666,
-   "end": 10.775
+   "start": 12.586,
+   "end": 12.714
   },
   {
    "word": "soleil",
-   "start": 10.815,
-   "end": 11.182
+   "start": 12.762,
+   "end": 13.194
   },
   {
    "word": "soixante",
-   "start": 11.467,
-   "end": 11.681
+   "start": 13.53,
+   "end": 13.783
   },
   {
    "word": "gélules",
-   "start": 11.749,
-   "end": 12.359
+   "start": 13.863,
+   "end": 14.583
   },
   {
    "word": "deux",
-   "start": 12.372,
-   "end": 12.427
+   "start": 14.599,
+   "end": 14.663
   },
   {
    "word": "mois",
-   "start": 12.454,
-   "end": 12.562
+   "start": 14.695,
+   "end": 14.823
   },
   {
    "word": "de",
-   "start": 12.607,
-   "end": 12.698
+   "start": 14.876,
+   "end": 14.983
   },
   {
    "word": "cure",
-   "start": 12.752,
-   "end": 13.037
+   "start": 15.047,
+   "end": 15.383
   },
   {
    "word": "produit",
-   "start": 13.105,
-   "end": 13.579
+   "start": 15.463,
+   "end": 16.023
   },
   {
    "word": "en",
-   "start": 13.602,
-   "end": 13.647
+   "start": 16.05,
+   "end": 16.103
   },
   {
    "word": "France",
-   "start": 13.706,
-   "end": 14.393
+   "start": 16.172,
+   "end": 16.983
   },
   {
    "word": "et",
-   "start": 14.526,
-   "end": 14.556
+   "start": 17.14,
+   "end": 17.176
   },
   {
    "word": "le",
-   "start": 14.571,
-   "end": 14.601
+   "start": 17.193,
+   "end": 17.229
   },
   {
    "word": "prix",
-   "start": 14.669,
-   "end": 14.94
+   "start": 17.309,
+   "end": 17.629
   },
   {
    "word": "est",
-   "start": 14.991,
-   "end": 15.144
+   "start": 17.689,
+   "end": 17.869
   },
   {
    "word": "barré",
-   "start": 15.211,
-   "end": 15.686
+   "start": 17.949,
+   "end": 18.509
   },
   {
    "word": "panier",
-   "start": 15.72,
-   "end": 15.957
+   "start": 18.549,
+   "end": 18.829
   },
   {
    "word": "orange",
-   "start": 16.006,
-   "end": 16.296
+   "start": 18.886,
+   "end": 19.229
   }
  ],
- "durationSec": 16.405,
+ "durationSec": 19.331,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.0,
   "cuts": 2
  }
 }

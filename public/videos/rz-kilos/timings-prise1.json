@@ -2,265 +2,265 @@
  "words": [
   {
    "word": "Nan",
-   "start": 0.058,
-   "end": 0.068
+   "start": 0.068,
+   "end": 0.08
   },
   {
    "word": "mais",
-   "start": 0.095,
-   "end": 0.203
+   "start": 0.112,
+   "end": 0.24
   },
   {
    "word": "attends",
-   "start": 0.237,
-   "end": 0.814
+   "start": 0.28,
+   "end": 0.96
   },
   {
    "word": "deux",
-   "start": 0.841,
-   "end": 0.949
+   "start": 0.992,
+   "end": 1.12
   },
   {
    "word": "KILOS",
-   "start": 1.051,
-   "end": 1.356
+   "start": 1.24,
+   "end": 1.6
   },
   {
    "word": "de",
-   "start": 1.379,
-   "end": 1.424
+   "start": 1.627,
+   "end": 1.68
   },
   {
    "word": "crème",
-   "start": 1.492,
-   "end": 1.695
+   "start": 1.76,
+   "end": 2.0
   },
   {
    "word": "de",
-   "start": 1.74,
-   "end": 1.831
+   "start": 2.053,
+   "end": 2.16
   },
   {
    "word": "riz",
-   "start": 1.864,
-   "end": 1.966
+   "start": 2.2,
+   "end": 2.32
   },
   {
    "word": "dans",
-   "start": 2.007,
-   "end": 2.169
+   "start": 2.368,
+   "end": 2.56
   },
   {
    "word": "un",
-   "start": 2.214,
-   "end": 2.305
+   "start": 2.613,
+   "end": 2.72
   },
   {
    "word": "seul",
-   "start": 2.332,
-   "end": 2.441
+   "start": 2.752,
+   "end": 2.88
   },
   {
    "word": "sachet",
-   "start": 2.481,
-   "end": 2.78
+   "start": 2.928,
+   "end": 3.28
   },
   {
    "word": "À",
-   "start": 2.975,
-   "end": 2.983
+   "start": 3.51,
+   "end": 3.52
   },
   {
    "word": "trente",
-   "start": 3.034,
-   "end": 3.255
+   "start": 3.58,
+   "end": 3.84
   },
   {
    "word": "grammes",
-   "start": 3.288,
-   "end": 3.526
+   "start": 3.88,
+   "end": 4.16
   },
   {
    "word": "la",
-   "start": 3.549,
-   "end": 3.594
+   "start": 4.187,
+   "end": 4.24
   },
   {
    "word": "dose",
-   "start": 3.648,
-   "end": 4.136
+   "start": 4.304,
+   "end": 4.88
   },
   {
    "word": "ça",
-   "start": 4.159,
-   "end": 4.204
+   "start": 4.907,
+   "end": 4.96
   },
   {
    "word": "fait",
-   "start": 4.271,
-   "end": 4.543
+   "start": 5.04,
+   "end": 5.36
   },
   {
    "word": "soixante-six",
-   "start": 4.588,
-   "end": 5.221
+   "start": 5.413,
+   "end": 6.16
   },
   {
    "word": "doses",
-   "start": 5.277,
-   "end": 5.966
+   "start": 6.227,
+   "end": 7.04
   },
   {
    "word": "et",
-   "start": 6.025,
-   "end": 6.034
+   "start": 7.109,
+   "end": 7.12
   },
   {
    "word": "regarde",
-   "start": 6.085,
-   "end": 6.305
+   "start": 7.18,
+   "end": 7.44
   },
   {
    "word": "ce",
-   "start": 6.328,
-   "end": 6.373
+   "start": 7.467,
+   "end": 7.52
   },
   {
    "word": "que",
-   "start": 6.39,
-   "end": 6.441
+   "start": 7.54,
+   "end": 7.6
   },
   {
    "word": "te",
-   "start": 6.486,
-   "end": 6.577
+   "start": 7.653,
+   "end": 7.76
   },
   {
    "word": "coûte",
-   "start": 6.599,
-   "end": 6.78
+   "start": 7.787,
+   "end": 8.0
   },
   {
    "word": "une",
-   "start": 6.797,
-   "end": 6.848
+   "start": 8.02,
+   "end": 8.08
   },
   {
    "word": "dose",
-   "start": 6.902,
-   "end": 7.187
+   "start": 8.144,
+   "end": 8.48
   },
   {
    "word": "saveur",
-   "start": 7.39,
-   "end": 7.495
+   "start": 8.721,
+   "end": 8.844
   },
   {
    "word": "biscuit",
-   "start": 7.549,
-   "end": 8.105
+   "start": 8.908,
+   "end": 9.564
   },
   {
    "word": "vegan",
-   "start": 8.173,
-   "end": 8.715
+   "start": 9.644,
+   "end": 10.284
   },
   {
    "word": "sans",
-   "start": 8.742,
-   "end": 8.851
+   "start": 10.316,
+   "end": 10.444
   },
   {
    "word": "gluten",
-   "start": 8.909,
-   "end": 9.325
+   "start": 10.513,
+   "end": 11.004
   },
   {
    "word": "sans",
-   "start": 9.352,
-   "end": 9.461
+   "start": 11.036,
+   "end": 11.164
   },
   {
    "word": "lactose",
-   "start": 9.501,
-   "end": 10.274
+   "start": 11.212,
+   "end": 12.124
   },
   {
    "word": "quatre",
-   "start": 10.449,
-   "end": 10.478
+   "start": 12.33,
+   "end": 12.364
   },
   {
    "word": "virgule",
-   "start": 10.529,
-   "end": 10.749
+   "start": 12.424,
+   "end": 12.684
   },
   {
    "word": "cinq",
-   "start": 10.817,
-   "end": 10.952
+   "start": 12.764,
+   "end": 12.924
   },
   {
    "word": "étoiles",
-   "start": 11.054,
-   "end": 11.63
+   "start": 13.044,
+   "end": 13.724
   },
   {
    "word": "presque",
-   "start": 11.685,
-   "end": 12.037
+   "start": 13.788,
+   "end": 14.204
   },
   {
    "word": "neuf",
-   "start": 12.082,
-   "end": 12.308
+   "start": 14.257,
+   "end": 14.524
   },
   {
    "word": "mille",
-   "start": 12.376,
-   "end": 12.512
+   "start": 14.604,
+   "end": 14.764
   },
   {
    "word": "vendus",
-   "start": 12.566,
-   "end": 13.393
+   "start": 14.828,
+   "end": 15.804
   },
   {
    "word": "expédié",
-   "start": 13.566,
-   "end": 13.8
+   "start": 16.008,
+   "end": 16.284
   },
   {
    "word": "de",
-   "start": 13.823,
-   "end": 13.868
+   "start": 16.311,
+   "end": 16.364
   },
   {
    "word": "France",
-   "start": 13.926,
-   "end": 14.41
+   "start": 16.433,
+   "end": 17.004
   },
   {
    "word": "panier",
-   "start": 14.461,
-   "end": 14.749
+   "start": 17.064,
+   "end": 17.404
   },
   {
    "word": "orange",
-   "start": 14.797,
-   "end": 15.427
+   "start": 17.461,
+   "end": 18.204
   },
   {
    "word": "FONCE",
-   "start": 15.529,
-   "end": 16.037
+   "start": 18.324,
+   "end": 18.924
   }
  ],
- "durationSec": 16.222,
+ "durationSec": 19.122,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.0,
   "cuts": 2
  }
 }
