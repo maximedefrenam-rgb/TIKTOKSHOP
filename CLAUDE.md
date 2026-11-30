@@ -143,6 +143,9 @@ scène `photo` (photos d'usage dans `public/videos/photos/`), prix total estomp�
 6. **Produit en situation** : 1 à 2 s de photo d'usage tirée du carrousel de la fiche (appareil branché, gummy entre les
    doigts, savon qui mousse…), sans personne identifiable (jamais d'athlète / célébrité nommé).
 7. **Contraste** : contour ou bandeau sous les gros chiffres quand l'accent est sombre (bleus, verts foncés).
+7 bis. **Prix affichés (consigne utilisateur du 30/11)** : les prix TikTok Shop varient d'un utilisateur à l'autre (coupons) ;
+   pas besoin de revérifier ni de corriger un prix affiché après coup. Garder les réductions à l'écran (prix barré, promo),
+   jamais « Black Friday » dans la voix.
 8. **Calcul prix ÷ jours** : le prix total s'estompe, il n'est PAS barré en rouge (sinon on croit à un ancien prix).
    Le prix unitaire affiché doit correspondre à celui de la fiche (ex. Meelito : 4,35 €/pièce = fiche sur 5 unités, pas ÷ 6).
 9. **Plans plus rapides (dynamisme)** : un changement visuel toutes les 1,5 à 2,5 s maximum, aucune scène de plus de ~3 s.
