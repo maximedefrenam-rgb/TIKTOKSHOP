@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Arrête",
+   "start": 0.21,
+   "end": 0.4
+  },
+  {
+   "word": "tout",
+   "start": 0.448,
+   "end": 0.96
+  },
+  {
+   "word": "ça",
+   "start": 1.013,
+   "end": 1.12
+  },
+  {
+   "word": "fait",
+   "start": 1.152,
+   "end": 1.28
+  },
+  {
+   "word": "trois",
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "word": "heures",
+   "start": 1.554,
+   "end": 1.76
+  },
+  {
+   "word": "que",
+   "start": 1.78,
+   "end": 1.84
+  },
+  {
+   "word": "tu",
+   "start": 1.893,
+   "end": 2
+  },
+  {
+   "word": "révises",
+   "start": 2.08,
+   "end": 2.4
+  },
+  {
+   "word": "et",
+   "start": 2.427,
+   "end": 2.48
+  },
+  {
+   "word": "ton",
+   "start": 2.52,
+   "end": 2.64
+  },
+  {
+   "word": "cerveau",
+   "start": 2.68,
+   "end": 2.92
+  },
+  {
+   "word": "a",
+   "start": 2.94,
+   "end": 2.96
+  },
+  {
+   "word": "quitté",
+   "start": 2.987,
+   "end": 3.201
+  },
+  {
+   "word": "le",
+   "start": 3.227,
+   "end": 3.28
+  },
+  {
+   "word": "chat",
+   "start": 3.328,
+   "end": 3.52
+  },
+  {
+   "word": "Petite",
+   "start": 4.606,
+   "end": 4.64
+  },
+  {
+   "word": "pause",
+   "start": 4.707,
+   "end": 5.44
+  },
+  {
+   "word": "un",
+   "start": 5.493,
+   "end": 5.6
+  },
+  {
+   "word": "ZAP",
+   "start": 5.72,
+   "end": 6
+  },
+  {
+   "word": "cerise",
+   "start": 6.04,
+   "end": 6.32
+  },
+  {
+   "word": "noire",
+   "start": 6.373,
+   "end": 6.56
+  },
+  {
+   "word": "sous",
+   "start": 6.592,
+   "end": 6.72
+  },
+  {
+   "word": "la",
+   "start": 6.773,
+   "end": 6.88
+  },
+  {
+   "word": "lèvre",
+   "start": 6.92,
+   "end": 7.2
+  },
+  {
+   "word": "cent",
+   "start": 7.904,
+   "end": 7.92
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.968,
+   "end": 8.48
+  },
+  {
+   "word": "de",
+   "start": 8.507,
+   "end": 8.56
+  },
+  {
+   "word": "caféine",
+   "start": 8.64,
+   "end": 9.2
+  },
+  {
+   "word": "c'est",
+   "start": 9.36,
+   "end": 9.76
+  },
+  {
+   "word": "plus",
+   "start": 9.808,
+   "end": 10
+  },
+  {
+   "word": "qu'un",
+   "start": 10.027,
+   "end": 10.16
+  },
+  {
+   "word": "expresso",
+   "start": 10.22,
+   "end": 10.96
+  },
+  {
+   "word": "avec",
+   "start": 11.259,
+   "end": 11.451
+  },
+  {
+   "word": "de",
+   "start": 11.504,
+   "end": 11.611
+  },
+  {
+   "word": "la",
+   "start": 11.638,
+   "end": 11.691
+  },
+  {
+   "word": "elle-théanine",
+   "start": 11.755,
+   "end": 12.491
+  },
+  {
+   "word": "et",
+   "start": 12.544,
+   "end": 12.651
+  },
+  {
+   "word": "des",
+   "start": 12.691,
+   "end": 12.811
+  },
+  {
+   "word": "vitamines",
+   "start": 12.851,
+   "end": 13.291
+  },
+  {
+   "word": "B",
+   "start": 13.411,
+   "end": 13.532
+  },
+  {
+   "word": "fabriqué",
+   "start": 13.671,
+   "end": 14.331
+  },
+  {
+   "word": "en",
+   "start": 14.384,
+   "end": 14.491
+  },
+  {
+   "word": "Suède",
+   "start": 14.544,
+   "end": 15.291
+  },
+  {
+   "word": "deux",
+   "start": 15.435,
+   "end": 15.451
+  },
+  {
+   "word": "boîtes",
+   "start": 15.504,
+   "end": 15.771
+  },
+  {
+   "word": "de",
+   "start": 15.798,
+   "end": 15.851
+  },
+  {
+   "word": "dix-huit",
+   "start": 15.931,
+   "end": 16.491
+  },
+  {
+   "word": "avec",
+   "start": 16.539,
+   "end": 16.731
+  },
+  {
+   "word": "une",
+   "start": 16.771,
+   "end": 16.891
+  },
+  {
+   "word": "vraie",
+   "start": 16.971,
+   "end": 17.212
+  },
+  {
+   "word": "réduction",
+   "start": 17.264,
+   "end": 17.691
+  },
+  {
+   "word": "dessus",
+   "start": 17.739,
+   "end": 18.411
+  },
+  {
+   "word": "panier",
+   "start": 18.621,
+   "end": 18.731
+  },
+  {
+   "word": "orange",
+   "start": 18.788,
+   "end": 19.371
+  },
+  {
+   "word": "et",
+   "start": 19.424,
+   "end": 19.531
+  },
+  {
+   "word": "retourne",
+   "start": 19.588,
+   "end": 20.011
+  },
+  {
+   "word": "réviser",
+   "start": 20.038,
+   "end": 20.331
+  }
+ ],
+ "durationSec": 20.506,
+ "model": "eleven_v3"
+}
