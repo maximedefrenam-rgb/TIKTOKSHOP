@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Frérot",
+   "start": 0.081,
+   "end": 0.431
+  },
+  {
+   "word": "vingt",
+   "start": 0.465,
+   "end": 0.567
+  },
+  {
+   "word": "minutes",
+   "start": 0.601,
+   "end": 0.838
+  },
+  {
+   "word": "de",
+   "start": 0.861,
+   "end": 0.906
+  },
+  {
+   "word": "queue",
+   "start": 0.94,
+   "end": 1.109
+  },
+  {
+   "word": "au",
+   "start": 1.132,
+   "end": 1.177
+  },
+  {
+   "word": "café",
+   "start": 1.231,
+   "end": 1.448
+  },
+  {
+   "word": "de",
+   "start": 1.471,
+   "end": 1.516
+  },
+  {
+   "word": "la",
+   "start": 1.539,
+   "end": 1.584
+  },
+  {
+   "word": "fac",
+   "start": 1.652,
+   "end": 1.957
+  },
+  {
+   "word": "sérieux",
+   "start": 1.974,
+   "end": 2.126
+  },
+  {
+   "word": "Moi",
+   "start": 2.339,
+   "end": 2.418
+  },
+  {
+   "word": "j'ai",
+   "start": 2.452,
+   "end": 2.553
+  },
+  {
+   "word": "un",
+   "start": 2.576,
+   "end": 2.621
+  },
+  {
+   "word": "ZAP",
+   "start": 2.689,
+   "end": 2.892
+  },
+  {
+   "word": "cerise",
+   "start": 2.926,
+   "end": 3.164
+  },
+  {
+   "word": "noire",
+   "start": 3.208,
+   "end": 3.435
+  },
+  {
+   "word": "dans",
+   "start": 3.448,
+   "end": 3.503
+  },
+  {
+   "word": "la",
+   "start": 3.525,
+   "end": 3.57
+  },
+  {
+   "word": "poche",
+   "start": 3.638,
+   "end": 4.248
+  },
+  {
+   "word": "cent",
+   "start": 4.438,
+   "end": 4.452
+  },
+  {
+   "word": "milligrammes",
+   "start": 4.492,
+   "end": 4.926
+  },
+  {
+   "word": "de",
+   "start": 4.949,
+   "end": 4.994
+  },
+  {
+   "word": "caféine",
+   "start": 5.048,
+   "end": 5.536
+  },
+  {
+   "word": "sous",
+   "start": 5.591,
+   "end": 5.808
+  },
+  {
+   "word": "la",
+   "start": 5.83,
+   "end": 5.875
+  },
+  {
+   "word": "lèvre",
+   "start": 5.909,
+   "end": 6.486
+  },
+  {
+   "word": "zéro",
+   "start": 6.553,
+   "end": 6.757
+  },
+  {
+   "word": "tasse",
+   "start": 6.825,
+   "end": 7.231
+  },
+  {
+   "word": "elle-théanine",
+   "start": 7.387,
+   "end": 8.015
+  },
+  {
+   "word": "et",
+   "start": 8.083,
+   "end": 8.219
+  },
+  {
+   "word": "vitamines",
+   "start": 8.27,
+   "end": 8.693
+  },
+  {
+   "word": "B",
+   "start": 8.795,
+   "end": 9.1
+  },
+  {
+   "word": "goût",
+   "start": 9.168,
+   "end": 9.371
+  },
+  {
+   "word": "cerise",
+   "start": 9.422,
+   "end": 9.71
+  },
+  {
+   "word": "noire",
+   "start": 9.755,
+   "end": 10.117
+  },
+  {
+   "word": "fabriqué",
+   "start": 10.236,
+   "end": 10.795
+  },
+  {
+   "word": "en",
+   "start": 10.84,
+   "end": 10.931
+  },
+  {
+   "word": "Suède",
+   "start": 10.976,
+   "end": 11.575
+  },
+  {
+   "word": "deux",
+   "start": 11.934,
+   "end": 11.948
+  },
+  {
+   "word": "boîtes",
+   "start": 11.992,
+   "end": 12.219
+  },
+  {
+   "word": "de",
+   "start": 12.242,
+   "end": 12.287
+  },
+  {
+   "word": "dix-huit",
+   "start": 12.32,
+   "end": 12.897
+  },
+  {
+   "word": "et",
+   "start": 12.92,
+   "end": 12.964
+  },
+  {
+   "word": "une",
+   "start": 12.998,
+   "end": 13.1
+  },
+  {
+   "word": "vraie",
+   "start": 13.134,
+   "end": 13.303
+  },
+  {
+   "word": "réduction",
+   "start": 13.326,
+   "end": 13.642
+  },
+  {
+   "word": "dessus",
+   "start": 13.67,
+   "end": 14.253
+  },
+  {
+   "word": "panier",
+   "start": 14.368,
+   "end": 14.524
+  },
+  {
+   "word": "orange",
+   "start": 14.572,
+   "end": 14.931
+  },
+  {
+   "word": "et",
+   "start": 14.998,
+   "end": 15.104
+  },
+  {
+   "word": "sors",
+   "start": 15.171,
+   "end": 15.375
+  },
+  {
+   "word": "de",
+   "start": 15.398,
+   "end": 15.443
+  },
+  {
+   "word": "la",
+   "start": 15.466,
+   "end": 15.51
+  },
+  {
+   "word": "queue",
+   "start": 15.544,
+   "end": 15.714
+  }
+ ],
+ "durationSec": 15.83,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}

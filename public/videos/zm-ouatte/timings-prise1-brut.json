@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.15,
+   "end": 1.04
+  },
+  {
+   "word": "cent",
+   "start": 1.072,
+   "end": 1.2
+  },
+  {
+   "word": "cinquante",
+   "start": 1.26,
+   "end": 1.6
+  },
+  {
+   "word": "milligrammes",
+   "start": 1.632,
+   "end": 2.08
+  },
+  {
+   "word": "de",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "caféine",
+   "start": 2.224,
+   "end": 2.64
+  },
+  {
+   "word": "dans",
+   "start": 2.672,
+   "end": 2.8
+  },
+  {
+   "word": "un",
+   "start": 2.827,
+   "end": 2.88
+  },
+  {
+   "word": "sachet",
+   "start": 2.944,
+   "end": 3.28
+  },
+  {
+   "word": "aussi",
+   "start": 3.333,
+   "end": 3.6
+  },
+  {
+   "word": "petit",
+   "start": 3.653,
+   "end": 3.92
+  },
+  {
+   "word": "ZAP",
+   "start": 4.79,
+   "end": 5.04
+  },
+  {
+   "word": "menthe",
+   "start": 5.072,
+   "end": 5.28
+  },
+  {
+   "word": "verte",
+   "start": 5.333,
+   "end": 5.92
+  },
+  {
+   "word": "c'est",
+   "start": 5.96,
+   "end": 6.08
+  },
+  {
+   "word": "presque",
+   "start": 6.128,
+   "end": 6.4
+  },
+  {
+   "word": "deux",
+   "start": 6.464,
+   "end": 6.72
+  },
+  {
+   "word": "expressos",
+   "start": 6.78,
+   "end": 7.6
+  },
+  {
+   "word": "tu",
+   "start": 7.743,
+   "end": 7.77
+  },
+  {
+   "word": "le",
+   "start": 7.797,
+   "end": 7.85
+  },
+  {
+   "word": "mets",
+   "start": 7.89,
+   "end": 8.01
+  },
+  {
+   "word": "sous",
+   "start": 8.026,
+   "end": 8.09
+  },
+  {
+   "word": "la",
+   "start": 8.117,
+   "end": 8.17
+  },
+  {
+   "word": "lèvre",
+   "start": 8.25,
+   "end": 8.57
+  },
+  {
+   "word": "goût",
+   "start": 8.65,
+   "end": 8.89
+  },
+  {
+   "word": "menthe",
+   "start": 8.922,
+   "end": 9.13
+  },
+  {
+   "word": "verte",
+   "start": 9.183,
+   "end": 9.53
+  },
+  {
+   "word": "avec",
+   "start": 9.978,
+   "end": 10.01
+  },
+  {
+   "word": "de",
+   "start": 10.063,
+   "end": 10.17
+  },
+  {
+   "word": "la",
+   "start": 10.197,
+   "end": 10.25
+  },
+  {
+   "word": "elle-théanine",
+   "start": 10.298,
+   "end": 11.05
+  },
+  {
+   "word": "et",
+   "start": 11.103,
+   "end": 11.21
+  },
+  {
+   "word": "des",
+   "start": 11.23,
+   "end": 11.29
+  },
+  {
+   "word": "vitamines",
+   "start": 11.33,
+   "end": 11.77
+  },
+  {
+   "word": "B",
+   "start": 11.85,
+   "end": 12.33
+  },
+  {
+   "word": "pas",
+   "start": 12.471,
+   "end": 12.501
+  },
+  {
+   "word": "de",
+   "start": 12.528,
+   "end": 12.581
+  },
+  {
+   "word": "tasse",
+   "start": 12.621,
+   "end": 13.141
+  },
+  {
+   "word": "pas",
+   "start": 13.161,
+   "end": 13.221
+  },
+  {
+   "word": "de",
+   "start": 13.248,
+   "end": 13.301
+  },
+  {
+   "word": "shaker",
+   "start": 13.328,
+   "end": 14.101
+  },
+  {
+   "word": "ça",
+   "start": 14.154,
+   "end": 14.261
+  },
+  {
+   "word": "tient",
+   "start": 14.341,
+   "end": 14.501
+  },
+  {
+   "word": "dans",
+   "start": 14.533,
+   "end": 14.661
+  },
+  {
+   "word": "ta",
+   "start": 14.714,
+   "end": 14.821
+  },
+  {
+   "word": "poche",
+   "start": 14.848,
+   "end": 15.061
+  },
+  {
+   "word": "de",
+   "start": 15.088,
+   "end": 15.141
+  },
+  {
+   "word": "jogging",
+   "start": 15.191,
+   "end": 15.941
+  },
+  {
+   "word": "trente-six",
+   "start": 16.086,
+   "end": 16.421
+  },
+  {
+   "word": "sachets",
+   "start": 16.485,
+   "end": 17.141
+  },
+  {
+   "word": "et",
+   "start": 17.168,
+   "end": 17.221
+  },
+  {
+   "word": "le",
+   "start": 17.274,
+   "end": 17.381
+  },
+  {
+   "word": "prix",
+   "start": 17.429,
+   "end": 17.621
+  },
+  {
+   "word": "est",
+   "start": 17.661,
+   "end": 17.781
+  },
+  {
+   "word": "barré",
+   "start": 17.829,
+   "end": 18.581
+  },
+  {
+   "word": "panier",
+   "start": 18.791,
+   "end": 18.901
+  },
+  {
+   "word": "orange",
+   "start": 18.981,
+   "end": 19.781
+  },
+  {
+   "word": "FONCE",
+   "start": 19.861,
+   "end": 20.341
+  }
+ ],
+ "durationSec": 20.506,
+ "model": "eleven_v3"
+}

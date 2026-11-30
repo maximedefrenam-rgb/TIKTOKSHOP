@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.123,
+   "end": 0.136
+  },
+  {
+   "word": "mais",
+   "start": 0.163,
+   "end": 0.271
+  },
+  {
+   "word": "allô",
+   "start": 0.305,
+   "end": 0.61
+  },
+  {
+   "word": "t'arrives",
+   "start": 0.644,
+   "end": 0.881
+  },
+  {
+   "word": "à",
+   "start": 0.915,
+   "end": 0.949
+  },
+  {
+   "word": "ton",
+   "start": 1.0,
+   "end": 1.153
+  },
+  {
+   "word": "date",
+   "start": 1.193,
+   "end": 1.356
+  },
+  {
+   "word": "avec",
+   "start": 1.397,
+   "end": 1.559
+  },
+  {
+   "word": "une",
+   "start": 1.576,
+   "end": 1.627
+  },
+  {
+   "word": "haleine",
+   "start": 1.668,
+   "end": 1.898
+  },
+  {
+   "word": "de",
+   "start": 1.943,
+   "end": 2.034
+  },
+  {
+   "word": "café",
+   "start": 2.102,
+   "end": 2.373
+  },
+  {
+   "word": "Passe",
+   "start": 2.568,
+   "end": 2.602
+  },
+  {
+   "word": "au",
+   "start": 2.647,
+   "end": 2.737
+  },
+  {
+   "word": "ZAP",
+   "start": 2.805,
+   "end": 3.009
+  },
+  {
+   "word": "menthe",
+   "start": 3.036,
+   "end": 3.212
+  },
+  {
+   "word": "verte",
+   "start": 3.269,
+   "end": 3.89
+  },
+  {
+   "word": "cent",
+   "start": 4.008,
+   "end": 4.026
+  },
+  {
+   "word": "cinquante",
+   "start": 4.059,
+   "end": 4.297
+  },
+  {
+   "word": "milligrammes",
+   "start": 4.324,
+   "end": 4.704
+  },
+  {
+   "word": "de",
+   "start": 4.726,
+   "end": 4.771
+  },
+  {
+   "word": "caféine",
+   "start": 4.826,
+   "end": 5.246
+  },
+  {
+   "word": "goût",
+   "start": 5.291,
+   "end": 5.449
+  },
+  {
+   "word": "menthe",
+   "start": 5.476,
+   "end": 5.856
+  },
+  {
+   "word": "sous",
+   "start": 5.883,
+   "end": 5.992
+  },
+  {
+   "word": "la",
+   "start": 6.015,
+   "end": 6.059
+  },
+  {
+   "word": "lèvre",
+   "start": 6.127,
+   "end": 6.602
+  },
+  {
+   "word": "presque",
+   "start": 6.778,
+   "end": 7.009
+  },
+  {
+   "word": "deux",
+   "start": 7.063,
+   "end": 7.28
+  },
+  {
+   "word": "expressos",
+   "start": 7.331,
+   "end": 7.822
+  },
+  {
+   "word": "dans",
+   "start": 7.876,
+   "end": 8.093
+  },
+  {
+   "word": "un",
+   "start": 8.138,
+   "end": 8.229
+  },
+  {
+   "word": "seul",
+   "start": 8.27,
+   "end": 8.432
+  },
+  {
+   "word": "sachet",
+   "start": 8.487,
+   "end": 9.178
+  },
+  {
+   "word": "avec",
+   "start": 9.298,
+   "end": 9.314
+  },
+  {
+   "word": "de",
+   "start": 9.359,
+   "end": 9.449
+  },
+  {
+   "word": "la",
+   "start": 9.472,
+   "end": 9.517
+  },
+  {
+   "word": "elle-théanine",
+   "start": 9.558,
+   "end": 10.127
+  },
+  {
+   "word": "et",
+   "start": 10.172,
+   "end": 10.263
+  },
+  {
+   "word": "des",
+   "start": 10.28,
+   "end": 10.331
+  },
+  {
+   "word": "vitamines",
+   "start": 10.381,
+   "end": 10.737
+  },
+  {
+   "word": "B",
+   "start": 10.805,
+   "end": 11.144
+  },
+  {
+   "word": "fabriqué",
+   "start": 11.195,
+   "end": 11.551
+  },
+  {
+   "word": "en",
+   "start": 11.574,
+   "end": 11.619
+  },
+  {
+   "word": "Suède",
+   "start": 11.687,
+   "end": 12.365
+  },
+  {
+   "word": "deux",
+   "start": 12.563,
+   "end": 12.595
+  },
+  {
+   "word": "boîtes",
+   "start": 12.609,
+   "end": 12.771
+  },
+  {
+   "word": "de",
+   "start": 12.816,
+   "end": 12.907
+  },
+  {
+   "word": "dix-huit",
+   "start": 12.941,
+   "end": 13.381
+  },
+  {
+   "word": "avec",
+   "start": 13.422,
+   "end": 13.585
+  },
+  {
+   "word": "une",
+   "start": 13.619,
+   "end": 13.72
+  },
+  {
+   "word": "réduction",
+   "start": 13.743,
+   "end": 14.398
+  },
+  {
+   "word": "panier",
+   "start": 14.506,
+   "end": 14.676
+  },
+  {
+   "word": "orange",
+   "start": 14.734,
+   "end": 15.354
+  },
+  {
+   "word": "et",
+   "start": 15.398,
+   "end": 15.489
+  },
+  {
+   "word": "bon",
+   "start": 15.557,
+   "end": 15.76
+  },
+  {
+   "word": "date",
+   "start": 15.828,
+   "end": 16.099
+  }
+ ],
+ "durationSec": 16.274,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 1
+ }
+}

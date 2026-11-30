@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.145,
+   "end": 0.16
+  },
+  {
+   "word": "mais",
+   "start": 0.192,
+   "end": 0.32
+  },
+  {
+   "word": "allô",
+   "start": 0.36,
+   "end": 0.72
+  },
+  {
+   "word": "t'arrives",
+   "start": 0.76,
+   "end": 1.04
+  },
+  {
+   "word": "à",
+   "start": 1.08,
+   "end": 1.12
+  },
+  {
+   "word": "ton",
+   "start": 1.18,
+   "end": 1.36
+  },
+  {
+   "word": "date",
+   "start": 1.408,
+   "end": 1.6
+  },
+  {
+   "word": "avec",
+   "start": 1.648,
+   "end": 1.84
+  },
+  {
+   "word": "une",
+   "start": 1.86,
+   "end": 1.92
+  },
+  {
+   "word": "haleine",
+   "start": 1.968,
+   "end": 2.24
+  },
+  {
+   "word": "de",
+   "start": 2.293,
+   "end": 2.4
+  },
+  {
+   "word": "café",
+   "start": 2.48,
+   "end": 2.8
+  },
+  {
+   "word": "Passe",
+   "start": 3.642,
+   "end": 3.682
+  },
+  {
+   "word": "au",
+   "start": 3.735,
+   "end": 3.842
+  },
+  {
+   "word": "ZAP",
+   "start": 3.922,
+   "end": 4.162
+  },
+  {
+   "word": "menthe",
+   "start": 4.194,
+   "end": 4.402
+  },
+  {
+   "word": "verte",
+   "start": 4.469,
+   "end": 5.202
+  },
+  {
+   "word": "cent",
+   "start": 5.341,
+   "end": 5.362
+  },
+  {
+   "word": "cinquante",
+   "start": 5.402,
+   "end": 5.682
+  },
+  {
+   "word": "milligrammes",
+   "start": 5.714,
+   "end": 6.162
+  },
+  {
+   "word": "de",
+   "start": 6.189,
+   "end": 6.242
+  },
+  {
+   "word": "caféine",
+   "start": 6.306,
+   "end": 6.802
+  },
+  {
+   "word": "goût",
+   "start": 6.855,
+   "end": 7.042
+  },
+  {
+   "word": "menthe",
+   "start": 7.074,
+   "end": 7.522
+  },
+  {
+   "word": "sous",
+   "start": 7.554,
+   "end": 7.682
+  },
+  {
+   "word": "la",
+   "start": 7.709,
+   "end": 7.762
+  },
+  {
+   "word": "lèvre",
+   "start": 7.842,
+   "end": 8.402
+  },
+  {
+   "word": "presque",
+   "start": 8.61,
+   "end": 8.882
+  },
+  {
+   "word": "deux",
+   "start": 8.946,
+   "end": 9.202
+  },
+  {
+   "word": "expressos",
+   "start": 9.262,
+   "end": 9.842
+  },
+  {
+   "word": "dans",
+   "start": 9.906,
+   "end": 10.162
+  },
+  {
+   "word": "un",
+   "start": 10.215,
+   "end": 10.322
+  },
+  {
+   "word": "seul",
+   "start": 10.37,
+   "end": 10.562
+  },
+  {
+   "word": "sachet",
+   "start": 10.626,
+   "end": 11.442
+  },
+  {
+   "word": "avec",
+   "start": 11.584,
+   "end": 11.602
+  },
+  {
+   "word": "de",
+   "start": 11.655,
+   "end": 11.762
+  },
+  {
+   "word": "la",
+   "start": 11.789,
+   "end": 11.842
+  },
+  {
+   "word": "elle-théanine",
+   "start": 11.89,
+   "end": 12.562
+  },
+  {
+   "word": "et",
+   "start": 12.615,
+   "end": 12.722
+  },
+  {
+   "word": "des",
+   "start": 12.742,
+   "end": 12.802
+  },
+  {
+   "word": "vitamines",
+   "start": 12.862,
+   "end": 13.282
+  },
+  {
+   "word": "B",
+   "start": 13.362,
+   "end": 13.762
+  },
+  {
+   "word": "fabriqué",
+   "start": 13.822,
+   "end": 14.242
+  },
+  {
+   "word": "en",
+   "start": 14.269,
+   "end": 14.322
+  },
+  {
+   "word": "Suède",
+   "start": 14.402,
+   "end": 15.202
+  },
+  {
+   "word": "deux",
+   "start": 15.436,
+   "end": 15.474
+  },
+  {
+   "word": "boîtes",
+   "start": 15.49,
+   "end": 15.682
+  },
+  {
+   "word": "de",
+   "start": 15.735,
+   "end": 15.842
+  },
+  {
+   "word": "dix-huit",
+   "start": 15.882,
+   "end": 16.402
+  },
+  {
+   "word": "avec",
+   "start": 16.45,
+   "end": 16.642
+  },
+  {
+   "word": "une",
+   "start": 16.682,
+   "end": 16.802
+  },
+  {
+   "word": "réduction",
+   "start": 16.829,
+   "end": 17.602
+  },
+  {
+   "word": "panier",
+   "start": 17.729,
+   "end": 17.929
+  },
+  {
+   "word": "orange",
+   "start": 17.998,
+   "end": 18.729
+  },
+  {
+   "word": "et",
+   "start": 18.782,
+   "end": 18.889
+  },
+  {
+   "word": "bon",
+   "start": 18.969,
+   "end": 19.209
+  },
+  {
+   "word": "date",
+   "start": 19.289,
+   "end": 19.609
+  }
+ ],
+ "durationSec": 19.801,
+ "model": "eleven_v3"
+}
