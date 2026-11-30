@@ -61,7 +61,13 @@ const price = (p: Px, wDiv: string, wRes: string): SceneFn => (a, t0) => ({
   kind: 'price', price: p.now, doses: p.n, divLabel: p.div, unitLabel: p.per, priceAt: t0, dividerAt: a(wDiv), resultAt: a(wRes)});
 /** accroche « prix choc » : le prix unitaire est à l'écran dès l'image 0 */
 /** retarde le début d'une scène (laisse le calcul de prix affiché plus longtemps) */
-const late = (scene: SceneFn, w: string): SceneFn => (a, t0) => ({...scene(a, t0), from: a(w) - 0.08});
+const late = (scene: SceneFn, w: string): SceneFn => (a, t0) => {
+  const s = scene(a, t0) as Record<string, unknown> & {keywords?: {at: number}[]; rows?: {at?: number}[]; at?: number};
+  const from = a(w) - 0.08, min = (x: number) => Math.max(x, from + 0.05);
+  return {...s, from, ...(s.at !== undefined ? {at: min(s.at)} : {}),
+    ...(s.keywords ? {keywords: s.keywords.map((k) => ({...k, at: min(k.at)}))} : {}),
+    ...(s.rows ? {rows: s.rows.map((r) => ({...r, ...(r.at !== undefined ? {at: min(r.at)} : {})}))} : {})};
+};
 const priceHook = (p: Px, line2: string, size = 190): SceneFn => hook(`${p.unit}\n${line2}`, size);
 
 /* ------------------------------------------------------------------ produits */
