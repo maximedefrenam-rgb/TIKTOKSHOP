@@ -264,3 +264,28 @@
 | 2026-11-29 | Créatine OstroVit citron | Lot 10 (blocs) | Créatine OstroVit sans additifs sucrants (selon la marque), ultra micr | v1 (crx-sucrant) |  |  |  |
 | 2026-11-29 | Créatine OstroVit citron | Lot 10 (blocs) | Secret Santa petit budget et ton collègue vit à la salle ? 🎅 Créatine  | v1 (crx-santa) |  |  |  |
 | 2026-11-29 | Créatine OstroVit citron | Lot 10 (blocs) | Tu lis ce qui est écrit sur ton sachet ? 🔍 OstroVit ultra micronisée 2 | v1 (crx-mesh) |  |  |  |
+| 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 11 (blocs, prix à l'écran) | T'as vu le prix de la dose ? 😳 Crème de riz Nutrimea saveur biscuit, 2 | v1 (rz-ouatte) |  |  |  |
+| 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 11 (blocs, prix à l'écran) | Range tes pâtes de 7 h du mat' 🍝 Crème de riz Nutrimea saveur biscuit  | v1 (rz-pates) |  |  |  |
+| 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 11 (blocs, prix à l'écran) | 2 kg de crème de riz dans un seul sachet 😱 66 doses, saveur biscuit, v | v1 (rz-kilos) |  |  |  |
+| 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 11 (blocs, prix à l'écran) | Du riz froid au petit-déj ? 🤢 La crème de riz existe frérot, saveur bi | v1 (rz-tupperware) |  |  |  |
+| 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 11 (blocs, prix à l'écran) | Prise de masse sans petit-déj ? 😤 Crème de riz Nutrimea, 0 g de sucres | v1 (rz-emballage) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 11 (blocs, prix à l'écran) | Lundi matin, énergie d'une moule ? 🦪 Un ZAP cerise noire, 100 mg de ca | v1 (zc-moule) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 11 (blocs, prix à l'écran) | Qui a validé ce prix pour un sachet de caféine ?! 🍒 ZAP cerise noire,  | v1 (zc-prix) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 11 (blocs, prix à l'écran) | Fini le café renversé dans ta caisse ☕ ZAP cerise noire : 0 gobelet, 1 | v1 (zc-voiture) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 11 (blocs, prix à l'écran) | -2 °C dehors et salle ce soir ? 🥶 Un ZAP cerise noire avant de sortir | v1 (zc-froid) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 11 (blocs, prix à l'écran) | 20 min de queue pour un café ? ⏳ ZAP cerise noire dans ta poche, 100 m | v1 (zc-queue) |  |  |  |
+| 2026-11-30 | ZAP menthe verte DUO (150 mg) | Lot 11 (blocs, prix à l'écran) | 150 mg de caféine dans un si petit sachet ?! 😳 ZAP menthe verte, presq | v1 (zm-ouatte) |  |  |  |
+| 2026-11-30 | ZAP menthe verte DUO (150 mg) | Lot 11 (blocs, prix à l'écran) | Haleine de café au date ? ☕ Passe au ZAP menthe verte, 150 mg de caféi | v1 (zm-haleine) |  |  |  |
+| 2026-11-30 | ZAP menthe verte DUO (150 mg) | Lot 11 (blocs, prix à l'écran) | Combien tu claques à la machine à café du taf ? 💸 ZAP menthe verte, 15 | v1 (zm-machine) |  |  |  |
+| 2026-11-30 | ZAP menthe verte DUO (150 mg) | Lot 11 (blocs, prix à l'écran) | Ski à 9 h et encore dans le gaz ? ⛷️ Un ZAP menthe verte dans la poche | v1 (zm-ski) |  |  |  |
+| 2026-11-30 | ZAP menthe verte DUO (150 mg) | Lot 11 (blocs, prix à l'écran) | 2 cafés avant chaque séance ? ☕☕ Un seul ZAP menthe verte : 150 mg de  | v1 (zm-deuxcafes) |  |  |  |
+| 2026-11-30 | Créatine OstroVit citron | Lot 11 (blocs, prix à l'écran) | Qui a mis ce prix sur 100 doses de créatine ?! 😱 OstroVit monohydrate, | v1 (cx-ouatte) |  |  |  |
+| 2026-11-30 | Créatine OstroVit citron | Lot 11 (blocs, prix à l'écran) | Ta liste au Père Noël, c'est des chaussettes ? 🎅 Mets de la créatine O | v1 (cx-pere-noel) |  |  |  |
+| 2026-11-30 | Créatine OstroVit citron | Lot 11 (blocs, prix à l'écran) | On divise le prix par 100 doses ? 🧮 Créatine OstroVit ultra micronisée | v1 (cx-division) |  |  |  |
+| 2026-11-30 | Créatine OstroVit citron | Lot 11 (blocs, prix à l'écran) | 3 ans de salle et jamais de créatine ? 😳 OstroVit, 100 doses, 5 goûts | v1 (cx-troisans) |  |  |  |
+| 2026-11-30 | Créatine OstroVit citron | Lot 11 (blocs, prix à l'écran) | De la créatine goût citron ?! 🍋 OstroVit, et aussi naturel, pomme vert | v1 (cx-citron) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 11 (blocs, prix à l'écran) | Ta tête sous les néons de la salle ? 💡 Autobronzant Vitavea : hâle nat | v1 (vt-neons) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 11 (blocs, prix à l'écran) | Photos de Noël avec un teint de navet ? 📸 Autobronzant Vitavea, 1 gélu | v1 (vt-navet) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 11 (blocs, prix à l'écran) | 2 mois d'autobronzant, regarde le prix par jour 😳 Vitavea, 60 gélules, | v1 (vt-prix) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 11 (blocs, prix à l'écran) | La même couleur que ton pull blanc ? 🤍 Autobronzant Vitavea en gélules | v1 (vt-pull) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 11 (blocs, prix à l'écran) | Crème, sérum, masque et toujours le teint gris ? Ajoute 1 gélule Vitav | v1 (vt-routine) |  |  |  |
