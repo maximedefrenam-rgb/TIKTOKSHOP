@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.145,
+   "end": 0.16
+  },
+  {
+   "word": "mais",
+   "start": 0.208,
+   "end": 0.4
+  },
+  {
+   "word": "allô",
+   "start": 0.46,
+   "end": 0.8
+  },
+  {
+   "word": "les",
+   "start": 0.84,
+   "end": 0.96
+  },
+  {
+   "word": "photos",
+   "start": 0.994,
+   "end": 1.2
+  },
+  {
+   "word": "de",
+   "start": 1.227,
+   "end": 1.28
+  },
+  {
+   "word": "famille",
+   "start": 1.31,
+   "end": 1.52
+  },
+  {
+   "word": "à",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "word": "Noël",
+   "start": 1.707,
+   "end": 1.92
+  },
+  {
+   "word": "avec",
+   "start": 1.952,
+   "end": 2.08
+  },
+  {
+   "word": "ton",
+   "start": 2.12,
+   "end": 2.24
+  },
+  {
+   "word": "teint",
+   "start": 2.293,
+   "end": 2.48
+  },
+  {
+   "word": "de",
+   "start": 2.507,
+   "end": 2.56
+  },
+  {
+   "word": "navet",
+   "start": 2.62,
+   "end": 2.96
+  },
+  {
+   "word": "Cette",
+   "start": 3.738,
+   "end": 3.76
+  },
+  {
+   "word": "année",
+   "start": 3.8,
+   "end": 4.24
+  },
+  {
+   "word": "tu",
+   "start": 4.293,
+   "end": 4.4
+  },
+  {
+   "word": "prends",
+   "start": 4.427,
+   "end": 4.64
+  },
+  {
+   "word": "les",
+   "start": 4.66,
+   "end": 4.72
+  },
+  {
+   "word": "devants",
+   "start": 4.76,
+   "end": 5.44
+  },
+  {
+   "word": "autobronzant",
+   "start": 5.773,
+   "end": 6.16
+  },
+  {
+   "word": "Vitavea",
+   "start": 6.22,
+   "end": 7.12
+  },
+  {
+   "word": "une",
+   "start": 7.16,
+   "end": 7.28
+  },
+  {
+   "word": "gélule",
+   "start": 7.36,
+   "end": 7.6
+  },
+  {
+   "word": "par",
+   "start": 7.64,
+   "end": 7.76
+  },
+  {
+   "word": "jour",
+   "start": 7.824,
+   "end": 8.4
+  },
+  {
+   "word": "effets",
+   "start": 8.54,
+   "end": 8.64
+  },
+  {
+   "word": "visibles",
+   "start": 8.68,
+   "end": 9.04
+  },
+  {
+   "word": "dès",
+   "start": 9.08,
+   "end": 9.2
+  },
+  {
+   "word": "le",
+   "start": 9.227,
+   "end": 9.28
+  },
+  {
+   "word": "premier",
+   "start": 9.32,
+   "end": 9.6
+  },
+  {
+   "word": "mois",
+   "start": 9.632,
+   "end": 9.76
+  },
+  {
+   "word": "de",
+   "start": 9.787,
+   "end": 9.84
+  },
+  {
+   "word": "cure",
+   "start": 9.888,
+   "end": 10.16
+  },
+  {
+   "word": "selon",
+   "start": 10.187,
+   "end": 10.32
+  },
+  {
+   "word": "la",
+   "start": 10.373,
+   "end": 10.48
+  },
+  {
+   "word": "marque",
+   "start": 10.526,
+   "end": 11.28
+  },
+  {
+   "word": "hâle",
+   "start": 11.398,
+   "end": 11.531
+  },
+  {
+   "word": "naturel",
+   "start": 11.6,
+   "end": 12.091
+  },
+  {
+   "word": "et",
+   "start": 12.144,
+   "end": 12.251
+  },
+  {
+   "word": "uniforme",
+   "start": 12.331,
+   "end": 13.051
+  },
+  {
+   "word": "sans",
+   "start": 13.083,
+   "end": 13.211
+  },
+  {
+   "word": "soleil",
+   "start": 13.259,
+   "end": 13.691
+  },
+  {
+   "word": "soixante",
+   "start": 14.318,
+   "end": 14.571
+  },
+  {
+   "word": "gélules",
+   "start": 14.651,
+   "end": 15.371
+  },
+  {
+   "word": "deux",
+   "start": 15.387,
+   "end": 15.451
+  },
+  {
+   "word": "mois",
+   "start": 15.483,
+   "end": 15.611
+  },
+  {
+   "word": "de",
+   "start": 15.664,
+   "end": 15.771
+  },
+  {
+   "word": "cure",
+   "start": 15.835,
+   "end": 16.171
+  },
+  {
+   "word": "produit",
+   "start": 16.251,
+   "end": 16.811
+  },
+  {
+   "word": "en",
+   "start": 16.838,
+   "end": 16.891
+  },
+  {
+   "word": "France",
+   "start": 16.96,
+   "end": 17.771
+  },
+  {
+   "word": "et",
+   "start": 17.928,
+   "end": 17.964
+  },
+  {
+   "word": "le",
+   "start": 17.981,
+   "end": 18.017
+  },
+  {
+   "word": "prix",
+   "start": 18.097,
+   "end": 18.417
+  },
+  {
+   "word": "est",
+   "start": 18.477,
+   "end": 18.657
+  },
+  {
+   "word": "barré",
+   "start": 18.737,
+   "end": 19.297
+  },
+  {
+   "word": "panier",
+   "start": 19.337,
+   "end": 19.617
+  },
+  {
+   "word": "orange",
+   "start": 19.674,
+   "end": 20.017
+  }
+ ],
+ "durationSec": 20.114,
+ "model": "eleven_v3"
+}

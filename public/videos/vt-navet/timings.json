@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.123,
+   "end": 0.136
+  },
+  {
+   "word": "mais",
+   "start": 0.176,
+   "end": 0.339
+  },
+  {
+   "word": "allô",
+   "start": 0.39,
+   "end": 0.678
+  },
+  {
+   "word": "les",
+   "start": 0.712,
+   "end": 0.814
+  },
+  {
+   "word": "photos",
+   "start": 0.842,
+   "end": 1.017
+  },
+  {
+   "word": "de",
+   "start": 1.04,
+   "end": 1.085
+  },
+  {
+   "word": "famille",
+   "start": 1.11,
+   "end": 1.288
+  },
+  {
+   "word": "à",
+   "start": 1.356,
+   "end": 1.424
+  },
+  {
+   "word": "Noël",
+   "start": 1.447,
+   "end": 1.627
+  },
+  {
+   "word": "avec",
+   "start": 1.654,
+   "end": 1.763
+  },
+  {
+   "word": "ton",
+   "start": 1.797,
+   "end": 1.898
+  },
+  {
+   "word": "teint",
+   "start": 1.943,
+   "end": 2.102
+  },
+  {
+   "word": "de",
+   "start": 2.125,
+   "end": 2.169
+  },
+  {
+   "word": "navet",
+   "start": 2.22,
+   "end": 2.508
+  },
+  {
+   "word": "Cette",
+   "start": 2.747,
+   "end": 2.765
+  },
+  {
+   "word": "année",
+   "start": 2.799,
+   "end": 3.172
+  },
+  {
+   "word": "tu",
+   "start": 3.217,
+   "end": 3.308
+  },
+  {
+   "word": "prends",
+   "start": 3.331,
+   "end": 3.511
+  },
+  {
+   "word": "les",
+   "start": 3.528,
+   "end": 3.579
+  },
+  {
+   "word": "devants",
+   "start": 3.613,
+   "end": 4.189
+  },
+  {
+   "word": "autobronzant",
+   "start": 4.471,
+   "end": 4.799
+  },
+  {
+   "word": "Vitavea",
+   "start": 4.85,
+   "end": 5.613
+  },
+  {
+   "word": "une",
+   "start": 5.647,
+   "end": 5.748
+  },
+  {
+   "word": "gélule",
+   "start": 5.816,
+   "end": 6.02
+  },
+  {
+   "word": "par",
+   "start": 6.054,
+   "end": 6.155
+  },
+  {
+   "word": "jour",
+   "start": 6.21,
+   "end": 6.698
+  },
+  {
+   "word": "effets",
+   "start": 6.816,
+   "end": 6.901
+  },
+  {
+   "word": "visibles",
+   "start": 6.935,
+   "end": 7.24
+  },
+  {
+   "word": "dès",
+   "start": 7.274,
+   "end": 7.376
+  },
+  {
+   "word": "le",
+   "start": 7.398,
+   "end": 7.443
+  },
+  {
+   "word": "premier",
+   "start": 7.477,
+   "end": 7.715
+  },
+  {
+   "word": "mois",
+   "start": 7.742,
+   "end": 7.85
+  },
+  {
+   "word": "de",
+   "start": 7.873,
+   "end": 7.918
+  },
+  {
+   "word": "cure",
+   "start": 7.959,
+   "end": 8.189
+  },
+  {
+   "word": "selon",
+   "start": 8.212,
+   "end": 8.325
+  },
+  {
+   "word": "la",
+   "start": 8.37,
+   "end": 8.46
+  },
+  {
+   "word": "marque",
+   "start": 8.499,
+   "end": 9.138
+  },
+  {
+   "word": "hâle",
+   "start": 9.238,
+   "end": 9.351
+  },
+  {
+   "word": "naturel",
+   "start": 9.41,
+   "end": 9.826
+  },
+  {
+   "word": "et",
+   "start": 9.871,
+   "end": 9.961
+  },
+  {
+   "word": "uniforme",
+   "start": 10.029,
+   "end": 10.639
+  },
+  {
+   "word": "sans",
+   "start": 10.666,
+   "end": 10.775
+  },
+  {
+   "word": "soleil",
+   "start": 10.815,
+   "end": 11.182
+  },
+  {
+   "word": "soixante",
+   "start": 11.467,
+   "end": 11.681
+  },
+  {
+   "word": "gélules",
+   "start": 11.749,
+   "end": 12.359
+  },
+  {
+   "word": "deux",
+   "start": 12.372,
+   "end": 12.427
+  },
+  {
+   "word": "mois",
+   "start": 12.454,
+   "end": 12.562
+  },
+  {
+   "word": "de",
+   "start": 12.607,
+   "end": 12.698
+  },
+  {
+   "word": "cure",
+   "start": 12.752,
+   "end": 13.037
+  },
+  {
+   "word": "produit",
+   "start": 13.105,
+   "end": 13.579
+  },
+  {
+   "word": "en",
+   "start": 13.602,
+   "end": 13.647
+  },
+  {
+   "word": "France",
+   "start": 13.706,
+   "end": 14.393
+  },
+  {
+   "word": "et",
+   "start": 14.526,
+   "end": 14.556
+  },
+  {
+   "word": "le",
+   "start": 14.571,
+   "end": 14.601
+  },
+  {
+   "word": "prix",
+   "start": 14.669,
+   "end": 14.94
+  },
+  {
+   "word": "est",
+   "start": 14.991,
+   "end": 15.144
+  },
+  {
+   "word": "barré",
+   "start": 15.211,
+   "end": 15.686
+  },
+  {
+   "word": "panier",
+   "start": 15.72,
+   "end": 15.957
+  },
+  {
+   "word": "orange",
+   "start": 16.006,
+   "end": 16.296
+  }
+ ],
+ "durationSec": 16.405,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 2
+ }
+}
