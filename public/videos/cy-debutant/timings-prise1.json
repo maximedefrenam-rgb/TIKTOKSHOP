@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "J'hallucine",
+   "start": 0.122,
+   "end": 0.678
+  },
+  {
+   "word": "tu",
+   "start": 0.814,
+   "end": 1.085
+  },
+  {
+   "word": "commences",
+   "start": 1.112,
+   "end": 1.356
+  },
+  {
+   "word": "la",
+   "start": 1.379,
+   "end": 1.424
+  },
+  {
+   "word": "muscu",
+   "start": 1.475,
+   "end": 1.763
+  },
+  {
+   "word": "et",
+   "start": 1.853,
+   "end": 2.034
+  },
+  {
+   "word": "personne",
+   "start": 2.086,
+   "end": 2.508
+  },
+  {
+   "word": "t'a",
+   "start": 2.542,
+   "end": 2.644
+  },
+  {
+   "word": "parlé",
+   "start": 2.671,
+   "end": 2.847
+  },
+  {
+   "word": "de",
+   "start": 2.87,
+   "end": 2.915
+  },
+  {
+   "word": "créatine",
+   "start": 2.949,
+   "end": 3.39
+  },
+  {
+   "word": "trois",
+   "start": 3.621,
+   "end": 3.677
+  },
+  {
+   "word": "grammes",
+   "start": 3.722,
+   "end": 4.016
+  },
+  {
+   "word": "de",
+   "start": 4.039,
+   "end": 4.084
+  },
+  {
+   "word": "créatine",
+   "start": 4.135,
+   "end": 4.491
+  },
+  {
+   "word": "par",
+   "start": 4.542,
+   "end": 4.694
+  },
+  {
+   "word": "jour",
+   "start": 4.749,
+   "end": 4.966
+  },
+  {
+   "word": "augmentent",
+   "start": 5.042,
+   "end": 5.711
+  },
+  {
+   "word": "la",
+   "start": 5.734,
+   "end": 5.779
+  },
+  {
+   "word": "performance",
+   "start": 5.813,
+   "end": 6.186
+  },
+  {
+   "word": "physique",
+   "start": 6.223,
+   "end": 6.525
+  },
+  {
+   "word": "lors",
+   "start": 6.566,
+   "end": 6.728
+  },
+  {
+   "word": "d'exercices",
+   "start": 6.762,
+   "end": 7.203
+  },
+  {
+   "word": "courts",
+   "start": 7.242,
+   "end": 7.745
+  },
+  {
+   "word": "intenses",
+   "start": 7.796,
+   "end": 8.22
+  },
+  {
+   "word": "et",
+   "start": 8.308,
+   "end": 8.329
+  },
+  {
+   "word": "répétés",
+   "start": 8.374,
+   "end": 9.278
+  },
+  {
+   "word": "la",
+   "start": 9.403,
+   "end": 9.414
+  },
+  {
+   "word": "plus",
+   "start": 9.441,
+   "end": 9.55
+  },
+  {
+   "word": "simple",
+   "start": 9.589,
+   "end": 9.889
+  },
+  {
+   "word": "la",
+   "start": 9.956,
+   "end": 10.035
+  },
+  {
+   "word": "monohydrate",
+   "start": 10.069,
+   "end": 10.916
+  },
+  {
+   "word": "OstroVit",
+   "start": 10.967,
+   "end": 11.662
+  },
+  {
+   "word": "cent",
+   "start": 11.703,
+   "end": 11.865
+  },
+  {
+   "word": "doses",
+   "start": 11.91,
+   "end": 12.204
+  },
+  {
+   "word": "et",
+   "start": 12.317,
+   "end": 12.325
+  },
+  {
+   "word": "cinq",
+   "start": 12.393,
+   "end": 12.596
+  },
+  {
+   "word": "goûts",
+   "start": 12.641,
+   "end": 13.138
+  },
+  {
+   "word": "citron",
+   "start": 13.206,
+   "end": 13.884
+  },
+  {
+   "word": "naturel",
+   "start": 13.952,
+   "end": 14.766
+  },
+  {
+   "word": "pomme",
+   "start": 14.799,
+   "end": 15.071
+  },
+  {
+   "word": "verte",
+   "start": 15.099,
+   "end": 15.647
+  },
+  {
+   "word": "mangue",
+   "start": 15.688,
+   "end": 16.393
+  },
+  {
+   "word": "melon",
+   "start": 16.427,
+   "end": 17.274
+  },
+  {
+   "word": "et",
+   "start": 17.332,
+   "end": 17.342
+  },
+  {
+   "word": "en",
+   "start": 17.387,
+   "end": 17.477
+  },
+  {
+   "word": "ce",
+   "start": 17.522,
+   "end": 17.613
+  },
+  {
+   "word": "moment",
+   "start": 17.652,
+   "end": 18.088
+  },
+  {
+   "word": "le",
+   "start": 18.132,
+   "end": 18.223
+  },
+  {
+   "word": "prix",
+   "start": 18.291,
+   "end": 18.562
+  },
+  {
+   "word": "est",
+   "start": 18.613,
+   "end": 18.766
+  },
+  {
+   "word": "barré",
+   "start": 18.806,
+   "end": 19.579
+  },
+  {
+   "word": "boutique",
+   "start": 19.858,
+   "end": 19.918
+  },
+  {
+   "word": "officielle",
+   "start": 19.963,
+   "end": 20.664
+  },
+  {
+   "word": "panier",
+   "start": 20.715,
+   "end": 20.935
+  },
+  {
+   "word": "orange",
+   "start": 20.993,
+   "end": 21.41
+  },
+  {
+   "word": "FONCE",
+   "start": 21.647,
+   "end": 22.155
+  }
+ ],
+ "durationSec": 22.413,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 5
+ }
+}
