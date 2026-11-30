@@ -2,300 +2,300 @@
  "words": [
   {
    "word": "Arrête",
-   "start": 0.117,
-   "end": 0.278
+   "start": 0.138,
+   "end": 0.328
   },
   {
    "word": "tout",
-   "start": 0.319,
-   "end": 0.753
-  },
-  {
-   "word": "ça",
-   "start": 0.798,
+   "start": 0.376,
    "end": 0.888
   },
   {
+   "word": "ça",
+   "start": 0.941,
+   "end": 1.048
+  },
+  {
    "word": "fait",
-   "start": 0.915,
-   "end": 1.024
+   "start": 1.08,
+   "end": 1.208
   },
   {
    "word": "trois",
-   "start": 1.058,
-   "end": 1.227
+   "start": 1.248,
+   "end": 1.448
   },
   {
    "word": "heures",
-   "start": 1.256,
-   "end": 1.431
+   "start": 1.482,
+   "end": 1.688
   },
   {
    "word": "que",
-   "start": 1.448,
-   "end": 1.499
+   "start": 1.708,
+   "end": 1.768
   },
   {
    "word": "tu",
-   "start": 1.543,
-   "end": 1.634
+   "start": 1.821,
+   "end": 1.928
   },
   {
    "word": "révises",
-   "start": 1.702,
-   "end": 1.973
+   "start": 2.008,
+   "end": 2.328
   },
   {
    "word": "et",
-   "start": 1.996,
-   "end": 2.041
+   "start": 2.355,
+   "end": 2.408
   },
   {
    "word": "ton",
-   "start": 2.075,
-   "end": 2.176
+   "start": 2.448,
+   "end": 2.568
   },
   {
    "word": "cerveau",
-   "start": 2.21,
-   "end": 2.414
+   "start": 2.608,
+   "end": 2.848
   },
   {
    "word": "a",
-   "start": 2.431,
-   "end": 2.448
+   "start": 2.868,
+   "end": 2.888
   },
   {
    "word": "quitté",
-   "start": 2.471,
-   "end": 2.652
+   "start": 2.915,
+   "end": 3.129
   },
   {
    "word": "le",
-   "start": 2.674,
-   "end": 2.719
+   "start": 3.155,
+   "end": 3.208
   },
   {
    "word": "chat",
-   "start": 2.76,
-   "end": 2.922
+   "start": 3.256,
+   "end": 3.448
   },
   {
    "word": "Petite",
-   "start": 3.203,
-   "end": 3.232
+   "start": 3.78,
+   "end": 3.814
   },
   {
    "word": "pause",
-   "start": 3.289,
-   "end": 3.91
+   "start": 3.881,
+   "end": 4.614
   },
   {
    "word": "un",
-   "start": 3.955,
-   "end": 4.046
+   "start": 4.667,
+   "end": 4.774
   },
   {
    "word": "ZAP",
-   "start": 4.148,
-   "end": 4.385
+   "start": 4.894,
+   "end": 5.174
   },
   {
    "word": "cerise",
-   "start": 4.419,
-   "end": 4.656
+   "start": 5.214,
+   "end": 5.494
   },
   {
    "word": "noire",
-   "start": 4.701,
-   "end": 4.859
+   "start": 5.547,
+   "end": 5.734
   },
   {
    "word": "sous",
-   "start": 4.887,
-   "end": 4.995
+   "start": 5.766,
+   "end": 5.894
   },
   {
    "word": "la",
-   "start": 5.04,
-   "end": 5.131
+   "start": 5.947,
+   "end": 6.054
   },
   {
    "word": "lèvre",
-   "start": 5.164,
-   "end": 5.402
+   "start": 6.094,
+   "end": 6.374
   },
   {
    "word": "cent",
-   "start": 5.709,
-   "end": 5.722
+   "start": 6.736,
+   "end": 6.752
   },
   {
    "word": "milligrammes",
-   "start": 5.763,
-   "end": 6.197
+   "start": 6.8,
+   "end": 7.312
   },
   {
    "word": "de",
-   "start": 6.22,
-   "end": 6.265
+   "start": 7.339,
+   "end": 7.392
   },
   {
    "word": "caféine",
-   "start": 6.333,
-   "end": 6.807
+   "start": 7.472,
+   "end": 8.032
   },
   {
    "word": "c'est",
-   "start": 6.943,
-   "end": 7.282
+   "start": 8.192,
+   "end": 8.592
   },
   {
    "word": "plus",
-   "start": 7.322,
-   "end": 7.485
+   "start": 8.64,
+   "end": 8.832
   },
   {
    "word": "qu'un",
-   "start": 7.508,
-   "end": 7.621
+   "start": 8.859,
+   "end": 8.992
   },
   {
    "word": "expresso",
-   "start": 7.672,
-   "end": 8.299
+   "start": 9.052,
+   "end": 9.792
   },
   {
    "word": "avec",
-   "start": 8.552,
-   "end": 8.715
+   "start": 10.091,
+   "end": 10.283
   },
   {
    "word": "de",
-   "start": 8.76,
-   "end": 8.85
+   "start": 10.336,
+   "end": 10.443
   },
   {
    "word": "la",
-   "start": 8.873,
-   "end": 8.918
+   "start": 10.47,
+   "end": 10.523
   },
   {
    "word": "elle-théanine",
-   "start": 8.972,
-   "end": 9.596
+   "start": 10.587,
+   "end": 11.323
   },
   {
    "word": "et",
-   "start": 9.641,
-   "end": 9.732
+   "start": 11.376,
+   "end": 11.483
   },
   {
    "word": "des",
-   "start": 9.766,
-   "end": 9.867
+   "start": 11.523,
+   "end": 11.643
   },
   {
    "word": "vitamines",
-   "start": 9.901,
-   "end": 10.274
+   "start": 11.683,
+   "end": 12.123
   },
   {
    "word": "B",
-   "start": 10.376,
-   "end": 10.478
+   "start": 12.243,
+   "end": 12.364
   },
   {
    "word": "fabriqué",
-   "start": 10.596,
-   "end": 11.155
+   "start": 12.503,
+   "end": 13.163
   },
   {
    "word": "en",
-   "start": 11.2,
-   "end": 11.291
+   "start": 13.216,
+   "end": 13.323
   },
   {
    "word": "Suède",
-   "start": 11.336,
-   "end": 11.969
+   "start": 13.376,
+   "end": 14.123
   },
   {
    "word": "deux",
-   "start": 12.091,
-   "end": 12.105
+   "start": 14.267,
+   "end": 14.283
   },
   {
    "word": "boîtes",
-   "start": 12.15,
-   "end": 12.376
+   "start": 14.336,
+   "end": 14.603
   },
   {
    "word": "de",
-   "start": 12.399,
-   "end": 12.444
+   "start": 14.63,
+   "end": 14.683
   },
   {
    "word": "dix-huit",
-   "start": 12.511,
-   "end": 12.986
+   "start": 14.763,
+   "end": 15.323
   },
   {
    "word": "avec",
-   "start": 13.027,
-   "end": 13.189
+   "start": 15.371,
+   "end": 15.563
   },
   {
    "word": "une",
-   "start": 13.223,
-   "end": 13.325
+   "start": 15.603,
+   "end": 15.723
   },
   {
    "word": "vraie",
-   "start": 13.393,
-   "end": 13.597
+   "start": 15.803,
+   "end": 16.044
   },
   {
    "word": "réduction",
-   "start": 13.641,
-   "end": 14.003
+   "start": 16.096,
+   "end": 16.523
   },
   {
    "word": "dessus",
-   "start": 14.044,
-   "end": 14.613
+   "start": 16.571,
+   "end": 17.243
   },
   {
    "word": "panier",
-   "start": 14.791,
-   "end": 14.884
+   "start": 17.453,
+   "end": 17.563
   },
   {
    "word": "orange",
-   "start": 14.933,
-   "end": 15.427
+   "start": 17.62,
+   "end": 18.203
   },
   {
    "word": "et",
-   "start": 15.472,
-   "end": 15.562
+   "start": 18.256,
+   "end": 18.363
   },
   {
    "word": "retourne",
-   "start": 15.611,
-   "end": 15.969
+   "start": 18.42,
+   "end": 18.843
   },
   {
    "word": "réviser",
-   "start": 15.992,
-   "end": 16.24
+   "start": 18.87,
+   "end": 19.163
   }
  ],
- "durationSec": 16.405,
+ "durationSec": 19.357,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.0,
   "cuts": 3
  }
 }

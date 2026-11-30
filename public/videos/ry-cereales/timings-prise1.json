@@ -2,280 +2,280 @@
  "words": [
   {
    "word": "Wesh",
-   "start": 0.127,
-   "end": 0.475
+   "start": 0.142,
+   "end": 0.528
   },
   {
    "word": "ton",
-   "start": 0.576,
-   "end": 0.881
+   "start": 0.642,
+   "end": 0.981
   },
   {
    "word": "bol",
-   "start": 0.915,
-   "end": 1.017
+   "start": 1.019,
+   "end": 1.132
   },
   {
    "word": "de",
-   "start": 1.062,
-   "end": 1.153
+   "start": 1.182,
+   "end": 1.283
   },
   {
    "word": "céréales",
-   "start": 1.186,
-   "end": 1.492
+   "start": 1.321,
+   "end": 1.66
   },
   {
    "word": "du",
-   "start": 1.514,
-   "end": 1.559
+   "start": 1.686,
+   "end": 1.736
   },
   {
    "word": "matin",
-   "start": 1.627,
-   "end": 2.034
+   "start": 1.811,
+   "end": 2.264
   },
   {
    "word": "c'est",
-   "start": 2.068,
-   "end": 2.169
+   "start": 2.302,
+   "end": 2.415
   },
   {
    "word": "une",
-   "start": 2.186,
-   "end": 2.237
+   "start": 2.434,
+   "end": 2.491
   },
   {
    "word": "vraie",
-   "start": 2.271,
-   "end": 2.441
+   "start": 2.528,
+   "end": 2.717
   },
   {
    "word": "piscine",
-   "start": 2.481,
-   "end": 2.712
+   "start": 2.762,
+   "end": 3.019
   },
   {
    "word": "de",
-   "start": 2.757,
-   "end": 2.847
+   "start": 3.069,
+   "end": 3.17
   },
   {
    "word": "sucre",
-   "start": 2.892,
-   "end": 3.119
+   "start": 3.22,
+   "end": 3.472
   },
   {
    "word": "ou",
-   "start": 3.142,
-   "end": 3.186
+   "start": 3.497,
+   "end": 3.547
   },
   {
    "word": "quoi",
-   "start": 3.227,
-   "end": 3.39
+   "start": 3.592,
+   "end": 3.774
   },
   {
    "word": "Crème",
-   "start": 3.591,
-   "end": 3.682
+   "start": 3.998,
+   "end": 4.098
   },
   {
    "word": "de",
-   "start": 3.727,
-   "end": 3.817
+   "start": 4.148,
+   "end": 4.249
   },
   {
    "word": "riz",
-   "start": 3.851,
-   "end": 3.953
+   "start": 4.287,
+   "end": 4.4
   },
   {
    "word": "Nutrimea",
-   "start": 4.004,
-   "end": 4.563
+   "start": 4.457,
+   "end": 5.08
   },
   {
    "word": "saveur",
-   "start": 4.59,
-   "end": 4.766
+   "start": 5.11,
+   "end": 5.306
   },
   {
    "word": "biscuit",
-   "start": 4.821,
-   "end": 5.241
+   "start": 5.366,
+   "end": 5.834
   },
   {
    "word": "zéro",
-   "start": 5.444,
-   "end": 5.783
+   "start": 6.061,
+   "end": 6.438
   },
   {
    "word": "gramme",
-   "start": 5.824,
-   "end": 6.055
+   "start": 6.483,
+   "end": 6.74
   },
   {
    "word": "de",
-   "start": 6.077,
-   "end": 6.122
+   "start": 6.765,
+   "end": 6.815
   },
   {
    "word": "sucres",
-   "start": 6.19,
-   "end": 6.529
+   "start": 6.891,
+   "end": 7.268
   },
   {
    "word": "vingt-trois",
-   "start": 6.731,
-   "end": 7.104
+   "start": 7.494,
+   "end": 7.909
   },
   {
    "word": "grammes",
-   "start": 7.121,
-   "end": 7.274
+   "start": 7.927,
+   "end": 8.097
   },
   {
    "word": "de",
-   "start": 7.297,
-   "end": 7.342
+   "start": 8.123,
+   "end": 8.173
   },
   {
    "word": "glucides",
-   "start": 7.382,
-   "end": 7.681
+   "start": 8.218,
+   "end": 8.55
   },
   {
    "word": "par",
-   "start": 7.715,
-   "end": 7.816
+   "start": 8.588,
+   "end": 8.701
   },
   {
    "word": "dose",
-   "start": 7.884,
-   "end": 8.494
+   "start": 8.777,
+   "end": 9.456
   },
   {
    "word": "cent",
-   "start": 8.535,
-   "end": 8.698
+   "start": 9.501,
+   "end": 9.682
   },
   {
    "word": "six",
-   "start": 8.748,
-   "end": 8.901
+   "start": 9.739,
+   "end": 9.909
   },
   {
    "word": "calories",
-   "start": 8.946,
-   "end": 9.85
+   "start": 9.959,
+   "end": 10.965
   },
   {
    "word": "deux",
-   "start": 9.972,
-   "end": 9.986
+   "start": 11.101,
+   "end": 11.116
   },
   {
    "word": "kilos",
-   "start": 10.053,
-   "end": 10.731
+   "start": 11.192,
+   "end": 11.946
   },
   {
    "word": "soixante-six",
-   "start": 10.754,
-   "end": 11.274
+   "start": 11.972,
+   "end": 12.55
   },
   {
    "word": "doses",
-   "start": 11.331,
-   "end": 11.884
+   "start": 12.613,
+   "end": 13.229
   },
   {
    "word": "et",
-   "start": 11.929,
-   "end": 12.02
+   "start": 13.279,
+   "end": 13.38
   },
   {
    "word": "le",
-   "start": 12.042,
-   "end": 12.087
+   "start": 13.406,
+   "end": 13.456
   },
   {
    "word": "prix",
-   "start": 12.142,
-   "end": 12.359
+   "start": 13.516,
+   "end": 13.758
   },
   {
    "word": "est",
-   "start": 12.392,
-   "end": 12.494
+   "start": 13.795,
+   "end": 13.909
   },
   {
    "word": "barré",
-   "start": 12.548,
-   "end": 13.24
+   "start": 13.969,
+   "end": 14.739
   },
   {
    "word": "vegan",
-   "start": 13.554,
-   "end": 13.784
+   "start": 15.089,
+   "end": 15.344
   },
   {
    "word": "sans",
-   "start": 13.825,
-   "end": 13.987
+   "start": 15.39,
+   "end": 15.571
   },
   {
    "word": "gluten",
-   "start": 14.046,
-   "end": 14.462
+   "start": 15.636,
+   "end": 16.099
   },
   {
    "word": "sans",
-   "start": 14.489,
-   "end": 14.598
+   "start": 16.129,
+   "end": 16.25
   },
   {
    "word": "lactose",
-   "start": 14.652,
-   "end": 15.343
+   "start": 16.31,
+   "end": 17.08
   },
   {
    "word": "panier",
-   "start": 15.581,
-   "end": 15.75
+   "start": 17.344,
+   "end": 17.533
   },
   {
    "word": "orange",
-   "start": 15.809,
-   "end": 16.36
+   "start": 17.598,
+   "end": 18.212
   },
   {
    "word": "et",
-   "start": 16.383,
-   "end": 16.428
+   "start": 18.238,
+   "end": 18.288
   },
   {
    "word": "range",
-   "start": 16.485,
-   "end": 16.767
+   "start": 18.351,
+   "end": 18.665
   },
   {
    "word": "tes",
-   "start": 16.801,
-   "end": 16.903
+   "start": 18.703,
+   "end": 18.816
   },
   {
    "word": "céréales",
-   "start": 16.937,
-   "end": 17.309
+   "start": 18.854,
+   "end": 19.269
   }
  ],
- "durationSec": 17.476,
+ "durationSec": 19.461,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.06,
   "cuts": 2
  }
 }

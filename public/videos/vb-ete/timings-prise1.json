@@ -2,280 +2,280 @@
  "words": [
   {
    "word": "J'hallucine",
-   "start": 0.127,
-   "end": 0.949
+   "start": 0.143,
+   "end": 1.067
   },
   {
    "word": "ton",
-   "start": 0.983,
-   "end": 1.085
+   "start": 1.105,
+   "end": 1.219
   },
   {
    "word": "bronzage",
-   "start": 1.108,
-   "end": 1.492
+   "start": 1.245,
+   "end": 1.676
   },
   {
    "word": "de",
-   "start": 1.514,
-   "end": 1.559
+   "start": 1.702,
+   "end": 1.752
   },
   {
    "word": "l'été",
-   "start": 1.593,
-   "end": 1.763
+   "start": 1.79,
+   "end": 1.981
   },
   {
    "word": "est",
-   "start": 1.797,
-   "end": 1.898
+   "start": 2.019,
+   "end": 2.133
   },
   {
    "word": "parti",
-   "start": 1.943,
-   "end": 2.169
+   "start": 2.184,
+   "end": 2.438
   },
   {
    "word": "avec",
-   "start": 2.197,
-   "end": 2.305
+   "start": 2.469,
+   "end": 2.59
   },
   {
    "word": "tes",
-   "start": 2.339,
-   "end": 2.441
+   "start": 2.629,
+   "end": 2.743
   },
   {
    "word": "vacances",
-   "start": 2.475,
-   "end": 2.847
+   "start": 2.781,
+   "end": 3.2
   },
   {
    "word": "Et",
-   "start": 3.031,
-   "end": 3.04
+   "start": 3.406,
+   "end": 3.417
   },
   {
    "word": "le",
-   "start": 3.063,
-   "end": 3.108
+   "start": 3.442,
+   "end": 3.493
   },
   {
    "word": "soleil",
-   "start": 3.162,
-   "end": 3.854
+   "start": 3.554,
+   "end": 4.331
   },
   {
    "word": "tu",
-   "start": 3.877,
-   "end": 3.922
+   "start": 4.357,
+   "end": 4.407
   },
   {
    "word": "le",
-   "start": 3.945,
-   "end": 3.989
+   "start": 4.433,
+   "end": 4.483
   },
   {
    "word": "reverras",
-   "start": 4.034,
-   "end": 4.328
+   "start": 4.534,
+   "end": 4.864
   },
   {
    "word": "en",
-   "start": 4.373,
-   "end": 4.464
+   "start": 4.915,
+   "end": 5.017
   },
   {
    "word": "avril",
-   "start": 4.532,
-   "end": 5.006
+   "start": 5.093,
+   "end": 5.626
   },
   {
    "word": "au",
-   "start": 5.029,
-   "end": 5.074
+   "start": 5.652,
+   "end": 5.702
   },
   {
    "word": "mieux",
-   "start": 5.119,
-   "end": 5.888
+   "start": 5.753,
+   "end": 6.617
   },
   {
    "word": "autobronzant",
-   "start": 6.114,
-   "end": 6.43
+   "start": 6.871,
+   "end": 7.226
   },
   {
    "word": "Vitavea",
-   "start": 6.481,
-   "end": 7.244
+   "start": 7.283,
+   "end": 8.141
   },
   {
    "word": "hâle",
-   "start": 7.278,
-   "end": 7.447
+   "start": 8.179,
+   "end": 8.369
   },
   {
    "word": "naturel",
-   "start": 7.495,
-   "end": 7.922
+   "start": 8.423,
+   "end": 8.902
   },
   {
    "word": "et",
-   "start": 7.967,
-   "end": 8.057
+   "start": 8.953,
+   "end": 9.055
   },
   {
    "word": "uniforme",
-   "start": 8.108,
-   "end": 8.667
+   "start": 9.112,
+   "end": 9.741
   },
   {
    "word": "sans",
-   "start": 8.695,
-   "end": 8.803
+   "start": 9.771,
+   "end": 9.893
   },
   {
    "word": "soleil",
-   "start": 8.857,
-   "end": 9.549
+   "start": 9.954,
+   "end": 10.731
   },
   {
    "word": "une",
-   "start": 9.609,
-   "end": 9.617
+   "start": 10.799,
+   "end": 10.807
   },
   {
    "word": "gélule",
-   "start": 9.684,
-   "end": 9.888
+   "start": 10.883,
+   "end": 11.112
   },
   {
    "word": "par",
-   "start": 9.922,
-   "end": 10.023
+   "start": 11.15,
+   "end": 11.264
   },
   {
    "word": "jour",
-   "start": 10.091,
-   "end": 10.43
+   "start": 11.341,
+   "end": 11.721
   },
   {
    "word": "soixante",
-   "start": 10.475,
-   "end": 10.769
+   "start": 11.772,
+   "end": 12.102
   },
   {
    "word": "gélules",
-   "start": 10.803,
-   "end": 11.311
+   "start": 12.141,
+   "end": 12.712
   },
   {
    "word": "deux",
-   "start": 11.325,
-   "end": 11.379
+   "start": 12.727,
+   "end": 12.788
   },
   {
    "word": "mois",
-   "start": 11.42,
-   "end": 11.583
+   "start": 12.834,
+   "end": 13.017
   },
   {
    "word": "de",
-   "start": 11.606,
-   "end": 11.65
+   "start": 13.042,
+   "end": 13.093
   },
   {
    "word": "cure",
-   "start": 11.705,
-   "end": 12.261
+   "start": 13.154,
+   "end": 13.779
   },
   {
    "word": "et",
-   "start": 12.385,
-   "end": 12.396
+   "start": 13.919,
+   "end": 13.931
   },
   {
    "word": "le",
-   "start": 12.419,
-   "end": 12.464
+   "start": 13.957,
+   "end": 14.007
   },
   {
    "word": "prix",
-   "start": 12.518,
-   "end": 12.735
+   "start": 14.068,
+   "end": 14.312
   },
   {
    "word": "est",
-   "start": 12.769,
-   "end": 12.871
+   "start": 14.35,
+   "end": 14.464
   },
   {
    "word": "barré",
-   "start": 12.911,
-   "end": 13.345
+   "start": 14.51,
+   "end": 14.998
   },
   {
    "word": "regarde",
-   "start": 13.396,
-   "end": 14.091
+   "start": 15.055,
+   "end": 15.836
   },
   {
    "word": "produit",
-   "start": 14.371,
-   "end": 14.43
+   "start": 16.15,
+   "end": 16.217
   },
   {
    "word": "en",
-   "start": 14.475,
-   "end": 14.566
+   "start": 16.267,
+   "end": 16.369
   },
   {
    "word": "France",
-   "start": 14.614,
-   "end": 14.973
+   "start": 16.423,
+   "end": 16.826
   },
   {
    "word": "panier",
-   "start": 15.006,
-   "end": 15.244
+   "start": 16.864,
+   "end": 17.131
   },
   {
    "word": "orange",
-   "start": 15.292,
-   "end": 15.65
+   "start": 17.185,
+   "end": 17.588
   },
   {
    "word": "et",
-   "start": 15.763,
-   "end": 15.989
+   "start": 17.715,
+   "end": 17.969
   },
   {
    "word": "garde",
-   "start": 16.04,
-   "end": 16.261
+   "start": 18.026,
+   "end": 18.274
   },
   {
    "word": "l'été",
-   "start": 16.295,
-   "end": 16.6
+   "start": 18.312,
+   "end": 18.655
   },
   {
    "word": "toute",
-   "start": 16.645,
-   "end": 16.871
+   "start": 18.705,
+   "end": 18.96
   },
   {
    "word": "l'année",
-   "start": 16.905,
-   "end": 17.142
+   "start": 18.998,
+   "end": 19.264
   }
  ],
- "durationSec": 17.371,
+ "durationSec": 19.513,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.05,
   "cuts": 2
  }
 }

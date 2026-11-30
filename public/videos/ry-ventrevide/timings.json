@@ -2,290 +2,290 @@
  "words": [
   {
    "word": "Nan",
-   "start": 0.123,
-   "end": 0.136
+   "start": 0.144,
+   "end": 0.158
   },
   {
    "word": "mais",
-   "start": 0.163,
-   "end": 0.271
+   "start": 0.19,
+   "end": 0.317
   },
   {
    "word": "allô",
-   "start": 0.305,
-   "end": 0.542
+   "start": 0.356,
+   "end": 0.634
   },
   {
    "word": "tu",
-   "start": 0.587,
-   "end": 0.678
+   "start": 0.686,
+   "end": 0.792
   },
   {
    "word": "vas",
-   "start": 0.695,
-   "end": 0.746
+   "start": 0.812,
+   "end": 0.871
   },
   {
    "word": "à",
-   "start": 0.78,
-   "end": 0.814
+   "start": 0.911,
+   "end": 0.95
   },
   {
    "word": "la",
-   "start": 0.836,
-   "end": 0.881
+   "start": 0.977,
+   "end": 1.03
   },
   {
    "word": "salle",
-   "start": 0.926,
-   "end": 1.153
+   "start": 1.082,
+   "end": 1.347
   },
   {
    "word": "le",
-   "start": 1.175,
-   "end": 1.22
+   "start": 1.373,
+   "end": 1.426
   },
   {
    "word": "ventre",
-   "start": 1.261,
-   "end": 1.492
+   "start": 1.473,
+   "end": 1.743
   },
   {
    "word": "vide",
-   "start": 1.546,
-   "end": 1.763
+   "start": 1.806,
+   "end": 2.059
   },
   {
    "word": "Une",
-   "start": 1.93,
-   "end": 2.032
+   "start": 2.255,
+   "end": 2.374
   },
   {
    "word": "dose",
-   "start": 2.1,
-   "end": 2.371
+   "start": 2.453,
+   "end": 2.77
   },
   {
    "word": "de",
-   "start": 2.394,
-   "end": 2.439
+   "start": 2.797,
+   "end": 2.849
   },
   {
    "word": "crème",
-   "start": 2.507,
-   "end": 2.71
+   "start": 2.928,
+   "end": 3.166
   },
   {
    "word": "de",
-   "start": 2.755,
-   "end": 2.846
+   "start": 3.219,
+   "end": 3.324
   },
   {
    "word": "riz",
-   "start": 2.862,
-   "end": 2.913
+   "start": 3.344,
+   "end": 3.404
   },
   {
    "word": "Nutrimea",
-   "start": 2.964,
-   "end": 3.523
+   "start": 3.463,
+   "end": 4.117
   },
   {
    "word": "saveur",
-   "start": 3.564,
-   "end": 3.795
+   "start": 4.164,
+   "end": 4.433
   },
   {
    "word": "biscuit",
-   "start": 3.835,
-   "end": 4.201
+   "start": 4.481,
+   "end": 4.909
   },
   {
    "word": "vingt-trois",
-   "start": 4.376,
-   "end": 4.732
+   "start": 5.112,
+   "end": 5.528
   },
   {
    "word": "grammes",
-   "start": 4.749,
-   "end": 4.901
+   "start": 5.548,
+   "end": 5.726
   },
   {
    "word": "de",
-   "start": 4.924,
-   "end": 4.969
+   "start": 5.753,
+   "end": 5.806
   },
   {
    "word": "glucides",
-   "start": 5.037,
-   "end": 5.715
+   "start": 5.885,
+   "end": 6.677
   },
   {
    "word": "cent",
-   "start": 5.756,
-   "end": 5.918
+   "start": 6.724,
+   "end": 6.914
   },
   {
    "word": "six",
-   "start": 5.969,
-   "end": 6.122
+   "start": 6.974,
+   "end": 7.152
   },
   {
    "word": "calories",
-   "start": 6.167,
-   "end": 7.003
+   "start": 7.205,
+   "end": 8.182
   },
   {
    "word": "la",
-   "start": 7.062,
-   "end": 7.071
+   "start": 8.25,
+   "end": 8.261
   },
   {
    "word": "recette",
-   "start": 7.122,
-   "end": 7.41
+   "start": 8.32,
+   "end": 8.657
   },
   {
    "word": "de",
-   "start": 7.433,
-   "end": 7.478
+   "start": 8.684,
+   "end": 8.736
   },
   {
    "word": "la",
-   "start": 7.501,
-   "end": 7.545
+   "start": 8.763,
+   "end": 8.815
   },
   {
    "word": "fiche",
-   "start": 7.613,
-   "end": 7.884
+   "start": 8.895,
+   "end": 9.211
   },
   {
    "word": "cinquante",
-   "start": 8.094,
-   "end": 8.332
+   "start": 9.457,
+   "end": 9.734
   },
   {
    "word": "grammes",
-   "start": 8.377,
-   "end": 9.145
+   "start": 9.787,
+   "end": 10.685
   },
   {
    "word": "trente",
-   "start": 9.162,
-   "end": 9.349
+   "start": 10.704,
+   "end": 10.922
   },
   {
    "word": "grammes",
-   "start": 9.383,
-   "end": 9.62
+   "start": 10.962,
+   "end": 11.239
   },
   {
    "word": "de",
-   "start": 9.643,
-   "end": 9.688
+   "start": 11.266,
+   "end": 11.318
   },
   {
    "word": "whey",
-   "start": 9.722,
-   "end": 10.298
+   "start": 11.358,
+   "end": 12.031
   },
   {
    "word": "deux",
-   "start": 10.311,
-   "end": 10.366
+   "start": 12.047,
+   "end": 12.11
   },
   {
    "word": "cents",
-   "start": 10.4,
-   "end": 10.569
+   "start": 12.15,
+   "end": 12.348
   },
   {
    "word": "millilitres",
-   "start": 10.596,
-   "end": 11.044
+   "start": 12.38,
+   "end": 12.902
   },
   {
    "word": "de",
-   "start": 11.089,
-   "end": 11.179
+   "start": 12.955,
+   "end": 13.061
   },
   {
    "word": "lait",
-   "start": 11.224,
-   "end": 11.789
+   "start": 13.113,
+   "end": 13.774
   },
   {
    "word": "soixante-six",
-   "start": 11.914,
-   "end": 12.332
+   "start": 13.919,
+   "end": 14.407
   },
   {
    "word": "doses",
-   "start": 12.389,
-   "end": 12.672
+   "start": 14.474,
+   "end": 14.804
   },
   {
    "word": "avec",
-   "start": 12.752,
-   "end": 13.078
+   "start": 14.898,
+   "end": 15.279
   },
   {
    "word": "une",
-   "start": 13.094,
-   "end": 13.145
+   "start": 15.298,
+   "end": 15.358
   },
   {
    "word": "réduction",
-   "start": 13.19,
-   "end": 13.552
+   "start": 15.41,
+   "end": 15.833
   },
   {
    "word": "dessus",
-   "start": 13.593,
-   "end": 14.162
+   "start": 15.881,
+   "end": 16.546
   },
   {
    "word": "panier",
-   "start": 14.34,
-   "end": 14.433
+   "start": 16.754,
+   "end": 16.863
   },
   {
    "word": "orange",
-   "start": 14.482,
-   "end": 15.111
+   "start": 16.919,
+   "end": 17.655
   },
   {
    "word": "et",
-   "start": 15.156,
-   "end": 15.247
+   "start": 17.707,
+   "end": 17.813
   },
   {
    "word": "mange",
-   "start": 15.292,
-   "end": 15.518
+   "start": 17.866,
+   "end": 18.13
   },
   {
    "word": "avant",
-   "start": 15.597,
-   "end": 15.993
+   "start": 18.222,
+   "end": 18.685
   },
   {
    "word": "ta",
-   "start": 16.061,
-   "end": 16.196
+   "start": 18.764,
+   "end": 18.922
   },
   {
    "word": "séance",
-   "start": 16.241,
-   "end": 16.603
+   "start": 18.975,
+   "end": 19.397
   }
  ],
- "durationSec": 16.718,
+ "durationSec": 19.487,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.01,
   "cuts": 3
  }
 }

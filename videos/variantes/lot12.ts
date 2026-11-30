@@ -1,0 +1,35 @@
+/** Lot 12 (30/11) : configs construites depuis lot12-specs.ts (blocs) + timings. */
+import {fromBlocks} from '../../src/lib/blocks';
+import {JACKETS} from '../../src/lib/variant';
+import {SPECS, PRODUCTS} from './lot12-specs';
+import t_zk_ouatte from '../../public/videos/zk-ouatte/timings.json';
+import t_zk_rer from '../../public/videos/zk-rer/timings.json';
+import t_zk_revisions from '../../public/videos/zk-revisions/timings.json';
+import t_zk_pote from '../../public/videos/zk-pote/timings.json';
+import t_zk_foot from '../../public/videos/zk-foot/timings.json';
+import t_zk_5h from '../../public/videos/zk-5h/timings.json';
+import t_zk_avent from '../../public/videos/zk-avent/timings.json';
+import t_vb_ouatte from '../../public/videos/vb-ouatte/timings.json';
+import t_vb_date from '../../public/videos/vb-date/timings.json';
+import t_vb_pecs from '../../public/videos/vb-pecs/timings.json';
+import t_vb_ete from '../../public/videos/vb-ete/timings.json';
+import t_vb_avale from '../../public/videos/vb-avale/timings.json';
+import t_vb_mamie from '../../public/videos/vb-mamie/timings.json';
+import t_vb_pot from '../../public/videos/vb-pot/timings.json';
+import t_nc_valide from '../../public/videos/nc-valide/timings.json';
+import t_nc_routine from '../../public/videos/nc-routine/timings.json';
+import t_nc_seances from '../../public/videos/nc-seances/timings.json';
+import t_nc_jour from '../../public/videos/nc-jour/timings.json';
+import t_cy_whey from '../../public/videos/cy-whey/timings.json';
+import t_cy_findemois from '../../public/videos/cy-findemois/timings.json';
+import t_cy_oubli from '../../public/videos/cy-oubli/timings.json';
+import t_cy_debutant from '../../public/videos/cy-debutant/timings.json';
+import t_ry_cereales from '../../public/videos/ry-cereales/timings.json';
+import t_ry_ventrevide from '../../public/videos/ry-ventrevide/timings.json';
+import t_ry_petitdej from '../../public/videos/ry-petitdej/timings.json';
+const T = {'zk-ouatte': t_zk_ouatte, 'zk-rer': t_zk_rer, 'zk-revisions': t_zk_revisions, 'zk-pote': t_zk_pote, 'zk-foot': t_zk_foot, 'zk-5h': t_zk_5h, 'zk-avent': t_zk_avent, 'vb-ouatte': t_vb_ouatte, 'vb-date': t_vb_date, 'vb-pecs': t_vb_pecs, 'vb-ete': t_vb_ete, 'vb-avale': t_vb_avale, 'vb-mamie': t_vb_mamie, 'vb-pot': t_vb_pot, 'nc-valide': t_nc_valide, 'nc-routine': t_nc_routine, 'nc-seances': t_nc_seances, 'nc-jour': t_nc_jour, 'cy-whey': t_cy_whey, 'cy-findemois': t_cy_findemois, 'cy-oubli': t_cy_oubli, 'cy-debutant': t_cy_debutant, 'ry-cereales': t_ry_cereales, 'ry-ventrevide': t_ry_ventrevide, 'ry-petitdej': t_ry_petitdej};
+const mk = (id: keyof typeof T) => {
+  const s = SPECS[id];
+  return fromBlocks({id, timings: T[id], ...PRODUCTS[s.p], jacket: JACKETS[s.jacket % 3], blocks: s.blocks});
+};
+export const L12 = Object.fromEntries((Object.keys(T) as (keyof typeof T)[]).map((id) => [id, mk(id)]));

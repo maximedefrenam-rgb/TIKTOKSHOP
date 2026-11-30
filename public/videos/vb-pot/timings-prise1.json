@@ -2,290 +2,290 @@
  "words": [
   {
    "word": "C'est",
-   "start": 0.094,
-   "end": 0.17
+   "start": 0.111,
+   "end": 0.201
   },
   {
    "word": "une",
-   "start": 0.204,
-   "end": 0.306
+   "start": 0.241,
+   "end": 0.361
   },
   {
    "word": "blague",
-   "start": 0.328,
-   "end": 0.577
+   "start": 0.388,
+   "end": 0.681
   },
   {
    "word": "Deux",
-   "start": 0.737,
-   "end": 0.977
+   "start": 0.87,
+   "end": 1.153
   },
   {
    "word": "mois",
-   "start": 1.017,
-   "end": 1.18
+   "start": 1.201,
+   "end": 1.393
   },
   {
    "word": "d'autobronzant",
-   "start": 1.214,
-   "end": 1.79
+   "start": 1.433,
+   "end": 2.113
   },
   {
    "word": "dans",
-   "start": 1.831,
-   "end": 1.994
+   "start": 2.161,
+   "end": 2.353
   },
   {
    "word": "un",
-   "start": 2.061,
-   "end": 2.197
+   "start": 2.433,
+   "end": 2.593
   },
   {
    "word": "seul",
-   "start": 2.224,
-   "end": 2.333
+   "start": 2.625,
+   "end": 2.753
   },
   {
    "word": "petit",
-   "start": 2.378,
-   "end": 2.604
+   "start": 2.806,
+   "end": 3.073
   },
   {
    "word": "pot",
-   "start": 2.638,
-   "end": 2.739
+   "start": 3.113,
+   "end": 3.233
   },
   {
    "word": "Soixante",
-   "start": 3.003,
-   "end": 3.286
+   "start": 3.544,
+   "end": 3.877
   },
   {
    "word": "gélules",
-   "start": 3.319,
-   "end": 3.557
+   "start": 3.917,
+   "end": 4.197
   },
   {
    "word": "Vitavea",
-   "start": 3.591,
-   "end": 4.099
+   "start": 4.237,
+   "end": 4.837
   },
   {
    "word": "une",
-   "start": 4.167,
-   "end": 4.37
+   "start": 4.917,
+   "end": 5.157
   },
   {
    "word": "par",
-   "start": 4.421,
-   "end": 4.574
+   "start": 5.217,
+   "end": 5.397
   },
   {
    "word": "jour",
-   "start": 4.628,
-   "end": 4.98
+   "start": 5.461,
+   "end": 5.877
   },
   {
    "word": "deux",
-   "start": 5.008,
-   "end": 5.116
+   "start": 5.909,
+   "end": 6.037
   },
   {
    "word": "mois",
-   "start": 5.143,
-   "end": 5.252
+   "start": 6.069,
+   "end": 6.197
   },
   {
    "word": "de",
-   "start": 5.275,
-   "end": 5.319
+   "start": 6.224,
+   "end": 6.277
   },
   {
    "word": "cure",
-   "start": 5.374,
-   "end": 5.658
+   "start": 6.341,
+   "end": 6.677
   },
   {
    "word": "et",
-   "start": 5.749,
-   "end": 5.76
+   "start": 6.783,
+   "end": 6.796
   },
   {
    "word": "regarde",
-   "start": 5.827,
-   "end": 6.166
+   "start": 6.876,
+   "end": 7.276
   },
   {
    "word": "ce",
-   "start": 6.211,
-   "end": 6.302
+   "start": 7.329,
+   "end": 7.436
   },
   {
    "word": "que",
-   "start": 6.319,
-   "end": 6.37
+   "start": 7.456,
+   "end": 7.516
   },
   {
    "word": "te",
-   "start": 6.415,
-   "end": 6.505
+   "start": 7.569,
+   "end": 7.676
   },
   {
    "word": "coûte",
-   "start": 6.528,
-   "end": 6.777
+   "start": 7.703,
+   "end": 7.996
   },
   {
    "word": "un",
-   "start": 6.822,
-   "end": 6.912
+   "start": 8.049,
+   "end": 8.156
   },
   {
    "word": "jour",
-   "start": 6.966,
-   "end": 7.251
+   "start": 8.22,
+   "end": 8.556
   },
   {
    "word": "hâle",
-   "start": 7.372,
-   "end": 7.491
+   "start": 8.699,
+   "end": 8.839
   },
   {
    "word": "naturel",
-   "start": 7.549,
-   "end": 7.966
+   "start": 8.908,
+   "end": 9.399
   },
   {
    "word": "et",
-   "start": 7.988,
-   "end": 8.033
+   "start": 9.426,
+   "end": 9.479
   },
   {
    "word": "uniforme",
-   "start": 8.093,
-   "end": 8.711
+   "start": 9.549,
+   "end": 10.279
   },
   {
    "word": "sans",
-   "start": 8.738,
-   "end": 8.847
+   "start": 10.311,
+   "end": 10.439
   },
   {
    "word": "soleil",
-   "start": 8.901,
-   "end": 9.593
+   "start": 10.503,
+   "end": 11.319
   },
   {
    "word": "tous",
-   "start": 9.649,
-   "end": 9.66
+   "start": 11.386,
+   "end": 11.399
   },
   {
    "word": "types",
-   "start": 9.705,
-   "end": 9.932
+   "start": 11.452,
+   "end": 11.719
   },
   {
    "word": "de",
-   "start": 9.955,
-   "end": 9.999
+   "start": 11.746,
+   "end": 11.799
   },
   {
    "word": "peau",
-   "start": 10.044,
-   "end": 10.406
+   "start": 11.852,
+   "end": 12.279
   },
   {
    "word": "produit",
-   "start": 10.449,
-   "end": 10.745
+   "start": 12.329,
+   "end": 12.679
   },
   {
    "word": "en",
-   "start": 10.768,
-   "end": 10.813
+   "start": 12.706,
+   "end": 12.759
   },
   {
    "word": "France",
-   "start": 10.871,
-   "end": 11.559
+   "start": 12.828,
+   "end": 13.639
   },
   {
    "word": "effets",
-   "start": 11.728,
-   "end": 11.83
+   "start": 13.839,
+   "end": 13.959
   },
   {
    "word": "visibles",
-   "start": 11.864,
-   "end": 12.237
+   "start": 13.999,
+   "end": 14.439
   },
   {
    "word": "dès",
-   "start": 12.271,
-   "end": 12.372
+   "start": 14.479,
+   "end": 14.599
   },
   {
    "word": "le",
-   "start": 12.417,
-   "end": 12.508
+   "start": 14.652,
+   "end": 14.759
   },
   {
    "word": "premier",
-   "start": 12.533,
-   "end": 12.711
+   "start": 14.789,
+   "end": 14.999
   },
   {
    "word": "mois",
-   "start": 12.738,
-   "end": 12.847
+   "start": 15.031,
+   "end": 15.159
   },
   {
    "word": "de",
-   "start": 12.87,
-   "end": 12.915
+   "start": 15.186,
+   "end": 15.239
   },
   {
    "word": "cure",
-   "start": 12.982,
-   "end": 13.389
+   "start": 15.319,
+   "end": 15.799
   },
   {
    "word": "selon",
-   "start": 13.423,
-   "end": 13.593
+   "start": 15.839,
+   "end": 16.039
   },
   {
    "word": "la",
-   "start": 13.616,
-   "end": 13.66
+   "start": 16.066,
+   "end": 16.119
   },
   {
    "word": "marque",
-   "start": 13.699,
-   "end": 13.999
+   "start": 16.165,
+   "end": 16.519
   },
   {
    "word": "panier",
-   "start": 14.135,
-   "end": 14.322
+   "start": 16.679,
+   "end": 16.899
   },
   {
    "word": "orange",
-   "start": 14.38,
-   "end": 15.067
+   "start": 16.968,
+   "end": 17.779
   },
   {
    "word": "FONCE",
-   "start": 15.135,
-   "end": 15.542
+   "start": 17.859,
+   "end": 18.339
   }
  ],
- "durationSec": 15.7,
+ "durationSec": 18.521,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.0,
   "cuts": 6
  }
 }

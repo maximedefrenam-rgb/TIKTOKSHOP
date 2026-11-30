@@ -2,290 +2,290 @@
  "words": [
   {
    "word": "Attends",
-   "start": 0.088,
-   "end": 0.176
+   "start": 0.103,
+   "end": 0.207
   },
   {
    "word": "attends",
-   "start": 0.201,
-   "end": 0.583
+   "start": 0.237,
+   "end": 0.687
   },
   {
    "word": "match",
-   "start": 0.628,
-   "end": 0.854
+   "start": 0.74,
+   "end": 1.007
   },
   {
    "word": "de",
-   "start": 0.877,
-   "end": 0.922
+   "start": 1.034,
+   "end": 1.087
   },
   {
    "word": "foot",
-   "start": 0.976,
-   "end": 1.193
+   "start": 1.151,
+   "end": 1.407
   },
   {
    "word": "à",
-   "start": 1.294,
-   "end": 1.396
+   "start": 1.527,
+   "end": 1.647
   },
   {
    "word": "dix",
-   "start": 1.43,
-   "end": 1.532
+   "start": 1.687,
+   "end": 1.807
   },
   {
    "word": "heures",
-   "start": 1.571,
-   "end": 1.803
+   "start": 1.853,
+   "end": 2.127
   },
   {
    "word": "dimanche",
-   "start": 1.837,
-   "end": 2.142
+   "start": 2.167,
+   "end": 2.527
   },
   {
    "word": "et",
-   "start": 2.187,
-   "end": 2.278
+   "start": 2.58,
+   "end": 2.687
   },
   {
    "word": "t'as",
-   "start": 2.294,
-   "end": 2.481
+   "start": 2.707,
+   "end": 2.927
   },
   {
    "word": "encore",
-   "start": 2.5,
-   "end": 2.616
+   "start": 2.95,
+   "end": 3.087
   },
   {
    "word": "la",
-   "start": 2.639,
-   "end": 2.684
+   "start": 3.114,
+   "end": 3.167
   },
   {
    "word": "tête",
-   "start": 2.725,
-   "end": 2.888
+   "start": 3.215,
+   "end": 3.407
   },
   {
    "word": "dans",
-   "start": 2.901,
-   "end": 2.955
+   "start": 3.423,
+   "end": 3.487
   },
   {
    "word": "le",
-   "start": 3.0,
-   "end": 3.091
+   "start": 3.54,
+   "end": 3.647
   },
   {
    "word": "cul",
-   "start": 3.125,
-   "end": 3.227
+   "start": 3.687,
+   "end": 3.807
   },
   {
    "word": "Un",
-   "start": 3.385,
-   "end": 3.396
+   "start": 3.994,
+   "end": 4.007
   },
   {
    "word": "ZAP",
-   "start": 3.498,
-   "end": 3.735
+   "start": 4.127,
+   "end": 4.407
   },
   {
    "word": "cerise",
-   "start": 3.786,
-   "end": 4.074
+   "start": 4.467,
+   "end": 4.807
   },
   {
    "word": "noire",
-   "start": 4.119,
-   "end": 4.345
+   "start": 4.86,
+   "end": 5.127
   },
   {
    "word": "avant",
-   "start": 4.39,
-   "end": 4.616
+   "start": 5.18,
+   "end": 5.447
   },
   {
    "word": "le",
-   "start": 4.639,
-   "end": 4.684
+   "start": 5.474,
+   "end": 5.527
   },
   {
    "word": "coup",
-   "start": 4.698,
-   "end": 4.752
+   "start": 5.543,
+   "end": 5.607
   },
   {
    "word": "d'envoi",
-   "start": 4.786,
-   "end": 5.362
+   "start": 5.647,
+   "end": 6.327
   },
   {
    "word": "cent",
-   "start": 5.552,
-   "end": 5.566
+   "start": 6.551,
+   "end": 6.567
   },
   {
    "word": "milligrammes",
-   "start": 5.606,
-   "end": 6.04
+   "start": 6.615,
+   "end": 7.127
   },
   {
    "word": "de",
-   "start": 6.097,
-   "end": 6.21
+   "start": 7.194,
+   "end": 7.327
   },
   {
    "word": "caféine",
-   "start": 6.244,
-   "end": 6.583
+   "start": 7.367,
+   "end": 7.767
   },
   {
    "word": "plus",
-   "start": 6.623,
-   "end": 6.786
+   "start": 7.815,
+   "end": 8.007
   },
   {
    "word": "qu'un",
-   "start": 6.809,
-   "end": 6.921
+   "start": 8.034,
+   "end": 8.167
   },
   {
    "word": "expresso",
-   "start": 6.964,
-   "end": 7.464
+   "start": 8.217,
+   "end": 8.807
   },
   {
    "word": "goût",
-   "start": 7.581,
-   "end": 7.638
+   "start": 8.945,
+   "end": 9.012
   },
   {
    "word": "cerise",
-   "start": 7.705,
-   "end": 8.044
+   "start": 9.092,
+   "end": 9.492
   },
   {
    "word": "noire",
-   "start": 8.067,
-   "end": 8.316
+   "start": 9.519,
+   "end": 9.812
   },
   {
    "word": "sous",
-   "start": 8.383,
-   "end": 8.655
+   "start": 9.892,
+   "end": 10.212
   },
   {
    "word": "la",
-   "start": 8.699,
-   "end": 8.79
+   "start": 10.265,
+   "end": 10.372
   },
   {
    "word": "lèvre",
-   "start": 8.824,
-   "end": 9.265
+   "start": 10.412,
+   "end": 10.932
   },
   {
    "word": "rien",
-   "start": 9.319,
-   "end": 9.536
+   "start": 10.996,
+   "end": 11.252
   },
   {
    "word": "à",
-   "start": 9.604,
-   "end": 9.672
+   "start": 11.332,
+   "end": 11.412
   },
   {
    "word": "boire",
-   "start": 9.716,
-   "end": 10.01
+   "start": 11.465,
+   "end": 11.812
   },
   {
    "word": "rien",
-   "start": 10.051,
-   "end": 10.214
+   "start": 11.86,
+   "end": 12.052
   },
   {
    "word": "à",
-   "start": 10.248,
-   "end": 10.282
+   "start": 12.092,
+   "end": 12.132
   },
   {
    "word": "porter",
-   "start": 10.33,
-   "end": 10.688
+   "start": 12.189,
+   "end": 12.612
   },
   {
    "word": "trente-six",
-   "start": 10.813,
-   "end": 11.101
+   "start": 12.759,
+   "end": 13.099
   },
   {
    "word": "sachets",
-   "start": 11.155,
-   "end": 11.711
+   "start": 13.163,
+   "end": 13.819
   },
   {
    "word": "avec",
-   "start": 11.738,
-   "end": 11.847
+   "start": 13.851,
+   "end": 13.979
   },
   {
    "word": "une",
-   "start": 11.88,
-   "end": 11.982
+   "start": 14.019,
+   "end": 14.139
   },
   {
    "word": "réduction",
-   "start": 12.005,
-   "end": 12.321
+   "start": 14.166,
+   "end": 14.539
   },
   {
    "word": "dessus",
-   "start": 12.362,
-   "end": 12.66
+   "start": 14.587,
+   "end": 14.939
   },
   {
    "word": "panier",
-   "start": 12.824,
-   "end": 12.985
+   "start": 15.132,
+   "end": 15.322
   },
   {
    "word": "orange",
-   "start": 13.033,
-   "end": 13.46
+   "start": 15.379,
+   "end": 15.882
   },
   {
    "word": "et",
-   "start": 13.482,
-   "end": 13.527
+   "start": 15.909,
+   "end": 15.962
   },
   {
    "word": "mets-leur",
-   "start": 13.561,
-   "end": 13.799
+   "start": 16.002,
+   "end": 16.282
   },
   {
    "word": "trois",
-   "start": 13.843,
-   "end": 14.07
+   "start": 16.335,
+   "end": 16.602
   },
   {
    "word": "buts",
-   "start": 14.138,
-   "end": 14.409
+   "start": 16.682,
+   "end": 17.002
   }
  ],
- "durationSec": 14.524,
+ "durationSec": 17.11,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.0,
   "cuts": 5
  }
 }

@@ -2,275 +2,275 @@
  "words": [
   {
    "word": "J'hallucine",
-   "start": 0.127,
-   "end": 1.017
+   "start": 0.143,
+   "end": 1.143
   },
   {
    "word": "dix",
-   "start": 1.051,
-   "end": 1.22
+   "start": 1.181,
+   "end": 1.371
   },
   {
    "word": "produits",
-   "start": 1.251,
-   "end": 1.492
+   "start": 1.406,
+   "end": 1.676
   },
   {
    "word": "de",
-   "start": 1.514,
-   "end": 1.559
+   "start": 1.702,
+   "end": 1.752
   },
   {
    "word": "skincare",
-   "start": 1.612,
-   "end": 2.034
+   "start": 1.811,
+   "end": 2.286
   },
   {
    "word": "dans",
-   "start": 2.047,
-   "end": 2.102
+   "start": 2.301,
+   "end": 2.362
   },
   {
    "word": "ta",
-   "start": 2.147,
-   "end": 2.237
+   "start": 2.412,
+   "end": 2.514
   },
   {
    "word": "salle",
-   "start": 2.26,
-   "end": 2.373
+   "start": 2.54,
+   "end": 2.667
   },
   {
    "word": "de",
-   "start": 2.418,
-   "end": 2.508
+   "start": 2.717,
+   "end": 2.819
   },
   {
    "word": "bain",
-   "start": 2.542,
-   "end": 2.915
+   "start": 2.857,
+   "end": 3.276
   },
   {
    "word": "et",
-   "start": 2.96,
-   "end": 3.051
+   "start": 3.327,
+   "end": 3.429
   },
   {
    "word": "rien",
-   "start": 3.092,
-   "end": 3.254
+   "start": 3.474,
+   "end": 3.657
   },
   {
    "word": "pour",
-   "start": 3.295,
-   "end": 3.458
+   "start": 3.703,
+   "end": 3.886
   },
   {
    "word": "l'intérieur",
-   "start": 3.508,
-   "end": 3.932
+   "start": 3.943,
+   "end": 4.419
   },
   {
    "word": "Novoma",
-   "start": 4.254,
-   "end": 4.822
+   "start": 4.78,
+   "end": 5.418
   },
   {
    "word": "collagène",
-   "start": 4.862,
-   "end": 5.228
+   "start": 5.464,
+   "end": 5.876
   },
   {
    "word": "marin",
-   "start": 5.273,
-   "end": 5.5
+   "start": 5.926,
+   "end": 6.18
   },
   {
    "word": "et",
-   "start": 5.567,
-   "end": 5.703
+   "start": 6.257,
+   "end": 6.409
   },
   {
    "word": "acide",
-   "start": 5.771,
-   "end": 5.974
+   "start": 6.485,
+   "end": 6.714
   },
   {
    "word": "hyaluronique",
-   "start": 5.997,
-   "end": 6.584
+   "start": 6.739,
+   "end": 7.399
   },
   {
    "word": "en",
-   "start": 6.652,
-   "end": 6.737
+   "start": 7.476,
+   "end": 7.572
   },
   {
    "word": "gélules",
-   "start": 6.771,
-   "end": 7.483
+   "start": 7.61,
+   "end": 8.41
   },
   {
    "word": "hydratation",
-   "start": 7.592,
-   "end": 8.026
+   "start": 8.532,
+   "end": 9.019
   },
   {
    "word": "de",
-   "start": 8.048,
-   "end": 8.093
+   "start": 9.045,
+   "end": 9.095
   },
   {
    "word": "la",
-   "start": 8.116,
-   "end": 8.161
+   "start": 9.121,
+   "end": 9.172
   },
   {
    "word": "peau",
-   "start": 8.206,
-   "end": 8.365
+   "start": 9.222,
+   "end": 9.4
   },
   {
    "word": "et",
-   "start": 8.432,
-   "end": 8.568
+   "start": 9.476,
+   "end": 9.629
   },
   {
    "word": "confort",
-   "start": 8.61,
-   "end": 8.907
+   "start": 9.676,
+   "end": 10.01
   },
   {
    "word": "articulaire",
-   "start": 8.952,
-   "end": 9.585
+   "start": 10.06,
+   "end": 10.772
   },
   {
    "word": "selon",
-   "start": 9.619,
-   "end": 9.788
+   "start": 10.81,
+   "end": 11.0
   },
   {
    "word": "la",
-   "start": 9.811,
-   "end": 9.856
+   "start": 11.026,
+   "end": 11.076
   },
   {
    "word": "marque",
-   "start": 9.895,
-   "end": 10.195
+   "start": 11.12,
+   "end": 11.457
   },
   {
    "word": "deux",
-   "start": 10.383,
-   "end": 10.392
+   "start": 11.668,
+   "end": 11.679
   },
   {
    "word": "gélules",
-   "start": 10.426,
-   "end": 10.663
+   "start": 11.717,
+   "end": 11.983
   },
   {
    "word": "par",
-   "start": 10.697,
-   "end": 10.799
+   "start": 12.021,
+   "end": 12.136
   },
   {
    "word": "jour",
-   "start": 10.853,
-   "end": 11.409
+   "start": 12.197,
+   "end": 12.821
   },
   {
    "word": "soixante",
-   "start": 11.432,
-   "end": 11.68
+   "start": 12.847,
+   "end": 13.126
   },
   {
    "word": "gélules",
-   "start": 11.748,
-   "end": 12.087
+   "start": 13.202,
+   "end": 13.583
   },
   {
    "word": "un",
-   "start": 12.179,
-   "end": 12.255
+   "start": 13.687,
+   "end": 13.772
   },
   {
    "word": "mois",
-   "start": 12.296,
-   "end": 12.933
+   "start": 13.818,
+   "end": 14.534
   },
   {
    "word": "et",
-   "start": 13.046,
-   "end": 13.055
+   "start": 14.661,
+   "end": 14.671
   },
   {
    "word": "en",
-   "start": 13.059,
-   "end": 13.068
+   "start": 14.676,
+   "end": 14.686
   },
   {
    "word": "ce",
-   "start": 13.113,
-   "end": 13.204
+   "start": 14.737,
+   "end": 14.839
   },
   {
    "word": "moment",
-   "start": 13.243,
-   "end": 13.611
+   "start": 14.883,
+   "end": 15.296
   },
   {
    "word": "le",
-   "start": 13.656,
-   "end": 13.746
+   "start": 15.346,
+   "end": 15.448
   },
   {
    "word": "prix",
-   "start": 13.801,
-   "end": 14.018
+   "start": 15.509,
+   "end": 15.753
   },
   {
    "word": "est",
-   "start": 14.035,
-   "end": 14.085
+   "start": 15.772,
+   "end": 15.829
   },
   {
    "word": "barré",
-   "start": 14.126,
-   "end": 14.831
+   "start": 15.875,
+   "end": 16.667
   },
   {
    "word": "boutique",
-   "start": 15.11,
-   "end": 15.17
+   "start": 16.981,
+   "end": 17.048
   },
   {
    "word": "officielle",
-   "start": 15.215,
-   "end": 15.713
+   "start": 17.099,
+   "end": 17.658
   },
   {
    "word": "panier",
-   "start": 15.78,
-   "end": 16.052
+   "start": 17.734,
+   "end": 18.039
   },
   {
    "word": "orange",
-   "start": 16.1,
-   "end": 16.594
+   "start": 18.093,
+   "end": 18.648
   },
   {
    "word": "FONCE",
-   "start": 16.662,
-   "end": 17.068
+   "start": 18.725,
+   "end": 19.182
   }
  ],
- "durationSec": 17.319,
+ "durationSec": 19.461,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.05,
   "cuts": 4
  }
 }

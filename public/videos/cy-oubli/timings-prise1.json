@@ -2,315 +2,315 @@
  "words": [
   {
    "word": "Nan",
-   "start": 0.058,
-   "end": 0.068
+   "start": 0.067,
+   "end": 0.079
   },
   {
    "word": "mais",
-   "start": 0.095,
-   "end": 0.203
+   "start": 0.111,
+   "end": 0.238
   },
   {
    "word": "allô",
-   "start": 0.237,
-   "end": 0.475
+   "start": 0.277,
+   "end": 0.554
   },
   {
    "word": "t'oublies",
-   "start": 0.508,
-   "end": 0.746
+   "start": 0.594,
+   "end": 0.871
   },
   {
    "word": "ta",
-   "start": 0.769,
-   "end": 0.814
+   "start": 0.898,
+   "end": 0.95
   },
   {
    "word": "créatine",
-   "start": 0.847,
-   "end": 1.22
+   "start": 0.99,
+   "end": 1.426
   },
   {
    "word": "un",
-   "start": 1.243,
-   "end": 1.288
+   "start": 1.452,
+   "end": 1.505
   },
   {
    "word": "jour",
-   "start": 1.315,
-   "end": 1.424
+   "start": 1.537,
+   "end": 1.663
   },
   {
    "word": "sur",
-   "start": 1.475,
-   "end": 1.627
+   "start": 1.723,
+   "end": 1.901
   },
   {
    "word": "deux",
-   "start": 1.641,
-   "end": 1.695
+   "start": 1.917,
+   "end": 1.98
   },
   {
    "word": "Mets",
-   "start": 1.966,
-   "end": 1.975
+   "start": 2.297,
+   "end": 2.308
   },
   {
    "word": "le",
-   "start": 1.998,
-   "end": 2.043
+   "start": 2.334,
+   "end": 2.387
   },
   {
    "word": "sachet",
-   "start": 2.084,
-   "end": 2.314
+   "start": 2.434,
+   "end": 2.704
   },
   {
    "word": "à",
-   "start": 2.348,
-   "end": 2.382
+   "start": 2.743,
+   "end": 2.783
   },
   {
    "word": "côté",
-   "start": 2.423,
-   "end": 2.585
+   "start": 2.83,
+   "end": 3.021
   },
   {
    "word": "de",
-   "start": 2.608,
-   "end": 2.653
+   "start": 3.047,
+   "end": 3.1
   },
   {
    "word": "ta",
-   "start": 2.698,
-   "end": 2.789
+   "start": 3.152,
+   "end": 3.258
   },
   {
    "word": "brosse",
-   "start": 2.823,
-   "end": 2.992
+   "start": 3.298,
+   "end": 3.496
   },
   {
    "word": "à",
-   "start": 3.026,
-   "end": 3.06
+   "start": 3.535,
+   "end": 3.575
   },
   {
    "word": "dents",
-   "start": 3.094,
-   "end": 3.467
+   "start": 3.615,
+   "end": 4.05
   },
   {
    "word": "tous",
-   "start": 3.494,
-   "end": 3.602
+   "start": 4.082,
+   "end": 4.209
   },
   {
    "word": "les",
-   "start": 3.619,
-   "end": 3.67
+   "start": 4.228,
+   "end": 4.288
   },
   {
    "word": "matins",
-   "start": 3.721,
-   "end": 4.416
+   "start": 4.347,
+   "end": 5.159
   },
   {
    "word": "OstroVit",
-   "start": 4.589,
-   "end": 5.365
+   "start": 5.361,
+   "end": 6.268
   },
   {
    "word": "trois",
-   "start": 5.399,
-   "end": 5.568
+   "start": 6.308,
+   "end": 6.506
   },
   {
    "word": "grammes",
-   "start": 5.602,
-   "end": 5.84
+   "start": 6.545,
+   "end": 6.823
   },
   {
    "word": "par",
-   "start": 5.857,
-   "end": 5.907
+   "start": 6.842,
+   "end": 6.902
   },
   {
    "word": "dose",
-   "start": 5.975,
-   "end": 6.45
+   "start": 6.981,
+   "end": 7.535
   },
   {
    "word": "cent",
-   "start": 6.49,
-   "end": 6.653
+   "start": 7.583,
+   "end": 7.773
   },
   {
    "word": "doses",
-   "start": 6.698,
-   "end": 6.924
+   "start": 7.825,
+   "end": 8.09
   },
   {
    "word": "dans",
-   "start": 6.938,
-   "end": 6.992
+   "start": 8.106,
+   "end": 8.169
   },
   {
    "word": "le",
-   "start": 7.015,
-   "end": 7.06
+   "start": 8.196,
+   "end": 8.248
   },
   {
    "word": "sachet",
-   "start": 7.101,
-   "end": 7.738
+   "start": 8.296,
+   "end": 9.04
   },
   {
    "word": "trois",
-   "start": 7.904,
-   "end": 7.941
+   "start": 9.234,
+   "end": 9.278
   },
   {
    "word": "grammes",
-   "start": 7.986,
-   "end": 8.28
+   "start": 9.33,
+   "end": 9.674
   },
   {
    "word": "de",
-   "start": 8.303,
-   "end": 8.348
+   "start": 9.701,
+   "end": 9.753
   },
   {
    "word": "créatine",
-   "start": 8.399,
-   "end": 8.755
+   "start": 9.813,
+   "end": 10.228
   },
   {
    "word": "par",
-   "start": 8.806,
-   "end": 8.958
+   "start": 10.288,
+   "end": 10.466
   },
   {
    "word": "jour",
-   "start": 9.012,
-   "end": 9.229
+   "start": 10.529,
+   "end": 10.783
   },
   {
    "word": "augmentent",
-   "start": 9.306,
-   "end": 9.907
+   "start": 10.872,
+   "end": 11.575
   },
   {
    "word": "la",
-   "start": 9.93,
-   "end": 9.975
+   "start": 11.602,
+   "end": 11.654
   },
   {
    "word": "performance",
-   "start": 10.02,
-   "end": 10.518
+   "start": 11.707,
+   "end": 12.288
   },
   {
    "word": "physique",
-   "start": 10.562,
-   "end": 10.924
+   "start": 12.34,
+   "end": 12.763
   },
   {
    "word": "lors",
-   "start": 10.951,
-   "end": 11.06
+   "start": 12.795,
+   "end": 12.922
   },
   {
    "word": "d'exercices",
-   "start": 11.111,
-   "end": 11.602
+   "start": 12.981,
+   "end": 13.555
   },
   {
    "word": "courts",
-   "start": 11.641,
-   "end": 12.145
+   "start": 13.601,
+   "end": 14.189
   },
   {
    "word": "intenses",
-   "start": 12.196,
-   "end": 12.687
+   "start": 14.248,
+   "end": 14.823
   },
   {
    "word": "et",
-   "start": 12.71,
-   "end": 12.755
+   "start": 14.849,
+   "end": 14.902
   },
   {
    "word": "répétés",
-   "start": 12.8,
-   "end": 13.568
+   "start": 14.954,
+   "end": 15.852
   },
   {
    "word": "et",
-   "start": 13.642,
-   "end": 13.644
+   "start": 15.938,
+   "end": 15.94
   },
   {
    "word": "y",
-   "start": 13.677,
-   "end": 13.711
+   "start": 15.979,
+   "end": 16.019
   },
   {
    "word": "a",
-   "start": 13.745,
-   "end": 13.779
+   "start": 16.058,
+   "end": 16.098
   },
   {
    "word": "une",
-   "start": 13.796,
-   "end": 13.846
+   "start": 16.118,
+   "end": 16.177
   },
   {
    "word": "réduction",
-   "start": 13.891,
-   "end": 14.253
+   "start": 16.229,
+   "end": 16.652
   },
   {
    "word": "dessus",
-   "start": 14.294,
-   "end": 14.931
+   "start": 16.7,
+   "end": 17.444
   },
   {
    "word": "panier",
-   "start": 15.039,
-   "end": 15.208
+   "start": 17.57,
+   "end": 17.768
   },
   {
    "word": "orange",
-   "start": 15.257,
-   "end": 15.886
+   "start": 17.825,
+   "end": 18.56
   },
   {
    "word": "et",
-   "start": 15.931,
-   "end": 16.022
+   "start": 18.613,
+   "end": 18.719
   },
   {
    "word": "oublie",
-   "start": 16.045,
-   "end": 16.225
+   "start": 18.745,
+   "end": 18.956
   },
   {
    "word": "plus",
-   "start": 16.252,
-   "end": 16.361
+   "start": 18.988,
+   "end": 19.115
   },
   {
    "word": "rien",
-   "start": 16.401,
-   "end": 16.564
+   "start": 19.162,
+   "end": 19.352
   }
  ],
- "durationSec": 16.744,
+ "durationSec": 19.54,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.01,
   "cuts": 1
  }
 }

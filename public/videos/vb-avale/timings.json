@@ -2,280 +2,280 @@
  "words": [
   {
    "word": "Attends",
-   "start": 0.066,
-   "end": 0.154
+   "start": 0.076,
+   "end": 0.177
   },
   {
    "word": "attends",
-   "start": 0.188,
-   "end": 0.764
+   "start": 0.215,
+   "end": 0.876
   },
   {
    "word": "un",
-   "start": 0.809,
-   "end": 0.9
+   "start": 0.927,
+   "end": 1.031
   },
   {
    "word": "autobronzant",
-   "start": 0.957,
-   "end": 1.51
+   "start": 1.096,
+   "end": 1.73
   },
   {
    "word": "qui",
-   "start": 1.527,
-   "end": 1.578
+   "start": 1.749,
+   "end": 1.808
   },
   {
    "word": "s'avale",
-   "start": 1.68,
-   "end": 2.053
+   "start": 1.924,
+   "end": 2.351
   },
   {
    "word": "Vitavea",
-   "start": 2.378,
-   "end": 2.743
+   "start": 2.725,
+   "end": 3.142
   },
   {
    "word": "c'est",
-   "start": 2.777,
-   "end": 2.878
+   "start": 3.181,
+   "end": 3.297
   },
   {
    "word": "en",
-   "start": 2.923,
-   "end": 3.014
+   "start": 3.349,
+   "end": 3.453
   },
   {
    "word": "gélules",
-   "start": 3.082,
-   "end": 3.421
+   "start": 3.53,
+   "end": 3.919
   },
   {
    "word": "zéro",
-   "start": 3.624,
-   "end": 3.963
+   "start": 4.152,
+   "end": 4.54
   },
   {
    "word": "crème",
-   "start": 4.031,
-   "end": 4.641
+   "start": 4.618,
+   "end": 5.317
   },
   {
    "word": "zéro",
-   "start": 4.675,
-   "end": 4.844
+   "start": 5.356,
+   "end": 5.55
   },
   {
    "word": "mains",
-   "start": 4.878,
-   "end": 5.048
+   "start": 5.589,
+   "end": 5.783
   },
   {
    "word": "orange",
-   "start": 5.096,
-   "end": 5.726
+   "start": 5.838,
+   "end": 6.559
   },
   {
    "word": "une",
-   "start": 5.786,
-   "end": 5.793
+   "start": 6.628,
+   "end": 6.637
   },
   {
    "word": "gélule",
-   "start": 5.861,
-   "end": 6.065
+   "start": 6.715,
+   "end": 6.948
   },
   {
    "word": "par",
-   "start": 6.099,
-   "end": 6.2
+   "start": 6.987,
+   "end": 7.103
   },
   {
    "word": "jour",
-   "start": 6.254,
-   "end": 6.743
+   "start": 7.165,
+   "end": 7.725
   },
   {
    "word": "soixante",
-   "start": 6.765,
-   "end": 7.082
+   "start": 7.751,
+   "end": 8.113
   },
   {
    "word": "gélules",
-   "start": 7.115,
-   "end": 7.692
+   "start": 8.152,
+   "end": 8.812
   },
   {
    "word": "deux",
-   "start": 7.719,
-   "end": 7.827
+   "start": 8.843,
+   "end": 8.967
   },
   {
    "word": "mois",
-   "start": 7.854,
-   "end": 7.963
+   "start": 8.998,
+   "end": 9.123
   },
   {
    "word": "de",
-   "start": 7.986,
-   "end": 8.031
+   "start": 9.149,
+   "end": 9.2
   },
   {
    "word": "cure",
-   "start": 8.085,
-   "end": 8.641
+   "start": 9.262,
+   "end": 9.899
   },
   {
    "word": "hâle",
-   "start": 8.768,
-   "end": 8.844
+   "start": 10.045,
+   "end": 10.132
   },
   {
    "word": "naturel",
-   "start": 8.912,
-   "end": 9.387
+   "start": 10.21,
+   "end": 10.754
   },
   {
    "word": "et",
-   "start": 9.454,
-   "end": 9.59
+   "start": 10.831,
+   "end": 10.987
   },
   {
    "word": "uniforme",
-   "start": 9.649,
-   "end": 10.302
+   "start": 11.055,
+   "end": 11.802
   },
   {
    "word": "sans",
-   "start": 10.336,
-   "end": 10.471
+   "start": 11.841,
+   "end": 11.996
   },
   {
    "word": "soleil",
-   "start": 10.526,
-   "end": 11.217
+   "start": 12.059,
+   "end": 12.851
   },
   {
    "word": "c'est",
-   "start": 11.251,
-   "end": 11.353
+   "start": 12.89,
+   "end": 13.006
   },
   {
    "word": "ce",
-   "start": 11.376,
-   "end": 11.421
+   "start": 13.032,
+   "end": 13.084
   },
   {
    "word": "qui",
-   "start": 11.438,
-   "end": 11.488
+   "start": 13.103,
+   "end": 13.161
   },
   {
    "word": "est",
-   "start": 11.505,
-   "end": 11.556
+   "start": 13.181,
+   "end": 13.239
   },
   {
    "word": "écrit",
-   "start": 11.59,
-   "end": 11.76
+   "start": 13.278,
+   "end": 13.472
   },
   {
    "word": "sur",
-   "start": 11.793,
-   "end": 11.895
+   "start": 13.511,
+   "end": 13.627
   },
   {
    "word": "la",
-   "start": 11.918,
-   "end": 11.963
+   "start": 13.654,
+   "end": 13.705
   },
   {
    "word": "boîte",
-   "start": 11.986,
-   "end": 12.573
+   "start": 13.731,
+   "end": 14.404
   },
   {
    "word": "tous",
-   "start": 12.695,
-   "end": 12.709
+   "start": 14.544,
+   "end": 14.559
   },
   {
    "word": "types",
-   "start": 12.743,
-   "end": 12.912
+   "start": 14.598,
+   "end": 14.793
   },
   {
    "word": "de",
-   "start": 12.935,
-   "end": 12.98
+   "start": 14.819,
+   "end": 14.87
   },
   {
    "word": "peau",
-   "start": 13.025,
-   "end": 13.251
+   "start": 14.922,
+   "end": 15.181
   },
   {
    "word": "et",
-   "start": 13.333,
-   "end": 13.358
+   "start": 15.274,
+   "end": 15.303
   },
   {
    "word": "le",
-   "start": 13.381,
-   "end": 13.425
+   "start": 15.329,
+   "end": 15.381
   },
   {
    "word": "prix",
-   "start": 13.48,
-   "end": 13.697
+   "start": 15.443,
+   "end": 15.691
   },
   {
    "word": "est",
-   "start": 13.731,
-   "end": 13.832
+   "start": 15.73,
+   "end": 15.847
   },
   {
    "word": "barré",
-   "start": 13.859,
-   "end": 14.578
+   "start": 15.878,
+   "end": 16.701
   },
   {
    "word": "produit",
-   "start": 14.838,
-   "end": 14.917
+   "start": 16.999,
+   "end": 17.089
   },
   {
    "word": "en",
-   "start": 14.94,
-   "end": 14.985
+   "start": 17.116,
+   "end": 17.167
   },
   {
    "word": "France",
-   "start": 15.033,
-   "end": 15.527
+   "start": 17.222,
+   "end": 17.788
   },
   {
    "word": "panier",
-   "start": 15.578,
-   "end": 15.798
+   "start": 17.847,
+   "end": 18.099
   },
   {
    "word": "orange",
-   "start": 15.857,
-   "end": 16.409
+   "start": 18.166,
+   "end": 18.798
   },
   {
    "word": "FONCE",
-   "start": 16.442,
-   "end": 16.883
+   "start": 18.837,
+   "end": 19.342
   }
  ],
- "durationSec": 17.084,
+ "durationSec": 19.54,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.18,
+  "tempo": 1.03,
   "cuts": 3
  }
 }
