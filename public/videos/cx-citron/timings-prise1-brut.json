@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "C'est",
+   "start": 0.072,
+   "end": 0.16
+  },
+  {
+   "word": "une",
+   "start": 0.2,
+   "end": 0.32
+  },
+  {
+   "word": "blague",
+   "start": 0.347,
+   "end": 0.64
+  },
+  {
+   "word": "De",
+   "start": 1.04,
+   "end": 1.2
+  },
+  {
+   "word": "la",
+   "start": 1.227,
+   "end": 1.28
+  },
+  {
+   "word": "créatine",
+   "start": 1.34,
+   "end": 1.76
+  },
+  {
+   "word": "goût",
+   "start": 1.813,
+   "end": 2
+  },
+  {
+   "word": "CITRON",
+   "start": 2.06,
+   "end": 2.48
+  },
+  {
+   "word": "OstroVit",
+   "start": 3.541,
+   "end": 3.921
+  },
+  {
+   "word": "citron",
+   "start": 3.981,
+   "end": 4.401
+  },
+  {
+   "word": "et",
+   "start": 4.508,
+   "end": 4.721
+  },
+  {
+   "word": "si",
+   "start": 4.774,
+   "end": 4.881
+  },
+  {
+   "word": "t'aimes",
+   "start": 4.921,
+   "end": 5.201
+  },
+  {
+   "word": "pas",
+   "start": 5.221,
+   "end": 5.681
+  },
+  {
+   "word": "y",
+   "start": 5.721,
+   "end": 5.761
+  },
+  {
+   "word": "a",
+   "start": 5.801,
+   "end": 5.841
+  },
+  {
+   "word": "naturel",
+   "start": 5.898,
+   "end": 6.481
+  },
+  {
+   "word": "pomme",
+   "start": 6.521,
+   "end": 6.721
+  },
+  {
+   "word": "verte",
+   "start": 6.788,
+   "end": 7.201
+  },
+  {
+   "word": "mangue",
+   "start": 7.249,
+   "end": 7.681
+  },
+  {
+   "word": "melon",
+   "start": 7.721,
+   "end": 8.081
+  },
+  {
+   "word": "trois",
+   "start": 8.664,
+   "end": 8.731
+  },
+  {
+   "word": "grammes",
+   "start": 8.784,
+   "end": 9.131
+  },
+  {
+   "word": "par",
+   "start": 9.171,
+   "end": 9.291
+  },
+  {
+   "word": "dose",
+   "start": 9.371,
+   "end": 9.931
+  },
+  {
+   "word": "cent",
+   "start": 9.995,
+   "end": 10.251
+  },
+  {
+   "word": "doses",
+   "start": 10.291,
+   "end": 10.491
+  },
+  {
+   "word": "dans",
+   "start": 10.507,
+   "end": 10.571
+  },
+  {
+   "word": "le",
+   "start": 10.598,
+   "end": 10.651
+  },
+  {
+   "word": "sachet",
+   "start": 10.715,
+   "end": 11.131
+  },
+  {
+   "word": "trois",
+   "start": 12.047,
+   "end": 12.091
+  },
+  {
+   "word": "grammes",
+   "start": 12.144,
+   "end": 12.491
+  },
+  {
+   "word": "de",
+   "start": 12.518,
+   "end": 12.571
+  },
+  {
+   "word": "créatine",
+   "start": 12.631,
+   "end": 13.131
+  },
+  {
+   "word": "par",
+   "start": 13.171,
+   "end": 13.291
+  },
+  {
+   "word": "jour",
+   "start": 13.371,
+   "end": 13.691
+  },
+  {
+   "word": "augmentent",
+   "start": 13.771,
+   "end": 14.371
+  },
+  {
+   "word": "la",
+   "start": 14.384,
+   "end": 14.411
+  },
+  {
+   "word": "performance",
+   "start": 14.464,
+   "end": 15.051
+  },
+  {
+   "word": "physique",
+   "start": 15.095,
+   "end": 15.451
+  },
+  {
+   "word": "lors",
+   "start": 15.483,
+   "end": 15.611
+  },
+  {
+   "word": "d'exercices",
+   "start": 15.651,
+   "end": 16.251
+  },
+  {
+   "word": "courts",
+   "start": 16.297,
+   "end": 16.811
+  },
+  {
+   "word": "intenses",
+   "start": 16.871,
+   "end": 17.371
+  },
+  {
+   "word": "et",
+   "start": 17.424,
+   "end": 17.531
+  },
+  {
+   "word": "répétés",
+   "start": 17.584,
+   "end": 18.651
+  },
+  {
+   "word": "et",
+   "start": 18.793,
+   "end": 18.811
+  },
+  {
+   "word": "en",
+   "start": 18.838,
+   "end": 18.891
+  },
+  {
+   "word": "ce",
+   "start": 18.944,
+   "end": 19.051
+  },
+  {
+   "word": "moment",
+   "start": 19.097,
+   "end": 19.771
+  },
+  {
+   "word": "le",
+   "start": 19.824,
+   "end": 19.931
+  },
+  {
+   "word": "prix",
+   "start": 19.995,
+   "end": 20.251
+  },
+  {
+   "word": "est",
+   "start": 20.291,
+   "end": 20.411
+  },
+  {
+   "word": "barré",
+   "start": 20.491,
+   "end": 21.531
+  },
+  {
+   "word": "boutique",
+   "start": 21.86,
+   "end": 21.931
+  },
+  {
+   "word": "officielle",
+   "start": 21.984,
+   "end": 22.731
+  },
+  {
+   "word": "panier",
+   "start": 22.771,
+   "end": 23.051
+  },
+  {
+   "word": "orange",
+   "start": 23.108,
+   "end": 23.771
+  },
+  {
+   "word": "FONCE",
+   "start": 23.851,
+   "end": 24.251
+  }
+ ],
+ "durationSec": 24.451,
+ "model": "eleven_v3"
+}
