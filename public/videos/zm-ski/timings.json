@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "J'hallucine",
+   "start": 0.115,
+   "end": 0.937
+  },
+  {
+   "word": "première",
+   "start": 0.974,
+   "end": 1.276
+  },
+  {
+   "word": "descente",
+   "start": 1.31,
+   "end": 1.615
+  },
+  {
+   "word": "à",
+   "start": 1.649,
+   "end": 1.683
+  },
+  {
+   "word": "neuf",
+   "start": 1.705,
+   "end": 1.818
+  },
+  {
+   "word": "heures",
+   "start": 1.847,
+   "end": 2.225
+  },
+  {
+   "word": "et",
+   "start": 2.248,
+   "end": 2.293
+  },
+  {
+   "word": "t'es",
+   "start": 2.327,
+   "end": 2.428
+  },
+  {
+   "word": "encore",
+   "start": 2.467,
+   "end": 2.7
+  },
+  {
+   "word": "dans",
+   "start": 2.713,
+   "end": 2.767
+  },
+  {
+   "word": "le",
+   "start": 2.79,
+   "end": 2.835
+  },
+  {
+   "word": "gaz",
+   "start": 2.92,
+   "end": 3.174
+  },
+  {
+   "word": "Un",
+   "start": 3.375,
+   "end": 3.384
+  },
+  {
+   "word": "ZAP",
+   "start": 3.486,
+   "end": 3.723
+  },
+  {
+   "word": "menthe",
+   "start": 3.75,
+   "end": 3.926
+  },
+  {
+   "word": "verte",
+   "start": 3.971,
+   "end": 4.198
+  },
+  {
+   "word": "dans",
+   "start": 4.225,
+   "end": 4.333
+  },
+  {
+   "word": "la",
+   "start": 4.356,
+   "end": 4.401
+  },
+  {
+   "word": "poche",
+   "start": 4.446,
+   "end": 4.604
+  },
+  {
+   "word": "de",
+   "start": 4.627,
+   "end": 4.672
+  },
+  {
+   "word": "ta",
+   "start": 4.717,
+   "end": 4.808
+  },
+  {
+   "word": "veste",
+   "start": 4.842,
+   "end": 5.418
+  },
+  {
+   "word": "cent",
+   "start": 5.54,
+   "end": 5.554
+  },
+  {
+   "word": "cinquante",
+   "start": 5.604,
+   "end": 5.96
+  },
+  {
+   "word": "milligrammes",
+   "start": 5.987,
+   "end": 6.571
+  },
+  {
+   "word": "zéro",
+   "start": 6.638,
+   "end": 6.774
+  },
+  {
+   "word": "thermos",
+   "start": 6.819,
+   "end": 7.316
+  },
+  {
+   "word": "tu",
+   "start": 7.422,
+   "end": 7.432
+  },
+  {
+   "word": "le",
+   "start": 7.455,
+   "end": 7.5
+  },
+  {
+   "word": "glisses",
+   "start": 7.544,
+   "end": 7.839
+  },
+  {
+   "word": "sous",
+   "start": 7.866,
+   "end": 7.974
+  },
+  {
+   "word": "la",
+   "start": 7.997,
+   "end": 8.042
+  },
+  {
+   "word": "lèvre",
+   "start": 8.11,
+   "end": 8.381
+  },
+  {
+   "word": "direct",
+   "start": 8.449,
+   "end": 8.855
+  },
+  {
+   "word": "sur",
+   "start": 8.872,
+   "end": 8.923
+  },
+  {
+   "word": "le",
+   "start": 8.968,
+   "end": 9.059
+  },
+  {
+   "word": "télésiège",
+   "start": 9.093,
+   "end": 9.805
+  },
+  {
+   "word": "goût",
+   "start": 9.872,
+   "end": 10.076
+  },
+  {
+   "word": "menthe",
+   "start": 10.089,
+   "end": 10.279
+  },
+  {
+   "word": "verte",
+   "start": 10.324,
+   "end": 10.822
+  },
+  {
+   "word": "elle-théanine",
+   "start": 10.948,
+   "end": 11.567
+  },
+  {
+   "word": "vitamines",
+   "start": 11.601,
+   "end": 11.974
+  },
+  {
+   "word": "B",
+   "start": 12.042,
+   "end": 12.178
+  },
+  {
+   "word": "fabriqué",
+   "start": 12.262,
+   "end": 12.72
+  },
+  {
+   "word": "en",
+   "start": 12.765,
+   "end": 12.855
+  },
+  {
+   "word": "Suède",
+   "start": 12.9,
+   "end": 13.466
+  },
+  {
+   "word": "trente-six",
+   "start": 13.589,
+   "end": 13.805
+  },
+  {
+   "word": "sachets",
+   "start": 13.859,
+   "end": 14.279
+  },
+  {
+   "word": "avec",
+   "start": 14.347,
+   "end": 14.618
+  },
+  {
+   "word": "une",
+   "start": 14.635,
+   "end": 14.686
+  },
+  {
+   "word": "réduction",
+   "start": 14.731,
+   "end": 15.228
+  },
+  {
+   "word": "panier",
+   "start": 15.36,
+   "end": 15.453
+  },
+  {
+   "word": "orange",
+   "start": 15.511,
+   "end": 15.927
+  },
+  {
+   "word": "et",
+   "start": 15.995,
+   "end": 16.03
+  },
+  {
+   "word": "go",
+   "start": 16.143,
+   "end": 16.369
+  },
+  {
+   "word": "sur",
+   "start": 16.403,
+   "end": 16.505
+  },
+  {
+   "word": "les",
+   "start": 16.539,
+   "end": 16.64
+  },
+  {
+   "word": "pistes",
+   "start": 16.681,
+   "end": 16.911
+  }
+ ],
+ "durationSec": 17.11,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 5
+ }
+}

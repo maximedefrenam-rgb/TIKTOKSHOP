@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "J'hallucine",
+   "start": 0.23,
+   "end": 1.2
+  },
+  {
+   "word": "première",
+   "start": 1.244,
+   "end": 1.6
+  },
+  {
+   "word": "descente",
+   "start": 1.64,
+   "end": 2
+  },
+  {
+   "word": "à",
+   "start": 2.04,
+   "end": 2.08
+  },
+  {
+   "word": "neuf",
+   "start": 2.107,
+   "end": 2.24
+  },
+  {
+   "word": "heures",
+   "start": 2.274,
+   "end": 2.72
+  },
+  {
+   "word": "et",
+   "start": 2.747,
+   "end": 2.8
+  },
+  {
+   "word": "t'es",
+   "start": 2.84,
+   "end": 2.96
+  },
+  {
+   "word": "encore",
+   "start": 3.006,
+   "end": 3.28
+  },
+  {
+   "word": "dans",
+   "start": 3.296,
+   "end": 3.36
+  },
+  {
+   "word": "le",
+   "start": 3.387,
+   "end": 3.44
+  },
+  {
+   "word": "gaz",
+   "start": 3.54,
+   "end": 3.84
+  },
+  {
+   "word": "Un",
+   "start": 4.709,
+   "end": 4.72
+  },
+  {
+   "word": "ZAP",
+   "start": 4.84,
+   "end": 5.12
+  },
+  {
+   "word": "menthe",
+   "start": 5.152,
+   "end": 5.36
+  },
+  {
+   "word": "verte",
+   "start": 5.413,
+   "end": 5.68
+  },
+  {
+   "word": "dans",
+   "start": 5.712,
+   "end": 5.84
+  },
+  {
+   "word": "la",
+   "start": 5.867,
+   "end": 5.92
+  },
+  {
+   "word": "poche",
+   "start": 5.973,
+   "end": 6.16
+  },
+  {
+   "word": "de",
+   "start": 6.187,
+   "end": 6.24
+  },
+  {
+   "word": "ta",
+   "start": 6.293,
+   "end": 6.4
+  },
+  {
+   "word": "veste",
+   "start": 6.44,
+   "end": 7.12
+  },
+  {
+   "word": "cent",
+   "start": 7.264,
+   "end": 7.28
+  },
+  {
+   "word": "cinquante",
+   "start": 7.34,
+   "end": 7.76
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.792,
+   "end": 8.48
+  },
+  {
+   "word": "zéro",
+   "start": 8.56,
+   "end": 8.72
+  },
+  {
+   "word": "thermos",
+   "start": 8.773,
+   "end": 9.36
+  },
+  {
+   "word": "tu",
+   "start": 9.83,
+   "end": 9.841
+  },
+  {
+   "word": "le",
+   "start": 9.868,
+   "end": 9.921
+  },
+  {
+   "word": "glisses",
+   "start": 9.974,
+   "end": 10.321
+  },
+  {
+   "word": "sous",
+   "start": 10.353,
+   "end": 10.481
+  },
+  {
+   "word": "la",
+   "start": 10.508,
+   "end": 10.561
+  },
+  {
+   "word": "lèvre",
+   "start": 10.641,
+   "end": 10.961
+  },
+  {
+   "word": "direct",
+   "start": 11.041,
+   "end": 11.521
+  },
+  {
+   "word": "sur",
+   "start": 11.541,
+   "end": 11.601
+  },
+  {
+   "word": "le",
+   "start": 11.654,
+   "end": 11.761
+  },
+  {
+   "word": "télésiège",
+   "start": 11.801,
+   "end": 12.641
+  },
+  {
+   "word": "goût",
+   "start": 12.721,
+   "end": 12.961
+  },
+  {
+   "word": "menthe",
+   "start": 12.977,
+   "end": 13.201
+  },
+  {
+   "word": "verte",
+   "start": 13.254,
+   "end": 13.841
+  },
+  {
+   "word": "elle-théanine",
+   "start": 13.99,
+   "end": 14.721
+  },
+  {
+   "word": "vitamines",
+   "start": 14.761,
+   "end": 15.201
+  },
+  {
+   "word": "B",
+   "start": 15.281,
+   "end": 15.441
+  },
+  {
+   "word": "fabriqué",
+   "start": 15.541,
+   "end": 16.081
+  },
+  {
+   "word": "en",
+   "start": 16.134,
+   "end": 16.241
+  },
+  {
+   "word": "Suède",
+   "start": 16.294,
+   "end": 16.961
+  },
+  {
+   "word": "trente-six",
+   "start": 17.106,
+   "end": 17.361
+  },
+  {
+   "word": "sachets",
+   "start": 17.425,
+   "end": 17.921
+  },
+  {
+   "word": "avec",
+   "start": 18.001,
+   "end": 18.321
+  },
+  {
+   "word": "une",
+   "start": 18.341,
+   "end": 18.401
+  },
+  {
+   "word": "réduction",
+   "start": 18.454,
+   "end": 19.041
+  },
+  {
+   "word": "panier",
+   "start": 19.571,
+   "end": 19.681
+  },
+  {
+   "word": "orange",
+   "start": 19.75,
+   "end": 20.241
+  },
+  {
+   "word": "et",
+   "start": 20.348,
+   "end": 20.561
+  },
+  {
+   "word": "go",
+   "start": 20.694,
+   "end": 20.961
+  },
+  {
+   "word": "sur",
+   "start": 21.001,
+   "end": 21.121
+  },
+  {
+   "word": "les",
+   "start": 21.161,
+   "end": 21.281
+  },
+  {
+   "word": "pistes",
+   "start": 21.329,
+   "end": 21.601
+  }
+ ],
+ "durationSec": 21.786,
+ "model": "eleven_v3"
+}
