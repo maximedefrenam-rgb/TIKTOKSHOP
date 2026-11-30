@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.145,
+   "end": 0.16
+  },
+  {
+   "word": "mais",
+   "start": 0.192,
+   "end": 0.32
+  },
+  {
+   "word": "allô",
+   "start": 0.36,
+   "end": 0.64
+  },
+  {
+   "word": "tu",
+   "start": 0.693,
+   "end": 0.8
+  },
+  {
+   "word": "vas",
+   "start": 0.82,
+   "end": 0.88
+  },
+  {
+   "word": "à",
+   "start": 0.92,
+   "end": 0.96
+  },
+  {
+   "word": "la",
+   "start": 0.987,
+   "end": 1.04
+  },
+  {
+   "word": "salle",
+   "start": 1.093,
+   "end": 1.36
+  },
+  {
+   "word": "le",
+   "start": 1.387,
+   "end": 1.44
+  },
+  {
+   "word": "ventre",
+   "start": 1.488,
+   "end": 1.76
+  },
+  {
+   "word": "vide",
+   "start": 1.824,
+   "end": 2.08
+  },
+  {
+   "word": "Une",
+   "start": 3.006,
+   "end": 3.126
+  },
+  {
+   "word": "dose",
+   "start": 3.206,
+   "end": 3.526
+  },
+  {
+   "word": "de",
+   "start": 3.553,
+   "end": 3.606
+  },
+  {
+   "word": "crème",
+   "start": 3.686,
+   "end": 3.926
+  },
+  {
+   "word": "de",
+   "start": 3.979,
+   "end": 4.086
+  },
+  {
+   "word": "riz",
+   "start": 4.106,
+   "end": 4.166
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.226,
+   "end": 4.886
+  },
+  {
+   "word": "saveur",
+   "start": 4.934,
+   "end": 5.206
+  },
+  {
+   "word": "biscuit",
+   "start": 5.254,
+   "end": 5.686
+  },
+  {
+   "word": "vingt-trois",
+   "start": 6.117,
+   "end": 6.537
+  },
+  {
+   "word": "grammes",
+   "start": 6.557,
+   "end": 6.737
+  },
+  {
+   "word": "de",
+   "start": 6.764,
+   "end": 6.817
+  },
+  {
+   "word": "glucides",
+   "start": 6.897,
+   "end": 7.697
+  },
+  {
+   "word": "cent",
+   "start": 7.745,
+   "end": 7.937
+  },
+  {
+   "word": "six",
+   "start": 7.997,
+   "end": 8.177
+  },
+  {
+   "word": "calories",
+   "start": 8.23,
+   "end": 9.217
+  },
+  {
+   "word": "la",
+   "start": 9.286,
+   "end": 9.297
+  },
+  {
+   "word": "recette",
+   "start": 9.357,
+   "end": 9.697
+  },
+  {
+   "word": "de",
+   "start": 9.724,
+   "end": 9.777
+  },
+  {
+   "word": "la",
+   "start": 9.804,
+   "end": 9.857
+  },
+  {
+   "word": "fiche",
+   "start": 9.937,
+   "end": 10.257
+  },
+  {
+   "word": "cinquante",
+   "start": 10.777,
+   "end": 11.057
+  },
+  {
+   "word": "grammes",
+   "start": 11.11,
+   "end": 12.017
+  },
+  {
+   "word": "trente",
+   "start": 12.037,
+   "end": 12.257
+  },
+  {
+   "word": "grammes",
+   "start": 12.297,
+   "end": 12.577
+  },
+  {
+   "word": "de",
+   "start": 12.604,
+   "end": 12.657
+  },
+  {
+   "word": "whey",
+   "start": 12.697,
+   "end": 13.377
+  },
+  {
+   "word": "deux",
+   "start": 13.393,
+   "end": 13.457
+  },
+  {
+   "word": "cents",
+   "start": 13.497,
+   "end": 13.697
+  },
+  {
+   "word": "millilitres",
+   "start": 13.729,
+   "end": 14.257
+  },
+  {
+   "word": "de",
+   "start": 14.31,
+   "end": 14.417
+  },
+  {
+   "word": "lait",
+   "start": 14.47,
+   "end": 15.137
+  },
+  {
+   "word": "soixante-six",
+   "start": 15.284,
+   "end": 15.777
+  },
+  {
+   "word": "doses",
+   "start": 15.844,
+   "end": 16.178
+  },
+  {
+   "word": "avec",
+   "start": 16.273,
+   "end": 16.657
+  },
+  {
+   "word": "une",
+   "start": 16.677,
+   "end": 16.737
+  },
+  {
+   "word": "réduction",
+   "start": 16.79,
+   "end": 17.217
+  },
+  {
+   "word": "dessus",
+   "start": 17.265,
+   "end": 17.937
+  },
+  {
+   "word": "panier",
+   "start": 18.147,
+   "end": 18.257
+  },
+  {
+   "word": "orange",
+   "start": 18.314,
+   "end": 19.057
+  },
+  {
+   "word": "et",
+   "start": 19.11,
+   "end": 19.217
+  },
+  {
+   "word": "mange",
+   "start": 19.27,
+   "end": 19.537
+  },
+  {
+   "word": "avant",
+   "start": 19.63,
+   "end": 20.097
+  },
+  {
+   "word": "ta",
+   "start": 20.177,
+   "end": 20.337
+  },
+  {
+   "word": "séance",
+   "start": 20.39,
+   "end": 20.817
+  }
+ ],
+ "durationSec": 20.924,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.127,
+   "end": 0.475
+  },
+  {
+   "word": "ton",
+   "start": 0.576,
+   "end": 0.881
+  },
+  {
+   "word": "bol",
+   "start": 0.915,
+   "end": 1.017
+  },
+  {
+   "word": "de",
+   "start": 1.062,
+   "end": 1.153
+  },
+  {
+   "word": "céréales",
+   "start": 1.186,
+   "end": 1.492
+  },
+  {
+   "word": "du",
+   "start": 1.514,
+   "end": 1.559
+  },
+  {
+   "word": "matin",
+   "start": 1.627,
+   "end": 2.034
+  },
+  {
+   "word": "c'est",
+   "start": 2.068,
+   "end": 2.169
+  },
+  {
+   "word": "une",
+   "start": 2.186,
+   "end": 2.237
+  },
+  {
+   "word": "vraie",
+   "start": 2.271,
+   "end": 2.441
+  },
+  {
+   "word": "piscine",
+   "start": 2.481,
+   "end": 2.712
+  },
+  {
+   "word": "de",
+   "start": 2.757,
+   "end": 2.847
+  },
+  {
+   "word": "sucre",
+   "start": 2.892,
+   "end": 3.119
+  },
+  {
+   "word": "ou",
+   "start": 3.142,
+   "end": 3.186
+  },
+  {
+   "word": "quoi",
+   "start": 3.227,
+   "end": 3.39
+  },
+  {
+   "word": "Crème",
+   "start": 3.591,
+   "end": 3.682
+  },
+  {
+   "word": "de",
+   "start": 3.727,
+   "end": 3.817
+  },
+  {
+   "word": "riz",
+   "start": 3.851,
+   "end": 3.953
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.004,
+   "end": 4.563
+  },
+  {
+   "word": "saveur",
+   "start": 4.59,
+   "end": 4.766
+  },
+  {
+   "word": "biscuit",
+   "start": 4.821,
+   "end": 5.241
+  },
+  {
+   "word": "zéro",
+   "start": 5.444,
+   "end": 5.783
+  },
+  {
+   "word": "gramme",
+   "start": 5.824,
+   "end": 6.055
+  },
+  {
+   "word": "de",
+   "start": 6.077,
+   "end": 6.122
+  },
+  {
+   "word": "sucres",
+   "start": 6.19,
+   "end": 6.529
+  },
+  {
+   "word": "vingt-trois",
+   "start": 6.731,
+   "end": 7.104
+  },
+  {
+   "word": "grammes",
+   "start": 7.121,
+   "end": 7.274
+  },
+  {
+   "word": "de",
+   "start": 7.297,
+   "end": 7.342
+  },
+  {
+   "word": "glucides",
+   "start": 7.382,
+   "end": 7.681
+  },
+  {
+   "word": "par",
+   "start": 7.715,
+   "end": 7.816
+  },
+  {
+   "word": "dose",
+   "start": 7.884,
+   "end": 8.494
+  },
+  {
+   "word": "cent",
+   "start": 8.535,
+   "end": 8.698
+  },
+  {
+   "word": "six",
+   "start": 8.748,
+   "end": 8.901
+  },
+  {
+   "word": "calories",
+   "start": 8.946,
+   "end": 9.85
+  },
+  {
+   "word": "deux",
+   "start": 9.972,
+   "end": 9.986
+  },
+  {
+   "word": "kilos",
+   "start": 10.053,
+   "end": 10.731
+  },
+  {
+   "word": "soixante-six",
+   "start": 10.754,
+   "end": 11.274
+  },
+  {
+   "word": "doses",
+   "start": 11.331,
+   "end": 11.884
+  },
+  {
+   "word": "et",
+   "start": 11.929,
+   "end": 12.02
+  },
+  {
+   "word": "le",
+   "start": 12.042,
+   "end": 12.087
+  },
+  {
+   "word": "prix",
+   "start": 12.142,
+   "end": 12.359
+  },
+  {
+   "word": "est",
+   "start": 12.392,
+   "end": 12.494
+  },
+  {
+   "word": "barré",
+   "start": 12.548,
+   "end": 13.24
+  },
+  {
+   "word": "vegan",
+   "start": 13.554,
+   "end": 13.784
+  },
+  {
+   "word": "sans",
+   "start": 13.825,
+   "end": 13.987
+  },
+  {
+   "word": "gluten",
+   "start": 14.046,
+   "end": 14.462
+  },
+  {
+   "word": "sans",
+   "start": 14.489,
+   "end": 14.598
+  },
+  {
+   "word": "lactose",
+   "start": 14.652,
+   "end": 15.343
+  },
+  {
+   "word": "panier",
+   "start": 15.581,
+   "end": 15.75
+  },
+  {
+   "word": "orange",
+   "start": 15.809,
+   "end": 16.36
+  },
+  {
+   "word": "et",
+   "start": 16.383,
+   "end": 16.428
+  },
+  {
+   "word": "range",
+   "start": 16.485,
+   "end": 16.767
+  },
+  {
+   "word": "tes",
+   "start": 16.801,
+   "end": 16.903
+  },
+  {
+   "word": "céréales",
+   "start": 16.937,
+   "end": 17.309
+  }
+ ],
+ "durationSec": 17.476,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 2
+ }
+}
