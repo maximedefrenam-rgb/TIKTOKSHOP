@@ -1,0 +1,326 @@
+{
+ "words": [
+  {
+   "word": "Arrête",
+   "start": 0.136,
+   "end": 0.24
+  },
+  {
+   "word": "tout",
+   "start": 0.288,
+   "end": 0.8
+  },
+  {
+   "word": "quatre",
+   "start": 0.834,
+   "end": 1.04
+  },
+  {
+   "word": "séances",
+   "start": 1.093,
+   "end": 1.36
+  },
+  {
+   "word": "par",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "word": "semaine",
+   "start": 1.57,
+   "end": 2.08
+  },
+  {
+   "word": "et",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "tu",
+   "start": 2.213,
+   "end": 2.32
+  },
+  {
+   "word": "penses",
+   "start": 2.36,
+   "end": 2.64
+  },
+  {
+   "word": "jamais",
+   "start": 2.686,
+   "end": 2.96
+  },
+  {
+   "word": "à",
+   "start": 3,
+   "end": 3.04
+  },
+  {
+   "word": "tes",
+   "start": 3.08,
+   "end": 3.2
+  },
+  {
+   "word": "articulations",
+   "start": 3.253,
+   "end": 3.92
+  },
+  {
+   "word": "Collagène",
+   "start": 4.694,
+   "end": 4.96
+  },
+  {
+   "word": "marin",
+   "start": 5,
+   "end": 5.2
+  },
+  {
+   "word": "Novoma",
+   "start": 5.26,
+   "end": 5.92
+  },
+  {
+   "word": "Naticol",
+   "start": 6,
+   "end": 6.64
+  },
+  {
+   "word": "avec",
+   "start": 6.688,
+   "end": 6.88
+  },
+  {
+   "word": "acide",
+   "start": 6.96,
+   "end": 7.2
+  },
+  {
+   "word": "hyaluronique",
+   "start": 7.227,
+   "end": 7.76
+  },
+  {
+   "word": "et",
+   "start": 7.813,
+   "end": 7.92
+  },
+  {
+   "word": "vitamine",
+   "start": 7.96,
+   "end": 8.32
+  },
+  {
+   "word": "C",
+   "start": 8.44,
+   "end": 8.96
+  },
+  {
+   "word": "confort",
+   "start": 9.267,
+   "end": 9.36
+  },
+  {
+   "word": "articulaire",
+   "start": 9.44,
+   "end": 10.24
+  },
+  {
+   "word": "et",
+   "start": 10.293,
+   "end": 10.4
+  },
+  {
+   "word": "hydratation",
+   "start": 10.448,
+   "end": 10.96
+  },
+  {
+   "word": "de",
+   "start": 10.987,
+   "end": 11.04
+  },
+  {
+   "word": "la",
+   "start": 11.067,
+   "end": 11.12
+  },
+  {
+   "word": "peau",
+   "start": 11.2,
+   "end": 11.76
+  },
+  {
+   "word": "c'est",
+   "start": 11.8,
+   "end": 11.92
+  },
+  {
+   "word": "ce",
+   "start": 11.947,
+   "end": 12
+  },
+  {
+   "word": "que",
+   "start": 12.04,
+   "end": 12.16
+  },
+  {
+   "word": "met",
+   "start": 12.2,
+   "end": 12.32
+  },
+  {
+   "word": "en",
+   "start": 12.347,
+   "end": 12.4
+  },
+  {
+   "word": "avant",
+   "start": 12.44,
+   "end": 12.64
+  },
+  {
+   "word": "la",
+   "start": 12.667,
+   "end": 12.72
+  },
+  {
+   "word": "marque",
+   "start": 12.766,
+   "end": 13.2
+  },
+  {
+   "word": "selon",
+   "start": 13.227,
+   "end": 13.36
+  },
+  {
+   "word": "la",
+   "start": 13.413,
+   "end": 13.52
+  },
+  {
+   "word": "fiche",
+   "start": 13.56,
+   "end": 14.24
+  },
+  {
+   "word": "deux",
+   "start": 14.469,
+   "end": 14.482
+  },
+  {
+   "word": "gélules",
+   "start": 14.522,
+   "end": 14.802
+  },
+  {
+   "word": "par",
+   "start": 14.842,
+   "end": 14.962
+  },
+  {
+   "word": "jour",
+   "start": 15.026,
+   "end": 15.362
+  },
+  {
+   "word": "un",
+   "start": 15.469,
+   "end": 15.682
+  },
+  {
+   "word": "mois",
+   "start": 15.73,
+   "end": 15.922
+  },
+  {
+   "word": "dans",
+   "start": 15.938,
+   "end": 16.002
+  },
+  {
+   "word": "le",
+   "start": 16.029,
+   "end": 16.082
+  },
+  {
+   "word": "sachet",
+   "start": 16.13,
+   "end": 16.962
+  },
+  {
+   "word": "quatre",
+   "start": 17.168,
+   "end": 17.202
+  },
+  {
+   "word": "virgule",
+   "start": 17.262,
+   "end": 17.522
+  },
+  {
+   "word": "sept",
+   "start": 17.57,
+   "end": 17.762
+  },
+  {
+   "word": "étoiles",
+   "start": 17.842,
+   "end": 18.562
+  },
+  {
+   "word": "vingt-huit",
+   "start": 18.642,
+   "end": 19.002
+  },
+  {
+   "word": "mille",
+   "start": 19.022,
+   "end": 19.122
+  },
+  {
+   "word": "vendus",
+   "start": 19.186,
+   "end": 20.162
+  },
+  {
+   "word": "et",
+   "start": 20.349,
+   "end": 20.37
+  },
+  {
+   "word": "le",
+   "start": 20.381,
+   "end": 20.402
+  },
+  {
+   "word": "prix",
+   "start": 20.45,
+   "end": 20.642
+  },
+  {
+   "word": "est",
+   "start": 20.682,
+   "end": 20.802
+  },
+  {
+   "word": "barré",
+   "start": 20.85,
+   "end": 21.282
+  },
+  {
+   "word": "panier",
+   "start": 21.342,
+   "end": 21.602
+  },
+  {
+   "word": "orange",
+   "start": 21.659,
+   "end": 22.002
+  }
+ ],
+ "durationSec": 22.126,
+ "model": "eleven_v3"
+}

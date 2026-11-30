@@ -1,0 +1,276 @@
+{
+ "words": [
+  {
+   "word": "C'est",
+   "start": 0.072,
+   "end": 0.16
+  },
+  {
+   "word": "une",
+   "start": 0.2,
+   "end": 0.32
+  },
+  {
+   "word": "blague",
+   "start": 0.347,
+   "end": 0.64
+  },
+  {
+   "word": "Le",
+   "start": 1.093,
+   "end": 1.28
+  },
+  {
+   "word": "collagène",
+   "start": 1.328,
+   "end": 1.76
+  },
+  {
+   "word": "marin",
+   "start": 1.813,
+   "end": 2.08
+  },
+  {
+   "word": "à",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "word": "ce",
+   "start": 2.347,
+   "end": 2.56
+  },
+  {
+   "word": "prix",
+   "start": 2.624,
+   "end": 2.88
+  },
+  {
+   "word": "par",
+   "start": 2.92,
+   "end": 3.04
+  },
+  {
+   "word": "jour",
+   "start": 3.088,
+   "end": 3.36
+  },
+  {
+   "word": "sérieux",
+   "start": 3.4,
+   "end": 3.68
+  },
+  {
+   "word": "Soixante",
+   "start": 4.707,
+   "end": 5.04
+  },
+  {
+   "word": "gélules",
+   "start": 5.08,
+   "end": 5.36
+  },
+  {
+   "word": "Novoma",
+   "start": 5.42,
+   "end": 6.24
+  },
+  {
+   "word": "deux",
+   "start": 6.272,
+   "end": 6.4
+  },
+  {
+   "word": "par",
+   "start": 6.44,
+   "end": 6.56
+  },
+  {
+   "word": "jour",
+   "start": 6.624,
+   "end": 7.12
+  },
+  {
+   "word": "ça",
+   "start": 7.173,
+   "end": 7.28
+  },
+  {
+   "word": "fait",
+   "start": 7.328,
+   "end": 7.52
+  },
+  {
+   "word": "un",
+   "start": 7.573,
+   "end": 7.68
+  },
+  {
+   "word": "mois",
+   "start": 7.712,
+   "end": 7.84
+  },
+  {
+   "word": "de",
+   "start": 7.893,
+   "end": 8
+  },
+  {
+   "word": "cure",
+   "start": 8.048,
+   "end": 8.32
+  },
+  {
+   "word": "tu",
+   "start": 8.782,
+   "end": 8.8
+  },
+  {
+   "word": "prends",
+   "start": 8.84,
+   "end": 9.12
+  },
+  {
+   "word": "le",
+   "start": 9.147,
+   "end": 9.2
+  },
+  {
+   "word": "prix",
+   "start": 9.248,
+   "end": 9.76
+  },
+  {
+   "word": "tu",
+   "start": 9.813,
+   "end": 9.92
+  },
+  {
+   "word": "divises",
+   "start": 9.96,
+   "end": 10.32
+  },
+  {
+   "word": "par",
+   "start": 10.36,
+   "end": 10.48
+  },
+  {
+   "word": "trente",
+   "start": 10.52,
+   "end": 10.72
+  },
+  {
+   "word": "jours",
+   "start": 10.773,
+   "end": 11.44
+  },
+  {
+   "word": "et",
+   "start": 11.467,
+   "end": 11.52
+  },
+  {
+   "word": "voilà",
+   "start": 11.573,
+   "end": 11.92
+  },
+  {
+   "word": "collagène",
+   "start": 12.426,
+   "end": 12.65
+  },
+  {
+   "word": "marin",
+   "start": 12.703,
+   "end": 13.29
+  },
+  {
+   "word": "acide",
+   "start": 13.343,
+   "end": 13.53
+  },
+  {
+   "word": "hyaluronique",
+   "start": 13.557,
+   "end": 14.09
+  },
+  {
+   "word": "et",
+   "start": 14.17,
+   "end": 14.33
+  },
+  {
+   "word": "vitamine",
+   "start": 14.39,
+   "end": 14.73
+  },
+  {
+   "word": "C",
+   "start": 14.89,
+   "end": 15.13
+  },
+  {
+   "word": "quatre",
+   "start": 15.736,
+   "end": 15.77
+  },
+  {
+   "word": "virgule",
+   "start": 15.81,
+   "end": 16.13
+  },
+  {
+   "word": "sept",
+   "start": 16.154,
+   "end": 16.25
+  },
+  {
+   "word": "étoiles",
+   "start": 16.33,
+   "end": 16.97
+  },
+  {
+   "word": "vingt-huit",
+   "start": 17.01,
+   "end": 17.37
+  },
+  {
+   "word": "mille",
+   "start": 17.41,
+   "end": 17.53
+  },
+  {
+   "word": "vendus",
+   "start": 17.578,
+   "end": 17.93
+  },
+  {
+   "word": "boutique",
+   "start": 18.597,
+   "end": 18.65
+  },
+  {
+   "word": "officielle",
+   "start": 18.717,
+   "end": 19.45
+  },
+  {
+   "word": "panier",
+   "start": 19.49,
+   "end": 19.77
+  },
+  {
+   "word": "orange",
+   "start": 19.827,
+   "end": 20.41
+  },
+  {
+   "word": "FONCE",
+   "start": 20.53,
+   "end": 21.05
+  }
+ ],
+ "durationSec": 21.159,
+ "model": "eleven_v3"
+}
