@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Attends",
+   "start": 0.11,
+   "end": 0.203
+  },
+  {
+   "word": "attends",
+   "start": 0.237,
+   "end": 0.746
+  },
+  {
+   "word": "tu",
+   "start": 0.768,
+   "end": 0.813
+  },
+  {
+   "word": "bois",
+   "start": 0.868,
+   "end": 1.085
+  },
+  {
+   "word": "ton",
+   "start": 1.118,
+   "end": 1.22
+  },
+  {
+   "word": "café",
+   "start": 1.274,
+   "end": 1.491
+  },
+  {
+   "word": "en",
+   "start": 1.536,
+   "end": 1.627
+  },
+  {
+   "word": "conduisant",
+   "start": 1.661,
+   "end": 2.034
+  },
+  {
+   "word": "et",
+   "start": 2.057,
+   "end": 2.102
+  },
+  {
+   "word": "t'en",
+   "start": 2.135,
+   "end": 2.237
+  },
+  {
+   "word": "mets",
+   "start": 2.271,
+   "end": 2.441
+  },
+  {
+   "word": "partout",
+   "start": 2.481,
+   "end": 2.712
+  },
+  {
+   "word": "dans",
+   "start": 2.739,
+   "end": 2.847
+  },
+  {
+   "word": "ta",
+   "start": 2.892,
+   "end": 2.983
+  },
+  {
+   "word": "caisse",
+   "start": 3.006,
+   "end": 3.254
+  },
+  {
+   "word": "ZAP",
+   "start": 3.431,
+   "end": 3.575
+  },
+  {
+   "word": "cerise",
+   "start": 3.609,
+   "end": 3.846
+  },
+  {
+   "word": "noire",
+   "start": 3.891,
+   "end": 4.321
+  },
+  {
+   "word": "un",
+   "start": 4.344,
+   "end": 4.389
+  },
+  {
+   "word": "sachet",
+   "start": 4.443,
+   "end": 4.999
+  },
+  {
+   "word": "zéro",
+   "start": 5.066,
+   "end": 5.202
+  },
+  {
+   "word": "gobelet",
+   "start": 5.27,
+   "end": 5.812
+  },
+  {
+   "word": "zéro",
+   "start": 5.88,
+   "end": 6.016
+  },
+  {
+   "word": "tache",
+   "start": 6.083,
+   "end": 6.694
+  },
+  {
+   "word": "cent",
+   "start": 6.816,
+   "end": 6.829
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.856,
+   "end": 7.236
+  },
+  {
+   "word": "de",
+   "start": 7.259,
+   "end": 7.304
+  },
+  {
+   "word": "caféine",
+   "start": 7.372,
+   "end": 7.914
+  },
+  {
+   "word": "et",
+   "start": 7.959,
+   "end": 8.05
+  },
+  {
+   "word": "un",
+   "start": 8.072,
+   "end": 8.117
+  },
+  {
+   "word": "expresso",
+   "start": 8.168,
+   "end": 8.795
+  },
+  {
+   "word": "c'est",
+   "start": 8.829,
+   "end": 8.999
+  },
+  {
+   "word": "environ",
+   "start": 9.033,
+   "end": 9.27
+  },
+  {
+   "word": "quatre-vingts",
+   "start": 9.299,
+   "end": 9.88
+  },
+  {
+   "word": "goût",
+   "start": 10.135,
+   "end": 10.151
+  },
+  {
+   "word": "cerise",
+   "start": 10.202,
+   "end": 10.49
+  },
+  {
+   "word": "noire",
+   "start": 10.535,
+   "end": 10.829
+  },
+  {
+   "word": "discret",
+   "start": 10.914,
+   "end": 11.711
+  },
+  {
+   "word": "dans",
+   "start": 11.751,
+   "end": 11.914
+  },
+  {
+   "word": "ta",
+   "start": 11.959,
+   "end": 12.05
+  },
+  {
+   "word": "poche",
+   "start": 12.094,
+   "end": 12.727
+  },
+  {
+   "word": "trente-six",
+   "start": 12.817,
+   "end": 13.139
+  },
+  {
+   "word": "sachets",
+   "start": 13.18,
+   "end": 13.682
+  },
+  {
+   "word": "et",
+   "start": 13.727,
+   "end": 13.817
+  },
+  {
+   "word": "le",
+   "start": 13.84,
+   "end": 13.885
+  },
+  {
+   "word": "prix",
+   "start": 13.926,
+   "end": 14.089
+  },
+  {
+   "word": "est",
+   "start": 14.122,
+   "end": 14.224
+  },
+  {
+   "word": "barré",
+   "start": 14.251,
+   "end": 14.495
+  },
+  {
+   "word": "en",
+   "start": 14.518,
+   "end": 14.563
+  },
+  {
+   "word": "ce",
+   "start": 14.586,
+   "end": 14.631
+  },
+  {
+   "word": "moment",
+   "start": 14.67,
+   "end": 15.309
+  },
+  {
+   "word": "panier",
+   "start": 15.487,
+   "end": 15.58
+  },
+  {
+   "word": "orange",
+   "start": 15.639,
+   "end": 16.19
+  },
+  {
+   "word": "FONCE",
+   "start": 16.258,
+   "end": 16.665
+  }
+ ],
+ "durationSec": 16.771,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 2
+ }
+}
