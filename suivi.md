@@ -289,3 +289,28 @@
 | 2026-11-30 | Vitavea autobronzant | Lot 11 (blocs, prix à l'écran) | 2 mois d'autobronzant, regarde le prix par jour 😳 Vitavea, 60 gélules, | v1 (vt-prix) |  |  |  |
 | 2026-11-30 | Vitavea autobronzant | Lot 11 (blocs, prix à l'écran) | La même couleur que ton pull blanc ? 🤍 Autobronzant Vitavea en gélules | v1 (vt-pull) |  |  |  |
 | 2026-11-30 | Vitavea autobronzant | Lot 11 (blocs, prix à l'écran) | Crème, sérum, masque et toujours le teint gris ? Ajoute 1 gélule Vitav | v1 (vt-routine) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 12 (blocs, d'après les ventes) | C'est vraiment ça le prix d'un sachet de caféine ?! 😳 ZAP cerise noire | v1 (zk-ouatte) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 12 (blocs, d'après les ventes) | 40 min de RER avant ta séance ? 🚆 Un ZAP cerise noire sous la lèvre pe | v1 (zk-rer) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 12 (blocs, d'après les ventes) | Ton cerveau a quitté le chat après 3 h de révisions ? 🧠 Petite pause Z | v1 (zk-revisions) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 12 (blocs, d'après les ventes) | Ton pote te pique tes sachets ? 😤 Le duo ZAP cerise noire : une boîte  | v1 (zk-pote) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 12 (blocs, d'après les ventes) | Foot à 10 h le dimanche ? ⚽ Un ZAP cerise noire avant le coup d'envoi, | v1 (zk-foot) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 12 (blocs, d'après les ventes) | Réveil 5 h pour le taf et salle après ? ⏰ ZAP cerise noire dans la poc | v1 (zk-5h) |  |  |  |
+| 2026-11-30 | ZAP cerise noire DUO | Lot 12 (blocs, d'après les ventes) | Ton calendrier de l'Avent, c'est encore du chocolat ? 🎄 36 sachets ZAP | v1 (zk-avent) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 12 (blocs, d'après les ventes) | 2 mois d'autobronzant, t'as vu le prix ?! 😱 Vitavea : hâle naturel et  | v1 (vb-ouatte) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 12 (blocs, d'après les ventes) | Un date en janvier et le teint d'un cachet d'aspirine ? 💊 Autobronzant | v1 (vb-date) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 12 (blocs, d'après les ventes) | 3 mois de pecs et un teint de malade sous les spots ? 💪 Autobronzant V | v1 (vb-pecs) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 12 (blocs, d'après les ventes) | Ton bronzage de l'été est parti avec tes vacances ? 🏖️ Autobronzant Vi | v1 (vb-ete) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 12 (blocs, d'après les ventes) | Un autobronzant qui s'avale ?! 💊 Vitavea en gélules : 0 crème, 0 mains | v1 (vb-avale) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 12 (blocs, d'après les ventes) | Mamie te croit malade à chaque repas de famille ? 👵 Autobronzant Vitav | v1 (vb-mamie) |  |  |  |
+| 2026-11-30 | Vitavea autobronzant | Lot 12 (blocs, d'après les ventes) | 2 mois d'autobronzant dans un seul petit pot 😳 Vitavea, 60 gélules, pr | v1 (vb-pot) |  |  |  |
+| 2026-11-30 | Novoma collagène marin | Lot 12 (blocs, d'après les ventes) | Qui a validé ce prix pour un mois de collagène marin ?! Novoma, Natico | v1 (nc-valide) |  |  |  |
+| 2026-11-30 | Novoma collagène marin | Lot 12 (blocs, d'après les ventes) | 10 produits de skincare et rien pour l'intérieur ? 🧴 Collagène marin N | v1 (nc-routine) |  |  |  |
+| 2026-11-30 | Novoma collagène marin | Lot 12 (blocs, d'après les ventes) | 4 séances par semaine, et tes articulations ? 🦵 Collagène marin Novoma | v1 (nc-seances) |  |  |  |
+| 2026-11-30 | Novoma collagène marin | Lot 12 (blocs, d'après les ventes) | Le collagène marin à ce prix par jour ?! 😳 Novoma, 60 gélules, 4,7★, 2 | v1 (nc-jour) |  |  |  |
+| 2026-11-30 | Créatine OstroVit citron | Lot 12 (blocs, d'après les ventes) | De la whey depuis 2 ans mais pas de créatine ? 😳 OstroVit monohydrate, | v1 (cy-whey) |  |  |  |
+| 2026-11-30 | Créatine OstroVit citron | Lot 12 (blocs, d'après les ventes) | Fin de mois difficile ? 💸 Regarde le prix de la dose de créatine Ostro | v1 (cy-findemois) |  |  |  |
+| 2026-11-30 | Créatine OstroVit citron | Lot 12 (blocs, d'après les ventes) | Tu oublies ta créatine un jour sur deux ? 🤦 Mets le sachet OstroVit à  | v1 (cy-oubli) |  |  |  |
+| 2026-11-30 | Créatine OstroVit citron | Lot 12 (blocs, d'après les ventes) | Tu commences la muscu et personne t'a parlé de créatine ? 🤐 OstroVit,  | v1 (cy-debutant) |  |  |  |
+| 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 12 (blocs, d'après les ventes) | Tes céréales, une piscine de sucre ? 🥣 Crème de riz Nutrimea saveur bi | v1 (ry-cereales) |  |  |  |
+| 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 12 (blocs, d'après les ventes) | À la salle le ventre vide ? 😵 Crème de riz Nutrimea saveur biscuit + w | v1 (ry-ventrevide) |  |  |  |
+| 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 12 (blocs, d'après les ventes) | 66 petits-déj de prise de masse dans un seul sachet 😱 Crème de riz Nut | v1 (ry-petitdej) |  |  |  |
