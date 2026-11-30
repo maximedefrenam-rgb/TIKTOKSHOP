@@ -60,6 +60,8 @@ const deal = (p: Px, extra: (a: Anchor) => K[] = () => []): SceneFn => (a, t0) =
 const price = (p: Px, wDiv: string, wRes: string): SceneFn => (a, t0) => ({
   kind: 'price', price: p.now, doses: p.n, divLabel: p.div, unitLabel: p.per, priceAt: t0, dividerAt: a(wDiv), resultAt: a(wRes)});
 /** accroche « prix choc » : le prix unitaire est à l'écran dès l'image 0 */
+/** retarde le début d'une scène (laisse le calcul de prix affiché plus longtemps) */
+const late = (scene: SceneFn, w: string): SceneFn => (a, t0) => ({...scene(a, t0), from: a(w) - 0.08});
 const priceHook = (p: Px, line2: string, size = 190): SceneFn => hook(`${p.unit}\n${line2}`, size);
 
 /* ------------------------------------------------------------------ produits */
@@ -129,8 +131,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   'rz-kilos': {p: 'riz', jacket: 2, blocks: [
     B('[shouting] Nan mais attends, deux KILOS de crème de riz dans un seul sachet ?!', hook('2 KILOS\nDANS UN SACHET ?!', 170)),
     B("[excited] À trente grammes la dose, ça fait soixante-six doses,", two('30 G LA DOSE', '= 66 DOSES', 'soixante-six', 150, 190)),
-    B('[amazed] et regarde ce que te coûte une dose,', price(PRIX.riz, 'coûte', 'dose')),
-    B('[enthusiastic] saveur biscuit, vegan, sans gluten, sans lactose,', three([['SAVEUR BISCUIT 🍪', 'biscuit', 120], ['VEGAN', 'vegan', 150], ['SANS GLUTEN · SANS LACTOSE', 'gluten', 90]])),
+    B('[amazed] et regarde ce que te coûte une dose,', price(PRIX.riz, 'regarde', 'coûte')),
+    B('[enthusiastic] saveur biscuit, vegan, sans gluten, sans lactose,', late(three([['SAVEUR BISCUIT 🍪', 'biscuit', 120], ['VEGAN', 'vegan', 150], ['SANS GLUTEN · SANS LACTOSE', 'gluten', 90]]), 'vegan')),
     B('[excited] quatre virgule cinq étoiles, presque neuf mille vendus,', RAVIS()),
     B('[shouting] expédié de France, panier orange, FONCE !', cta([['EXPÉDIÉ DE FRANCE 🇫🇷', 'expédié']])),
   ]},
@@ -165,8 +167,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   'zc-prix': {p: 'zapc', jacket: 0, blocks: [
     B('[shouting] Wesh, qui a validé ce prix pour un sachet de caféine ?!', priceHook(PRIX.zapc, 'LE SACHET ?!')),
     B('[excited] ZAP cerise noire, deux boîtes de dix-huit,', two('ZAP CERISE NOIRE', '2 × 18 SACHETS', 'dix-huit', 140, 150)),
-    B('[amazed] tu prends le prix, tu divises par trente-six, et voilà,', price(PRIX.zapc, 'divises', 'voilà')),
-    B('[enthusiastic] cent milligrammes de caféine par sachet, fabriqué en Suède,', two('100 MG PAR SACHET', 'FABRIQUÉ EN SUÈDE 🇸🇪', 'fabriqué', 130, 110)),
+    B('[amazed] tu prends le prix, tu divises par trente-six, et voilà,', price(PRIX.zapc, 'divises', 'trente-six')),
+    B('[enthusiastic] cent milligrammes de caféine par sachet, fabriqué en Suède,', late(two('100 MG PAR SACHET', 'FABRIQUÉ EN SUÈDE 🇸🇪', 'fabriqué', 130, 110), 'caféine')),
     B("[excited] l'énergie qui monte, goût cerise noire,", big("L'ÉNERGIE\nQUI MONTE ⚡", 180)),
     B('[enthusiastic] sous la lèvre, discret, avec de la elle-théanine et des vitamines B,', ZING()),
     B('[shouting] panier orange, FONCE !', cta([['QUI A VALIDÉ CE PRIX ?!', 'panier']], WARN_CAFEINE)),
@@ -218,8 +220,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   ]},
   'zm-machine': {p: 'zapm', jacket: 0, blocks: [
     B("[shouting] Attends, tu claques combien par jour à la machine à café du taf ?!", hook('LA MACHINE À CAFÉ\nDU TAF ?! 💸', 150)),
-    B('[amazed] Un sachet ZAP menthe verte, regarde ce que ça coûte,', price(PRIX.zapm, 'regarde', 'coûte')),
-    B('[excited] et dedans, cent cinquante milligrammes de caféine,', ZMCMP('cent', 'caféine')),
+    B('[amazed] Un sachet ZAP menthe verte, regarde ce que ça coûte,', price(PRIX.zapm, 'sachet', 'regarde')),
+    B('[excited] et dedans, cent cinquante milligrammes de caféine,', late(ZMCMP('cent', 'caféine'), 'cent')),
     B('[enthusiastic] menthe verte, fabriqué en Suède, ça tient dans ta poche,', three([['MENTHE VERTE 🌿', 'menthe', 130], ['FABRIQUÉ EN SUÈDE', 'fabriqué', 110], ['DANS TA POCHE', 'poche', 130]])),
     B('[amazed] avec de la elle-théanine et des vitamines B,', ZING()),
     B('[excited] et en plus le prix est barré,', deal(PRIX.zapm)),
@@ -262,8 +264,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   ]},
   'cx-division': {p: 'cre', jacket: 2, blocks: [
     B('[shouting] Attends attends, on divise le prix de ce sachet par cent ?!', priceHook(PRIX.cre, 'LA DOSE ?!')),
-    B('[excited] Le sachet OstroVit, trois cents grammes, divisé par cent doses,', price(PRIX.cre, 'divisé', 'doses')),
-    B('[amazed] voilà ce que te coûte ta dose de créatine,', big('LA DOSE\nDE CRÉATINE 😳', 160)),
+    B('[excited] Le sachet OstroVit, trois cents grammes, divisé par cent doses,', price(PRIX.cre, 'divisé', 'cent')),
+    B('[amazed] voilà ce que te coûte ta dose de créatine,'),
     B(ALLEG_SAY, ALLEG),
     B('[enthusiastic] ultra micronisée, deux cents mesh, trois grammes par dose,', three([['ULTRA MICRONISÉE', 'micronisée', 120], ['200 MESH', 'mesh', 150], ['3 G PAR DOSE', 'trois', 140]])),
     B('[shouting] boutique officielle, panier orange, FONCE !', cta([['BOUTIQUE OFFICIELLE', 'boutique']], WARN_CRE)),
@@ -307,8 +309,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   'vt-prix': {p: 'vit', jacket: 1, blocks: [
     B("[shouting] Wesh, c'est quoi ce prix pour deux mois d'autobronzant ?!", priceHook(PRIX.vit, 'PAR JOUR ?!')),
     B('[excited] Autobronzant Vitavea, soixante gélules, une par jour,', GEL('une', 'soixante', 'jour')),
-    B('[amazed] tu divises le prix par soixante, et voilà ton jour,', price(PRIX.vit, 'divises', 'voilà')),
-    B('[enthusiastic] hâle naturel et uniforme, sans soleil,', HALE()),
+    B('[amazed] tu divises le prix par soixante, et voilà ton jour,', price(PRIX.vit, 'divises', 'soixante')),
+    B('[enthusiastic] hâle naturel et uniforme, sans soleil,', late(HALE(), 'naturel')),
     B('[excited] tous types de peau, produit en France,', two('TOUS TYPES DE PEAU', 'PRODUIT EN FRANCE 🇫🇷', 'produit', 130, 120)),
     B('[serious] effets visibles dès le premier mois de cure, selon la marque,', VISIBLE),
     B('[shouting] panier orange, FONCE !', cta([['2 MOIS DE CURE', 'panier']], WARN_COMPLEMENT)),
