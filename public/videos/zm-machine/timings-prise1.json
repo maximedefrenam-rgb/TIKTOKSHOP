@@ -1,0 +1,316 @@
+{
+ "words": [
+  {
+   "word": "Attends",
+   "start": 0.178,
+   "end": 0.61
+  },
+  {
+   "word": "tu",
+   "start": 0.633,
+   "end": 0.678
+  },
+  {
+   "word": "claques",
+   "start": 0.712,
+   "end": 0.881
+  },
+  {
+   "word": "combien",
+   "start": 0.908,
+   "end": 1.085
+  },
+  {
+   "word": "par",
+   "start": 1.136,
+   "end": 1.288
+  },
+  {
+   "word": "jour",
+   "start": 1.315,
+   "end": 1.424
+  },
+  {
+   "word": "à",
+   "start": 1.458,
+   "end": 1.492
+  },
+  {
+   "word": "la",
+   "start": 1.514,
+   "end": 1.559
+  },
+  {
+   "word": "machine",
+   "start": 1.593,
+   "end": 1.831
+  },
+  {
+   "word": "à",
+   "start": 1.864,
+   "end": 1.898
+  },
+  {
+   "word": "café",
+   "start": 1.939,
+   "end": 2.102
+  },
+  {
+   "word": "du",
+   "start": 2.125,
+   "end": 2.169
+  },
+  {
+   "word": "taf",
+   "start": 2.237,
+   "end": 2.441
+  },
+  {
+   "word": "Un",
+   "start": 2.532,
+   "end": 2.547
+  },
+  {
+   "word": "sachet",
+   "start": 2.601,
+   "end": 2.886
+  },
+  {
+   "word": "ZAP",
+   "start": 2.954,
+   "end": 3.157
+  },
+  {
+   "word": "menthe",
+   "start": 3.184,
+   "end": 3.361
+  },
+  {
+   "word": "verte",
+   "start": 3.406,
+   "end": 3.835
+  },
+  {
+   "word": "regarde",
+   "start": 3.869,
+   "end": 4.107
+  },
+  {
+   "word": "ce",
+   "start": 4.129,
+   "end": 4.174
+  },
+  {
+   "word": "que",
+   "start": 4.191,
+   "end": 4.242
+  },
+  {
+   "word": "ça",
+   "start": 4.265,
+   "end": 4.31
+  },
+  {
+   "word": "coûte",
+   "start": 4.355,
+   "end": 4.852
+  },
+  {
+   "word": "et",
+   "start": 4.977,
+   "end": 4.988
+  },
+  {
+   "word": "dedans",
+   "start": 5.039,
+   "end": 5.53
+  },
+  {
+   "word": "cent",
+   "start": 5.571,
+   "end": 5.734
+  },
+  {
+   "word": "cinquante",
+   "start": 5.768,
+   "end": 6.14
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.168,
+   "end": 6.615
+  },
+  {
+   "word": "de",
+   "start": 6.638,
+   "end": 6.683
+  },
+  {
+   "word": "caféine",
+   "start": 6.751,
+   "end": 7.632
+  },
+  {
+   "word": "menthe",
+   "start": 7.758,
+   "end": 7.835
+  },
+  {
+   "word": "verte",
+   "start": 7.892,
+   "end": 8.242
+  },
+  {
+   "word": "fabriqué",
+   "start": 8.327,
+   "end": 8.852
+  },
+  {
+   "word": "en",
+   "start": 8.897,
+   "end": 8.988
+  },
+  {
+   "word": "Suède",
+   "start": 9.033,
+   "end": 9.462
+  },
+  {
+   "word": "ça",
+   "start": 9.507,
+   "end": 9.598
+  },
+  {
+   "word": "tient",
+   "start": 9.632,
+   "end": 9.734
+  },
+  {
+   "word": "dans",
+   "start": 9.761,
+   "end": 9.869
+  },
+  {
+   "word": "ta",
+   "start": 9.914,
+   "end": 10.005
+  },
+  {
+   "word": "poche",
+   "start": 10.05,
+   "end": 10.344
+  },
+  {
+   "word": "avec",
+   "start": 10.521,
+   "end": 10.548
+  },
+  {
+   "word": "de",
+   "start": 10.593,
+   "end": 10.684
+  },
+  {
+   "word": "la",
+   "start": 10.707,
+   "end": 10.751
+  },
+  {
+   "word": "elle-théanine",
+   "start": 10.806,
+   "end": 11.429
+  },
+  {
+   "word": "et",
+   "start": 11.452,
+   "end": 11.497
+  },
+  {
+   "word": "des",
+   "start": 11.531,
+   "end": 11.633
+  },
+  {
+   "word": "vitamines",
+   "start": 11.667,
+   "end": 12.04
+  },
+  {
+   "word": "B",
+   "start": 12.107,
+   "end": 12.514
+  },
+  {
+   "word": "et",
+   "start": 12.573,
+   "end": 12.582
+  },
+  {
+   "word": "en",
+   "start": 12.627,
+   "end": 12.718
+  },
+  {
+   "word": "plus",
+   "start": 12.772,
+   "end": 12.989
+  },
+  {
+   "word": "le",
+   "start": 13.034,
+   "end": 13.124
+  },
+  {
+   "word": "prix",
+   "start": 13.165,
+   "end": 13.328
+  },
+  {
+   "word": "est",
+   "start": 13.362,
+   "end": 13.463
+  },
+  {
+   "word": "barré",
+   "start": 13.49,
+   "end": 13.735
+  },
+  {
+   "word": "panier",
+   "start": 13.979,
+   "end": 14.072
+  },
+  {
+   "word": "orange",
+   "start": 14.121,
+   "end": 14.682
+  },
+  {
+   "word": "et",
+   "start": 14.705,
+   "end": 14.75
+  },
+  {
+   "word": "oublie",
+   "start": 14.795,
+   "end": 14.954
+  },
+  {
+   "word": "la",
+   "start": 14.977,
+   "end": 15.021
+  },
+  {
+   "word": "machine",
+   "start": 15.064,
+   "end": 15.36
+  }
+ ],
+ "durationSec": 15.543,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 3
+ }
+}
