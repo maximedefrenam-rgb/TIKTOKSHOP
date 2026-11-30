@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Frérot",
+   "start": 0.139,
+   "end": 0.8
+  },
+  {
+   "word": "ta",
+   "start": 0.827,
+   "end": 0.88
+  },
+  {
+   "word": "mamie",
+   "start": 0.94,
+   "end": 1.2
+  },
+  {
+   "word": "te",
+   "start": 1.227,
+   "end": 1.28
+  },
+  {
+   "word": "demande",
+   "start": 1.32,
+   "end": 1.6
+  },
+  {
+   "word": "si",
+   "start": 1.627,
+   "end": 1.68
+  },
+  {
+   "word": "t'es",
+   "start": 1.72,
+   "end": 1.92
+  },
+  {
+   "word": "malade",
+   "start": 1.96,
+   "end": 2.32
+  },
+  {
+   "word": "à",
+   "start": 2.36,
+   "end": 2.4
+  },
+  {
+   "word": "chaque",
+   "start": 2.446,
+   "end": 2.72
+  },
+  {
+   "word": "repas",
+   "start": 2.78,
+   "end": 3.04
+  },
+  {
+   "word": "de",
+   "start": 3.067,
+   "end": 3.12
+  },
+  {
+   "word": "famille",
+   "start": 3.16,
+   "end": 3.44
+  },
+  {
+   "word": "Rassure-la",
+   "start": 4.227,
+   "end": 4.72
+  },
+  {
+   "word": "frérot",
+   "start": 4.747,
+   "end": 5.28
+  },
+  {
+   "word": "y",
+   "start": 5.32,
+   "end": 5.36
+  },
+  {
+   "word": "a",
+   "start": 5.4,
+   "end": 5.44
+  },
+  {
+   "word": "une",
+   "start": 5.48,
+   "end": 5.6
+  },
+  {
+   "word": "solution",
+   "start": 5.644,
+   "end": 6.08
+  },
+  {
+   "word": "autobronzant",
+   "start": 6.813,
+   "end": 7.28
+  },
+  {
+   "word": "Vitavea",
+   "start": 7.36,
+   "end": 8
+  },
+  {
+   "word": "une",
+   "start": 8.12,
+   "end": 8.48
+  },
+  {
+   "word": "gélule",
+   "start": 8.52,
+   "end": 8.8
+  },
+  {
+   "word": "par",
+   "start": 8.84,
+   "end": 8.96
+  },
+  {
+   "word": "jour",
+   "start": 9.024,
+   "end": 9.52
+  },
+  {
+   "word": "deux",
+   "start": 9.552,
+   "end": 9.68
+  },
+  {
+   "word": "mois",
+   "start": 9.712,
+   "end": 9.84
+  },
+  {
+   "word": "de",
+   "start": 9.893,
+   "end": 10
+  },
+  {
+   "word": "cure",
+   "start": 10.064,
+   "end": 10.4
+  },
+  {
+   "word": "hâle",
+   "start": 10.87,
+   "end": 11.05
+  },
+  {
+   "word": "naturel",
+   "start": 11.119,
+   "end": 11.61
+  },
+  {
+   "word": "et",
+   "start": 11.637,
+   "end": 11.69
+  },
+  {
+   "word": "uniforme",
+   "start": 11.77,
+   "end": 12.61
+  },
+  {
+   "word": "sans",
+   "start": 12.65,
+   "end": 12.81
+  },
+  {
+   "word": "soleil",
+   "start": 12.858,
+   "end": 13.29
+  },
+  {
+   "word": "effets",
+   "start": 13.87,
+   "end": 14.01
+  },
+  {
+   "word": "visibles",
+   "start": 14.07,
+   "end": 14.49
+  },
+  {
+   "word": "dès",
+   "start": 14.53,
+   "end": 14.65
+  },
+  {
+   "word": "le",
+   "start": 14.703,
+   "end": 14.81
+  },
+  {
+   "word": "premier",
+   "start": 14.85,
+   "end": 15.13
+  },
+  {
+   "word": "mois",
+   "start": 15.178,
+   "end": 15.37
+  },
+  {
+   "word": "de",
+   "start": 15.397,
+   "end": 15.45
+  },
+  {
+   "word": "cure",
+   "start": 15.514,
+   "end": 15.85
+  },
+  {
+   "word": "selon",
+   "start": 15.877,
+   "end": 16.01
+  },
+  {
+   "word": "la",
+   "start": 16.063,
+   "end": 16.17
+  },
+  {
+   "word": "marque",
+   "start": 16.216,
+   "end": 16.969
+  },
+  {
+   "word": "et",
+   "start": 17.006,
+   "end": 17.059
+  },
+  {
+   "word": "le",
+   "start": 17.086,
+   "end": 17.139
+  },
+  {
+   "word": "prix",
+   "start": 17.203,
+   "end": 17.459
+  },
+  {
+   "word": "est",
+   "start": 17.499,
+   "end": 17.619
+  },
+  {
+   "word": "barré",
+   "start": 17.683,
+   "end": 18.259
+  },
+  {
+   "word": "panier",
+   "start": 18.299,
+   "end": 18.499
+  },
+  {
+   "word": "orange",
+   "start": 18.556,
+   "end": 19.219
+  },
+  {
+   "word": "et",
+   "start": 19.272,
+   "end": 19.379
+  },
+  {
+   "word": "rassure",
+   "start": 19.419,
+   "end": 19.699
+  },
+  {
+   "word": "mamie",
+   "start": 19.759,
+   "end": 20.019
+  }
+ ],
+ "durationSec": 20.114,
+ "model": "eleven_v3"
+}

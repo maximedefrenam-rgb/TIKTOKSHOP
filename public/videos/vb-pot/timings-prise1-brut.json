@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "C'est",
+   "start": 0.15,
+   "end": 0.24
+  },
+  {
+   "word": "une",
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "word": "blague",
+   "start": 0.427,
+   "end": 0.72
+  },
+  {
+   "word": "Deux",
+   "start": 1.28,
+   "end": 1.6
+  },
+  {
+   "word": "mois",
+   "start": 1.648,
+   "end": 1.84
+  },
+  {
+   "word": "d'autobronzant",
+   "start": 1.88,
+   "end": 2.56
+  },
+  {
+   "word": "dans",
+   "start": 2.608,
+   "end": 2.8
+  },
+  {
+   "word": "un",
+   "start": 2.88,
+   "end": 3.04
+  },
+  {
+   "word": "seul",
+   "start": 3.072,
+   "end": 3.2
+  },
+  {
+   "word": "petit",
+   "start": 3.253,
+   "end": 3.52
+  },
+  {
+   "word": "pot",
+   "start": 3.56,
+   "end": 3.68
+  },
+  {
+   "word": "Soixante",
+   "start": 4.627,
+   "end": 4.96
+  },
+  {
+   "word": "gélules",
+   "start": 5,
+   "end": 5.28
+  },
+  {
+   "word": "Vitavea",
+   "start": 5.32,
+   "end": 5.92
+  },
+  {
+   "word": "une",
+   "start": 6,
+   "end": 6.24
+  },
+  {
+   "word": "par",
+   "start": 6.3,
+   "end": 6.48
+  },
+  {
+   "word": "jour",
+   "start": 6.544,
+   "end": 6.96
+  },
+  {
+   "word": "deux",
+   "start": 6.992,
+   "end": 7.12
+  },
+  {
+   "word": "mois",
+   "start": 7.152,
+   "end": 7.28
+  },
+  {
+   "word": "de",
+   "start": 7.307,
+   "end": 7.36
+  },
+  {
+   "word": "cure",
+   "start": 7.424,
+   "end": 7.76
+  },
+  {
+   "word": "et",
+   "start": 8.387,
+   "end": 8.4
+  },
+  {
+   "word": "regarde",
+   "start": 8.48,
+   "end": 8.88
+  },
+  {
+   "word": "ce",
+   "start": 8.933,
+   "end": 9.04
+  },
+  {
+   "word": "que",
+   "start": 9.06,
+   "end": 9.12
+  },
+  {
+   "word": "te",
+   "start": 9.173,
+   "end": 9.28
+  },
+  {
+   "word": "coûte",
+   "start": 9.307,
+   "end": 9.6
+  },
+  {
+   "word": "un",
+   "start": 9.653,
+   "end": 9.76
+  },
+  {
+   "word": "jour",
+   "start": 9.824,
+   "end": 10.16
+  },
+  {
+   "word": "hâle",
+   "start": 10.671,
+   "end": 10.811
+  },
+  {
+   "word": "naturel",
+   "start": 10.88,
+   "end": 11.371
+  },
+  {
+   "word": "et",
+   "start": 11.398,
+   "end": 11.451
+  },
+  {
+   "word": "uniforme",
+   "start": 11.521,
+   "end": 12.251
+  },
+  {
+   "word": "sans",
+   "start": 12.283,
+   "end": 12.411
+  },
+  {
+   "word": "soleil",
+   "start": 12.475,
+   "end": 13.291
+  },
+  {
+   "word": "tous",
+   "start": 13.358,
+   "end": 13.371
+  },
+  {
+   "word": "types",
+   "start": 13.424,
+   "end": 13.691
+  },
+  {
+   "word": "de",
+   "start": 13.718,
+   "end": 13.771
+  },
+  {
+   "word": "peau",
+   "start": 13.824,
+   "end": 14.251
+  },
+  {
+   "word": "produit",
+   "start": 14.301,
+   "end": 14.651
+  },
+  {
+   "word": "en",
+   "start": 14.678,
+   "end": 14.731
+  },
+  {
+   "word": "France",
+   "start": 14.8,
+   "end": 15.611
+  },
+  {
+   "word": "effets",
+   "start": 15.811,
+   "end": 15.931
+  },
+  {
+   "word": "visibles",
+   "start": 15.971,
+   "end": 16.411
+  },
+  {
+   "word": "dès",
+   "start": 16.451,
+   "end": 16.571
+  },
+  {
+   "word": "le",
+   "start": 16.624,
+   "end": 16.731
+  },
+  {
+   "word": "premier",
+   "start": 16.761,
+   "end": 16.971
+  },
+  {
+   "word": "mois",
+   "start": 17.003,
+   "end": 17.131
+  },
+  {
+   "word": "de",
+   "start": 17.158,
+   "end": 17.211
+  },
+  {
+   "word": "cure",
+   "start": 17.291,
+   "end": 17.771
+  },
+  {
+   "word": "selon",
+   "start": 17.811,
+   "end": 18.011
+  },
+  {
+   "word": "la",
+   "start": 18.038,
+   "end": 18.091
+  },
+  {
+   "word": "marque",
+   "start": 18.137,
+   "end": 18.491
+  },
+  {
+   "word": "panier",
+   "start": 19.238,
+   "end": 19.458
+  },
+  {
+   "word": "orange",
+   "start": 19.527,
+   "end": 20.338
+  },
+  {
+   "word": "FONCE",
+   "start": 20.418,
+   "end": 20.898
+  }
+ ],
+ "durationSec": 21.081,
+ "model": "eleven_v3"
+}
