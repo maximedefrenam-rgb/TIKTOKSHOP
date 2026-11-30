@@ -286,8 +286,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   ]},
   'cy-findemois': {p: 'cre', jacket: 1, blocks: [
     B('[shouting] Wesh, fin de mois difficile, mais tu veux quand même ta créatine ?!', hook('FIN DE MOIS\nDIFFICILE ?! 💸', 190)),
-    B('[excited] Le sachet OstroVit, divisé par cent doses, regarde,', price(PRIX.cre, 'divisé', 'regarde')),
-    B(ALLEG_SAY, late(ALLEG, 'trois')),
+    B('[excited] Le sachet OstroVit, divisé par cent doses, regarde,', price(PRIX.cre, 'OstroVit', 'cent')),
+    B(ALLEG_SAY, late(ALLEG, 'créatine')),
     B('[enthusiastic] et y a cinq goûts, citron, naturel, pomme verte, mangue, melon,', FLAV('cinq')),
     B("[mischievously] même avec un compte en banque dans le rouge, t'as aucune excuse,", big("AUCUNE\nEXCUSE 😏", 200)),
     B('[shouting] boutique officielle, panier orange, FONCE !', cta([['BOUTIQUE OFFICIELLE', 'boutique']], WARN_CRE)),
