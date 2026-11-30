@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Attends",
+   "start": 0.088,
+   "end": 0.176
+  },
+  {
+   "word": "attends",
+   "start": 0.201,
+   "end": 0.583
+  },
+  {
+   "word": "match",
+   "start": 0.628,
+   "end": 0.854
+  },
+  {
+   "word": "de",
+   "start": 0.877,
+   "end": 0.922
+  },
+  {
+   "word": "foot",
+   "start": 0.976,
+   "end": 1.193
+  },
+  {
+   "word": "à",
+   "start": 1.294,
+   "end": 1.396
+  },
+  {
+   "word": "dix",
+   "start": 1.43,
+   "end": 1.532
+  },
+  {
+   "word": "heures",
+   "start": 1.571,
+   "end": 1.803
+  },
+  {
+   "word": "dimanche",
+   "start": 1.837,
+   "end": 2.142
+  },
+  {
+   "word": "et",
+   "start": 2.187,
+   "end": 2.278
+  },
+  {
+   "word": "t'as",
+   "start": 2.294,
+   "end": 2.481
+  },
+  {
+   "word": "encore",
+   "start": 2.5,
+   "end": 2.616
+  },
+  {
+   "word": "la",
+   "start": 2.639,
+   "end": 2.684
+  },
+  {
+   "word": "tête",
+   "start": 2.725,
+   "end": 2.888
+  },
+  {
+   "word": "dans",
+   "start": 2.901,
+   "end": 2.955
+  },
+  {
+   "word": "le",
+   "start": 3.0,
+   "end": 3.091
+  },
+  {
+   "word": "cul",
+   "start": 3.125,
+   "end": 3.227
+  },
+  {
+   "word": "Un",
+   "start": 3.385,
+   "end": 3.396
+  },
+  {
+   "word": "ZAP",
+   "start": 3.498,
+   "end": 3.735
+  },
+  {
+   "word": "cerise",
+   "start": 3.786,
+   "end": 4.074
+  },
+  {
+   "word": "noire",
+   "start": 4.119,
+   "end": 4.345
+  },
+  {
+   "word": "avant",
+   "start": 4.39,
+   "end": 4.616
+  },
+  {
+   "word": "le",
+   "start": 4.639,
+   "end": 4.684
+  },
+  {
+   "word": "coup",
+   "start": 4.698,
+   "end": 4.752
+  },
+  {
+   "word": "d'envoi",
+   "start": 4.786,
+   "end": 5.362
+  },
+  {
+   "word": "cent",
+   "start": 5.552,
+   "end": 5.566
+  },
+  {
+   "word": "milligrammes",
+   "start": 5.606,
+   "end": 6.04
+  },
+  {
+   "word": "de",
+   "start": 6.097,
+   "end": 6.21
+  },
+  {
+   "word": "caféine",
+   "start": 6.244,
+   "end": 6.583
+  },
+  {
+   "word": "plus",
+   "start": 6.623,
+   "end": 6.786
+  },
+  {
+   "word": "qu'un",
+   "start": 6.809,
+   "end": 6.921
+  },
+  {
+   "word": "expresso",
+   "start": 6.964,
+   "end": 7.464
+  },
+  {
+   "word": "goût",
+   "start": 7.581,
+   "end": 7.638
+  },
+  {
+   "word": "cerise",
+   "start": 7.705,
+   "end": 8.044
+  },
+  {
+   "word": "noire",
+   "start": 8.067,
+   "end": 8.316
+  },
+  {
+   "word": "sous",
+   "start": 8.383,
+   "end": 8.655
+  },
+  {
+   "word": "la",
+   "start": 8.699,
+   "end": 8.79
+  },
+  {
+   "word": "lèvre",
+   "start": 8.824,
+   "end": 9.265
+  },
+  {
+   "word": "rien",
+   "start": 9.319,
+   "end": 9.536
+  },
+  {
+   "word": "à",
+   "start": 9.604,
+   "end": 9.672
+  },
+  {
+   "word": "boire",
+   "start": 9.716,
+   "end": 10.01
+  },
+  {
+   "word": "rien",
+   "start": 10.051,
+   "end": 10.214
+  },
+  {
+   "word": "à",
+   "start": 10.248,
+   "end": 10.282
+  },
+  {
+   "word": "porter",
+   "start": 10.33,
+   "end": 10.688
+  },
+  {
+   "word": "trente-six",
+   "start": 10.813,
+   "end": 11.101
+  },
+  {
+   "word": "sachets",
+   "start": 11.155,
+   "end": 11.711
+  },
+  {
+   "word": "avec",
+   "start": 11.738,
+   "end": 11.847
+  },
+  {
+   "word": "une",
+   "start": 11.88,
+   "end": 11.982
+  },
+  {
+   "word": "réduction",
+   "start": 12.005,
+   "end": 12.321
+  },
+  {
+   "word": "dessus",
+   "start": 12.362,
+   "end": 12.66
+  },
+  {
+   "word": "panier",
+   "start": 12.824,
+   "end": 12.985
+  },
+  {
+   "word": "orange",
+   "start": 13.033,
+   "end": 13.46
+  },
+  {
+   "word": "et",
+   "start": 13.482,
+   "end": 13.527
+  },
+  {
+   "word": "mets-leur",
+   "start": 13.561,
+   "end": 13.799
+  },
+  {
+   "word": "trois",
+   "start": 13.843,
+   "end": 14.07
+  },
+  {
+   "word": "buts",
+   "start": 14.138,
+   "end": 14.409
+  }
+ ],
+ "durationSec": 14.524,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 5
+ }
+}

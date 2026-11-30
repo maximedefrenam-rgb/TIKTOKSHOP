@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Frérot",
+   "start": 0.139,
+   "end": 0.72
+  },
+  {
+   "word": "ton",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "word": "pote",
+   "start": 0.92,
+   "end": 1.12
+  },
+  {
+   "word": "te",
+   "start": 1.173,
+   "end": 1.28
+  },
+  {
+   "word": "pique",
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "word": "encore",
+   "start": 1.577,
+   "end": 1.92
+  },
+  {
+   "word": "un",
+   "start": 1.947,
+   "end": 2
+  },
+  {
+   "word": "sachet",
+   "start": 2.064,
+   "end": 2.4
+  },
+  {
+   "word": "à",
+   "start": 2.44,
+   "end": 2.48
+  },
+  {
+   "word": "chaque",
+   "start": 2.514,
+   "end": 2.72
+  },
+  {
+   "word": "séance",
+   "start": 2.773,
+   "end": 3.12
+  },
+  {
+   "word": "Offre-lui",
+   "start": 4.024,
+   "end": 4.324
+  },
+  {
+   "word": "sa",
+   "start": 4.377,
+   "end": 4.484
+  },
+  {
+   "word": "boîte",
+   "start": 4.537,
+   "end": 4.964
+  },
+  {
+   "word": "y",
+   "start": 5.004,
+   "end": 5.044
+  },
+  {
+   "word": "en",
+   "start": 5.071,
+   "end": 5.124
+  },
+  {
+   "word": "a",
+   "start": 5.164,
+   "end": 5.204
+  },
+  {
+   "word": "deux",
+   "start": 5.252,
+   "end": 5.444
+  },
+  {
+   "word": "dans",
+   "start": 5.476,
+   "end": 5.604
+  },
+  {
+   "word": "le",
+   "start": 5.631,
+   "end": 5.684
+  },
+  {
+   "word": "duo",
+   "start": 5.744,
+   "end": 6.404
+  },
+  {
+   "word": "ZAP",
+   "start": 6.634,
+   "end": 6.804
+  },
+  {
+   "word": "cerise",
+   "start": 6.844,
+   "end": 7.124
+  },
+  {
+   "word": "noire",
+   "start": 7.177,
+   "end": 7.604
+  },
+  {
+   "word": "cent",
+   "start": 7.652,
+   "end": 7.844
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.876,
+   "end": 8.324
+  },
+  {
+   "word": "de",
+   "start": 8.351,
+   "end": 8.404
+  },
+  {
+   "word": "caféine",
+   "start": 8.468,
+   "end": 8.884
+  },
+  {
+   "word": "par",
+   "start": 8.924,
+   "end": 9.044
+  },
+  {
+   "word": "sachet",
+   "start": 9.092,
+   "end": 9.924
+  },
+  {
+   "word": "elle-théanine",
+   "start": 10.066,
+   "end": 10.884
+  },
+  {
+   "word": "vitamines",
+   "start": 10.924,
+   "end": 11.284
+  },
+  {
+   "word": "B",
+   "start": 11.404,
+   "end": 11.604
+  },
+  {
+   "word": "fabriqué",
+   "start": 11.724,
+   "end": 12.404
+  },
+  {
+   "word": "en",
+   "start": 12.431,
+   "end": 12.484
+  },
+  {
+   "word": "Suède",
+   "start": 12.537,
+   "end": 13.324
+  },
+  {
+   "word": "discret",
+   "start": 13.379,
+   "end": 13.764
+  },
+  {
+   "word": "sous",
+   "start": 13.78,
+   "end": 13.844
+  },
+  {
+   "word": "la",
+   "start": 13.871,
+   "end": 13.924
+  },
+  {
+   "word": "lèvre",
+   "start": 13.964,
+   "end": 14.644
+  },
+  {
+   "word": "et",
+   "start": 14.831,
+   "end": 14.852
+  },
+  {
+   "word": "le",
+   "start": 14.863,
+   "end": 14.884
+  },
+  {
+   "word": "prix",
+   "start": 14.948,
+   "end": 15.204
+  },
+  {
+   "word": "est",
+   "start": 15.224,
+   "end": 15.284
+  },
+  {
+   "word": "barré",
+   "start": 15.348,
+   "end": 16.084
+  },
+  {
+   "word": "même",
+   "start": 16.148,
+   "end": 16.404
+  },
+  {
+   "word": "pour",
+   "start": 16.452,
+   "end": 16.644
+  },
+  {
+   "word": "deux",
+   "start": 16.676,
+   "end": 16.804
+  },
+  {
+   "word": "boîtes",
+   "start": 16.831,
+   "end": 17.843
+  },
+  {
+   "word": "panier",
+   "start": 17.952,
+   "end": 18.172
+  },
+  {
+   "word": "orange",
+   "start": 18.229,
+   "end": 18.812
+  },
+  {
+   "word": "une",
+   "start": 18.852,
+   "end": 18.972
+  },
+  {
+   "word": "boîte",
+   "start": 18.999,
+   "end": 19.212
+  },
+  {
+   "word": "pour",
+   "start": 19.244,
+   "end": 19.372
+  },
+  {
+   "word": "toi",
+   "start": 19.432,
+   "end": 19.932
+  },
+  {
+   "word": "une",
+   "start": 19.972,
+   "end": 20.092
+  },
+  {
+   "word": "pour",
+   "start": 20.124,
+   "end": 20.252
+  },
+  {
+   "word": "lui",
+   "start": 20.292,
+   "end": 20.412
+  }
+ ],
+ "durationSec": 20.689,
+ "model": "eleven_v3"
+}

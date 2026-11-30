@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Frérot",
+   "start": 0.118,
+   "end": 0.61
+  },
+  {
+   "word": "ton",
+   "start": 0.644,
+   "end": 0.746
+  },
+  {
+   "word": "pote",
+   "start": 0.78,
+   "end": 0.949
+  },
+  {
+   "word": "te",
+   "start": 0.994,
+   "end": 1.085
+  },
+  {
+   "word": "pique",
+   "start": 1.119,
+   "end": 1.288
+  },
+  {
+   "word": "encore",
+   "start": 1.336,
+   "end": 1.627
+  },
+  {
+   "word": "un",
+   "start": 1.65,
+   "end": 1.695
+  },
+  {
+   "word": "sachet",
+   "start": 1.749,
+   "end": 2.034
+  },
+  {
+   "word": "à",
+   "start": 2.068,
+   "end": 2.102
+  },
+  {
+   "word": "chaque",
+   "start": 2.131,
+   "end": 2.305
+  },
+  {
+   "word": "séance",
+   "start": 2.35,
+   "end": 2.644
+  },
+  {
+   "word": "Offre-lui",
+   "start": 3.034,
+   "end": 3.288
+  },
+  {
+   "word": "sa",
+   "start": 3.333,
+   "end": 3.424
+  },
+  {
+   "word": "boîte",
+   "start": 3.469,
+   "end": 3.83
+  },
+  {
+   "word": "y",
+   "start": 3.864,
+   "end": 3.898
+  },
+  {
+   "word": "en",
+   "start": 3.921,
+   "end": 3.966
+  },
+  {
+   "word": "a",
+   "start": 4.0,
+   "end": 4.034
+  },
+  {
+   "word": "deux",
+   "start": 4.075,
+   "end": 4.237
+  },
+  {
+   "word": "dans",
+   "start": 4.264,
+   "end": 4.373
+  },
+  {
+   "word": "le",
+   "start": 4.396,
+   "end": 4.441
+  },
+  {
+   "word": "duo",
+   "start": 4.491,
+   "end": 5.051
+  },
+  {
+   "word": "ZAP",
+   "start": 5.246,
+   "end": 5.39
+  },
+  {
+   "word": "cerise",
+   "start": 5.424,
+   "end": 5.661
+  },
+  {
+   "word": "noire",
+   "start": 5.706,
+   "end": 6.068
+  },
+  {
+   "word": "cent",
+   "start": 6.108,
+   "end": 6.271
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.298,
+   "end": 6.678
+  },
+  {
+   "word": "de",
+   "start": 6.701,
+   "end": 6.746
+  },
+  {
+   "word": "caféine",
+   "start": 6.8,
+   "end": 7.153
+  },
+  {
+   "word": "par",
+   "start": 7.186,
+   "end": 7.288
+  },
+  {
+   "word": "sachet",
+   "start": 7.329,
+   "end": 8.034
+  },
+  {
+   "word": "elle-théanine",
+   "start": 8.154,
+   "end": 8.847
+  },
+  {
+   "word": "vitamines",
+   "start": 8.881,
+   "end": 9.186
+  },
+  {
+   "word": "B",
+   "start": 9.288,
+   "end": 9.458
+  },
+  {
+   "word": "fabriqué",
+   "start": 9.559,
+   "end": 10.136
+  },
+  {
+   "word": "en",
+   "start": 10.158,
+   "end": 10.203
+  },
+  {
+   "word": "Suède",
+   "start": 10.248,
+   "end": 10.915
+  },
+  {
+   "word": "discret",
+   "start": 10.962,
+   "end": 11.288
+  },
+  {
+   "word": "sous",
+   "start": 11.302,
+   "end": 11.356
+  },
+  {
+   "word": "la",
+   "start": 11.379,
+   "end": 11.424
+  },
+  {
+   "word": "lèvre",
+   "start": 11.458,
+   "end": 12.034
+  },
+  {
+   "word": "et",
+   "start": 12.192,
+   "end": 12.21
+  },
+  {
+   "word": "le",
+   "start": 12.219,
+   "end": 12.237
+  },
+  {
+   "word": "prix",
+   "start": 12.291,
+   "end": 12.508
+  },
+  {
+   "word": "est",
+   "start": 12.525,
+   "end": 12.576
+  },
+  {
+   "word": "barré",
+   "start": 12.63,
+   "end": 13.254
+  },
+  {
+   "word": "même",
+   "start": 13.308,
+   "end": 13.525
+  },
+  {
+   "word": "pour",
+   "start": 13.566,
+   "end": 13.729
+  },
+  {
+   "word": "deux",
+   "start": 13.756,
+   "end": 13.864
+  },
+  {
+   "word": "boîtes",
+   "start": 13.887,
+   "end": 14.745
+  },
+  {
+   "word": "panier",
+   "start": 14.837,
+   "end": 15.024
+  },
+  {
+   "word": "orange",
+   "start": 15.072,
+   "end": 15.566
+  },
+  {
+   "word": "une",
+   "start": 15.6,
+   "end": 15.702
+  },
+  {
+   "word": "boîte",
+   "start": 15.725,
+   "end": 15.905
+  },
+  {
+   "word": "pour",
+   "start": 15.932,
+   "end": 16.041
+  },
+  {
+   "word": "toi",
+   "start": 16.091,
+   "end": 16.515
+  },
+  {
+   "word": "une",
+   "start": 16.549,
+   "end": 16.651
+  },
+  {
+   "word": "pour",
+   "start": 16.678,
+   "end": 16.786
+  },
+  {
+   "word": "lui",
+   "start": 16.82,
+   "end": 16.922
+  }
+ ],
+ "durationSec": 17.162,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 2
+ }
+}
