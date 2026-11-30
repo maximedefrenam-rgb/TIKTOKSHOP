@@ -1,0 +1,316 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.058,
+   "end": 0.068
+  },
+  {
+   "word": "mais",
+   "start": 0.095,
+   "end": 0.203
+  },
+  {
+   "word": "allô",
+   "start": 0.237,
+   "end": 0.542
+  },
+  {
+   "word": "il",
+   "start": 0.565,
+   "end": 0.61
+  },
+  {
+   "word": "fait",
+   "start": 0.651,
+   "end": 0.814
+  },
+  {
+   "word": "moins",
+   "start": 0.847,
+   "end": 1.017
+  },
+  {
+   "word": "deux",
+   "start": 1.044,
+   "end": 1.153
+  },
+  {
+   "word": "dehors",
+   "start": 1.197,
+   "end": 1.424
+  },
+  {
+   "word": "et",
+   "start": 1.447,
+   "end": 1.492
+  },
+  {
+   "word": "faut",
+   "start": 1.532,
+   "end": 1.695
+  },
+  {
+   "word": "aller",
+   "start": 1.718,
+   "end": 1.831
+  },
+  {
+   "word": "à",
+   "start": 1.864,
+   "end": 1.898
+  },
+  {
+   "word": "la",
+   "start": 1.921,
+   "end": 1.966
+  },
+  {
+   "word": "salle",
+   "start": 2.023,
+   "end": 2.305
+  },
+  {
+   "word": "Un",
+   "start": 2.484,
+   "end": 2.515
+  },
+  {
+   "word": "ZAP",
+   "start": 2.582,
+   "end": 2.786
+  },
+  {
+   "word": "cerise",
+   "start": 2.82,
+   "end": 3.057
+  },
+  {
+   "word": "noire",
+   "start": 3.08,
+   "end": 3.26
+  },
+  {
+   "word": "avant",
+   "start": 3.283,
+   "end": 3.396
+  },
+  {
+   "word": "de",
+   "start": 3.419,
+   "end": 3.464
+  },
+  {
+   "word": "sortir",
+   "start": 3.505,
+   "end": 3.871
+  },
+  {
+   "word": "cent",
+   "start": 4.147,
+   "end": 4.16
+  },
+  {
+   "word": "milligrammes",
+   "start": 4.201,
+   "end": 4.567
+  },
+  {
+   "word": "de",
+   "start": 4.59,
+   "end": 4.635
+  },
+  {
+   "word": "caféine",
+   "start": 4.703,
+   "end": 5.381
+  },
+  {
+   "word": "l'énergie",
+   "start": 5.414,
+   "end": 5.855
+  },
+  {
+   "word": "qui",
+   "start": 5.872,
+   "end": 5.923
+  },
+  {
+   "word": "monte",
+   "start": 5.991,
+   "end": 6.533
+  },
+  {
+   "word": "elle-théanine",
+   "start": 6.637,
+   "end": 7.356
+  },
+  {
+   "word": "vitamines",
+   "start": 7.407,
+   "end": 7.763
+  },
+  {
+   "word": "B",
+   "start": 7.864,
+   "end": 8.034
+  },
+  {
+   "word": "fabriqué",
+   "start": 8.119,
+   "end": 8.576
+  },
+  {
+   "word": "en",
+   "start": 8.599,
+   "end": 8.644
+  },
+  {
+   "word": "Suède",
+   "start": 8.735,
+   "end": 9.39
+  },
+  {
+   "word": "pas",
+   "start": 9.45,
+   "end": 9.458
+  },
+  {
+   "word": "de",
+   "start": 9.481,
+   "end": 9.525
+  },
+  {
+   "word": "thermos",
+   "start": 9.582,
+   "end": 10.136
+  },
+  {
+   "word": "pas",
+   "start": 10.153,
+   "end": 10.203
+  },
+  {
+   "word": "de",
+   "start": 10.226,
+   "end": 10.271
+  },
+  {
+   "word": "shaker",
+   "start": 10.316,
+   "end": 10.746
+  },
+  {
+   "word": "il",
+   "start": 10.814,
+   "end": 10.93
+  },
+  {
+   "word": "tient",
+   "start": 10.964,
+   "end": 11.133
+  },
+  {
+   "word": "dans",
+   "start": 11.147,
+   "end": 11.201
+  },
+  {
+   "word": "la",
+   "start": 11.246,
+   "end": 11.337
+  },
+  {
+   "word": "poche",
+   "start": 11.382,
+   "end": 11.54
+  },
+  {
+   "word": "de",
+   "start": 11.585,
+   "end": 11.676
+  },
+  {
+   "word": "ton",
+   "start": 11.71,
+   "end": 11.811
+  },
+  {
+   "word": "manteau",
+   "start": 11.845,
+   "end": 12.557
+  },
+  {
+   "word": "trente-six",
+   "start": 12.68,
+   "end": 12.964
+  },
+  {
+   "word": "sachets",
+   "start": 13.005,
+   "end": 13.472
+  },
+  {
+   "word": "avec",
+   "start": 13.506,
+   "end": 13.642
+  },
+  {
+   "word": "le",
+   "start": 13.665,
+   "end": 13.71
+  },
+  {
+   "word": "prix",
+   "start": 13.75,
+   "end": 13.913
+  },
+  {
+   "word": "barré",
+   "start": 13.954,
+   "end": 14.523
+  },
+  {
+   "word": "panier",
+   "start": 14.681,
+   "end": 14.799
+  },
+  {
+   "word": "orange",
+   "start": 14.858,
+   "end": 15.274
+  },
+  {
+   "word": "et",
+   "start": 15.342,
+   "end": 15.444
+  },
+  {
+   "word": "file",
+   "start": 15.498,
+   "end": 15.715
+  },
+  {
+   "word": "à",
+   "start": 15.749,
+   "end": 15.783
+  },
+  {
+   "word": "la",
+   "start": 15.806,
+   "end": 15.85
+  },
+  {
+   "word": "salle",
+   "start": 15.907,
+   "end": 16.189
+  }
+ ],
+ "durationSec": 16.353,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.145,
+   "end": 0.467
+  },
+  {
+   "word": "qui",
+   "start": 0.492,
+   "end": 0.568
+  },
+  {
+   "word": "a",
+   "start": 0.636,
+   "end": 0.704
+  },
+  {
+   "word": "validé",
+   "start": 0.738,
+   "end": 0.975
+  },
+  {
+   "word": "ce",
+   "start": 1.02,
+   "end": 1.111
+  },
+  {
+   "word": "prix",
+   "start": 1.165,
+   "end": 1.382
+  },
+  {
+   "word": "pour",
+   "start": 1.396,
+   "end": 1.45
+  },
+  {
+   "word": "un",
+   "start": 1.495,
+   "end": 1.585
+  },
+  {
+   "word": "sachet",
+   "start": 1.612,
+   "end": 1.789
+  },
+  {
+   "word": "de",
+   "start": 1.812,
+   "end": 1.857
+  },
+  {
+   "word": "caféine",
+   "start": 1.911,
+   "end": 2.263
+  },
+  {
+   "word": "ZAP",
+   "start": 2.519,
+   "end": 2.689
+  },
+  {
+   "word": "cerise",
+   "start": 2.723,
+   "end": 2.96
+  },
+  {
+   "word": "noire",
+   "start": 3.005,
+   "end": 3.435
+  },
+  {
+   "word": "deux",
+   "start": 3.448,
+   "end": 3.502
+  },
+  {
+   "word": "boîtes",
+   "start": 3.547,
+   "end": 3.706
+  },
+  {
+   "word": "de",
+   "start": 3.751,
+   "end": 3.841
+  },
+  {
+   "word": "dix-huit",
+   "start": 3.875,
+   "end": 4.407
+  },
+  {
+   "word": "tu",
+   "start": 4.644,
+   "end": 4.655
+  },
+  {
+   "word": "prends",
+   "start": 4.678,
+   "end": 4.824
+  },
+  {
+   "word": "le",
+   "start": 4.835,
+   "end": 4.858
+  },
+  {
+   "word": "prix",
+   "start": 4.899,
+   "end": 5.333
+  },
+  {
+   "word": "tu",
+   "start": 5.356,
+   "end": 5.401
+  },
+  {
+   "word": "divises",
+   "start": 5.435,
+   "end": 5.672
+  },
+  {
+   "word": "par",
+   "start": 5.689,
+   "end": 5.74
+  },
+  {
+   "word": "trente-six",
+   "start": 5.774,
+   "end": 6.485
+  },
+  {
+   "word": "et",
+   "start": 6.508,
+   "end": 6.553
+  },
+  {
+   "word": "voilà",
+   "start": 6.598,
+   "end": 7.163
+  },
+  {
+   "word": "cent",
+   "start": 7.357,
+   "end": 7.367
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.394,
+   "end": 7.774
+  },
+  {
+   "word": "de",
+   "start": 7.796,
+   "end": 7.841
+  },
+  {
+   "word": "caféine",
+   "start": 7.896,
+   "end": 8.18
+  },
+  {
+   "word": "par",
+   "start": 8.214,
+   "end": 8.316
+  },
+  {
+   "word": "sachet",
+   "start": 8.37,
+   "end": 8.926
+  },
+  {
+   "word": "fabriqué",
+   "start": 8.96,
+   "end": 9.265
+  },
+  {
+   "word": "en",
+   "start": 9.31,
+   "end": 9.401
+  },
+  {
+   "word": "Suède",
+   "start": 9.446,
+   "end": 10.011
+  },
+  {
+   "word": "l'énergie",
+   "start": 10.126,
+   "end": 10.418
+  },
+  {
+   "word": "qui",
+   "start": 10.435,
+   "end": 10.485
+  },
+  {
+   "word": "monte",
+   "start": 10.54,
+   "end": 10.96
+  },
+  {
+   "word": "goût",
+   "start": 11.005,
+   "end": 11.163
+  },
+  {
+   "word": "cerise",
+   "start": 11.214,
+   "end": 11.502
+  },
+  {
+   "word": "noire",
+   "start": 11.525,
+   "end": 11.841
+  },
+  {
+   "word": "sous",
+   "start": 11.996,
+   "end": 12.006
+  },
+  {
+   "word": "la",
+   "start": 12.051,
+   "end": 12.141
+  },
+  {
+   "word": "lèvre",
+   "start": 12.175,
+   "end": 12.548
+  },
+  {
+   "word": "discret",
+   "start": 12.599,
+   "end": 13.023
+  },
+  {
+   "word": "avec",
+   "start": 13.118,
+   "end": 13.497
+  },
+  {
+   "word": "de",
+   "start": 13.542,
+   "end": 13.633
+  },
+  {
+   "word": "la",
+   "start": 13.656,
+   "end": 13.701
+  },
+  {
+   "word": "elle-théanine",
+   "start": 13.755,
+   "end": 14.446
+  },
+  {
+   "word": "et",
+   "start": 14.491,
+   "end": 14.582
+  },
+  {
+   "word": "des",
+   "start": 14.599,
+   "end": 14.65
+  },
+  {
+   "word": "vitamines",
+   "start": 14.701,
+   "end": 15.057
+  },
+  {
+   "word": "B",
+   "start": 15.124,
+   "end": 15.26
+  },
+  {
+   "word": "panier",
+   "start": 15.404,
+   "end": 15.497
+  },
+  {
+   "word": "orange",
+   "start": 15.555,
+   "end": 16.107
+  },
+  {
+   "word": "FONCE",
+   "start": 16.175,
+   "end": 16.514
+  }
+ ],
+ "durationSec": 16.692,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}

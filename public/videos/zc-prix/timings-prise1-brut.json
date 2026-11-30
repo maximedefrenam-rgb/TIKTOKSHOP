@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.22,
+   "end": 0.6
+  },
+  {
+   "word": "qui",
+   "start": 0.63,
+   "end": 0.72
+  },
+  {
+   "word": "a",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "word": "validé",
+   "start": 0.92,
+   "end": 1.2
+  },
+  {
+   "word": "ce",
+   "start": 1.253,
+   "end": 1.36
+  },
+  {
+   "word": "prix",
+   "start": 1.424,
+   "end": 1.68
+  },
+  {
+   "word": "pour",
+   "start": 1.696,
+   "end": 1.76
+  },
+  {
+   "word": "un",
+   "start": 1.813,
+   "end": 1.92
+  },
+  {
+   "word": "sachet",
+   "start": 1.952,
+   "end": 2.16
+  },
+  {
+   "word": "de",
+   "start": 2.187,
+   "end": 2.24
+  },
+  {
+   "word": "caféine",
+   "start": 2.304,
+   "end": 2.72
+  },
+  {
+   "word": "ZAP",
+   "start": 3.566,
+   "end": 3.766
+  },
+  {
+   "word": "cerise",
+   "start": 3.806,
+   "end": 4.086
+  },
+  {
+   "word": "noire",
+   "start": 4.139,
+   "end": 4.646
+  },
+  {
+   "word": "deux",
+   "start": 4.662,
+   "end": 4.726
+  },
+  {
+   "word": "boîtes",
+   "start": 4.779,
+   "end": 4.966
+  },
+  {
+   "word": "de",
+   "start": 5.019,
+   "end": 5.126
+  },
+  {
+   "word": "dix-huit",
+   "start": 5.166,
+   "end": 5.793
+  },
+  {
+   "word": "tu",
+   "start": 6.073,
+   "end": 6.086
+  },
+  {
+   "word": "prends",
+   "start": 6.113,
+   "end": 6.286
+  },
+  {
+   "word": "le",
+   "start": 6.299,
+   "end": 6.326
+  },
+  {
+   "word": "prix",
+   "start": 6.374,
+   "end": 6.886
+  },
+  {
+   "word": "tu",
+   "start": 6.913,
+   "end": 6.966
+  },
+  {
+   "word": "divises",
+   "start": 7.006,
+   "end": 7.286
+  },
+  {
+   "word": "par",
+   "start": 7.306,
+   "end": 7.366
+  },
+  {
+   "word": "trente-six",
+   "start": 7.406,
+   "end": 8.246
+  },
+  {
+   "word": "et",
+   "start": 8.273,
+   "end": 8.326
+  },
+  {
+   "word": "voilà",
+   "start": 8.379,
+   "end": 9.046
+  },
+  {
+   "word": "cent",
+   "start": 9.275,
+   "end": 9.286
+  },
+  {
+   "word": "milligrammes",
+   "start": 9.318,
+   "end": 9.766
+  },
+  {
+   "word": "de",
+   "start": 9.793,
+   "end": 9.846
+  },
+  {
+   "word": "caféine",
+   "start": 9.91,
+   "end": 10.246
+  },
+  {
+   "word": "par",
+   "start": 10.286,
+   "end": 10.406
+  },
+  {
+   "word": "sachet",
+   "start": 10.47,
+   "end": 11.126
+  },
+  {
+   "word": "fabriqué",
+   "start": 11.166,
+   "end": 11.526
+  },
+  {
+   "word": "en",
+   "start": 11.579,
+   "end": 11.686
+  },
+  {
+   "word": "Suède",
+   "start": 11.739,
+   "end": 12.406
+  },
+  {
+   "word": "l'énergie",
+   "start": 12.542,
+   "end": 12.886
+  },
+  {
+   "word": "qui",
+   "start": 12.906,
+   "end": 12.966
+  },
+  {
+   "word": "monte",
+   "start": 13.03,
+   "end": 13.526
+  },
+  {
+   "word": "goût",
+   "start": 13.579,
+   "end": 13.766
+  },
+  {
+   "word": "cerise",
+   "start": 13.826,
+   "end": 14.166
+  },
+  {
+   "word": "noire",
+   "start": 14.193,
+   "end": 14.566
+  },
+  {
+   "word": "sous",
+   "start": 15.035,
+   "end": 15.046
+  },
+  {
+   "word": "la",
+   "start": 15.099,
+   "end": 15.206
+  },
+  {
+   "word": "lèvre",
+   "start": 15.246,
+   "end": 15.686
+  },
+  {
+   "word": "discret",
+   "start": 15.746,
+   "end": 16.246
+  },
+  {
+   "word": "avec",
+   "start": 16.358,
+   "end": 16.806
+  },
+  {
+   "word": "de",
+   "start": 16.859,
+   "end": 16.966
+  },
+  {
+   "word": "la",
+   "start": 16.993,
+   "end": 17.046
+  },
+  {
+   "word": "elle-théanine",
+   "start": 17.11,
+   "end": 17.926
+  },
+  {
+   "word": "et",
+   "start": 17.979,
+   "end": 18.086
+  },
+  {
+   "word": "des",
+   "start": 18.106,
+   "end": 18.166
+  },
+  {
+   "word": "vitamines",
+   "start": 18.226,
+   "end": 18.646
+  },
+  {
+   "word": "B",
+   "start": 18.726,
+   "end": 18.886
+  },
+  {
+   "word": "panier",
+   "start": 19.576,
+   "end": 19.686
+  },
+  {
+   "word": "orange",
+   "start": 19.755,
+   "end": 20.406
+  },
+  {
+   "word": "FONCE",
+   "start": 20.486,
+   "end": 20.886
+  }
+ ],
+ "durationSec": 21.081,
+ "model": "eleven_v3"
+}
