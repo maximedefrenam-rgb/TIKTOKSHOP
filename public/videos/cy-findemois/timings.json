@@ -1,0 +1,331 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.127,
+   "end": 0.475
+  },
+  {
+   "word": "fin",
+   "start": 0.508,
+   "end": 0.61
+  },
+  {
+   "word": "de",
+   "start": 0.633,
+   "end": 0.678
+  },
+  {
+   "word": "mois",
+   "start": 0.705,
+   "end": 0.814
+  },
+  {
+   "word": "difficile",
+   "start": 0.854,
+   "end": 1.288
+  },
+  {
+   "word": "mais",
+   "start": 1.315,
+   "end": 1.424
+  },
+  {
+   "word": "tu",
+   "start": 1.447,
+   "end": 1.492
+  },
+  {
+   "word": "veux",
+   "start": 1.514,
+   "end": 1.695
+  },
+  {
+   "word": "quand",
+   "start": 1.718,
+   "end": 1.831
+  },
+  {
+   "word": "même",
+   "start": 1.858,
+   "end": 1.966
+  },
+  {
+   "word": "ta",
+   "start": 2.011,
+   "end": 2.102
+  },
+  {
+   "word": "créatine",
+   "start": 2.136,
+   "end": 2.576
+  },
+  {
+   "word": "Le",
+   "start": 2.826,
+   "end": 2.849
+  },
+  {
+   "word": "sachet",
+   "start": 2.889,
+   "end": 3.12
+  },
+  {
+   "word": "OstroVit",
+   "start": 3.154,
+   "end": 3.73
+  },
+  {
+   "word": "divisé",
+   "start": 3.775,
+   "end": 4.137
+  },
+  {
+   "word": "par",
+   "start": 4.171,
+   "end": 4.272
+  },
+  {
+   "word": "cent",
+   "start": 4.313,
+   "end": 4.476
+  },
+  {
+   "word": "doses",
+   "start": 4.521,
+   "end": 4.95
+  },
+  {
+   "word": "regarde",
+   "start": 4.984,
+   "end": 5.357
+  },
+  {
+   "word": "trois",
+   "start": 5.443,
+   "end": 5.612
+  },
+  {
+   "word": "grammes",
+   "start": 5.646,
+   "end": 5.883
+  },
+  {
+   "word": "de",
+   "start": 5.906,
+   "end": 5.951
+  },
+  {
+   "word": "créatine",
+   "start": 6.002,
+   "end": 6.358
+  },
+  {
+   "word": "par",
+   "start": 6.409,
+   "end": 6.561
+  },
+  {
+   "word": "jour",
+   "start": 6.602,
+   "end": 6.765
+  },
+  {
+   "word": "augmentent",
+   "start": 6.849,
+   "end": 7.51
+  },
+  {
+   "word": "la",
+   "start": 7.533,
+   "end": 7.578
+  },
+  {
+   "word": "performance",
+   "start": 7.618,
+   "end": 8.053
+  },
+  {
+   "word": "physique",
+   "start": 8.09,
+   "end": 8.392
+  },
+  {
+   "word": "lors",
+   "start": 8.419,
+   "end": 8.527
+  },
+  {
+   "word": "d'exercices",
+   "start": 8.561,
+   "end": 9.002
+  },
+  {
+   "word": "courts",
+   "start": 9.041,
+   "end": 9.477
+  },
+  {
+   "word": "intenses",
+   "start": 9.527,
+   "end": 10.019
+  },
+  {
+   "word": "et",
+   "start": 10.064,
+   "end": 10.154
+  },
+  {
+   "word": "répétés",
+   "start": 10.199,
+   "end": 11.036
+  },
+  {
+   "word": "et",
+   "start": 11.097,
+   "end": 11.104
+  },
+  {
+   "word": "y",
+   "start": 11.138,
+   "end": 11.171
+  },
+  {
+   "word": "a",
+   "start": 11.205,
+   "end": 11.239
+  },
+  {
+   "word": "cinq",
+   "start": 11.307,
+   "end": 11.443
+  },
+  {
+   "word": "goûts",
+   "start": 11.488,
+   "end": 11.985
+  },
+  {
+   "word": "citron",
+   "start": 12.036,
+   "end": 12.595
+  },
+  {
+   "word": "naturel",
+   "start": 12.654,
+   "end": 13.273
+  },
+  {
+   "word": "pomme",
+   "start": 13.307,
+   "end": 13.477
+  },
+  {
+   "word": "verte",
+   "start": 13.533,
+   "end": 13.951
+  },
+  {
+   "word": "mangue",
+   "start": 13.992,
+   "end": 14.426
+  },
+  {
+   "word": "melon",
+   "start": 14.477,
+   "end": 14.765
+  },
+  {
+   "word": "même",
+   "start": 14.994,
+   "end": 15.003
+  },
+  {
+   "word": "avec",
+   "start": 15.044,
+   "end": 15.207
+  },
+  {
+   "word": "un",
+   "start": 15.229,
+   "end": 15.274
+  },
+  {
+   "word": "compte",
+   "start": 15.313,
+   "end": 15.546
+  },
+  {
+   "word": "en",
+   "start": 15.568,
+   "end": 15.613
+  },
+  {
+   "word": "banque",
+   "start": 15.63,
+   "end": 15.749
+  },
+  {
+   "word": "dans",
+   "start": 15.776,
+   "end": 15.884
+  },
+  {
+   "word": "le",
+   "start": 15.941,
+   "end": 16.054
+  },
+  {
+   "word": "rouge",
+   "start": 16.082,
+   "end": 16.359
+  },
+  {
+   "word": "t'as",
+   "start": 16.376,
+   "end": 16.63
+  },
+  {
+   "word": "aucune",
+   "start": 16.681,
+   "end": 16.969
+  },
+  {
+   "word": "excuse",
+   "start": 17.028,
+   "end": 17.444
+  },
+  {
+   "word": "boutique",
+   "start": 17.744,
+   "end": 17.804
+  },
+  {
+   "word": "officielle",
+   "start": 17.849,
+   "end": 18.414
+  },
+  {
+   "word": "panier",
+   "start": 18.448,
+   "end": 18.618
+  },
+  {
+   "word": "orange",
+   "start": 18.666,
+   "end": 19.16
+  },
+  {
+   "word": "FONCE",
+   "start": 19.262,
+   "end": 19.635
+  }
+ ],
+ "durationSec": 19.801,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.18,
+  "cuts": 4
+ }
+}
