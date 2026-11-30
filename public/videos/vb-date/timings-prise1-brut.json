@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.136,
+   "end": 0.16
+  },
+  {
+   "word": "mais",
+   "start": 0.192,
+   "end": 0.32
+  },
+  {
+   "word": "allô",
+   "start": 0.38,
+   "end": 0.8
+  },
+  {
+   "word": "un",
+   "start": 0.933,
+   "end": 1.2
+  },
+  {
+   "word": "date",
+   "start": 1.264,
+   "end": 1.52
+  },
+  {
+   "word": "en",
+   "start": 1.573,
+   "end": 1.68
+  },
+  {
+   "word": "janvier",
+   "start": 1.72,
+   "end": 2
+  },
+  {
+   "word": "et",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "t'as",
+   "start": 2.12,
+   "end": 2.24
+  },
+  {
+   "word": "la",
+   "start": 2.267,
+   "end": 2.32
+  },
+  {
+   "word": "couleur",
+   "start": 2.36,
+   "end": 2.64
+  },
+  {
+   "word": "d'un",
+   "start": 2.68,
+   "end": 2.8
+  },
+  {
+   "word": "cachet",
+   "start": 2.832,
+   "end": 3.04
+  },
+  {
+   "word": "d'aspirine",
+   "start": 3.08,
+   "end": 3.6
+  },
+  {
+   "word": "Prends",
+   "start": 4.432,
+   "end": 4.572
+  },
+  {
+   "word": "les",
+   "start": 4.612,
+   "end": 4.732
+  },
+  {
+   "word": "devants",
+   "start": 4.772,
+   "end": 5.132
+  },
+  {
+   "word": "dès",
+   "start": 5.152,
+   "end": 5.212
+  },
+  {
+   "word": "maintenant",
+   "start": 5.256,
+   "end": 6.091
+  },
+  {
+   "word": "autobronzant",
+   "start": 6.167,
+   "end": 6.82
+  },
+  {
+   "word": "Vitavea",
+   "start": 6.9,
+   "end": 7.86
+  },
+  {
+   "word": "une",
+   "start": 7.9,
+   "end": 8.02
+  },
+  {
+   "word": "gélule",
+   "start": 8.06,
+   "end": 8.34
+  },
+  {
+   "word": "par",
+   "start": 8.38,
+   "end": 8.5
+  },
+  {
+   "word": "jour",
+   "start": 8.564,
+   "end": 8.9
+  },
+  {
+   "word": "hâle",
+   "start": 9.363,
+   "end": 9.46
+  },
+  {
+   "word": "naturel",
+   "start": 9.54,
+   "end": 10.1
+  },
+  {
+   "word": "et",
+   "start": 10.153,
+   "end": 10.26
+  },
+  {
+   "word": "uniforme",
+   "start": 10.33,
+   "end": 11.14
+  },
+  {
+   "word": "sans",
+   "start": 11.172,
+   "end": 11.3
+  },
+  {
+   "word": "soleil",
+   "start": 11.364,
+   "end": 12.1
+  },
+  {
+   "word": "effets",
+   "start": 12.285,
+   "end": 12.425
+  },
+  {
+   "word": "visibles",
+   "start": 12.485,
+   "end": 12.905
+  },
+  {
+   "word": "dès",
+   "start": 12.945,
+   "end": 13.065
+  },
+  {
+   "word": "le",
+   "start": 13.092,
+   "end": 13.145
+  },
+  {
+   "word": "premier",
+   "start": 13.185,
+   "end": 13.465
+  },
+  {
+   "word": "mois",
+   "start": 13.497,
+   "end": 13.625
+  },
+  {
+   "word": "de",
+   "start": 13.652,
+   "end": 13.705
+  },
+  {
+   "word": "cure",
+   "start": 13.769,
+   "end": 14.025
+  },
+  {
+   "word": "selon",
+   "start": 14.065,
+   "end": 14.265
+  },
+  {
+   "word": "la",
+   "start": 14.292,
+   "end": 14.345
+  },
+  {
+   "word": "marque",
+   "start": 14.391,
+   "end": 14.985
+  },
+  {
+   "word": "et",
+   "start": 15.132,
+   "end": 15.145
+  },
+  {
+   "word": "le",
+   "start": 15.172,
+   "end": 15.225
+  },
+  {
+   "word": "prix",
+   "start": 15.289,
+   "end": 15.545
+  },
+  {
+   "word": "est",
+   "start": 15.585,
+   "end": 15.705
+  },
+  {
+   "word": "barré",
+   "start": 15.753,
+   "end": 16.105
+  },
+  {
+   "word": "panier",
+   "start": 16.145,
+   "end": 16.345
+  },
+  {
+   "word": "orange",
+   "start": 16.414,
+   "end": 17.225
+  },
+  {
+   "word": "et",
+   "start": 17.305,
+   "end": 17.465
+  },
+  {
+   "word": "bon",
+   "start": 17.525,
+   "end": 17.705
+  },
+  {
+   "word": "date",
+   "start": 17.785,
+   "end": 18.105
+  }
+ ],
+ "durationSec": 18.286,
+ "model": "eleven_v3"
+}
