@@ -1,0 +1,26 @@
+{
+  "name": "tiktokshop-video-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modèle Remotion réutilisable pour vidéos TikTok Shop (1080x1920, 30 fps)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render TikTokVideo out/video.mp4",
+    "still": "remotion still TikTokVideo out/preview.png --frame=60",
+    "cutout": "python3 scripts/cutout.py",
+    "audio": "python3 scripts/generate_audio.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.350",
+    "@remotion/google-fonts": "^4.0.350",
+    "@remotion/media-utils": "^4.0.350",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.350"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}

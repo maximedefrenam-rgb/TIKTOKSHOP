@@ -1,0 +1,26 @@
+{
+  "name": "Diffuseur de parfum LED pour voiture",
+  "shortName": "Diffuseur LED",
+  "price": "19,99 €",
+  "seller": "Profumocar_France",
+  "benefits": [
+    "LED colorées effet WOW",
+    "Parfum longue durée",
+    "Recharge rapide",
+    "2 modes de diffusion"
+  ],
+  "photos": {
+    "hero": "product/cutout/photo_led_vert.png",
+    "ledGreen": "product/cutout/photo_led_vert.png",
+    "ledBlue": "product/cutout/photo_led_bleu.png",
+    "studio": "product/cutout/photo_studio.png"
+  },
+  "ledColors": {
+    "first": "#39FF88",
+    "second": "#2F8BFF"
+  },
+  "cta": {
+    "text": "CLIQUE SUR LE PANIER",
+    "emoji": "🛒"
+  }
+}

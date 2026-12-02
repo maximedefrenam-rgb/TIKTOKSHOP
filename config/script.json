@@ -1,0 +1,82 @@
+{
+  "video": { "width": 1080, "height": 1920, "fps": 30 },
+
+  "voices": {
+    "conducteur": { "voice": "fr-FR-HenriNeural", "rate": "+18%", "pitch": "-2Hz", "volume": 1.0 },
+    "passager": { "voice": "fr-FR-RemyMultilingualNeural", "rate": "+22%", "pitch": "+6Hz", "volume": 1.0 }
+  },
+
+  "music": { "file": "audio/music.wav", "volume": 0.16 },
+
+  "scenes": [
+    {
+      "id": "1_portiere",
+      "duration": 2,
+      "text": { "content": "POV : ton pote monte dans ta caisse 💀", "keyword": "ta caisse", "zone": "hook" },
+      "expressions": { "conducteur": "fier", "passager": "normal" },
+      "lines": [],
+      "fx": { "tint": "stink", "door": "open", "stinkCloud": "burst", "flies": false, "product": "hidden", "led": "off", "shake": true },
+      "sfx": [ { "name": "door", "at": 0.05 }, { "name": "stink", "at": 0.7 } ]
+    },
+    {
+      "id": "2_puanteur",
+      "duration": 4,
+      "text": { "content": "CHIEN MOUILLÉ + KEBAB 🤢", "keyword": "KEBAB", "zone": "top" },
+      "expressions": { "conducteur": "fier", "passager": "degoute" },
+      "lines": [
+        { "speaker": "passager", "text": "Frère… ça sent le chien mouillé, ET le kebab.", "at": 0.05 },
+        { "speaker": "conducteur", "text": "Merci frérot.", "at": 2.65 }
+      ],
+      "fx": { "tint": "stink", "stinkCloud": "linger", "flies": true, "product": "hidden", "led": "off" },
+      "sfx": [ { "name": "buzz", "at": 0.0 }, { "name": "pop", "at": 0.0 } ]
+    },
+    {
+      "id": "3_solution",
+      "duration": 4,
+      "text": { "content": "LA SOLUTION ? CE DIFFUSEUR", "keyword": "DIFFUSEUR", "zone": "top" },
+      "expressions": { "conducteur": "normal", "passager": "fier" },
+      "lines": [
+        { "speaker": "passager", "text": "Tiens. Accroche ça sur ta grille d'aération.", "at": 0.1 },
+        { "speaker": "conducteur", "text": "C'est quoi ce truc ?", "at": 2.75 }
+      ],
+      "fx": { "tint": "stink", "stinkCloud": "linger", "flies": true, "product": "reveal", "led": "off" },
+      "sfx": [ { "name": "whoosh", "at": 0.6 }, { "name": "click", "at": 1.1 }, { "name": "pop", "at": 0.0 } ]
+    },
+    {
+      "id": "4_led_vert",
+      "duration": 5,
+      "text": { "content": "LED NÉON + PARFUM LONGUE DURÉE", "keyword": "LED NÉON", "zone": "top" },
+      "expressions": { "conducteur": "yeux_coeur", "passager": "fier" },
+      "lines": [
+        { "speaker": "conducteur", "text": "Attends… il s'allume en vert ?!", "at": 0.5 },
+        { "speaker": "passager", "text": "Et ta caisse sent enfin le propre.", "at": 2.4 }
+      ],
+      "fx": { "tint": "clear", "stinkCloud": "dissipate", "flies": "flee", "product": "on", "led": "first", "mist": true },
+      "sfx": [ { "name": "power_on", "at": 0.1 }, { "name": "sparkle", "at": 1.2 }, { "name": "pop", "at": 0.0 } ]
+    },
+    {
+      "id": "5_led_bleu",
+      "duration": 5,
+      "text": { "content": "EFFET WOW GARANTI", "keyword": "WOW", "zone": "top" },
+      "expressions": { "conducteur": "yeux_coeur", "passager": "yeux_coeur" },
+      "lines": [
+        { "speaker": "passager", "text": "Et il change de couleur !", "at": 0.3 },
+        { "speaker": "conducteur", "text": "Frère… ma caisse sent le palace.", "at": 1.9 }
+      ],
+      "fx": { "tint": "clear", "stinkCloud": "none", "flies": false, "product": "on", "led": "second", "mist": true, "benefits": true },
+      "sfx": [ { "name": "power_on", "at": 0.05 }, { "name": "pop", "at": 0.0 }, { "name": "pop", "at": 0.5 }, { "name": "pop", "at": 0.8 }, { "name": "pop", "at": 1.1 }, { "name": "pop", "at": 1.4 } ]
+    },
+    {
+      "id": "6_panier",
+      "duration": 5,
+      "text": { "content": "SEULEMENT 19,99 €", "keyword": "19,99 €", "zone": "top" },
+      "expressions": { "conducteur": "pouce_leve", "passager": "pouce_leve" },
+      "lines": [
+        { "speaker": "passager", "text": "Dix-neuf quatre-vingt-dix-neuf. Le lien est dans le panier !", "at": 0.2 },
+        { "speaker": "conducteur", "text": "Fonce, panier orange !", "at": 3.3 }
+      ],
+      "fx": { "tint": "clear", "stinkCloud": "none", "flies": false, "product": "hero", "led": "cycle", "mist": true, "cta": true },
+      "sfx": [ { "name": "whoosh", "at": 0.0 }, { "name": "cash", "at": 0.9 }, { "name": "pop", "at": 2.0 } ]
+    }
+  ]
+}

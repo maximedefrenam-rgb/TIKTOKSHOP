@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "2_puanteur",
+    "speaker": "passager",
+    "text": "Frère… ça sent le chien mouillé, ET le kebab.",
+    "start": 2.05,
+    "end": 4.447
+  },
+  {
+    "scene": "2_puanteur",
+    "speaker": "conducteur",
+    "text": "Merci frérot.",
+    "start": 5.0,
+    "end": 5.668
+  },
+  {
+    "scene": "3_solution",
+    "speaker": "passager",
+    "text": "Tiens. Accroche ça sur ta grille d'aération.",
+    "start": 6.1,
+    "end": 8.596
+  },
+  {
+    "scene": "3_solution",
+    "speaker": "conducteur",
+    "text": "C'est quoi ce truc ?",
+    "start": 8.6,
+    "end": 9.372
+  },
+  {
+    "scene": "4_led_vert",
+    "speaker": "conducteur",
+    "text": "Attends… il s'allume en vert ?!",
+    "start": 10.5,
+    "end": 11.757
+  },
+  {
+    "scene": "4_led_vert",
+    "speaker": "passager",
+    "text": "Et ta caisse sent enfin le propre.",
+    "start": 12.4,
+    "end": 13.593
+  },
+  {
+    "scene": "5_led_bleu",
+    "speaker": "passager",
+    "text": "Et il change de couleur !",
+    "start": 15.3,
+    "end": 16.235
+  },
+  {
+    "scene": "5_led_bleu",
+    "speaker": "conducteur",
+    "text": "Frère… ma caisse sent le palace.",
+    "start": 17.2,
+    "end": 18.815
+  },
+  {
+    "scene": "6_panier",
+    "speaker": "passager",
+    "text": "Dix-neuf quatre-vingt-dix-neuf. Le lien est dans le panier !",
+    "start": 20.2,
+    "end": 23.134
+  },
+  {
+    "scene": "6_panier",
+    "speaker": "conducteur",
+    "text": "Fonce, panier orange !",
+    "start": 23.1,
+    "end": 24.302
+  }
+]
