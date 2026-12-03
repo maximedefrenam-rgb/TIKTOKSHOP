@@ -6,7 +6,6 @@ import type {Scene, VideoConfig} from '../types';
 import {Product, ProductLift} from './Product';
 import {BigText, Keywords} from './Keywords';
 import {StudioEngine} from '../studio/context';
-import {StudioCutList} from '../studio/CutList';
 
 type P<K extends Scene['kind']> = {scene: Extract<Scene, {kind: K}>; cfg: VideoConfig; offset: number};
 
@@ -130,8 +129,7 @@ export const CutawayScene: React.FC<P<'cutaway'>> = ({scene, cfg, offset}) => {
         background: `radial-gradient(circle, ${cfg.accent}AA 0%, ${cfg.accent}00 65%)`, opacity: glow}} />}
       <Product offset={offset} src={cfg.productImage} scale={cutScale * (zoom ? 1 + 0.22 * openS : 1)} height={h} cx={productCx(cfg, scene)} cy={zoom ? 1150 + lift - (1 - cutScale) * 120 : cy} enterAt={s2f(scene.from)} open={open} seed="cut" sweeps={[s2f(scene.from) + 6]} />
       <Particles frame={f} start={oA} cx={productCx(cfg, scene)} cy={cy - h * 0.04} accent={cfg.accent} />
-      {studio && <StudioCutList items={scene.items} frame={f} accent={cfg.accent} />}
-      {!studio && scene.items.map((it, i) => {
+      {scene.items.map((it, i) => {
         const a = s2f(it.at);
         if (f < a) return null;
         const p = sp(f, a);

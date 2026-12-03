@@ -183,7 +183,13 @@ et les bruitages ; il réutilise le même fichier voix que la version d'origine.
 - **Typographie** (`Type.tsx`) : mots qui montent un par un hors d'un masque (léger dépassement), sortie vers le haut,
   chaque ligne calée séparément, deux tons (1re ligne en accent, suite en blanc), premier chiffre + unité posé sur un
   bandeau d'accent, titres « argument » alternant centré / drapeau à gauche avec filet d'accent ; petites mentions
-  (légales) affichées d'un bloc. Produit en coupe : liste numérotée 01 / 02 / 03 (`CutList.tsx`).
+  (légales) affichées d'un bloc ; mots qui basculent en 3D à l'entrée. Produit en coupe : libellés d'origine
+  (la liste numérotée 01 / 02 / 03 a été essayée puis rejetée par l'utilisateur le 03/12 : « c'était mieux avant »).
+- **Décor propre à chaque plan** (`Backdrop.tsx`, retour utilisateur « plus poussé, pas du tout diaporama ») : disque
+  lumineux, mot géant en contour qui défile, plaque de couleur en biais, rayons, écran coupé en diagonale ; il entre,
+  vit et sort avec le plan, jamais deux fois le même à la suite, toujours DERRIÈRE le produit.
+- **Le produit joue les transitions** (`Hero.tsx`) : éjecté hors champ et revenu de l'autre côté (whip), il fonce vers la
+  caméra (push), plonge et remonte (slide), avec flou de vitesse.
 - **Son** (`sfx.ts`, `scripts/gen_sfx_studio.py`) : un son par type de transition (whoosh, swoosh, shimmer, shutter,
   sub), « blip » doux sur les mots, basse sous l'accroche ; volumes dans la fourchette du mixage.
 

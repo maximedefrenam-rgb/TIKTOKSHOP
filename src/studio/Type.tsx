@@ -106,7 +106,7 @@ export const StudioText: React.FC<TextProps> = ({text, size, color, y, progress,
               ) : (
                 <span style={{
                   display: 'inline-block', position: 'relative',
-                  transform: `translateY(${ty}%) rotate(${(1 - p) * 4}deg)`, opacity: clamp01(p * 2.2) * (1 - exit * 0.6),
+                  transform: `perspective(700px) translateY(${ty}%) rotateX(${(1 - Math.min(1, p)) * -70 + exit * 50}deg)`, transformOrigin: '50% 100%', opacity: clamp01(p * 2.2) * (1 - exit * 0.6),
                   fontFamily: BRAND.fonts.title, textTransform: 'uppercase', letterSpacing: `${T.display.tracking}px`,
                   color: isHi ? onAccent(accent) : lineColor,
                   padding: isHi ? T.highlight.pad : undefined,

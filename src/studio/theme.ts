@@ -37,7 +37,7 @@ export const STUDIO = {
     /** caméra à l'épaule très légère (px / degrés) */
     handheld: {xy: 3.5, r: 0.22, speed: 0.55},
     /** relance sur chaque mot-clé : petit élan inverse puis poussée amortie */
-    kick: {scale: 0.024, anticipation: 0.006, lift: 8, decay: 8},
+    kick: {scale: 0.034, anticipation: 0.008, lift: 10, decay: 8},
     /** secousse sur les impacts */
     shake: {xy: 13, r: 0.55, frames: 11},
   },
@@ -51,6 +51,12 @@ export const STUDIO = {
     into: {cta: 'iris', deal: 'push', price: 'push'} as Record<string, StudioTransition>,
     whipDistance: 0.95,
     blur: 14,
+  },
+
+  /** décor graphique propre à chaque plan (Backdrop.tsx) */
+  backdrop: {
+    cycle: ['bigword', 'slab', 'rays', 'split', 'disc'] as const,
+    forKind: {hook: 'disc', cta: 'rays', deal: 'slab', price: 'slab'},
   },
 
   /** typographie */

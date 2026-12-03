@@ -13,7 +13,8 @@ import {DosesScene, MuscleScene, PowerScene, FlavorsScene, DealScene, UsageScene
 import {s2f} from '../lib/anim';
 import type {Scene, VideoConfig} from '../types';
 import {AccentCtx, CameraCtx, HeroSrcCtx, SceneStyleCtx, StudioEngine, type SceneStyle} from './context';
-import {Hero, OWN_PRODUCT} from './Hero';
+import {Hero, OWN_PRODUCT, heroCenter} from './Hero';
+import {Backdrop, backdropsOf, type BackdropKind} from './Backdrop';
 import {StageBack, StageFront, Depth} from './Stage';
 import {EASE, SPRINGS, STUDIO, mix, onAccent, rgba, type StudioTransition} from './theme';
 import {beatsOf, camAt, enterFX, exitFX, globalCam, kickCurve, transitionsOf, W, H} from './rig';
@@ -64,6 +65,7 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
   const T = STUDIO.transition.frames;
   const half = Math.floor(T / 2);
   const trans = React.useMemo(() => transitionsOf(cfg.scenes), [cfg]);
+  const backs = React.useMemo(() => backdropsOf(cfg.scenes), [cfg]);
   const cam = globalCam(cfg, frame);
   // le décor suit le produit de la scène en cours
   let cur = 0;
@@ -91,7 +93,7 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
           return (
             <Sequence key={i} from={start} durationInFrames={dur} name={`${i + 1}. ${scene.kind} (${enter})`}>
               <SceneStyleCtx.Provider value={styleOf(cfg.scenes, i)}>
-                <Shot cfg={cfg} i={i} start={start} dur={dur} enter={enter} exit={exit} />
+                <Shot cfg={cfg} i={i} start={start} dur={dur} enter={enter} exit={exit} back={backs[i]} />
               </SceneStyleCtx.Provider>
             </Sequence>
           );
@@ -115,9 +117,10 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
 };
 
 /** Un plan : caméra propre au plan + effets d'entrée / sortie. */
-const Shot: React.FC<{cfg: VideoConfig; i: number; start: number; dur: number; enter: StudioTransition; exit: StudioTransition}> = ({
-  cfg, i, start, dur, enter, exit,
+const Shot: React.FC<{cfg: VideoConfig; i: number; start: number; dur: number; enter: StudioTransition; exit: StudioTransition; back: BackdropKind}> = ({
+  cfg, i, start, dur, enter, exit, back,
 }) => {
+  const lift = React.useContext(ProductLift);
   const local = useCurrentFrame();
   const f = local + start;
   const T = STUDIO.transition.frames;
@@ -142,6 +145,7 @@ const Shot: React.FC<{cfg: VideoConfig; i: number; start: number; dur: number; e
       opacity: op, clipPath: clip,
       filter: [blur > 0.5 ? `blur(${blur.toFixed(1)}px)` : '', dim > 0.01 ? `brightness(${1 - dim})` : ''].filter(Boolean).join(' ') || undefined,
     }}>
+      <Backdrop kind={back} scene={scene} f={f} accent={cfg.accent} focus={heroCenter(cfg, i, lift)} seed={i} />
       {renderScene(scene, cfg, start)}
     </AbsoluteFill>
   );

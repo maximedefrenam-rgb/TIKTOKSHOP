@@ -5,7 +5,8 @@ import {s2f, sp} from '../lib/anim';
 import {Product, ProductLift} from '../components/Product';
 import {productCx} from '../components/Scenes';
 import type {Scene, VideoConfig} from '../types';
-import {beatsOf, kickCurve} from './rig';
+import {beatsOf, kickCurve, transitionsOf, W, H} from './rig';
+import {EASE} from './theme';
 import {STUDIO} from './theme';
 
 /**
@@ -78,6 +79,48 @@ const livePose = (cfg: VideoConfig, i: number, f: number, lift: number): Pose =>
   return {...p, cx: p.cx + dx, r, s: p.s * (1 + 0.035 * pulse)};
 };
 
+/** Centre du produit au début d'un plan (pour placer le décor du plan derrière lui). */
+export const heroCenter = (cfg: VideoConfig, i: number, lift: number): [number, number] => {
+  const p = livePose(cfg, i, s2f(cfg.scenes[i].from) + 1, lift);
+  return [p.cx, p.cy - lift];
+};
+
+const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
+
+/**
+ * Le produit JOUE la transition : balayage → il est éjecté hors champ et revient de l'autre côté ;
+ * poussée → il fonce vers la caméra puis se repose ; montée → il plonge puis remonte ; iris → petit rebond.
+ * Renvoie un décalage + un flou de vitesse.
+ */
+const transitFX = (cfg: VideoConfig, f: number) => {
+  const sc = cfg.scenes;
+  const trans = transitionsOf(sc);
+  let x = 0, y = 0, k = 1, blur = 0;
+  sc.forEach((s, i) => {
+    const t = trans[i];
+    if (t === 'none' || t === 'shutter') return;
+    const b = s2f(s.from);
+    const before = clamp01((f - (b - 8)) / 8), after = clamp01((f - b) / 11);
+    if (f < b - 8 || f > b + 11) return;
+    const out = f < b ? EASE.in(before) : 0;            // 0 → 1 en sortant
+    const back = f >= b ? 1 - EASE.out(after) : 0;       // 1 → 0 en revenant
+    const dir = i % 2 ? 1 : -1;
+    if (t === 'whip') {
+      x += -dir * W * 0.85 * out + dir * W * 0.85 * back;
+      blur += 18 * Math.max(out * (1 - out) * 4, back * (1 - back) * 4);
+    } else if (t === 'push') {
+      k *= 1 + 0.45 * out + 0.25 * back;
+      blur += 6 * (out + back);
+    } else if (t === 'slide') {
+      y += H * 0.55 * out + H * 0.55 * back;
+      blur += 10 * Math.max(out * (1 - out) * 4, back * (1 - back) * 4);
+    } else if (t === 'iris') {
+      k *= 1 - 0.18 * back + 0.05 * Math.sin(after * Math.PI);
+    }
+  });
+  return {x, y, k, blur};
+};
+
 const mixPose = (a: Pose, b: Pose, q: number): Pose => ({
   cx: a.cx + (b.cx - a.cx) * q, cy: a.cy + (b.cy - a.cy) * q, h: b.h,
   s: a.s + (b.s - a.s) * q, r: a.r + (b.r - a.r) * q, open: Math.max(0, a.open + (b.open - a.open) * Math.min(1, q)),
@@ -109,8 +152,11 @@ export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
   if (vis <= 0.01) return null;
 
   const sweeps = sc.map((s) => s2f(s.from) + 6);
+  const tf = transitFX(cfg, f);
   return (
-    <AbsoluteFill style={{opacity: vis, transform: `rotate(${pose.r}deg) scale(${0.9 + 0.1 * vis})`, transformOrigin: `${pose.cx}px ${pose.cy - lift}px`}}>
+    <AbsoluteFill style={{opacity: vis,
+      transform: `translate(${tf.x}px, ${tf.y}px) rotate(${pose.r + tf.x * 0.012}deg) scale(${(0.9 + 0.1 * vis) * tf.k})`,
+      transformOrigin: `${pose.cx}px ${pose.cy - lift}px`, filter: tf.blur > 0.5 ? `blur(${tf.blur.toFixed(1)}px)` : undefined}}>
       <Product hero src={cfg.productImage} height={H0} scale={pose.s} cx={pose.cx} cy={pose.cy} enterAt={0} enter="none" open={pose.open} seed="hero" sweeps={sweeps} />
     </AbsoluteFill>
   );
