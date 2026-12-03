@@ -1,0 +1,35 @@
+/** Lot 13 (30/11) : configs construites depuis lot13-specs.ts (blocs) + timings. */
+import {fromBlocks} from '../../src/lib/blocks';
+import {JACKETS} from '../../src/lib/variant';
+import {SPECS, PRODUCTS} from './lot13-specs';
+import t_ce_ouatte from '../../public/videos/ce-ouatte/timings.json';
+import t_ce_pote from '../../public/videos/ce-pote/timings.json';
+import t_ce_premium from '../../public/videos/ce-premium/timings.json';
+import t_ce_mec from '../../public/videos/ce-mec/timings.json';
+import t_ce_secret from '../../public/videos/ce-secret/timings.json';
+import t_ce_wesh from '../../public/videos/ce-wesh/timings.json';
+import t_ce_shaker from '../../public/videos/ce-shaker/timings.json';
+import t_ce_janvier from '../../public/videos/ce-janvier/timings.json';
+import t_zz_ouatte from '../../public/videos/zz-ouatte/timings.json';
+import t_zz_pote from '../../public/videos/zz-pote/timings.json';
+import t_zz_budget from '../../public/videos/zz-budget/timings.json';
+import t_zz_pov from '../../public/videos/zz-pov/timings.json';
+import t_zz_secret from '../../public/videos/zz-secret/timings.json';
+import t_zz_matin from '../../public/videos/zz-matin/timings.json';
+import t_fg_ouatte from '../../public/videos/fg-ouatte/timings.json';
+import t_fg_defi from '../../public/videos/fg-defi/timings.json';
+import t_fg_pote from '../../public/videos/fg-pote/timings.json';
+import t_fg_prix from '../../public/videos/fg-prix/timings.json';
+import t_fg_mangue from '../../public/videos/fg-mangue/timings.json';
+import t_pb_meuf from '../../public/videos/pb-meuf/timings.json';
+import t_pb_soeur from '../../public/videos/pb-soeur/timings.json';
+import t_pb_mere from '../../public/videos/pb-mere/timings.json';
+import t_mg_creve from '../../public/videos/mg-creve/timings.json';
+import t_mg_budget from '../../public/videos/mg-budget/timings.json';
+import t_mg_6000 from '../../public/videos/mg-6000/timings.json';
+const T = {'ce-ouatte': t_ce_ouatte, 'ce-pote': t_ce_pote, 'ce-premium': t_ce_premium, 'ce-mec': t_ce_mec, 'ce-secret': t_ce_secret, 'ce-wesh': t_ce_wesh, 'ce-shaker': t_ce_shaker, 'ce-janvier': t_ce_janvier, 'zz-ouatte': t_zz_ouatte, 'zz-pote': t_zz_pote, 'zz-budget': t_zz_budget, 'zz-pov': t_zz_pov, 'zz-secret': t_zz_secret, 'zz-matin': t_zz_matin, 'fg-ouatte': t_fg_ouatte, 'fg-defi': t_fg_defi, 'fg-pote': t_fg_pote, 'fg-prix': t_fg_prix, 'fg-mangue': t_fg_mangue, 'pb-meuf': t_pb_meuf, 'pb-soeur': t_pb_soeur, 'pb-mere': t_pb_mere, 'mg-creve': t_mg_creve, 'mg-budget': t_mg_budget, 'mg-6000': t_mg_6000};
+const mk = (id: keyof typeof T) => {
+  const s = SPECS[id];
+  return fromBlocks({id, timings: T[id], ...PRODUCTS[s.p], jacket: JACKETS[s.jacket % 3], blocks: s.blocks});
+};
+export const L13 = Object.fromEntries((Object.keys(T) as (keyof typeof T)[]).map((id) => [id, mk(id)]));

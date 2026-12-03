@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.64
+  },
+  {
+   "word": "plus",
+   "start": 0.672,
+   "end": 0.8
+  },
+  {
+   "word": "de",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "word": "six",
+   "start": 1.1,
+   "end": 1.28
+  },
+  {
+   "word": "mille",
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "word": "vendus",
+   "start": 1.568,
+   "end": 1.92
+  },
+  {
+   "word": "et",
+   "start": 2.08,
+   "end": 2.4
+  },
+  {
+   "word": "quatre",
+   "start": 2.434,
+   "end": 2.64
+  },
+  {
+   "word": "virgule",
+   "start": 2.7,
+   "end": 3.04
+  },
+  {
+   "word": "sept",
+   "start": 3.104,
+   "end": 3.36
+  },
+  {
+   "word": "étoiles",
+   "start": 3.48,
+   "end": 3.92
+  },
+  {
+   "word": "C'est",
+   "start": 4.623,
+   "end": 4.64
+  },
+  {
+   "word": "le",
+   "start": 4.667,
+   "end": 4.72
+  },
+  {
+   "word": "magnésium",
+   "start": 4.768,
+   "end": 5.28
+  },
+  {
+   "word": "bisglycinate",
+   "start": 5.34,
+   "end": 6.16
+  },
+  {
+   "word": "Novoma",
+   "start": 6.24,
+   "end": 7.04
+  },
+  {
+   "word": "avec",
+   "start": 7.088,
+   "end": 7.28
+  },
+  {
+   "word": "taurine",
+   "start": 7.36,
+   "end": 7.76
+  },
+  {
+   "word": "et",
+   "start": 7.813,
+   "end": 7.92
+  },
+  {
+   "word": "vitamine",
+   "start": 7.98,
+   "end": 8.32
+  },
+  {
+   "word": "B6",
+   "start": 8.48,
+   "end": 9.28
+  },
+  {
+   "word": "le",
+   "start": 9.406,
+   "end": 9.486
+  },
+  {
+   "word": "magnésium",
+   "start": 9.51,
+   "end": 9.846
+  },
+  {
+   "word": "contribue",
+   "start": 9.896,
+   "end": 10.326
+  },
+  {
+   "word": "à",
+   "start": 10.406,
+   "end": 10.486
+  },
+  {
+   "word": "réduire",
+   "start": 10.539,
+   "end": 10.886
+  },
+  {
+   "word": "la",
+   "start": 10.913,
+   "end": 10.966
+  },
+  {
+   "word": "fatigue",
+   "start": 11.016,
+   "end": 11.686
+  },
+  {
+   "word": "et",
+   "start": 11.713,
+   "end": 11.766
+  },
+  {
+   "word": "au",
+   "start": 11.793,
+   "end": 11.846
+  },
+  {
+   "word": "fonctionnement",
+   "start": 11.882,
+   "end": 12.406
+  },
+  {
+   "word": "normal",
+   "start": 12.475,
+   "end": 12.886
+  },
+  {
+   "word": "des",
+   "start": 12.926,
+   "end": 13.046
+  },
+  {
+   "word": "muscles",
+   "start": 13.086,
+   "end": 13.926
+  },
+  {
+   "word": "le",
+   "start": 14.311,
+   "end": 14.349
+  },
+  {
+   "word": "cadeau",
+   "start": 14.36,
+   "end": 14.486
+  },
+  {
+   "word": "parfait",
+   "start": 14.556,
+   "end": 15.046
+  },
+  {
+   "word": "pour",
+   "start": 15.078,
+   "end": 15.206
+  },
+  {
+   "word": "ton",
+   "start": 15.246,
+   "end": 15.366
+  },
+  {
+   "word": "daron",
+   "start": 15.406,
+   "end": 15.606
+  },
+  {
+   "word": "qui",
+   "start": 15.646,
+   "end": 15.766
+  },
+  {
+   "word": "court",
+   "start": 15.806,
+   "end": 16.006
+  },
+  {
+   "word": "partout",
+   "start": 16.054,
+   "end": 16.406
+  },
+  {
+   "word": "cent",
+   "start": 17.147,
+   "end": 17.211
+  },
+  {
+   "word": "vingt",
+   "start": 17.251,
+   "end": 17.371
+  },
+  {
+   "word": "gélules",
+   "start": 17.411,
+   "end": 17.851
+  },
+  {
+   "word": "cure",
+   "start": 17.947,
+   "end": 18.331
+  },
+  {
+   "word": "de",
+   "start": 18.384,
+   "end": 18.491
+  },
+  {
+   "word": "quarante",
+   "start": 18.523,
+   "end": 18.731
+  },
+  {
+   "word": "jours",
+   "start": 18.784,
+   "end": 19.131
+  },
+  {
+   "word": "touche",
+   "start": 19.676,
+   "end": 19.851
+  },
+  {
+   "word": "le",
+   "start": 19.878,
+   "end": 19.931
+  },
+  {
+   "word": "panier",
+   "start": 19.991,
+   "end": 20.251
+  },
+  {
+   "word": "orange",
+   "start": 20.297,
+   "end": 20.571
+  },
+  {
+   "word": "pour",
+   "start": 20.603,
+   "end": 20.731
+  },
+  {
+   "word": "voir",
+   "start": 20.763,
+   "end": 20.891
+  },
+  {
+   "word": "le",
+   "start": 20.944,
+   "end": 21.051
+  },
+  {
+   "word": "prix",
+   "start": 21.099,
+   "end": 21.291
+  },
+  {
+   "word": "du",
+   "start": 21.318,
+   "end": 21.371
+  },
+  {
+   "word": "moment",
+   "start": 21.405,
+   "end": 21.611
+  }
+ ],
+ "durationSec": 21.708,
+ "model": "eleven_v3"
+}

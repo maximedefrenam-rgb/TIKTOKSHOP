@@ -305,6 +305,32 @@ import {config as riz9000b} from './riz-9000b/config';
 
 import {config as demoKit} from './demo-kit/config';
 
+import {config as l13_ce_ouatte} from './ce-ouatte/config';
+import {config as l13_ce_pote} from './ce-pote/config';
+import {config as l13_ce_premium} from './ce-premium/config';
+import {config as l13_ce_mec} from './ce-mec/config';
+import {config as l13_ce_secret} from './ce-secret/config';
+import {config as l13_ce_wesh} from './ce-wesh/config';
+import {config as l13_ce_shaker} from './ce-shaker/config';
+import {config as l13_ce_janvier} from './ce-janvier/config';
+import {config as l13_zz_ouatte} from './zz-ouatte/config';
+import {config as l13_zz_pote} from './zz-pote/config';
+import {config as l13_zz_budget} from './zz-budget/config';
+import {config as l13_zz_pov} from './zz-pov/config';
+import {config as l13_zz_secret} from './zz-secret/config';
+import {config as l13_zz_matin} from './zz-matin/config';
+import {config as l13_fg_ouatte} from './fg-ouatte/config';
+import {config as l13_fg_defi} from './fg-defi/config';
+import {config as l13_fg_pote} from './fg-pote/config';
+import {config as l13_fg_prix} from './fg-prix/config';
+import {config as l13_fg_mangue} from './fg-mangue/config';
+import {config as l13_pb_meuf} from './pb-meuf/config';
+import {config as l13_pb_soeur} from './pb-soeur/config';
+import {config as l13_pb_mere} from './pb-mere/config';
+import {config as l13_mg_creve} from './mg-creve/config';
+import {config as l13_mg_budget} from './mg-budget/config';
+import {config as l13_mg_6000} from './mg-6000/config';
+
 export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAutobronzant, creatineBraquage, zapSnus, vitaveaPromo, novomaDonne, novomaSquat, zapCreve, lashileFleurs, lashileBaddies, medicubePointsNoirs, medicubePromo, karacareCasquette, karacareFilles, nucleverFace, nucleverSommeil,
   v_creatine_coach, v_creatine_kebab, v_creatine_serie, v_zap_poubelle, v_zap_cardio, v_zap_poche, v_vitavea_fantome, v_vitavea_dubai, v_vitavea_uv, v_novoma_genoux, v_novoma_28000, v_novoma_3en1, v_lashile_casse, v_lashile_meuf, v_lashile_bonbons, v_medicube_ton_nez, v_medicube_coreenne, v_medicube_miroir, v_karacare_salaire, v_karacare_paille, v_karacare_elu, v_nuclever_oreiller, v_nuclever_stress, v_nuclever_55000,
   v_windboss_resine, v_windboss_centimes, v_topdon_voyant, v_topdon_coupons, v_granions_shaker, v_granions_athletes, v_granions_shampoing, v_granions_80cts, v_meelito_prix, v_meelito_rein,
@@ -321,4 +347,5 @@ export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAu
   l11_rz_ouatte, l11_rz_pates, l11_rz_kilos, l11_rz_tupperware, l11_rz_emballage, l11_zc_moule, l11_zc_prix, l11_zc_voiture, l11_zc_froid, l11_zc_queue, l11_zm_ouatte, l11_zm_haleine, l11_zm_machine, l11_zm_ski, l11_zm_deuxcafes, l11_cx_ouatte, l11_cx_pere_noel, l11_cx_division, l11_cx_troisans, l11_cx_citron, l11_vt_neons, l11_vt_navet, l11_vt_prix, l11_vt_pull, l11_vt_routine,
   l12_zk_ouatte, l12_zk_rer, l12_zk_revisions, l12_zk_pote, l12_zk_foot, l12_zk_5h, l12_zk_avent, l12_vb_ouatte, l12_vb_date, l12_vb_pecs, l12_vb_ete, l12_vb_avale, l12_vb_mamie, l12_vb_pot, l12_nc_valide, l12_nc_routine, l12_nc_seances, l12_nc_jour, l12_cy_whey, l12_cy_findemois, l12_cy_oubli, l12_cy_debutant, l12_ry_cereales, l12_ry_ventrevide, l12_ry_petitdej,
   riz9000b,
-  demoKit];
+  demoKit,
+  l13_ce_ouatte, l13_ce_pote, l13_ce_premium, l13_ce_mec, l13_ce_secret, l13_ce_wesh, l13_ce_shaker, l13_ce_janvier, l13_zz_ouatte, l13_zz_pote, l13_zz_budget, l13_zz_pov, l13_zz_secret, l13_zz_matin, l13_fg_ouatte, l13_fg_defi, l13_fg_pote, l13_fg_prix, l13_fg_mangue, l13_pb_meuf, l13_pb_soeur, l13_pb_mere, l13_mg_creve, l13_mg_budget, l13_mg_6000];
