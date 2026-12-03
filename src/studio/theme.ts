@@ -123,4 +123,5 @@ export const luma = (c: string) => {
   const [r, g, b] = hex(c).map((v) => v / 255);
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;
 };
-export const onAccent = (accent: string) => (luma(accent) > 0.45 ? STUDIO.ink : '#FFFFFF');
+/** texte posé sur l'accent : foncé seulement si l'accent est vraiment clair (jaune, vert vif…), sinon blanc */
+export const onAccent = (accent: string) => (luma(accent) > 0.55 ? STUDIO.ink : '#FFFFFF');

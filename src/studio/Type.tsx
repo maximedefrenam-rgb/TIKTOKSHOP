@@ -43,7 +43,7 @@ export const StudioText: React.FC<TextProps> = ({text, size, color, y, progress,
   const T = STUDIO.type;
   const speed = STUDIO.motion.speed;
   // un chiffre et son unité restent ensemble (« 0,28 € », « 100 MG », « -32 % ») : espace insécable
-  const lines = text.replace(/(\d)\s+(€|%|MG|G|KG|ML|H|MIN|°C|ANS|MOIS|DOSES?|SACHETS?|GÉLULES?)(?=\s|$|[?!,.])/giu, '$1\u00a0$2').split('\n');
+  const lines = text.replace(/(\d)\s(\d{3})\b/g, '$1\u00a0$2').replace(/(\d)\s+(€|%|MG|G|KG|ML|H|MIN|°C|ANS|MOIS|DOSES?|SACHETS?|GÉLULES?)(?=\s|$|[?!,.])/giu, '$1\u00a0$2').split('\n');
   const flat = lines.flatMap((l) => l.split(' ').filter(Boolean));
   const hiAt = highlight && T.highlight.enabled && !small ? highlightIndex(flat) : -1;
   const left = align === 'left' && !small;

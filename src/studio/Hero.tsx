@@ -62,12 +62,14 @@ const livePose = (cfg: VideoConfig, i: number, f: number, lift: number): Pose =>
   const free = sc.kind !== 'hook' && sc.kind !== 'cta';
   const tilt = free ? (i % 2 ? -4 : 4) : 0;
   // chaque plan déplace le produit (composition qui change d'un plan à l'autre)
-  const xOff = free ? [55, -25, 45, -15, 35][i % 5] : 0;
+  // avec le présentateur en bas à gauche, le produit ne part que vers la droite (il ne doit jamais être masqué)
+  const host = !!cfg.character && !(cfg.character.hiddenInScenes ?? []).includes(i);
+  const xOff = free ? (host ? [55, 15, 45, 5, 35] : [55, -25, 45, -15, 35])[i % 5] : 0;
   let r = tilt, dx = xOff, pulse = 0;
   let prevX = 0, prevR = 0;
   beatsOf(sc).forEach((b, j) => {
     const bf = s2f(b);
-    const tx = (j % 2 ? -1 : 1) * 40, tr = (j % 2 ? -1 : 1) * 4.5;
+    const tx = host ? (j % 2 ? 0 : 40) : (j % 2 ? -1 : 1) * 40, tr = (j % 2 ? -1 : 1) * 4.5;
     const q = f >= bf ? spring({frame: f - bf, fps: 30, config: {damping: 11, stiffness: 140, mass: 0.7}}) : 0;
     dx += (tx - prevX) * q; r += (tr - prevR) * q;
     prevX = tx; prevR = tr;

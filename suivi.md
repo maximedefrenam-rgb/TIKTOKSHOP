@@ -314,3 +314,4 @@
 | 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 12 (blocs, d'après les ventes) | Tes céréales, une piscine de sucre ? 🥣 Crème de riz Nutrimea saveur bi | v1 (ry-cereales) |  |  |  |
 | 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 12 (blocs, d'après les ventes) | À la salle le ventre vide ? 😵 Crème de riz Nutrimea saveur biscuit + w | v1 (ry-ventrevide) |  |  |  |
 | 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 12 (blocs, d'après les ventes) | 66 petits-déj de prise de masse dans un seul sachet 😱 Crème de riz Nut | v1 (ry-petitdej) |  |  |  |
+| 2026-12-03 | Nutrimea crème de riz 2 kg | Reprise moteur studio (sans Black Friday) | Presque 9 000 vendus, 4,5 étoiles ! | v1-studio (riz-9000b) |  |  |  |

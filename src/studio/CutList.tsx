@@ -15,6 +15,11 @@ export const StudioCutList: React.FC<{items: {label: string; sub?: string; at: n
 }) => {
   const gap = items.length > 3 ? 132 : 158;
   const x0 = BRAND.safe.left + 8;
+  const chip = 92;
+  // une seule taille pour toute la liste (la plus longue ligne décide) : rendu homogène
+  const fitOf = (it: {label: string; sub?: string}) =>
+    Math.min(122, (SAFE_W - chip - 40 - (it.sub ? it.sub.length * 21 + 18 : 0)) / (it.label.length * STUDIO.type.charWidth));
+  const fs = Math.max(64, Math.min(...items.map(fitOf)));
   return (
     <>
       {items.map((it, i) => {
@@ -23,9 +28,6 @@ export const StudioCutList: React.FC<{items: {label: string; sub?: string; at: n
         const pc = spring({frame: frame - a, fps: 30, config: SPRINGS.bouncy});
         const pl = EASE.out(clamp01((frame - a - 2) / 9));
         const line = EASE.out(clamp01((frame - a - 5) / 10));
-        const chip = 92;
-        const labelMax = SAFE_W - chip - 40 - (it.sub ? it.sub.length * 21 + 18 : 0);
-        const fs = Math.min(122, labelMax / (it.label.length * STUDIO.type.charWidth));
         const y = top + i * gap;
         return (
           <div key={i} style={{position: 'absolute', left: x0, top: y, transform: 'translateY(-50%)', display: 'flex', alignItems: 'center', gap: 22}}>
