@@ -27,7 +27,7 @@ export const riz9000b = variant({
     B(r('La') - 0.08, [T1('CRÈME DE RIZ\nSAVEUR BISCUIT', r('crème'), {size: 170})]),
     NUTRI(r('vingt-trois') - 0.08, [{label: '23 G DE GLUCIDES', sub: 'par dose', at: r('vingt-trois')}, {label: '0 SUCRE', at: r('zéro')},
       {label: 'FAIBLE EN MATIÈRES GRASSES', at: r('faible')}]),
-    B(r('parfaite') - 0.08, [T1('DANS TON SHAKER\nDE WHEY', r('shaker'), {size: 170})]),
+    {...B(r('parfaite') - 0.08, [T1('DANS TON SHAKER\nDE WHEY', r('shaker'), {size: 170})]), illustration: 'shaker' as const},
     RDEAL(r('trente') - 0.08, r('trente'), r('trente') + 0.25, r('trente') + 0.55),
     {kind: 'cta' as const, from: r('livraison') - 0.08, arrowAt: r('panier'),
       keywords: [ST('LIVRAISON GRATUITE', r('livraison'), 500, {size: 110, color: 'accent'})]},

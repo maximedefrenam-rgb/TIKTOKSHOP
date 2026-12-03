@@ -15,6 +15,8 @@ import type {Scene, VideoConfig} from '../types';
 import {AccentCtx, CameraCtx, HeroSrcCtx, SceneStyleCtx, StudioEngine, type SceneStyle} from './context';
 import {Hero, OWN_PRODUCT, heroCenter} from './Hero';
 import {Backdrop, backdropsOf, type BackdropKind} from './Backdrop';
+import {UsageProp} from './Props';
+import {Shockwave, Flash} from './Fx';
 import {StageBack, StageFront, Depth} from './Stage';
 import {EASE, SPRINGS, STUDIO, mix, onAccent, rgba, type StudioTransition} from './theme';
 import {beatsOf, camAt, enterFX, exitFX, globalCam, kickCurve, transitionsOf, W, H} from './rig';
@@ -101,6 +103,8 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
         {/* le produit continu passe au-dessus des plans : il traverse les coupes */}
         <Depth factor={1}><Hero cfg={cfg} /></Depth>
         <TransitionOverlays cfg={cfg} trans={trans} />
+        {/* accroche : onde de choc + éclair au démarrage (l'image 0 reste la miniature) */}
+        {cfg.scenes[0]?.kind === 'hook' && <HookBurst cfg={cfg} />}
         {cfg.priceTag && <Depth factor={1}><StudioPriceTag cfg={cfg} /></Depth>}
         {cfg.character && <Depth factor={1.12}><StudioHost cfg={cfg} /></Depth>}
       </Shake>
@@ -146,6 +150,7 @@ const Shot: React.FC<{cfg: VideoConfig; i: number; start: number; dur: number; e
       filter: [blur > 0.5 ? `blur(${blur.toFixed(1)}px)` : '', dim > 0.01 ? `brightness(${1 - dim})` : ''].filter(Boolean).join(' ') || undefined,
     }}>
       <Backdrop kind={back} scene={scene} f={f} accent={cfg.accent} focus={heroCenter(cfg, i, lift)} seed={i} />
+      {scene.illustration && <UsageProp kind={scene.illustration} f={f} at={s2f(scene.from) + 4} x={300} y={1060} accent={cfg.accent} from={heroCenter(cfg, i, lift)} />}
       {renderScene(scene, cfg, start)}
     </AbsoluteFill>
   );
@@ -278,5 +283,19 @@ const StudioHost: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
         <Character cues={ch.cues} words={cfg.timings.words} x={fx} y={fy} scale={0.68} jacket={ch.jacket} enterAt={2} />
       </AbsoluteFill>
     </AbsoluteFill>
+  );
+};
+
+/** Démarrage de l'accroche : onde de choc depuis le produit et bref éclair (à partir de l'image 2). */
+const HookBurst: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
+  const f = useCurrentFrame();
+  const lift = React.useContext(ProductLift);
+  if (f > 30) return null;
+  const [x, y] = heroCenter(cfg, 0, lift);
+  return (
+    <>
+      <Shockwave f={f} at={2} x={x} y={y} color={cfg.accent} size={1000} />
+      <Flash f={f} at={2} color={cfg.accent} power={0.3} />
+    </>
   );
 };

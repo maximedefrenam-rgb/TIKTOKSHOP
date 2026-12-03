@@ -7,6 +7,7 @@ import {productCx} from '../components/Scenes';
 import type {Scene, VideoConfig} from '../types';
 import {beatsOf, kickCurve, transitionsOf, W, H} from './rig';
 import {EASE} from './theme';
+import {CartBack, CartFront, bounce} from './Fx';
 import {STUDIO} from './theme';
 
 /**
@@ -76,7 +77,32 @@ const livePose = (cfg: VideoConfig, i: number, f: number, lift: number): Pose =>
     prevX = tx; prevR = tr;
     pulse += kickCurve(f - bf) / STUDIO.camera.kick.scale;
   });
-  return {...p, cx: p.cx + dx, r, s: p.s * (1 + 0.035 * pulse)};
+  // plan avec illustration d'usage : le produit se range à droite pour lui laisser la place
+  if (sc.illustration) { dx += 90; p.s *= 0.72; p.cy -= 40; }
+  // moment prix : le produit saute de joie quand le prix tombe
+  const money = sc.kind === 'deal' ? s2f(sc.newAt) + 14 : sc.kind === 'price' ? s2f(sc.resultAt) + 12 : -1;
+  let dy = 0;
+  if (money > 0 && f >= money && f < money + 16) {
+    const q = (f - money) / 16;
+    dy = -90 * Math.sin(q * Math.PI);
+    r += 10 * Math.sin(q * Math.PI * 2) * (1 - q);
+  }
+  let pose: Pose = {...p, cx: p.cx + dx, cy: p.cy + dy, r, s: p.s * (1 + 0.035 * pulse)};
+  // appel à l'action : le produit plonge dans le panier TikTok Shop
+  if (sc.kind === 'cta') {
+    const c = cartOf(cfg, i, lift);
+    const q = f >= c.drop ? spring({frame: f - c.drop, fps: 30, config: {damping: 12, stiffness: 120, mass: 0.8}}) : 0;
+    const k = Math.min(q, 1.05);
+    pose = {...pose, cx: pose.cx + (c.x - pose.cx) * k, cy: pose.cy + (c.y - 135 + lift - pose.cy) * k, s: pose.s * (1 - 0.32 * k), r: pose.r + 9 * k};
+  }
+  return pose;
+};
+
+/** Panier de l'appel à l'action : position, apparition, chute du produit. */
+const cartOf = (cfg: VideoConfig, i: number, lift: number) => {
+  const sc = cfg.scenes[i];
+  const arrow = sc.kind === 'cta' ? s2f(sc.arrowAt ?? sc.from + 0.3) : s2f(sc.from);
+  return {x: 745, y: 1290, show: Math.max(s2f(sc.from) + 2, arrow - 8), drop: Math.max(s2f(sc.from) + 6, arrow - 2), land: Math.max(s2f(sc.from) + 6, arrow - 2) + 9};
 };
 
 /** Centre du produit au début d'un plan (pour placer le décor du plan derrière lui). */
@@ -153,11 +179,26 @@ export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
 
   const sweeps = sc.map((s) => s2f(s.from) + 6);
   const tf = transitFX(cfg, f);
+  // panier TikTok Shop (appel à l'action) : il monte, le produit tombe dedans, il rebondit
+  const ci = sc.findIndex((s) => s.kind === 'cta');
+  const cartNode = (layer: 'back' | 'front') => {
+    if (ci < 0 || i !== ci) return null;
+    const c = cartOf(cfg, ci, lift);
+    const up = bounce(f, c.show);
+    const squash = f >= c.land ? 1 - 0.12 * Math.sin(Math.min(1, (f - c.land) / 10) * Math.PI) * Math.exp(-(f - c.land) / 14) : 1;
+    const y = c.y + (1 - Math.min(1, up)) * 700;
+    const sc_ = 1.2 * Math.min(1.1, up) * squash;
+    return layer === 'back' ? <CartBack x={c.x} y={y} s={sc_} /> : <CartFront x={c.x} y={y} s={sc_} />;
+  };
   return (
-    <AbsoluteFill style={{opacity: vis,
-      transform: `translate(${tf.x}px, ${tf.y}px) rotate(${pose.r + tf.x * 0.012}deg) scale(${(0.9 + 0.1 * vis) * tf.k})`,
-      transformOrigin: `${pose.cx}px ${pose.cy - lift}px`, filter: tf.blur > 0.5 ? `blur(${tf.blur.toFixed(1)}px)` : undefined}}>
-      <Product hero src={cfg.productImage} height={H0} scale={pose.s} cx={pose.cx} cy={pose.cy} enterAt={0} enter="none" open={pose.open} seed="hero" sweeps={sweeps} />
-    </AbsoluteFill>
+    <>
+      {cartNode('back')}
+      <AbsoluteFill style={{opacity: vis,
+        transform: `translate(${tf.x}px, ${tf.y}px) rotate(${pose.r + tf.x * 0.012}deg) scale(${(0.9 + 0.1 * vis) * tf.k})`,
+        transformOrigin: `${pose.cx}px ${pose.cy - lift}px`, filter: tf.blur > 0.5 ? `blur(${tf.blur.toFixed(1)}px)` : undefined}}>
+        <Product hero src={cfg.productImage} height={H0} scale={pose.s} cx={pose.cx} cy={pose.cy} enterAt={0} enter="none" open={pose.open} seed="hero" sweeps={sweeps} />
+      </AbsoluteFill>
+      {cartNode('front')}
+    </>
   );
 };

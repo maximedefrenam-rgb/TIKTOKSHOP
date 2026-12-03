@@ -35,6 +35,8 @@ type SceneBase = {
   keywords?: Keyword[];
   /** transition d'entrée (défaut : alterne whip / zoom) */
   transition?: 'whip' | 'zoom' | 'none';
+  /** moteur studio : illustration d'usage dessinée à côté du produit (bibliothèque src/studio/Props.tsx) */
+  illustration?: 'shaker' | 'bowl' | 'capsules' | 'glass';
 };
 
 export type Scene =

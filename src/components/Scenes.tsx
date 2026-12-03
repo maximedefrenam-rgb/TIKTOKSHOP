@@ -6,6 +6,7 @@ import type {Scene, VideoConfig} from '../types';
 import {Product, ProductLift} from './Product';
 import {BigText, Keywords} from './Keywords';
 import {StudioEngine} from '../studio/context';
+import {Sparks} from '../studio/Fx';
 
 type P<K extends Scene['kind']> = {scene: Extract<Scene, {kind: K}>; cfg: VideoConfig; offset: number};
 
@@ -40,6 +41,7 @@ export const PriceScene: React.FC<P<'price'>> = ({scene, cfg, offset}) => {
   const strike = lin(f, rA, rA + 6);
   // pas de pastille pendant le calcul : on annule la remontée du produit (sinon il touche « LE SACHET »)
   const lift = React.useContext(ProductLift);
+  const studio = React.useContext(StudioEngine);
   return (
     <AbsoluteFill>
       <Product offset={offset} src={cfg.productImage} scale={cfg.productScale ?? 1} height={640} cx={productCx(cfg, scene)} cy={1320 + lift + Math.max(0, (cfg.productScale ?? 1) - 1) * 700} enterAt={s2f(scene.from)} sweeps={[rA + 2]} seed="price" />
@@ -49,6 +51,7 @@ export const PriceScene: React.FC<P<'price'>> = ({scene, cfg, offset}) => {
       </div>
       <BigText text={euro(f >= rA ? resCount : perDose)} size={240} color={cfg.accent} y={770} progress={pRes} />
       <BigText text={scene.unitLabel ?? 'LA DOSE'} size={70} color={BRAND.colors.text} y={950} progress={f >= rA + 6 ? sp(f, rA + 6) : 0} />
+      {studio && <Sparks f={f} at={rA + 12} x={SAFE_CX} y={770} color={cfg.accent} />}
       <Keywords keywords={scene.keywords ?? []} sceneTo={scene.to} offset={offset} accent={cfg.accent} defaultY={230} />
     </AbsoluteFill>
   );

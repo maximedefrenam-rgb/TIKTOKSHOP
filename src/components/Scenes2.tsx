@@ -6,6 +6,8 @@ import type {Scene, VideoConfig} from '../types';
 import {Product} from './Product';
 import {BigText, Keywords} from './Keywords';
 import {productCx} from './Scenes';
+import {StudioEngine} from '../studio/context';
+import {Sparks, Flash} from '../studio/Fx';
 
 type P<K extends Scene['kind']> = {scene: Extract<Scene, {kind: K}>; cfg: VideoConfig; offset: number};
 const useAbs = (offset: number) => useCurrentFrame() + offset;
@@ -236,6 +238,7 @@ export const DealScene: React.FC<P<'deal'>> = ({scene, cfg, offset}) => {
   const stamp = f >= X + 3 ? sp(f, X + 3) : 0;
   const pN = f >= Nw ? sp(f, Nw) : 0;
   const s = cfg.productScale ?? 1;
+  const studio = React.useContext(StudioEngine);
   return (
     <AbsoluteFill>
       <Product offset={offset} src={cfg.productImage} height={560} scale={s} cx={productCx(cfg, scene)} cy={1320} enterAt={s2f(scene.from)} seed="deal" sweeps={[Nw + 2]} />
@@ -250,7 +253,10 @@ export const DealScene: React.FC<P<'deal'>> = ({scene, cfg, offset}) => {
       <div style={{position: 'absolute', left: 800, top: 430, transform: `translate(-50%, -50%) scale(${1.9 - 0.9 * stamp}) rotate(12deg)`, opacity: stamp, whiteSpace: 'nowrap',
         border: `8px solid ${BRAND.colors.alert}`, color: BRAND.colors.alert, background: '#0B0B0Fcc', borderRadius: 16, padding: '0 20px',
         fontFamily: BRAND.fonts.title, fontSize: 76, lineHeight: 1.15}}>{scene.discount}</div>
-      <BigText text={euro(scene.newPrice)} size={250} color={cfg.accent} y={640} progress={pN} />
+      {/* studio : le prix descend en compteur depuis l'ancien prix, éclats + éclair quand il tombe */}
+      <BigText text={euro(studio && f >= Nw ? easeOut(f, Nw, Nw + 16, scene.oldPrice, scene.newPrice) : scene.newPrice)} size={250} color={cfg.accent} y={640} progress={pN} />
+      {studio && <Sparks f={f} at={Nw + 14} x={SAFE_CX} y={640} color={cfg.accent} />}
+      {studio && <Flash f={f} at={Nw + 14} color={cfg.accent} power={0.25} />}
       <Keywords keywords={scene.keywords ?? []} sceneTo={scene.to} offset={offset} accent={cfg.accent} defaultY={840} />
     </AbsoluteFill>
   );

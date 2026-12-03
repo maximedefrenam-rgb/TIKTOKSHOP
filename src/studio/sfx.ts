@@ -32,6 +32,22 @@ export const buildStudioSfx = (cfg: VideoConfig, trans: StudioTransition[]): Sfx
     for (const snd of SOUND[k]) extra.push({name: snd.name, at: Math.max(0, s.from - snd.lead), volume: snd.volume});
   });
   if (cfg.scenes[0]?.kind === 'hook') extra.push({name: 'sub', at: 0.02, volume: 0.42});
+  cfg.scenes.forEach((s) => {
+    // moment prix : scintillement quand le prix tombe (la caisse enregistreuse est déjà là)
+    if (s.kind === 'deal') extra.push({name: 'shimmer', at: s.newAt + 0.45, volume: 0.36});
+    if (s.kind === 'price') extra.push({name: 'shimmer', at: s.resultAt + 0.4, volume: 0.34});
+    // appel à l'action : le panier monte, le produit tombe dedans
+    if (s.kind === 'cta') {
+      const a = s.arrowAt ?? s.from + 0.3;
+      extra.push({name: 'swoosh', at: Math.max(s.from, a - 0.3), volume: 0.34}, {name: 'impact', at: a + 0.25, volume: 0.38});
+    }
+    // illustration d'usage : versement puis secousse
+    if (s.illustration) {
+      extra.push({name: 'swoosh', at: s.from + 0.2, volume: 0.32});
+      if (s.illustration === 'shaker') [0.8, 0.95, 1.1].forEach((d) => extra.push({name: 'tick', at: s.from + d, volume: 0.4}));
+      if (s.illustration === 'capsules') [0.45, 0.6, 0.75, 0.9].forEach((d) => extra.push({name: 'blip', at: s.from + d, volume: 0.32}));
+    }
+  });
   return [...base, ...extra]
     .filter((c) => c.at >= 0 && c.at < cfg.timings.durationSec + BRAND.video.tailSec)
     .map((c) => ({...c, volume: Math.min(BRAND.mix.sfxMax, Math.max(BRAND.mix.sfxMin, c.volume ?? 0.4))}))

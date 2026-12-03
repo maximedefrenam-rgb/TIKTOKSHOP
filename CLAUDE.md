@@ -190,6 +190,13 @@ et les bruitages ; il réutilise le même fichier voix que la version d'origine.
   vit et sort avec le plan, jamais deux fois le même à la suite, toujours DERRIÈRE le produit.
 - **Le produit joue les transitions** (`Hero.tsx`) : éjecté hors champ et revenu de l'autre côté (whip), il fonce vers la
   caméra (push), plonge et remonte (slide), avec flou de vitesse.
+- **Moments qui donnent envie** (génériques, toutes marques) : accroche avec onde de choc + éclair dès l'image 2 (l'image 0
+  reste la miniature) ; moment prix (`deal` : le prix descend en compteur depuis l'ancien prix, éclats + éclair,
+  le produit saute ; `price` : éclats sur le résultat) ; appel à l'action : panier TikTok Shop orange qui monte, le produit
+  tombe dedans, le panier rebondit (`Fx.tsx`, `Hero.tsx`).
+- **Illustrations d'usage** (`Props.tsx`, bibliothèque réutilisable) : `illustration: 'shaker' | 'bowl' | 'capsules' | 'glass'`
+  sur n'importe quelle scène → objet dessiné (style du présentateur, couleurs de l'accent) à côté du produit, qui se range
+  à droite ; à utiliser quand la voix évoque l'usage (« dans ton shaker de whey ») et que la fiche n'a pas de photo d'usage.
 - **Son** (`sfx.ts`, `scripts/gen_sfx_studio.py`) : un son par type de transition (whoosh, swoosh, shimmer, shutter,
   sub), « blip » doux sur les mots, basse sous l'accroche ; volumes dans la fourchette du mixage.
 
