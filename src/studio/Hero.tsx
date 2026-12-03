@@ -189,10 +189,14 @@ export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
   const tf = transitFX(cfg, f);
   // mouvement de fond permanent (bruit, jamais en boucle) : même entre deux temps forts, le produit vit
   const I = STUDIO.idle, tt = f / 30;
-  tf.x += I.sway * noise2D('isx', tt * I.speed, 0);
-  tf.y += I.bob * noise2D('isy', tt * I.speed * 1.2, 3);
-  tf.k *= 1 + I.breathe * noise2D('isk', tt * I.speed * 0.8, 6);
-  const idleRot = I.tilt * noise2D('isr', tt * I.speed * 0.9, 9);
+  // fin de vidéo (après le dernier mot) : le mouvement monte au lieu de retomber (jamais d'image figée à la fin)
+  const lastEnd = s2f(cfg.timings.words[cfg.timings.words.length - 1]?.end ?? cfg.timings.durationSec);
+  const outro = Math.min(1, Math.max(0, (f - lastEnd + 6) / 10));
+  const amp = 1 + 1.6 * outro, spd = I.speed * (1 + 1.4 * outro);
+  tf.x += I.sway * amp * noise2D('isx', tt * spd, 0);
+  tf.y += I.bob * amp * noise2D('isy', tt * spd * 1.2, 3);
+  tf.k *= 1 + I.breathe * amp * noise2D('isk', tt * spd * 0.8, 6) + 0.05 * outro * EASE.inOut(Math.min(1, (f - lastEnd) / 20));
+  const idleRot = I.tilt * amp * noise2D('isr', tt * spd * 0.9, 9);
   // panier TikTok Shop (appel à l'action) : il monte, le produit tombe dedans, il rebondit
   const ci = sc.findIndex((s) => s.kind === 'cta');
   const cartNode = (layer: 'back' | 'front') => {

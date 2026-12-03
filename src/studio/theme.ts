@@ -35,7 +35,7 @@ export const STUDIO = {
     hookShot: 'pullOut' as const,
     ctaShot: 'pushIn' as const,
     /** caméra à l'épaule très légère (px / degrés) */
-    handheld: {xy: 3.5, r: 0.22, speed: 0.55},
+    handheld: {xy: 6, r: 0.3, speed: 0.6},
     /** relance sur chaque mot-clé : petit élan inverse puis poussée amortie */
     kick: {scale: 0.034, anticipation: 0.008, lift: 10, decay: 8},
     /** secousse sur les impacts */
