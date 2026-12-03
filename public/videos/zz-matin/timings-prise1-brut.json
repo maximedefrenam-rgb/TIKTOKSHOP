@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Attends",
+   "start": 0.136,
+   "end": 0.24
+  },
+  {
+   "word": "attends",
+   "start": 0.28,
+   "end": 0.88
+  },
+  {
+   "word": "six",
+   "start": 0.92,
+   "end": 1.04
+  },
+  {
+   "word": "heures",
+   "start": 1.074,
+   "end": 1.28
+  },
+  {
+   "word": "du",
+   "start": 1.307,
+   "end": 1.36
+  },
+  {
+   "word": "mat'",
+   "start": 1.4,
+   "end": 1.76
+  },
+  {
+   "word": "il",
+   "start": 1.813,
+   "end": 1.92
+  },
+  {
+   "word": "fait",
+   "start": 1.952,
+   "end": 2.08
+  },
+  {
+   "word": "nuit",
+   "start": 2.128,
+   "end": 2.48
+  },
+  {
+   "word": "il",
+   "start": 2.533,
+   "end": 2.64
+  },
+  {
+   "word": "fait",
+   "start": 2.672,
+   "end": 2.8
+  },
+  {
+   "word": "froid",
+   "start": 2.84,
+   "end": 3.28
+  },
+  {
+   "word": "et",
+   "start": 3.307,
+   "end": 3.36
+  },
+  {
+   "word": "t'as",
+   "start": 3.4,
+   "end": 3.52
+  },
+  {
+   "word": "séance",
+   "start": 3.6,
+   "end": 4
+  },
+  {
+   "word": "Un",
+   "start": 4.867,
+   "end": 4.88
+  },
+  {
+   "word": "ZAP",
+   "start": 5,
+   "end": 5.28
+  },
+  {
+   "word": "cerise",
+   "start": 5.32,
+   "end": 5.6
+  },
+  {
+   "word": "noire",
+   "start": 5.627,
+   "end": 5.84
+  },
+  {
+   "word": "sous",
+   "start": 5.872,
+   "end": 6
+  },
+  {
+   "word": "la",
+   "start": 6.027,
+   "end": 6.08
+  },
+  {
+   "word": "lèvre",
+   "start": 6.12,
+   "end": 6.32
+  },
+  {
+   "word": "en",
+   "start": 6.347,
+   "end": 6.4
+  },
+  {
+   "word": "sortant",
+   "start": 6.448,
+   "end": 6.88
+  },
+  {
+   "word": "cent",
+   "start": 7.558,
+   "end": 7.601
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.633,
+   "end": 8.081
+  },
+  {
+   "word": "de",
+   "start": 8.108,
+   "end": 8.161
+  },
+  {
+   "word": "caféine",
+   "start": 8.241,
+   "end": 8.961
+  },
+  {
+   "word": "plus",
+   "start": 8.993,
+   "end": 9.121
+  },
+  {
+   "word": "qu'un",
+   "start": 9.148,
+   "end": 9.281
+  },
+  {
+   "word": "expresso",
+   "start": 9.341,
+   "end": 9.921
+  },
+  {
+   "word": "et",
+   "start": 10.081,
+   "end": 10.401
+  },
+  {
+   "word": "zéro",
+   "start": 10.521,
+   "end": 10.801
+  },
+  {
+   "word": "tasse",
+   "start": 10.881,
+   "end": 11.121
+  },
+  {
+   "word": "à",
+   "start": 11.161,
+   "end": 11.201
+  },
+  {
+   "word": "laver",
+   "start": 11.261,
+   "end": 11.521
+  },
+  {
+   "word": "elle-théanine",
+   "start": 12.28,
+   "end": 12.961
+  },
+  {
+   "word": "vitamines",
+   "start": 13.001,
+   "end": 13.361
+  },
+  {
+   "word": "B",
+   "start": 13.481,
+   "end": 13.681
+  },
+  {
+   "word": "fabriqué",
+   "start": 13.781,
+   "end": 14.321
+  },
+  {
+   "word": "en",
+   "start": 14.348,
+   "end": 14.401
+  },
+  {
+   "word": "Suède",
+   "start": 14.481,
+   "end": 15.281
+  },
+  {
+   "word": "trente-six",
+   "start": 15.387,
+   "end": 15.687
+  },
+  {
+   "word": "sachets",
+   "start": 15.751,
+   "end": 16.407
+  },
+  {
+   "word": "vingt-huit",
+   "start": 16.447,
+   "end": 16.807
+  },
+  {
+   "word": "centimes",
+   "start": 16.871,
+   "end": 17.207
+  },
+  {
+   "word": "le",
+   "start": 17.234,
+   "end": 17.287
+  },
+  {
+   "word": "sachet",
+   "start": 17.351,
+   "end": 17.767
+  },
+  {
+   "word": "touche",
+   "start": 18.392,
+   "end": 18.567
+  },
+  {
+   "word": "le",
+   "start": 18.594,
+   "end": 18.647
+  },
+  {
+   "word": "panier",
+   "start": 18.707,
+   "end": 18.967
+  },
+  {
+   "word": "orange",
+   "start": 19.013,
+   "end": 19.287
+  },
+  {
+   "word": "pour",
+   "start": 19.319,
+   "end": 19.447
+  },
+  {
+   "word": "voir",
+   "start": 19.479,
+   "end": 19.607
+  },
+  {
+   "word": "le",
+   "start": 19.634,
+   "end": 19.687
+  },
+  {
+   "word": "prix",
+   "start": 19.719,
+   "end": 19.847
+  },
+  {
+   "word": "du",
+   "start": 19.9,
+   "end": 20.007
+  },
+  {
+   "word": "moment",
+   "start": 20.053,
+   "end": 20.327
+  }
+ ],
+ "durationSec": 20.506,
+ "model": "eleven_v3"
+}
