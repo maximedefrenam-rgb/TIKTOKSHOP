@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.136,
+   "end": 0.16
+  },
+  {
+   "word": "mais",
+   "start": 0.192,
+   "end": 0.32
+  },
+  {
+   "word": "allô",
+   "start": 0.36,
+   "end": 0.72
+  },
+  {
+   "word": "t'as",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "word": "toujours",
+   "start": 0.907,
+   "end": 1.12
+  },
+  {
+   "word": "pas",
+   "start": 1.14,
+   "end": 1.2
+  },
+  {
+   "word": "de",
+   "start": 1.227,
+   "end": 1.28
+  },
+  {
+   "word": "cadeau",
+   "start": 1.328,
+   "end": 1.6
+  },
+  {
+   "word": "pour",
+   "start": 1.616,
+   "end": 1.68
+  },
+  {
+   "word": "ta",
+   "start": 1.733,
+   "end": 1.84
+  },
+  {
+   "word": "meuf",
+   "start": 1.867,
+   "end": 2.16
+  },
+  {
+   "word": "Le",
+   "start": 2.947,
+   "end": 2.96
+  },
+  {
+   "word": "Pack",
+   "start": 3.024,
+   "end": 3.28
+  },
+  {
+   "word": "Beauté",
+   "start": 3.32,
+   "end": 3.68
+  },
+  {
+   "word": "Novoma",
+   "start": 3.76,
+   "end": 4.4
+  },
+  {
+   "word": "trois",
+   "start": 4.44,
+   "end": 4.64
+  },
+  {
+   "word": "produits",
+   "start": 4.684,
+   "end": 5.04
+  },
+  {
+   "word": "dans",
+   "start": 5.088,
+   "end": 5.28
+  },
+  {
+   "word": "un",
+   "start": 5.307,
+   "end": 5.36
+  },
+  {
+   "word": "seul",
+   "start": 5.408,
+   "end": 5.6
+  },
+  {
+   "word": "colis",
+   "start": 5.66,
+   "end": 6
+  },
+  {
+   "word": "collagène",
+   "start": 6.523,
+   "end": 6.891
+  },
+  {
+   "word": "marin",
+   "start": 6.944,
+   "end": 7.371
+  },
+  {
+   "word": "acide",
+   "start": 7.424,
+   "end": 7.611
+  },
+  {
+   "word": "hyaluronique",
+   "start": 7.664,
+   "end": 8.331
+  },
+  {
+   "word": "et",
+   "start": 8.358,
+   "end": 8.411
+  },
+  {
+   "word": "biotine",
+   "start": 8.491,
+   "end": 9.451
+  },
+  {
+   "word": "la",
+   "start": 9.593,
+   "end": 9.611
+  },
+  {
+   "word": "vitamine",
+   "start": 9.671,
+   "end": 10.091
+  },
+  {
+   "word": "C",
+   "start": 10.211,
+   "end": 10.331
+  },
+  {
+   "word": "contribue",
+   "start": 10.381,
+   "end": 10.811
+  },
+  {
+   "word": "à",
+   "start": 10.831,
+   "end": 10.851
+  },
+  {
+   "word": "la",
+   "start": 10.864,
+   "end": 10.891
+  },
+  {
+   "word": "formation",
+   "start": 10.947,
+   "end": 11.451
+  },
+  {
+   "word": "normale",
+   "start": 11.531,
+   "end": 11.931
+  },
+  {
+   "word": "de",
+   "start": 11.984,
+   "end": 12.091
+  },
+  {
+   "word": "collagène",
+   "start": 12.139,
+   "end": 13.29
+  },
+  {
+   "word": "quatre",
+   "start": 13.417,
+   "end": 13.451
+  },
+  {
+   "word": "virgule",
+   "start": 13.511,
+   "end": 13.771
+  },
+  {
+   "word": "sept",
+   "start": 13.819,
+   "end": 14.011
+  },
+  {
+   "word": "étoiles",
+   "start": 14.091,
+   "end": 14.491
+  },
+  {
+   "word": "presque",
+   "start": 14.571,
+   "end": 15.051
+  },
+  {
+   "word": "deux",
+   "start": 15.099,
+   "end": 15.291
+  },
+  {
+   "word": "mille",
+   "start": 15.371,
+   "end": 15.531
+  },
+  {
+   "word": "vendus",
+   "start": 15.595,
+   "end": 16.211
+  },
+  {
+   "word": "et",
+   "start": 16.278,
+   "end": 16.411
+  },
+  {
+   "word": "le",
+   "start": 16.464,
+   "end": 16.571
+  },
+  {
+   "word": "prix",
+   "start": 16.619,
+   "end": 16.811
+  },
+  {
+   "word": "est",
+   "start": 16.851,
+   "end": 16.971
+  },
+  {
+   "word": "barré",
+   "start": 17.019,
+   "end": 17.931
+  },
+  {
+   "word": "touche",
+   "start": 18.067,
+   "end": 18.171
+  },
+  {
+   "word": "le",
+   "start": 18.198,
+   "end": 18.251
+  },
+  {
+   "word": "panier",
+   "start": 18.311,
+   "end": 18.571
+  },
+  {
+   "word": "orange",
+   "start": 18.628,
+   "end": 18.971
+  },
+  {
+   "word": "pour",
+   "start": 19.003,
+   "end": 19.131
+  },
+  {
+   "word": "voir",
+   "start": 19.179,
+   "end": 19.371
+  },
+  {
+   "word": "le",
+   "start": 19.424,
+   "end": 19.531
+  },
+  {
+   "word": "prix",
+   "start": 19.563,
+   "end": 19.691
+  },
+  {
+   "word": "du",
+   "start": 19.718,
+   "end": 19.771
+  },
+  {
+   "word": "moment",
+   "start": 19.817,
+   "end": 20.091
+  }
+ ],
+ "durationSec": 20.193,
+ "model": "eleven_v3"
+}
