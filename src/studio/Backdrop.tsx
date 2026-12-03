@@ -40,9 +40,11 @@ export const backdropsOf = (scenes: Scene[], allowed: readonly BackdropKind[] = 
 /** Mot géant du plan : premier titre du plan (sans emoji ni ponctuation), sinon un mot selon le type de scène. */
 const wordOf = (s: Scene): string => {
   const k = (s.keywords ?? []).find((x) => !x.small);
-  let t = k?.text ?? (s.kind === 'deal' ? s.badge : s.kind === 'cutaway' ? s.items[0]?.label : s.kind === 'reviews' ? `${s.sold}` : '');
+  let t = k?.text ?? (s.kind === 'deal' ? s.badge : s.kind === 'cutaway' ? s.items[0]?.label : s.kind === 'reviews' ? `${s.sold}`
+    : s.kind === 'compare' ? s.title : s.kind === 'price' ? s.unitLabel : '');
   t = (t ?? '').split('\n')[0].replace(/[^\p{L}\p{N}\s,.%€°-]/gu, '').trim();
-  return t || 'NEW';
+  // jamais de mot inventé en fond : sans texte du plan, pas de mot géant (le décor reste vide)
+  return t;
 };
 
 export const Backdrop: React.FC<{kind: BackdropKind; scene: Scene; f: number; accent: string; focus: [number, number]; seed: number}> = ({
@@ -78,6 +80,7 @@ export const Backdrop: React.FC<{kind: BackdropKind; scene: Scene; f: number; ac
     }
     case 'bigword': {
       const word = wordOf(scene).toUpperCase();
+      if (!word) return null;
       const size = Math.min(420, 1900 / Math.max(3, word.length * 0.55));
       // traverse lentement l'écran, avec un à-coup sur l'entrée
       const x = (1 - inE) * 700 + (0.5 - EASE.inOut(p)) * 260 + 30 * noise2D('bw' + seed, t * 0.2, 0);

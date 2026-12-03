@@ -58,7 +58,7 @@ export const STUDIO = {
     kinds: {
       close: {hero: 1.16, dx: 0, dy: 40, shot: 'pushIn', backdrops: ['disc', 'rays']},
       wide: {hero: 0.86, dx: 0, dy: -10, shot: 'pullOut', backdrops: ['slab', 'split']},
-      type: {hero: 0.84, dx: 40, dy: 30, shot: 'truckL', backdrops: ['bigword', 'slab']},
+      type: {hero: 0.84, dx: 40, dy: 30, shot: 'craneUp', backdrops: ['bigword', 'slab']},
       medium: {hero: 1, dx: 0, dy: 0, shot: '', backdrops: [] as string[]},
     },
   },
