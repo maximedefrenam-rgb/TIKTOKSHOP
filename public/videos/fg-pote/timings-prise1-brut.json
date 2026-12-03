@@ -1,0 +1,311 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.147,
+   "end": 0.16
+  },
+  {
+   "word": "cadeau",
+   "start": 0.224,
+   "end": 0.56
+  },
+  {
+   "word": "de",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "Noël",
+   "start": 0.693,
+   "end": 0.96
+  },
+  {
+   "word": "insolite",
+   "start": 1.04,
+   "end": 1.6
+  },
+  {
+   "word": "pour",
+   "start": 1.648,
+   "end": 1.84
+  },
+  {
+   "word": "ton",
+   "start": 1.88,
+   "end": 2
+  },
+  {
+   "word": "pote",
+   "start": 2.04,
+   "end": 2.24
+  },
+  {
+   "word": "de",
+   "start": 2.293,
+   "end": 2.4
+  },
+  {
+   "word": "salle",
+   "start": 2.44,
+   "end": 3.12
+  },
+  {
+   "word": "il",
+   "start": 3.147,
+   "end": 3.2
+  },
+  {
+   "word": "va",
+   "start": 3.253,
+   "end": 3.36
+  },
+  {
+   "word": "rien",
+   "start": 3.408,
+   "end": 3.6
+  },
+  {
+   "word": "comprendre",
+   "start": 3.644,
+   "end": 4.001
+  },
+  {
+   "word": "Un",
+   "start": 4.951,
+   "end": 4.96
+  },
+  {
+   "word": "chewing-gum",
+   "start": 5.01,
+   "end": 5.6
+  },
+  {
+   "word": "de",
+   "start": 5.653,
+   "end": 5.76
+  },
+  {
+   "word": "gigachad",
+   "start": 5.84,
+   "end": 6.88
+  },
+  {
+   "word": "FitGum",
+   "start": 6.98,
+   "end": 7.44
+  },
+  {
+   "word": "Jawline",
+   "start": 7.52,
+   "end": 8.08
+  },
+  {
+   "word": "ultra",
+   "start": 8.2,
+   "end": 8.8
+  },
+  {
+   "word": "hard",
+   "start": 8.88,
+   "end": 9.28
+  },
+  {
+   "word": "quinze",
+   "start": 9.827,
+   "end": 10
+  },
+  {
+   "word": "fois",
+   "start": 10.032,
+   "end": 10.16
+  },
+  {
+   "word": "plus",
+   "start": 10.208,
+   "end": 10.4
+  },
+  {
+   "word": "dur",
+   "start": 10.44,
+   "end": 10.56
+  },
+  {
+   "word": "qu'un",
+   "start": 10.613,
+   "end": 10.96
+  },
+  {
+   "word": "normal",
+   "start": 10.994,
+   "end": 11.36
+  },
+  {
+   "word": "selon",
+   "start": 11.4,
+   "end": 11.6
+  },
+  {
+   "word": "la",
+   "start": 11.653,
+   "end": 11.76
+  },
+  {
+   "word": "marque",
+   "start": 11.794,
+   "end": 12.48
+  },
+  {
+   "word": "sans",
+   "start": 12.582,
+   "end": 12.646
+  },
+  {
+   "word": "sucre",
+   "start": 12.726,
+   "end": 13.246
+  },
+  {
+   "word": "sans",
+   "start": 13.286,
+   "end": 13.446
+  },
+  {
+   "word": "aspartame",
+   "start": 13.526,
+   "end": 14.166
+  },
+  {
+   "word": "vegan",
+   "start": 14.286,
+   "end": 14.966
+  },
+  {
+   "word": "avec",
+   "start": 15.046,
+   "end": 15.366
+  },
+  {
+   "word": "des",
+   "start": 15.386,
+   "end": 15.446
+  },
+  {
+   "word": "vitamines",
+   "start": 15.506,
+   "end": 15.926
+  },
+  {
+   "word": "B",
+   "start": 16.006,
+   "end": 16.246
+  },
+  {
+   "word": "livré",
+   "start": 16.786,
+   "end": 16.966
+  },
+  {
+   "word": "entre",
+   "start": 17.019,
+   "end": 17.286
+  },
+  {
+   "word": "le",
+   "start": 17.313,
+   "end": 17.366
+  },
+  {
+   "word": "quatre",
+   "start": 17.412,
+   "end": 17.686
+  },
+  {
+   "word": "et",
+   "start": 17.739,
+   "end": 17.846
+  },
+  {
+   "word": "le",
+   "start": 17.899,
+   "end": 18.006
+  },
+  {
+   "word": "neuf",
+   "start": 18.033,
+   "end": 18.166
+  },
+  {
+   "word": "décembre",
+   "start": 18.246,
+   "end": 18.806
+  },
+  {
+   "word": "bien",
+   "start": 18.918,
+   "end": 19.366
+  },
+  {
+   "word": "avant",
+   "start": 19.393,
+   "end": 19.526
+  },
+  {
+   "word": "Noël",
+   "start": 19.606,
+   "end": 20.006
+  },
+  {
+   "word": "touche",
+   "start": 20.631,
+   "end": 20.806
+  },
+  {
+   "word": "le",
+   "start": 20.833,
+   "end": 20.886
+  },
+  {
+   "word": "panier",
+   "start": 20.926,
+   "end": 21.206
+  },
+  {
+   "word": "orange",
+   "start": 21.263,
+   "end": 21.606
+  },
+  {
+   "word": "pour",
+   "start": 21.638,
+   "end": 21.766
+  },
+  {
+   "word": "voir",
+   "start": 21.814,
+   "end": 22.006
+  },
+  {
+   "word": "le",
+   "start": 22.033,
+   "end": 22.086
+  },
+  {
+   "word": "prix",
+   "start": 22.134,
+   "end": 22.326
+  },
+  {
+   "word": "du",
+   "start": 22.353,
+   "end": 22.406
+  },
+  {
+   "word": "moment",
+   "start": 22.44,
+   "end": 22.646
+  }
+ ],
+ "durationSec": 22.988,
+ "model": "eleven_v3"
+}
