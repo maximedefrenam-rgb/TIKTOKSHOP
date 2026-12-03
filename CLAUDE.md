@@ -173,6 +173,11 @@ Produits : garder ceux qui vendent (voir `ventes.md`), en ajouter de nouveaux ; 
   4. Curiosité / bon plan : « J'ai trouvé le secret de Noël le mieux gardé sur TikTok Shop », « Le bon plan de Noël que je m'attendais pas à trouver »
   On garde notre ton (tutoiement, trash léger, « ouatte-de-fuck / wesh » sur une partie seulement).
 - **Formats** : guide cadeaux, routine festive, démo produit, unboxing / haul, comparatif d'offres.
+- **Angle « à offrir à … » (idée utilisateur du 03/12)** : interpeller qui offre ET à qui. Produits plutôt masculins :
+  « le cadeau pour ton pote de salle / ton mec / ton frère / ton daron ». Produits plutôt féminins : « pour ta meuf /
+  ta pote / ta sœur / ta mère / ta fille ». Varier d'une vidéo à l'autre. Garde-fou : produits avec caféine (ZAP) →
+  jamais un enfant ni un ado (« ta fille », « ton petit frère », « ton fils » interdits, déconseillé aux enfants) ;
+  compléments → destinataire adulte.
 - **Angles de l'offre** : « un cadeau attentionné à moins de X € » (prix de la fiche), « a l'air plus premium que son prix »,
   « idéal pour toute personne qui aime [catégorie] » (utile, facile à offrir, simple à choisir).
 - **Urgence authentique uniquement** (rappel de la brochure, = notre règle) : « rupture avant Noël », « jusqu'à épuisement »,
