@@ -96,7 +96,7 @@ export const Backdrop: React.FC<{kind: BackdropKind; scene: Scene; f: number; ac
     }
     case 'slab': {
       // grande plaque de couleur en biais qui traverse derrière le produit
-      const x = (1 - inE) * 1400 - 60 * EASE.inOut(p);
+      const x = (1 - inE) * 1400 - 180 * EASE.inOut(p) + 40 * noise2D('sl' + seed, t * 0.5, 0);
       return (
         <AbsoluteFill>
           <div style={{position: 'absolute', left: -300 + x, top: fy - 330, width: W + 600, height: 640, transform: 'rotate(-11deg)',

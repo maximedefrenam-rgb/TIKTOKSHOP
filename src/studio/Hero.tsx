@@ -1,5 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, spring, useCurrentFrame} from 'remotion';
+import {noise2D} from '@remotion/noise';
 import {SAFE_CX} from '../brand';
 import {s2f, sp} from '../lib/anim';
 import {Product, ProductLift} from '../components/Product';
@@ -186,6 +187,12 @@ export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
 
   const sweeps = sc.map((s) => s2f(s.from) + 6);
   const tf = transitFX(cfg, f);
+  // mouvement de fond permanent (bruit, jamais en boucle) : même entre deux temps forts, le produit vit
+  const I = STUDIO.idle, tt = f / 30;
+  tf.x += I.sway * noise2D('isx', tt * I.speed, 0);
+  tf.y += I.bob * noise2D('isy', tt * I.speed * 1.2, 3);
+  tf.k *= 1 + I.breathe * noise2D('isk', tt * I.speed * 0.8, 6);
+  const idleRot = I.tilt * noise2D('isr', tt * I.speed * 0.9, 9);
   // panier TikTok Shop (appel à l'action) : il monte, le produit tombe dedans, il rebondit
   const ci = sc.findIndex((s) => s.kind === 'cta');
   const cartNode = (layer: 'back' | 'front') => {
@@ -201,7 +208,7 @@ export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
     <>
       {cartNode('back')}
       <AbsoluteFill style={{opacity: vis,
-        transform: `translate(${tf.x}px, ${tf.y}px) rotate(${pose.r + tf.x * 0.012}deg) scale(${(0.9 + 0.1 * vis) * tf.k})`,
+        transform: `translate(${tf.x}px, ${tf.y}px) rotate(${pose.r + idleRot + tf.x * 0.012}deg) scale(${(0.9 + 0.1 * vis) * tf.k})`,
         transformOrigin: `${pose.cx}px ${pose.cy - lift}px`, filter: tf.blur > 0.5 ? `blur(${tf.blur.toFixed(1)}px)` : undefined}}>
         <Product hero src={cfg.productImage} height={H0} scale={pose.s} cx={pose.cx} cy={pose.cy} enterAt={0} enter="none" open={pose.open} seed="hero" sweeps={sweeps} />
       </AbsoluteFill>

@@ -184,6 +184,16 @@ Produits : garder ceux qui vendent (voir `ventes.md`), en ajouter de nouveaux ; 
 - **Hashtags de Noël à ajouter dans les légendes** : #OffresDesFêtes #DéballeLesOffres (en plus de 1–3 hashtags produit,
   5 hashtags max au total).
 
+## ⚠ Restriction « slideshow / still-frame » TikTok Shop (03/12) — PRIORITÉ ABSOLUE
+La vidéo meelito-copine (ancien moteur) a été sanctionnée : « slideshow or scrolling images… animated text with little
+movement ». Encore ~2 restrictions = pénalités sur le compte. Donc :
+- **Tout nouveau rendu en moteur studio** (`--studio`). L'ancien moteur n'est plus utilisé pour publier.
+- **Audit de mouvement obligatoire** : `python3 scripts/motion_audit.py <mp4>` (lancé automatiquement à la fin de
+  `scripts/render.mjs`). Ne livrer que des vidéos **OK** (temps quasi figé ≤ 5 %, aucun passage figé > 0,25 s).
+  Repères : meelito-copine sanctionnée = 27 % figé / 0,73 s (RISQUE) ; même vidéo en studio = 0 % / 0 s (OK).
+- Le moteur studio a un plancher de mouvement (`STUDIO.idle` : le produit se balance en permanence, bruit sans boucle).
+- Audit des lots 9–12 (ancien moteur) : `docs/audit-mouvement-lots9-12.txt` (32 LIMITE/RISQUE refaites en studio).
+
 ## Moteur « studio » (03/12, demande utilisateur : rendu de studio de motion design, réutilisable)
 Deuxième modèle, à côté de l'original qui reste intact : `src/studio/` (composition `<id>-studio`, mêmes configs).
 Rendu : `node scripts/render.mjs <id> --studio` → `out/<id>-v<n>-studio.mp4` (la version d'origine n'est pas touchée).

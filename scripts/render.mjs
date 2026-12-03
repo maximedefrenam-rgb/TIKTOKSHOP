@@ -33,3 +33,10 @@ for (const [name, t] of Object.entries(points)) {
   execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-ss', String(t), '-i', out, '-frames:v', '1', path.join(frames, `${comp}-${name}.png`)]);
 }
 console.log(`-> ${path.relative(ROOT, out)} (${d.toFixed(2)}s) + images de contrôle dans out/frames/`);
+// contrôle anti-« diaporama » (détection automatique TikTok Shop) : verdict OK / LIMITE / RISQUE
+try {
+  const rep = execFileSync('python3', ['scripts/motion_audit.py', out], {cwd: ROOT, encoding: 'utf8'});
+  const line = rep.trim().split('\n').pop();
+  console.log(`   mouvement : ${line.replace(/\s+/g, ' ')}`);
+  if (/RISQUE/.test(line)) console.log('   ⚠ RISQUE de détection « diaporama » : ne pas publier en l\'état (refaire en --studio)');
+} catch (e) { console.log('   (audit de mouvement indisponible)'); }

@@ -69,6 +69,9 @@ export const STUDIO = {
     forKind: {hook: 'disc', cta: 'rays', deal: 'slab', price: 'slab', cutaway: 'rays'},
   },
 
+  /** plancher de mouvement anti-« diaporama » (détection TikTok Shop) : le produit ne s'arrête jamais */
+  idle: {sway: 22, bob: 14, tilt: 2.6, breathe: 0.03, speed: 0.55},
+
   /** typographie */
   type: {
     /** titres : police d'affichage condensée (BRAND.fonts.title) */
@@ -92,7 +95,7 @@ export const STUDIO = {
     vignette: 0.6,
     grain: 0.07,
     farBokeh: 9,
-    midParticles: 14,
+    midParticles: 26,
     fgBokeh: 3,
   },
 
