@@ -315,3 +315,28 @@
 | 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 12 (blocs, d'après les ventes) | À la salle le ventre vide ? 😵 Crème de riz Nutrimea saveur biscuit + w | v1 (ry-ventrevide) |  |  |  |
 | 2026-11-30 | Nutrimea crème de riz 2 kg | Lot 12 (blocs, d'après les ventes) | 66 petits-déj de prise de masse dans un seul sachet 😱 Crème de riz Nut | v1 (ry-petitdej) |  |  |  |
 | 2026-12-03 | Nutrimea crème de riz 2 kg | Reprise moteur studio (sans Black Friday) | Presque 9 000 vendus, 4,5 étoiles ! | v1-studio (riz-9000b) |  |  |  |
+| 2026-12-03 | Créatine Creapure Nutrimea 500 g | Lot 13 (studio, brochure Noël) | De la Creapure à 22 centimes la dose ?! 😳 Créatine Nutrimea 100 % pure | v1-studio (ce-ouatte) |  |  |  |
+| 2026-12-03 | Créatine Creapure Nutrimea 500 g | Lot 13 (studio, brochure Noël) | Ton pote vit à la salle ? Son cadeau de Noël est réglé 🎁 Créatine Crea | v1-studio (ce-pote) |  |  |  |
+| 2026-12-03 | Créatine Creapure Nutrimea 500 g | Lot 13 (studio, brochure Noël) | De la créatine premium à ce prix-là ? Creapure 100 % pure, vegan, sans | v1-studio (ce-premium) |  |  |  |
+| 2026-12-03 | Créatine Creapure Nutrimea 500 g | Lot 13 (studio, brochure Noël) | Le cadeau de Noël de ton mec qui fait de la muscu 🎄 Créatine Creapure  | v1-studio (ce-mec) |  |  |  |
+| 2026-12-03 | Créatine Creapure Nutrimea 500 g | Lot 13 (studio, brochure Noël) | Le bon plan créatine le mieux gardé de TikTok Shop 🤫 Creapure 100 % pu | v1-studio (ce-secret) |  |  |  |
+| 2026-12-03 | Créatine Creapure Nutrimea 500 g | Lot 13 (studio, brochure Noël) | 22 centimes la dose de créatine premium 😱 Nutrimea Creapure 500 g, 3 g | v1-studio (ce-wesh) |  |  |  |
+| 2026-12-03 | Créatine Creapure Nutrimea 500 g | Lot 13 (studio, brochure Noël) | Ton shaker du matin, il lui manque un truc 🥤 3 g de Creapure Nutrimea, | v1-studio (ce-shaker) |  |  |  |
+| 2026-12-03 | Créatine Creapure Nutrimea 500 g | Lot 13 (studio, brochure Noël) | T'attends janvier pour reprendre la salle ? ⏳ Commence maintenant avec | v1-studio (ce-janvier) |  |  |  |
+| 2026-12-03 | ZAP cerise noire DUO | Lot 13 (studio, brochure Noël) | 28 centimes le sachet de caféine, qui a validé ?! 🍒 ZAP cerise noire,  | v1-studio (zz-ouatte) |  |  |  |
+| 2026-12-03 | ZAP cerise noire DUO | Lot 13 (studio, brochure Noël) | Ton pote de salle est H24 à plat ? 😵 Son cadeau de Noël est réglé : 36 | v1-studio (zz-pote) |  |  |  |
+| 2026-12-03 | ZAP cerise noire DUO | Lot 13 (studio, brochure Noël) | Un cadeau de Noël à moins de 15 € pour ton frère qui fait de la muscu  | v1-studio (zz-budget) |  |  |  |
+| 2026-12-03 | ZAP cerise noire DUO | Lot 13 (studio, brochure Noël) | POV : on est en décembre et zéro cadeau acheté 😬 Pour ton mec qui vit  | v1-studio (zz-pov) |  |  |  |
+| 2026-12-03 | ZAP cerise noire DUO | Lot 13 (studio, brochure Noël) | Le bon plan caféine que je m'attendais pas à trouver 🤫 ZAP cerise noir | v1-studio (zz-secret) |  |  |  |
+| 2026-12-03 | ZAP cerise noire DUO | Lot 13 (studio, brochure Noël) | 6 h du mat', il fait nuit, il fait froid, et t'as séance ? 🥶 Un ZAP ce | v1-studio (zz-matin) |  |  |  |
+| 2026-12-03 | FitGum Jawline | Lot 13 (studio, brochure Noël) | Un chewing-gum 15× plus dur qu'un normal (selon la marque) 🗿 Mâche com | v1-studio (fg-ouatte) |  |  |  |
+| 2026-12-03 | FitGum Jawline | Lot 13 (studio, brochure Noël) | T'arrives à le mâcher plus de 10 minutes ? ⏱️ FitGum Jawline ultra har | v1-studio (fg-defi) |  |  |  |
+| 2026-12-03 | FitGum Jawline | Lot 13 (studio, brochure Noël) | Le cadeau de Noël insolite pour ton pote de salle 🎁 FitGum Jawline, le | v1-studio (fg-pote) |  |  |  |
+| 2026-12-03 | FitGum Jawline | Lot 13 (studio, brochure Noël) | 75 centimes le chewing-gum de gigachad 😳 FitGum Jawline, 40 pièces, sa | v1-studio (fg-prix) |  |  |  |
+| 2026-12-03 | FitGum Jawline | Lot 13 (studio, brochure Noël) | La mangue est déjà en rupture 🥭 Il reste menthe et fraise : FitGum Jaw | v1-studio (fg-mangue) |  |  |  |
+| 2026-12-03 | Pack Beauté Novoma | Lot 13 (studio, brochure Noël) | T'as toujours pas de cadeau pour ta meuf ? 🎁 Pack Beauté Novoma : coll | v1-studio (pb-meuf) |  |  |  |
+| 2026-12-03 | Pack Beauté Novoma | Lot 13 (studio, brochure Noël) | POV : ta sœur a déjà toutes les crèmes 🙄 Offre-lui le Pack Beauté Novo | v1-studio (pb-soeur) |  |  |  |
+| 2026-12-03 | Pack Beauté Novoma | Lot 13 (studio, brochure Noël) | Le cadeau de Noël de ta mère 🎄 Pack Beauté Novoma, 4,7★, livré avant N | v1-studio (pb-mere) |  |  |  |
+| 2026-12-03 | Magnésium Novoma | Lot 13 (studio, brochure Noël) | Ton pote est crevé après chaque séance ? 😵 Magnésium bisglycinate Novo | v1-studio (mg-creve) |  |  |  |
+| 2026-12-03 | Magnésium Novoma | Lot 13 (studio, brochure Noël) | Un cadeau de Noël utile à moins de 21 € 🎁 Magnésium Novoma, 120 gélule | v1-studio (mg-budget) |  |  |  |
+| 2026-12-03 | Magnésium Novoma | Lot 13 (studio, brochure Noël) | Plus de 6 000 vendus et 4,7★ 🔥 Le magnésium bisglycinate Novoma, le ca | v1-studio (mg-6000) |  |  |  |
