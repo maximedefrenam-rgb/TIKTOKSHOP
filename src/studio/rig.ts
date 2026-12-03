@@ -111,8 +111,12 @@ export const enterFX = (k: StudioTransition, p: number, dir: number, focus: [num
   const B = STUDIO.transition.blur, e = EASE.out(p);
   switch (k) {
     case 'whip': return {...NONE, tx: dir * (1 - e) * W * STUDIO.transition.whipDistance, blur: (1 - e) * B, skew: -dir * (1 - e) * 9};
-    case 'push': return {...NONE, sc: 0.8 + 0.2 * EASE.outBack(p), op: clamp01(p * 2.2), blur: (1 - e) * B * 0.6, rot: (1 - e) * -2.5};
-    case 'slide': return {...NONE, ty: (1 - e) * H * 0.9, blur: (1 - e) * B * 0.4};
+    // le plan entrant n'apparaît qu'une fois le sortant éteint (pas de double exposition)
+    case 'push': {
+      const q = clamp01((p - 0.35) / 0.65), eq = EASE.out(q);
+      return {...NONE, sc: 0.78 + 0.22 * EASE.outBack(q), op: clamp01(q * 2.5), blur: (1 - eq) * B * 0.6, rot: (1 - eq) * -2.5};
+    }
+    case 'slide': return {...NONE, ty: (1 - e) * H * 0.9, blur: (1 - e) * B * 0.4, op: clamp01(p * 3)};
     case 'iris': return {...NONE, clip: `circle(${(EASE.inOut(p) * 135).toFixed(1)}% at ${focus[0]}px ${focus[1]}px)`, sc: 1.06 - 0.06 * e};
     case 'shutter': return {...NONE, op: p >= 0.5 ? 1 : 0, sc: 1.05 - 0.05 * e};
     default: return NONE;
@@ -123,10 +127,10 @@ export const enterFX = (k: StudioTransition, p: number, dir: number, focus: [num
 export const exitFX = (k: StudioTransition, p: number, dir: number): FX => {
   const B = STUDIO.transition.blur, e = EASE.in(p);
   switch (k) {
-    case 'whip': return {...NONE, tx: -dir * e * W * STUDIO.transition.whipDistance, blur: e * B, skew: dir * e * 9};
-    case 'push': return {...NONE, sc: 1 + e * 0.5, op: 1 - e, blur: e * B * 0.7};
-    case 'slide': return {...NONE, ty: -e * H * 0.32, sc: 1 - e * 0.06, dim: e * 0.6};
-    case 'iris': return {...NONE, sc: 1 + e * 0.05, dim: e * 0.55};
+    case 'whip': return {...NONE, tx: -dir * e * W * STUDIO.transition.whipDistance, blur: e * B, skew: dir * e * 9, op: 1 - clamp01((p - 0.5) * 2)};
+    case 'push': { const q = EASE.in(clamp01(p / 0.45)); return {...NONE, sc: 1 + q * 0.45, op: 1 - q, blur: q * B * 0.8}; }
+    case 'slide': { const q = clamp01(p / 0.55); return {...NONE, ty: -e * H * 0.32, sc: 1 - e * 0.06, op: 1 - EASE.in(q), blur: q * B * 0.4}; }
+    case 'iris': return {...NONE, sc: 1 + e * 0.05, dim: e * 0.55, op: 1 - clamp01((p - 0.35) / 0.5)};
     case 'shutter': return {...NONE, op: p < 0.5 ? 1 : 0};
     default: return NONE;
   }

@@ -159,6 +159,27 @@ scène `photo` (photos d'usage dans `public/videos/photos/`), prix total estomp�
    flottent et grossissent légèrement après leur apparition (`BigText live`), produit qui dérive en x/y et « respire ».
    Tout est en bruit (noise) ou progressif : aucune boucle visible. Ne pas désactiver ces effets.
 
+## Moteur « studio » (03/12, demande utilisateur : rendu de studio de motion design, réutilisable)
+Deuxième modèle, à côté de l'original qui reste intact : `src/studio/` (composition `<id>-studio`, mêmes configs).
+Rendu : `node scripts/render.mjs <id> --studio` → `out/<id>-v<n>-studio.mp4` (la version d'origine n'est pas touchée).
+- **Réglages centralisés** : `src/studio/theme.ts` (vitesse, caméra, transitions, typo, lumière, sons). Aucun nom de produit,
+  aucune couleur de niche : tout dérive de `config.accent` et des polices de `BRAND`.
+- **Caméra virtuelle** (`rig.ts`) : un mouvement par plan (push-in, dézoom, travelling, grue, dutch), choisi tour à tour,
+  courbes en S ; relance sur chaque temps fort (petit recul puis poussée amortie) ; caméra à l'épaule très légère ;
+  secousse amortie sur les impacts.
+- **Profondeur** (`Stage.tsx`) : décor en couches avec parallaxe (halo et bokeh lointains, faisceau de lumière, sol
+  et flaque de lumière, particules, bokeh flou au premier plan), vignettage, grain. Produit : contre-jour couleur
+  d'accent, ombre de contact, reflet au sol, entrée avec rebond.
+- **Transitions** (`rig.ts` + overlays) : whip (traînée lumineuse), push (éclair), slide (filet de lumière),
+  shutter (lames en biais), iris (anneau depuis le produit). Jamais deux fois la même à la suite ; le plan sortant
+  s'éteint avant l'arrivée du suivant (pas de double exposition). Iris vers l'appel à l'action, push vers les prix.
+- **Typographie** (`Type.tsx`) : mots qui montent un par un hors d'un masque (léger dépassement), sortie vers le haut,
+  chaque ligne calée séparément, deux tons (1re ligne en accent, suite en blanc), premier chiffre + unité posé sur un
+  bandeau d'accent, titres « argument » alternant centré / drapeau à gauche avec filet d'accent ; petites mentions
+  (légales) affichées d'un bloc. Produit en coupe : liste numérotée 01 / 02 / 03 (`CutList.tsx`).
+- **Son** (`sfx.ts`, `scripts/gen_sfx_studio.py`) : un son par type de transition (whoosh, swoosh, shimmer, shutter,
+  sub), « blip » doux sur les mots, basse sous l'accroche ; volumes dans la fourchette du mixage.
+
 ## Sons et musique
 - Effets : `public/sfx/` (whoosh, impact, pop, tick, ding, riser) générés par `scripts/gen_sfx.py`, réutilisés partout.
 - Musique : nouvelle par vidéo, électro 120–130 BPM, tonalité / rythme variés (seed), durée = vidéo, fondu final.
