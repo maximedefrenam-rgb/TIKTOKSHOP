@@ -1,0 +1,326 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.133,
+   "end": 0.157
+  },
+  {
+   "word": "mais",
+   "start": 0.173,
+   "end": 0.235
+  },
+  {
+   "word": "allô",
+   "start": 0.294,
+   "end": 0.784
+  },
+  {
+   "word": "ton",
+   "start": 0.902,
+   "end": 1.255
+  },
+  {
+   "word": "pote",
+   "start": 1.294,
+   "end": 1.49
+  },
+  {
+   "word": "de",
+   "start": 1.517,
+   "end": 1.569
+  },
+  {
+   "word": "salle",
+   "start": 1.608,
+   "end": 1.804
+  },
+  {
+   "word": "est",
+   "start": 1.843,
+   "end": 1.961
+  },
+  {
+   "word": "H24",
+   "start": 2.078,
+   "end": 2.667
+  },
+  {
+   "word": "à",
+   "start": 2.706,
+   "end": 2.745
+  },
+  {
+   "word": "plat",
+   "start": 2.808,
+   "end": 3.059
+  },
+  {
+   "word": "Son",
+   "start": 3.297,
+   "end": 3.356
+  },
+  {
+   "word": "cadeau",
+   "start": 3.403,
+   "end": 3.63
+  },
+  {
+   "word": "de",
+   "start": 3.643,
+   "end": 3.669
+  },
+  {
+   "word": "Noël",
+   "start": 3.721,
+   "end": 3.905
+  },
+  {
+   "word": "est",
+   "start": 3.924,
+   "end": 3.983
+  },
+  {
+   "word": "réglé",
+   "start": 4.035,
+   "end": 4.375
+  },
+  {
+   "word": "trente-six",
+   "start": 4.512,
+   "end": 5.238
+  },
+  {
+   "word": "sachets",
+   "start": 5.285,
+   "end": 5.63
+  },
+  {
+   "word": "ZAP",
+   "start": 5.709,
+   "end": 5.944
+  },
+  {
+   "word": "cerise",
+   "start": 5.983,
+   "end": 6.258
+  },
+  {
+   "word": "noire",
+   "start": 6.309,
+   "end": 7.042
+  },
+  {
+   "word": "cent",
+   "start": 7.257,
+   "end": 7.277
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.324,
+   "end": 7.826
+  },
+  {
+   "word": "de",
+   "start": 7.853,
+   "end": 7.905
+  },
+  {
+   "word": "caféine",
+   "start": 7.983,
+   "end": 8.375
+  },
+  {
+   "word": "par",
+   "start": 8.414,
+   "end": 8.532
+  },
+  {
+   "word": "sachet",
+   "start": 8.595,
+   "end": 9.316
+  },
+  {
+   "word": "plus",
+   "start": 9.379,
+   "end": 9.63
+  },
+  {
+   "word": "qu'un",
+   "start": 9.657,
+   "end": 9.787
+  },
+  {
+   "word": "expresso",
+   "start": 9.836,
+   "end": 10.414
+  },
+  {
+   "word": "sous",
+   "start": 10.697,
+   "end": 10.708
+  },
+  {
+   "word": "la",
+   "start": 10.734,
+   "end": 10.786
+  },
+  {
+   "word": "lèvre",
+   "start": 10.865,
+   "end": 11.178
+  },
+  {
+   "word": "goût",
+   "start": 11.283,
+   "end": 11.57
+  },
+  {
+   "word": "cerise",
+   "start": 11.629,
+   "end": 11.963
+  },
+  {
+   "word": "noire",
+   "start": 11.989,
+   "end": 12.668
+  },
+  {
+   "word": "ça",
+   "start": 12.747,
+   "end": 12.904
+  },
+  {
+   "word": "rentre",
+   "start": 12.951,
+   "end": 13.217
+  },
+  {
+   "word": "dans",
+   "start": 13.249,
+   "end": 13.374
+  },
+  {
+   "word": "une",
+   "start": 13.414,
+   "end": 13.531
+  },
+  {
+   "word": "chaussette",
+   "start": 13.558,
+   "end": 13.884
+  },
+  {
+   "word": "de",
+   "start": 13.897,
+   "end": 13.923
+  },
+  {
+   "word": "Noël",
+   "start": 14.002,
+   "end": 14.786
+  },
+  {
+   "word": "et",
+   "start": 14.969,
+   "end": 14.99
+  },
+  {
+   "word": "le",
+   "start": 15.001,
+   "end": 15.021
+  },
+  {
+   "word": "prix",
+   "start": 15.068,
+   "end": 15.257
+  },
+  {
+   "word": "est",
+   "start": 15.276,
+   "end": 15.335
+  },
+  {
+   "word": "barré",
+   "start": 15.382,
+   "end": 15.649
+  },
+  {
+   "word": "en",
+   "start": 15.675,
+   "end": 15.727
+  },
+  {
+   "word": "ce",
+   "start": 15.754,
+   "end": 15.806
+  },
+  {
+   "word": "moment",
+   "start": 15.839,
+   "end": 16.433
+  },
+  {
+   "word": "touche",
+   "start": 16.575,
+   "end": 16.747
+  },
+  {
+   "word": "le",
+   "start": 16.773,
+   "end": 16.825
+  },
+  {
+   "word": "panier",
+   "start": 16.865,
+   "end": 17.061
+  },
+  {
+   "word": "orange",
+   "start": 17.117,
+   "end": 17.688
+  },
+  {
+   "word": "et",
+   "start": 17.74,
+   "end": 17.845
+  },
+  {
+   "word": "garde",
+   "start": 17.904,
+   "end": 18.159
+  },
+  {
+   "word": "cette",
+   "start": 18.185,
+   "end": 18.316
+  },
+  {
+   "word": "vidéo",
+   "start": 18.367,
+   "end": 18.629
+  },
+  {
+   "word": "pour",
+   "start": 18.661,
+   "end": 18.786
+  },
+  {
+   "word": "tes",
+   "start": 18.825,
+   "end": 18.943
+  },
+  {
+   "word": "cadeaux",
+   "start": 18.99,
+   "end": 19.257
+  }
+ ],
+ "durationSec": 19.461,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.02,
+  "cuts": 3
+ }
+}
