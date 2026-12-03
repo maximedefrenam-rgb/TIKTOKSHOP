@@ -162,6 +162,8 @@ scène `photo` (photos d'usage dans `public/videos/photos/`), prix total estomp�
 ## Moteur « studio » (03/12, demande utilisateur : rendu de studio de motion design, réutilisable)
 Deuxième modèle, à côté de l'original qui reste intact : `src/studio/` (composition `<id>-studio`, mêmes configs).
 Rendu : `node scripts/render.mjs <id> --studio` → `out/<id>-v<n>-studio.mp4` (la version d'origine n'est pas touchée).
+**Voix : toujours Simon, la voix énergique du début (consigne utilisateur du 03/12)** — le moteur studio ne change que l'image
+et les bruitages ; il réutilise le même fichier voix que la version d'origine.
 - **Réglages centralisés** : `src/studio/theme.ts` (vitesse, caméra, transitions, typo, lumière, sons). Aucun nom de produit,
   aucune couleur de niche : tout dérive de `config.accent` et des polices de `BRAND`.
 - **Caméra virtuelle** (`rig.ts`) : un mouvement par plan (push-in, dézoom, travelling, grue, dutch), choisi tour à tour,
