@@ -76,7 +76,7 @@ export const PRODUCTS = {
     priceTag: {text: tag(PRIX.zapc), sub: `36 SACHETS · ${PRIX.zapc.unit} LE SACHET`}},
   fit: {accent: '#3FC8E0', productImage: 'videos/fitgum-jawline/produit.png', productScale: 0.9,
     priceTag: {text: '29,90 € · 40 PIÈCES', sub: 'MENTHE OU FRAISE'}},
-  pb: {accent: '#B79CE6', productImage: 'videos/novoma-pack-beaute/produit.png', productScale: 0.62,
+  pb: {accent: '#B79CE6', productImage: 'videos/novoma-pack-beaute/produit.png', productScale: 0.42,
     priceTag: {text: tag(PRIX.pb), sub: '3 PRODUITS · PACK BEAUTÉ'}},
   mg: {accent: '#2F7DE1', productImage: 'videos/novoma-magnesium/produit.png', productScale: 0.8,
     priceTag: {text: '20,90 € · 120 GÉLULES', sub: 'CURE DE 40 JOURS'}},
