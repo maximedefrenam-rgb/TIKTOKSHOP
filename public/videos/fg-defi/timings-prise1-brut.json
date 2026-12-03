@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "T'arrives",
+   "start": 0.072,
+   "end": 0.32
+  },
+  {
+   "word": "à",
+   "start": 0.36,
+   "end": 0.4
+  },
+  {
+   "word": "mâcher",
+   "start": 0.44,
+   "end": 0.64
+  },
+  {
+   "word": "ce",
+   "start": 0.693,
+   "end": 0.8
+  },
+  {
+   "word": "chewing-gum",
+   "start": 0.83,
+   "end": 1.28
+  },
+  {
+   "word": "plus",
+   "start": 1.312,
+   "end": 1.44
+  },
+  {
+   "word": "de",
+   "start": 1.52,
+   "end": 1.68
+  },
+  {
+   "word": "dix",
+   "start": 1.72,
+   "end": 2.04
+  },
+  {
+   "word": "minutes",
+   "start": 2.075,
+   "end": 2.32
+  },
+  {
+   "word": "sans",
+   "start": 2.368,
+   "end": 2.56
+  },
+  {
+   "word": "lâcher",
+   "start": 2.58,
+   "end": 2.88
+  },
+  {
+   "word": "Moi",
+   "start": 4.267,
+   "end": 4.36
+  },
+  {
+   "word": "j'ai",
+   "start": 4.38,
+   "end": 4.48
+  },
+  {
+   "word": "lâché",
+   "start": 4.52,
+   "end": 4.8
+  },
+  {
+   "word": "avant",
+   "start": 4.84,
+   "end": 5.28
+  },
+  {
+   "word": "FitGum",
+   "start": 5.36,
+   "end": 5.84
+  },
+  {
+   "word": "Jawline",
+   "start": 5.9,
+   "end": 6.6
+  },
+  {
+   "word": "ultra",
+   "start": 6.647,
+   "end": 6.88
+  },
+  {
+   "word": "hard",
+   "start": 6.96,
+   "end": 7.6
+  },
+  {
+   "word": "quinze",
+   "start": 7.747,
+   "end": 7.92
+  },
+  {
+   "word": "fois",
+   "start": 7.952,
+   "end": 8.08
+  },
+  {
+   "word": "plus",
+   "start": 8.128,
+   "end": 8.32
+  },
+  {
+   "word": "dur",
+   "start": 8.38,
+   "end": 8.56
+  },
+  {
+   "word": "qu'un",
+   "start": 8.587,
+   "end": 8.72
+  },
+  {
+   "word": "chewing-gum",
+   "start": 8.75,
+   "end": 9.2
+  },
+  {
+   "word": "normal",
+   "start": 9.257,
+   "end": 9.92
+  },
+  {
+   "word": "selon",
+   "start": 9.96,
+   "end": 10.16
+  },
+  {
+   "word": "la",
+   "start": 10.213,
+   "end": 10.32
+  },
+  {
+   "word": "marque",
+   "start": 10.354,
+   "end": 10.96
+  },
+  {
+   "word": "quarante",
+   "start": 11.141,
+   "end": 11.285
+  },
+  {
+   "word": "pièces",
+   "start": 11.345,
+   "end": 11.605
+  },
+  {
+   "word": "dans",
+   "start": 11.621,
+   "end": 11.685
+  },
+  {
+   "word": "le",
+   "start": 11.712,
+   "end": 11.765
+  },
+  {
+   "word": "sachet",
+   "start": 11.813,
+   "end": 12.245
+  },
+  {
+   "word": "regarde",
+   "start": 12.385,
+   "end": 12.965
+  },
+  {
+   "word": "ce",
+   "start": 12.992,
+   "end": 13.045
+  },
+  {
+   "word": "que",
+   "start": 13.065,
+   "end": 13.125
+  },
+  {
+   "word": "coûte",
+   "start": 13.178,
+   "end": 13.445
+  },
+  {
+   "word": "une",
+   "start": 13.485,
+   "end": 13.605
+  },
+  {
+   "word": "pièce",
+   "start": 13.665,
+   "end": 14.325
+  },
+  {
+   "word": "sans",
+   "start": 14.697,
+   "end": 14.729
+  },
+  {
+   "word": "sucre",
+   "start": 14.782,
+   "end": 15.289
+  },
+  {
+   "word": "sans",
+   "start": 15.305,
+   "end": 15.369
+  },
+  {
+   "word": "aspartame",
+   "start": 15.449,
+   "end": 16.329
+  },
+  {
+   "word": "vegan",
+   "start": 16.422,
+   "end": 17.289
+  },
+  {
+   "word": "touche",
+   "start": 17.434,
+   "end": 17.609
+  },
+  {
+   "word": "le",
+   "start": 17.636,
+   "end": 17.689
+  },
+  {
+   "word": "panier",
+   "start": 17.729,
+   "end": 18.009
+  },
+  {
+   "word": "orange",
+   "start": 18.066,
+   "end": 18.729
+  },
+  {
+   "word": "et",
+   "start": 18.782,
+   "end": 18.889
+  },
+  {
+   "word": "défie",
+   "start": 18.969,
+   "end": 19.289
+  },
+  {
+   "word": "ton",
+   "start": 19.329,
+   "end": 19.449
+  },
+  {
+   "word": "pote",
+   "start": 19.489,
+   "end": 19.689
+  },
+  {
+   "word": "en",
+   "start": 19.716,
+   "end": 19.769
+  },
+  {
+   "word": "commentaire",
+   "start": 19.816,
+   "end": 20.329
+  }
+ ],
+ "durationSec": 20.506,
+ "model": "eleven_v3"
+}
