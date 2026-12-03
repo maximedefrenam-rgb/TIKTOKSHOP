@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.139,
+   "end": 0.444
+  },
+  {
+   "word": "vingt-deux",
+   "start": 0.481,
+   "end": 0.815
+  },
+  {
+   "word": "centimes",
+   "start": 0.844,
+   "end": 1.037
+  },
+  {
+   "word": "la",
+   "start": 1.086,
+   "end": 1.185
+  },
+  {
+   "word": "dose",
+   "start": 1.23,
+   "end": 1.407
+  },
+  {
+   "word": "de",
+   "start": 1.432,
+   "end": 1.481
+  },
+  {
+   "word": "créatine",
+   "start": 1.537,
+   "end": 1.926
+  },
+  {
+   "word": "premium",
+   "start": 1.981,
+   "end": 2.37
+  },
+  {
+   "word": "Nutrimea",
+   "start": 2.661,
+   "end": 3.068
+  },
+  {
+   "word": "Creapure",
+   "start": 3.124,
+   "end": 3.735
+  },
+  {
+   "word": "cinq",
+   "start": 3.772,
+   "end": 3.883
+  },
+  {
+   "word": "cents",
+   "start": 3.895,
+   "end": 3.957
+  },
+  {
+   "word": "grammes",
+   "start": 4.006,
+   "end": 4.402
+  },
+  {
+   "word": "trois",
+   "start": 4.439,
+   "end": 4.624
+  },
+  {
+   "word": "grammes",
+   "start": 4.661,
+   "end": 4.92
+  },
+  {
+   "word": "par",
+   "start": 4.939,
+   "end": 4.994
+  },
+  {
+   "word": "dose",
+   "start": 5.068,
+   "end": 5.624
+  },
+  {
+   "word": "tu",
+   "start": 5.945,
+   "end": 5.957
+  },
+  {
+   "word": "divises",
+   "start": 5.994,
+   "end": 6.253
+  },
+  {
+   "word": "le",
+   "start": 6.278,
+   "end": 6.328
+  },
+  {
+   "word": "prix",
+   "start": 6.372,
+   "end": 6.55
+  },
+  {
+   "word": "par",
+   "start": 6.587,
+   "end": 6.698
+  },
+  {
+   "word": "cent",
+   "start": 6.757,
+   "end": 6.994
+  },
+  {
+   "word": "soixante-six",
+   "start": 7.043,
+   "end": 7.846
+  },
+  {
+   "word": "et",
+   "start": 7.932,
+   "end": 8.105
+  },
+  {
+   "word": "voilà",
+   "start": 8.13,
+   "end": 8.846
+  },
+  {
+   "word": "vegan",
+   "start": 9.192,
+   "end": 9.406
+  },
+  {
+   "word": "sans",
+   "start": 9.428,
+   "end": 9.517
+  },
+  {
+   "word": "gluten",
+   "start": 9.581,
+   "end": 10.036
+  },
+  {
+   "word": "sans",
+   "start": 10.051,
+   "end": 10.11
+  },
+  {
+   "word": "lactose",
+   "start": 10.169,
+   "end": 10.628
+  },
+  {
+   "word": "trois",
+   "start": 10.823,
+   "end": 10.864
+  },
+  {
+   "word": "grammes",
+   "start": 10.913,
+   "end": 11.234
+  },
+  {
+   "word": "de",
+   "start": 11.259,
+   "end": 11.308
+  },
+  {
+   "word": "créatine",
+   "start": 11.345,
+   "end": 11.679
+  },
+  {
+   "word": "par",
+   "start": 11.734,
+   "end": 11.901
+  },
+  {
+   "word": "jour",
+   "start": 11.96,
+   "end": 12.197
+  },
+  {
+   "word": "augmentent",
+   "start": 12.271,
+   "end": 12.864
+  },
+  {
+   "word": "la",
+   "start": 12.889,
+   "end": 12.938
+  },
+  {
+   "word": "performance",
+   "start": 12.975,
+   "end": 13.382
+  },
+  {
+   "word": "physique",
+   "start": 13.423,
+   "end": 13.753
+  },
+  {
+   "word": "lors",
+   "start": 13.856,
+   "end": 14.271
+  },
+  {
+   "word": "d'exercices",
+   "start": 14.308,
+   "end": 14.864
+  },
+  {
+   "word": "courts",
+   "start": 14.906,
+   "end": 15.53
+  },
+  {
+   "word": "intenses",
+   "start": 15.586,
+   "end": 16.049
+  },
+  {
+   "word": "et",
+   "start": 16.148,
+   "end": 16.345
+  },
+  {
+   "word": "répétés",
+   "start": 16.394,
+   "end": 17.382
+  },
+  {
+   "word": "touche",
+   "start": 17.517,
+   "end": 17.605
+  },
+  {
+   "word": "le",
+   "start": 17.654,
+   "end": 17.753
+  },
+  {
+   "word": "panier",
+   "start": 17.79,
+   "end": 17.975
+  },
+  {
+   "word": "orange",
+   "start": 18.028,
+   "end": 18.345
+  },
+  {
+   "word": "pour",
+   "start": 18.375,
+   "end": 18.493
+  },
+  {
+   "word": "voir",
+   "start": 18.523,
+   "end": 18.642
+  },
+  {
+   "word": "le",
+   "start": 18.667,
+   "end": 18.716
+  },
+  {
+   "word": "prix",
+   "start": 18.745,
+   "end": 18.864
+  },
+  {
+   "word": "du",
+   "start": 18.889,
+   "end": 18.938
+  },
+  {
+   "word": "moment",
+   "start": 18.969,
+   "end": 19.16
+  }
+ ],
+ "durationSec": 19.435,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.08,
+  "cuts": 2
+ }
+}

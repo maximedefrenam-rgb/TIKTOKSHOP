@@ -1,0 +1,331 @@
+{
+ "words": [
+  {
+   "word": "Arrête",
+   "start": 0.136,
+   "end": 0.24
+  },
+  {
+   "word": "tout",
+   "start": 0.288,
+   "end": 0.88
+  },
+  {
+   "word": "ton",
+   "start": 0.92,
+   "end": 1.04
+  },
+  {
+   "word": "shaker",
+   "start": 1.067,
+   "end": 1.44
+  },
+  {
+   "word": "du",
+   "start": 1.467,
+   "end": 1.52
+  },
+  {
+   "word": "matin",
+   "start": 1.58,
+   "end": 2
+  },
+  {
+   "word": "il",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "lui",
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "word": "manque",
+   "start": 2.34,
+   "end": 2.48
+  },
+  {
+   "word": "un",
+   "start": 2.507,
+   "end": 2.56
+  },
+  {
+   "word": "truc",
+   "start": 2.613,
+   "end": 2.88
+  },
+  {
+   "word": "trois",
+   "start": 3.738,
+   "end": 3.76
+  },
+  {
+   "word": "grammes",
+   "start": 3.827,
+   "end": 4.24
+  },
+  {
+   "word": "de",
+   "start": 4.267,
+   "end": 4.32
+  },
+  {
+   "word": "Creapure",
+   "start": 4.38,
+   "end": 4.8
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.84,
+   "end": 5.44
+  },
+  {
+   "word": "direct",
+   "start": 5.543,
+   "end": 6.16
+  },
+  {
+   "word": "dedans",
+   "start": 6.22,
+   "end": 6.8
+  },
+  {
+   "word": "ça",
+   "start": 6.853,
+   "end": 6.96
+  },
+  {
+   "word": "se",
+   "start": 6.987,
+   "end": 7.04
+  },
+  {
+   "word": "mélange",
+   "start": 7.06,
+   "end": 7.28
+  },
+  {
+   "word": "tout",
+   "start": 7.312,
+   "end": 7.44
+  },
+  {
+   "word": "seul",
+   "start": 7.488,
+   "end": 8.24
+  },
+  {
+   "word": "trois",
+   "start": 8.353,
+   "end": 8.486
+  },
+  {
+   "word": "grammes",
+   "start": 8.539,
+   "end": 8.886
+  },
+  {
+   "word": "de",
+   "start": 8.913,
+   "end": 8.966
+  },
+  {
+   "word": "créatine",
+   "start": 9.026,
+   "end": 9.526
+  },
+  {
+   "word": "par",
+   "start": 9.566,
+   "end": 9.686
+  },
+  {
+   "word": "jour",
+   "start": 9.75,
+   "end": 10.006
+  },
+  {
+   "word": "augmentent",
+   "start": 10.076,
+   "end": 10.646
+  },
+  {
+   "word": "la",
+   "start": 10.673,
+   "end": 10.726
+  },
+  {
+   "word": "performance",
+   "start": 10.773,
+   "end": 11.286
+  },
+  {
+   "word": "physique",
+   "start": 11.339,
+   "end": 11.766
+  },
+  {
+   "word": "lors",
+   "start": 11.862,
+   "end": 12.246
+  },
+  {
+   "word": "d'exercices",
+   "start": 12.286,
+   "end": 12.886
+  },
+  {
+   "word": "courts",
+   "start": 12.932,
+   "end": 13.446
+  },
+  {
+   "word": "intenses",
+   "start": 13.506,
+   "end": 14.166
+  },
+  {
+   "word": "et",
+   "start": 14.193,
+   "end": 14.246
+  },
+  {
+   "word": "répétés",
+   "start": 14.299,
+   "end": 15.366
+  },
+  {
+   "word": "cinq",
+   "start": 15.551,
+   "end": 15.611
+  },
+  {
+   "word": "cents",
+   "start": 15.638,
+   "end": 15.771
+  },
+  {
+   "word": "grammes",
+   "start": 15.824,
+   "end": 16.491
+  },
+  {
+   "word": "ça",
+   "start": 16.518,
+   "end": 16.571
+  },
+  {
+   "word": "fait",
+   "start": 16.635,
+   "end": 16.891
+  },
+  {
+   "word": "cent",
+   "start": 16.923,
+   "end": 17.051
+  },
+  {
+   "word": "soixante-six",
+   "start": 17.131,
+   "end": 17.771
+  },
+  {
+   "word": "shakers",
+   "start": 17.824,
+   "end": 18.651
+  },
+  {
+   "word": "et",
+   "start": 18.72,
+   "end": 18.731
+  },
+  {
+   "word": "en",
+   "start": 18.758,
+   "end": 18.811
+  },
+  {
+   "word": "ce",
+   "start": 18.864,
+   "end": 18.971
+  },
+  {
+   "word": "moment",
+   "start": 19.005,
+   "end": 19.531
+  },
+  {
+   "word": "le",
+   "start": 19.584,
+   "end": 19.691
+  },
+  {
+   "word": "prix",
+   "start": 19.755,
+   "end": 20.011
+  },
+  {
+   "word": "est",
+   "start": 20.031,
+   "end": 20.091
+  },
+  {
+   "word": "barré",
+   "start": 20.171,
+   "end": 21.291
+  },
+  {
+   "word": "touche",
+   "start": 21.431,
+   "end": 21.611
+  },
+  {
+   "word": "le",
+   "start": 21.638,
+   "end": 21.691
+  },
+  {
+   "word": "panier",
+   "start": 21.731,
+   "end": 22.011
+  },
+  {
+   "word": "orange",
+   "start": 22.068,
+   "end": 22.411
+  },
+  {
+   "word": "pour",
+   "start": 22.427,
+   "end": 22.491
+  },
+  {
+   "word": "voir",
+   "start": 22.539,
+   "end": 22.731
+  },
+  {
+   "word": "le",
+   "start": 22.758,
+   "end": 22.811
+  },
+  {
+   "word": "prix",
+   "start": 22.843,
+   "end": 22.971
+  },
+  {
+   "word": "du",
+   "start": 23.024,
+   "end": 23.131
+  },
+  {
+   "word": "moment",
+   "start": 23.165,
+   "end": 23.371
+  }
+ ],
+ "durationSec": 23.484,
+ "model": "eleven_v3"
+}

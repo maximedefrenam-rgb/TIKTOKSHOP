@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.48
+  },
+  {
+   "word": "vingt-deux",
+   "start": 0.52,
+   "end": 0.88
+  },
+  {
+   "word": "centimes",
+   "start": 0.912,
+   "end": 1.12
+  },
+  {
+   "word": "la",
+   "start": 1.173,
+   "end": 1.28
+  },
+  {
+   "word": "dose",
+   "start": 1.328,
+   "end": 1.52
+  },
+  {
+   "word": "de",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "word": "créatine",
+   "start": 1.66,
+   "end": 2.08
+  },
+  {
+   "word": "premium",
+   "start": 2.14,
+   "end": 2.56
+  },
+  {
+   "word": "Nutrimea",
+   "start": 3.402,
+   "end": 3.842
+  },
+  {
+   "word": "Creapure",
+   "start": 3.902,
+   "end": 4.562
+  },
+  {
+   "word": "cinq",
+   "start": 4.602,
+   "end": 4.722
+  },
+  {
+   "word": "cents",
+   "start": 4.735,
+   "end": 4.802
+  },
+  {
+   "word": "grammes",
+   "start": 4.855,
+   "end": 5.282
+  },
+  {
+   "word": "trois",
+   "start": 5.322,
+   "end": 5.522
+  },
+  {
+   "word": "grammes",
+   "start": 5.562,
+   "end": 5.842
+  },
+  {
+   "word": "par",
+   "start": 5.862,
+   "end": 5.922
+  },
+  {
+   "word": "dose",
+   "start": 6.002,
+   "end": 6.602
+  },
+  {
+   "word": "tu",
+   "start": 6.949,
+   "end": 6.962
+  },
+  {
+   "word": "divises",
+   "start": 7.002,
+   "end": 7.282
+  },
+  {
+   "word": "le",
+   "start": 7.309,
+   "end": 7.362
+  },
+  {
+   "word": "prix",
+   "start": 7.41,
+   "end": 7.602
+  },
+  {
+   "word": "par",
+   "start": 7.642,
+   "end": 7.762
+  },
+  {
+   "word": "cent",
+   "start": 7.826,
+   "end": 8.082
+  },
+  {
+   "word": "soixante-six",
+   "start": 8.135,
+   "end": 9.002
+  },
+  {
+   "word": "et",
+   "start": 9.095,
+   "end": 9.282
+  },
+  {
+   "word": "voilà",
+   "start": 9.309,
+   "end": 10.082
+  },
+  {
+   "word": "vegan",
+   "start": 10.456,
+   "end": 10.687
+  },
+  {
+   "word": "sans",
+   "start": 10.711,
+   "end": 10.807
+  },
+  {
+   "word": "gluten",
+   "start": 10.876,
+   "end": 11.367
+  },
+  {
+   "word": "sans",
+   "start": 11.383,
+   "end": 11.447
+  },
+  {
+   "word": "lactose",
+   "start": 11.511,
+   "end": 12.007
+  },
+  {
+   "word": "trois",
+   "start": 12.603,
+   "end": 12.647
+  },
+  {
+   "word": "grammes",
+   "start": 12.7,
+   "end": 13.047
+  },
+  {
+   "word": "de",
+   "start": 13.074,
+   "end": 13.127
+  },
+  {
+   "word": "créatine",
+   "start": 13.167,
+   "end": 13.527
+  },
+  {
+   "word": "par",
+   "start": 13.587,
+   "end": 13.767
+  },
+  {
+   "word": "jour",
+   "start": 13.831,
+   "end": 14.087
+  },
+  {
+   "word": "augmentent",
+   "start": 14.167,
+   "end": 14.807
+  },
+  {
+   "word": "la",
+   "start": 14.834,
+   "end": 14.887
+  },
+  {
+   "word": "performance",
+   "start": 14.927,
+   "end": 15.367
+  },
+  {
+   "word": "physique",
+   "start": 15.411,
+   "end": 15.767
+  },
+  {
+   "word": "lors",
+   "start": 15.879,
+   "end": 16.327
+  },
+  {
+   "word": "d'exercices",
+   "start": 16.367,
+   "end": 16.967
+  },
+  {
+   "word": "courts",
+   "start": 17.013,
+   "end": 17.687
+  },
+  {
+   "word": "intenses",
+   "start": 17.747,
+   "end": 18.247
+  },
+  {
+   "word": "et",
+   "start": 18.354,
+   "end": 18.567
+  },
+  {
+   "word": "répétés",
+   "start": 18.62,
+   "end": 19.687
+  },
+  {
+   "word": "touche",
+   "start": 19.832,
+   "end": 19.927
+  },
+  {
+   "word": "le",
+   "start": 19.98,
+   "end": 20.087
+  },
+  {
+   "word": "panier",
+   "start": 20.127,
+   "end": 20.327
+  },
+  {
+   "word": "orange",
+   "start": 20.384,
+   "end": 20.727
+  },
+  {
+   "word": "pour",
+   "start": 20.759,
+   "end": 20.887
+  },
+  {
+   "word": "voir",
+   "start": 20.919,
+   "end": 21.047
+  },
+  {
+   "word": "le",
+   "start": 21.074,
+   "end": 21.127
+  },
+  {
+   "word": "prix",
+   "start": 21.159,
+   "end": 21.287
+  },
+  {
+   "word": "du",
+   "start": 21.314,
+   "end": 21.367
+  },
+  {
+   "word": "moment",
+   "start": 21.401,
+   "end": 21.607
+  }
+ ],
+ "durationSec": 21.891,
+ "model": "eleven_v3"
+}
