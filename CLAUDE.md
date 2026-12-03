@@ -1,5 +1,9 @@
 # Projet : vidéos TikTok Shop — nutrition sportive
 
+> **RÈGLE ABSOLUE (consigne utilisateur du 03/12)** : ne JAMAIS produire, rendre, refaire ou retravailler une vidéo
+> sans demande explicite de l'utilisateur. Proposer, puis attendre son accord. Cela vaut aussi pour les re-rendus
+> « gratuits » (0 crédit voix), les corrections après un audit et les rendus de test.
+
 > **26/11/2026 — décision utilisateur : RETOUR AU FORMAT DU DÉBUT (motion design 2D décrit ci-dessous), graphisme ET
 > déroulé des plans identiques aux premières vidéos, voix Simon.** Le format 3D (`METHODE-3D.md`, `src/three/`) et le
 > « mix » (`src/mix/`) ont été essayés puis écartés (« pas fan ») : ne plus les utiliser sauf demande explicite.
