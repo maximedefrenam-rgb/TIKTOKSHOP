@@ -3,6 +3,8 @@ import {Img, staticFile, useCurrentFrame} from 'remotion';
 import {noise2D} from '@remotion/noise';
 import {sp, lin, easeOut} from '../lib/anim';
 import {MotionBoost} from './Camera';
+import {StudioEngine, AccentCtx} from '../studio/context';
+import {STUDIO, SPRINGS, rgba} from '../studio/theme';
 
 type Props = {
   src: string;
@@ -39,6 +41,8 @@ export const Product: React.FC<Props> = ({
   const frame = useCurrentFrame() + offset;
   const lift = React.useContext(ProductLift);
   const m = React.useContext(MotionBoost);
+  const studio = React.useContext(StudioEngine);
+  const accent = React.useContext(AccentCtx);
   const t = frame / 30;
   const n1 = noise2D(seed + 'ry', t * 0.35, 0);
   const n2 = noise2D(seed + 'y', t * 0.45, 3);
@@ -49,9 +53,12 @@ export const Product: React.FC<Props> = ({
   const breathe = 1 + 0.025 * m * noise2D(seed + 'b', t * 0.4 * m, 13);
   const rotZ = n3 * 2.2 * m;
 
-  const e = enter === 'none' ? 1 : sp(frame, enterAt);
-  const enterScale = enter === 'slam' ? 1.9 - 0.9 * e : 0.55 + 0.45 * e;
-  const enterY = enter === 'rise' ? (1 - e) * 260 : 0;
+  // studio : ressort plus souple (petit rebond), entrée moins brutale
+  const e = enter === 'none' ? 1 : sp(frame, enterAt, studio ? SPRINGS.bouncy : undefined);
+  const enterScale = studio
+    ? (enter === 'slam' ? 1.32 - 0.32 * e : 0.84 + 0.16 * e)
+    : (enter === 'slam' ? 1.9 - 0.9 * e : 0.55 + 0.45 * e);
+  const enterY = enter === 'rise' ? (1 - e) * (studio ? 190 : 260) : 0;
   const opacity = enter === 'none' ? 1 : lin(frame, enterAt, enterAt + 4);
 
   const src_ = src.startsWith('http') ? src : staticFile(src);
@@ -86,6 +93,23 @@ export const Product: React.FC<Props> = ({
         opacity,
       }}
     >
+      {studio && (
+        // contre-jour : halo de la couleur d'accent derrière l'emballage (intègre le produit à la lumière de la scène)
+        <div style={{
+          position: 'absolute', left: '50%', top: '46%', width: height * 1.25, height: height * 1.25,
+          transform: `translate(-50%, -50%) scale(${1 + 0.05 * noise2D(seed + 'bl', t * 0.4, 2)})`,
+          background: `radial-gradient(circle, ${rgba(accent, STUDIO.light.backlight)} 0%, ${rgba(accent, STUDIO.light.backlight * 0.35)} 32%, rgba(0,0,0,0) 64%)`,
+        }} />
+      )}
+      {studio && (
+        // ombre de contact : courte et dense au pied du produit
+        <div style={{
+          position: 'absolute', left: '50%', top: height * 0.985, width: height * 0.42, height: height * 0.045,
+          transform: `translate(-50%, -50%) scale(${0.9 + shadowLift * 0.15})`,
+          background: 'radial-gradient(ellipse at center, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 70%)',
+          opacity: 0.55 + shadowLift * 0.35,
+        }} />
+      )}
       {/* ombre douce */}
       <div
         style={{
@@ -97,9 +121,18 @@ export const Product: React.FC<Props> = ({
         }}
       />
       <div>
-        <div style={{position: 'relative', transform: `perspective(1400px) rotateY(${rotY}deg) rotateZ(${rotZ}deg)`}}>
+        <div style={{position: 'relative', transform: `perspective(1400px) rotateY(${rotY}deg) rotateZ(${rotZ}deg)`,
+          filter: studio ? `drop-shadow(0 0 26px ${rgba(accent, 0.28)}) drop-shadow(0 24px 34px rgba(0,0,0,0.45))` : undefined}}>
           {/* gabarit invisible qui donne la taille */}
           <Img src={src_} style={{height, width: 'auto', display: 'block', visibility: 'hidden'}} />
+          {studio && open <= 0.001 && STUDIO.light.reflection > 0 && (
+            // reflet au sol : copie retournée, fondue vers le bas
+            <div style={{position: 'absolute', left: 0, top: '100%', width: '100%', height: height * 0.4, overflow: 'hidden',
+              opacity: STUDIO.light.reflection,
+              WebkitMaskImage: 'linear-gradient(to bottom, black 0%, transparent 85%)', maskImage: 'linear-gradient(to bottom, black 0%, transparent 85%)'}}>
+              <Img src={src_} style={{height, width: 'auto', display: 'block', transform: 'scaleY(-1)', transformOrigin: '50% 50%', marginTop: 2}} />
+            </div>
+          )}
           {open <= 0.001 ? (
             imgLayer()
           ) : (

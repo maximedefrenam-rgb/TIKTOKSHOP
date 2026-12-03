@@ -1,7 +1,9 @@
 export type Word = {word: string; start: number; end: number};
 export type Timings = {words: Word[]; durationSec: number};
 
-export type SfxName = 'whoosh' | 'impact' | 'pop' | 'tick' | 'ding' | 'riser';
+export type SfxName = 'whoosh' | 'impact' | 'pop' | 'tick' | 'ding' | 'riser'
+  /** effets du moteur studio (scripts/gen_sfx_studio.py) */
+  | 'blip' | 'swoosh' | 'shimmer' | 'shutter' | 'sub';
 export type SfxCue = {name: SfxName; at: number; volume?: number};
 
 export type Color = 'accent' | 'white' | 'alert';

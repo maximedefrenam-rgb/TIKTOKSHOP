@@ -4,6 +4,8 @@ import {noise2D} from '@remotion/noise';
 import {BRAND, SAFE_CX, SAFE_W} from '../brand';
 import {sp, SNAP, s2f, resolveColor} from '../lib/anim';
 import type {Keyword} from '../types';
+import {StudioEngine} from '../studio/context';
+import {StudioText, StudioKeywords} from '../studio/Type';
 
 /** Taille qui tient dans la zone de sécurité (Anton est condensée : ~0,48 em par caractère). */
 export const fitSize = (text: string, size: number, small = false) => {
@@ -14,7 +16,10 @@ export const fitSize = (text: string, size: number, small = false) => {
 
 export const BigText: React.FC<{
   text: string; size: number; color: string; y: number; progress: number; small?: boolean; rotate?: number; live?: number;
-}> = ({text, size, color, y, progress, small, rotate = 0, live}) => {
+}> = (props) => {
+  // moteur studio : titres animés mot par mot (le rendu d'origine reste inchangé)
+  if (React.useContext(StudioEngine)) return <StudioText {...props} />;
+  const {text, size, color, y, progress, small, rotate = 0, live} = props;
   // live = images depuis l'apparition : le texte continue de bouger légèrement (pas de texte statique)
   const lf = live ?? 0;
   const ly = live === undefined || small ? 0 : 7 * noise2D('kw' + text.length, lf / 40, y);
@@ -44,7 +49,12 @@ export const BigText: React.FC<{
 };
 
 /** Mots-clés calés sur la voix. Les temps sont absolus ; `offset` = image de début de la séquence. */
-export const Keywords: React.FC<{keywords: Keyword[]; sceneTo: number; offset: number; accent: string; defaultY: number}> = ({
+export const Keywords: React.FC<{keywords: Keyword[]; sceneTo: number; offset: number; accent: string; defaultY: number}> = (props) => {
+  if (React.useContext(StudioEngine)) return <StudioKeywords {...props} />;
+  return <ClassicKeywords {...props} />;
+};
+
+const ClassicKeywords: React.FC<{keywords: Keyword[]; sceneTo: number; offset: number; accent: string; defaultY: number}> = ({
   keywords, sceneTo, offset, accent, defaultY,
 }) => {
   const frame = useCurrentFrame() + offset;

@@ -2,6 +2,7 @@ import React from 'react';
 import {Composition} from 'remotion';
 import {BRAND} from './brand';
 import {ShopVideo, durationFrames} from './templates/ShopVideo';
+import {StudioVideo} from './studio/StudioVideo';
 import {VIDEOS} from '../videos';
 import {VIDEOS3D} from '../videos3d';
 import {Video3D, durationFrames3D} from './three/Video3D';
@@ -16,6 +17,19 @@ export const RemotionRoot: React.FC = () => (
         key={cfg.id}
         id={cfg.id}
         component={ShopVideo}
+        durationInFrames={durationFrames(cfg)}
+        fps={BRAND.video.fps}
+        width={BRAND.video.width}
+        height={BRAND.video.height}
+        defaultProps={{config: cfg}}
+      />
+    ))}
+    {/* moteur studio : même config, réalisation retravaillée (composition « <id>-studio ») */}
+    {VIDEOS.map((cfg) => (
+      <Composition
+        key={cfg.id + '-studio'}
+        id={cfg.id + '-studio'}
+        component={StudioVideo}
         durationInFrames={durationFrames(cfg)}
         fps={BRAND.video.fps}
         width={BRAND.video.width}
