@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "J'ai",
+   "start": 0.131,
+   "end": 0.205
+  },
+  {
+   "word": "trouvé",
+   "start": 0.244,
+   "end": 0.479
+  },
+  {
+   "word": "le",
+   "start": 0.502,
+   "end": 0.547
+  },
+  {
+   "word": "bon",
+   "start": 0.615,
+   "end": 0.821
+  },
+  {
+   "word": "plan",
+   "start": 0.875,
+   "end": 1.094
+  },
+  {
+   "word": "créatine",
+   "start": 1.145,
+   "end": 1.641
+  },
+  {
+   "word": "le",
+   "start": 1.732,
+   "end": 1.915
+  },
+  {
+   "word": "mieux",
+   "start": 1.972,
+   "end": 2.256
+  },
+  {
+   "word": "gardé",
+   "start": 2.311,
+   "end": 2.735
+  },
+  {
+   "word": "de",
+   "start": 2.78,
+   "end": 2.872
+  },
+  {
+   "word": "TikTok",
+   "start": 2.94,
+   "end": 3.214
+  },
+  {
+   "word": "Shop",
+   "start": 3.282,
+   "end": 3.966
+  },
+  {
+   "word": "de",
+   "start": 4.025,
+   "end": 4.034
+  },
+  {
+   "word": "la",
+   "start": 4.079,
+   "end": 4.171
+  },
+  {
+   "word": "Creapure",
+   "start": 4.222,
+   "end": 5.128
+  },
+  {
+   "word": "cent",
+   "start": 5.142,
+   "end": 5.197
+  },
+  {
+   "word": "pour",
+   "start": 5.238,
+   "end": 5.402
+  },
+  {
+   "word": "cent",
+   "start": 5.429,
+   "end": 5.538
+  },
+  {
+   "word": "pure",
+   "start": 5.607,
+   "end": 6.085
+  },
+  {
+   "word": "c'est",
+   "start": 6.12,
+   "end": 6.291
+  },
+  {
+   "word": "la",
+   "start": 6.359,
+   "end": 6.496
+  },
+  {
+   "word": "référence",
+   "start": 6.578,
+   "end": 7.453
+  },
+  {
+   "word": "cent",
+   "start": 7.644,
+   "end": 7.658
+  },
+  {
+   "word": "soixante-six",
+   "start": 7.703,
+   "end": 8.205
+  },
+  {
+   "word": "doses",
+   "start": 8.25,
+   "end": 8.479
+  },
+  {
+   "word": "dans",
+   "start": 8.52,
+   "end": 8.684
+  },
+  {
+   "word": "un",
+   "start": 8.729,
+   "end": 8.821
+  },
+  {
+   "word": "seul",
+   "start": 8.862,
+   "end": 9.026
+  },
+  {
+   "word": "sachet",
+   "start": 9.067,
+   "end": 9.778
+  },
+  {
+   "word": "trois",
+   "start": 9.945,
+   "end": 9.983
+  },
+  {
+   "word": "grammes",
+   "start": 10.017,
+   "end": 10.256
+  },
+  {
+   "word": "de",
+   "start": 10.279,
+   "end": 10.325
+  },
+  {
+   "word": "créatine",
+   "start": 10.359,
+   "end": 10.735
+  },
+  {
+   "word": "par",
+   "start": 10.769,
+   "end": 10.872
+  },
+  {
+   "word": "jour",
+   "start": 10.926,
+   "end": 11.145
+  },
+  {
+   "word": "augmentent",
+   "start": 11.214,
+   "end": 11.761
+  },
+  {
+   "word": "la",
+   "start": 11.806,
+   "end": 11.897
+  },
+  {
+   "word": "performance",
+   "start": 11.932,
+   "end": 12.308
+  },
+  {
+   "word": "physique",
+   "start": 12.353,
+   "end": 12.718
+  },
+  {
+   "word": "lors",
+   "start": 12.745,
+   "end": 12.855
+  },
+  {
+   "word": "d'exercices",
+   "start": 12.906,
+   "end": 13.402
+  },
+  {
+   "word": "courts",
+   "start": 13.441,
+   "end": 13.949
+  },
+  {
+   "word": "intenses",
+   "start": 14.0,
+   "end": 14.564
+  },
+  {
+   "word": "et",
+   "start": 14.609,
+   "end": 14.701
+  },
+  {
+   "word": "répétés",
+   "start": 14.746,
+   "end": 15.521
+  },
+  {
+   "word": "prix",
+   "start": 15.699,
+   "end": 15.726
+  },
+  {
+   "word": "barré",
+   "start": 15.768,
+   "end": 16.068
+  },
+  {
+   "word": "livraison",
+   "start": 16.154,
+   "end": 16.615
+  },
+  {
+   "word": "gratuite",
+   "start": 16.668,
+   "end": 17.436
+  },
+  {
+   "word": "touche",
+   "start": 17.56,
+   "end": 17.641
+  },
+  {
+   "word": "le",
+   "start": 17.686,
+   "end": 17.778
+  },
+  {
+   "word": "panier",
+   "start": 17.812,
+   "end": 18.051
+  },
+  {
+   "word": "orange",
+   "start": 18.1,
+   "end": 18.393
+  },
+  {
+   "word": "pour",
+   "start": 18.421,
+   "end": 18.53
+  },
+  {
+   "word": "voir",
+   "start": 18.571,
+   "end": 18.735
+  },
+  {
+   "word": "le",
+   "start": 18.758,
+   "end": 18.803
+  },
+  {
+   "word": "prix",
+   "start": 18.844,
+   "end": 19.009
+  },
+  {
+   "word": "du",
+   "start": 19.032,
+   "end": 19.077
+  },
+  {
+   "word": "moment",
+   "start": 19.116,
+   "end": 19.35
+  }
+ ],
+ "durationSec": 19.566,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.17,
+  "cuts": 1
+ }
+}

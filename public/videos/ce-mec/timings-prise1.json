@@ -1,0 +1,346 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.142,
+   "end": 0.166
+  },
+  {
+   "word": "cherches",
+   "start": 0.195,
+   "end": 0.454
+  },
+  {
+   "word": "encore",
+   "start": 0.496,
+   "end": 0.743
+  },
+  {
+   "word": "le",
+   "start": 0.767,
+   "end": 0.815
+  },
+  {
+   "word": "cadeau",
+   "start": 0.858,
+   "end": 1.032
+  },
+  {
+   "word": "de",
+   "start": 1.055,
+   "end": 1.103
+  },
+  {
+   "word": "Noël",
+   "start": 1.151,
+   "end": 1.391
+  },
+  {
+   "word": "de",
+   "start": 1.416,
+   "end": 1.464
+  },
+  {
+   "word": "ton",
+   "start": 1.5,
+   "end": 1.608
+  },
+  {
+   "word": "mec",
+   "start": 1.662,
+   "end": 1.824
+  },
+  {
+   "word": "qui",
+   "start": 1.842,
+   "end": 1.896
+  },
+  {
+   "word": "fait",
+   "start": 1.925,
+   "end": 2.04
+  },
+  {
+   "word": "de",
+   "start": 2.064,
+   "end": 2.112
+  },
+  {
+   "word": "la",
+   "start": 2.136,
+   "end": 2.184
+  },
+  {
+   "word": "muscu",
+   "start": 2.22,
+   "end": 2.473
+  },
+  {
+   "word": "La",
+   "start": 2.725,
+   "end": 2.737
+  },
+  {
+   "word": "créatine",
+   "start": 2.791,
+   "end": 3.241
+  },
+  {
+   "word": "Creapure",
+   "start": 3.295,
+   "end": 3.746
+  },
+  {
+   "word": "Nutrimea",
+   "start": 3.8,
+   "end": 4.466
+  },
+  {
+   "word": "cinq",
+   "start": 4.503,
+   "end": 4.611
+  },
+  {
+   "word": "cents",
+   "start": 4.635,
+   "end": 4.755
+  },
+  {
+   "word": "grammes",
+   "start": 4.791,
+   "end": 5.403
+  },
+  {
+   "word": "livrée",
+   "start": 5.526,
+   "end": 5.692
+  },
+  {
+   "word": "entre",
+   "start": 5.739,
+   "end": 5.98
+  },
+  {
+   "word": "le",
+   "start": 6.004,
+   "end": 6.052
+  },
+  {
+   "word": "sept",
+   "start": 6.11,
+   "end": 6.34
+  },
+  {
+   "word": "et",
+   "start": 6.412,
+   "end": 6.557
+  },
+  {
+   "word": "le",
+   "start": 6.581,
+   "end": 6.629
+  },
+  {
+   "word": "onze",
+   "start": 6.672,
+   "end": 6.845
+  },
+  {
+   "word": "décembre",
+   "start": 6.899,
+   "end": 7.494
+  },
+  {
+   "word": "bien",
+   "start": 7.537,
+   "end": 7.71
+  },
+  {
+   "word": "avant",
+   "start": 7.757,
+   "end": 7.998
+  },
+  {
+   "word": "Noël",
+   "start": 8.022,
+   "end": 8.791
+  },
+  {
+   "word": "trois",
+   "start": 8.967,
+   "end": 9.007
+  },
+  {
+   "word": "grammes",
+   "start": 9.055,
+   "end": 9.367
+  },
+  {
+   "word": "de",
+   "start": 9.403,
+   "end": 9.428
+  },
+  {
+   "word": "créatine",
+   "start": 9.439,
+   "end": 9.896
+  },
+  {
+   "word": "par",
+   "start": 9.944,
+   "end": 10.052
+  },
+  {
+   "word": "jour",
+   "start": 10.088,
+   "end": 10.376
+  },
+  {
+   "word": "augmentent",
+   "start": 10.448,
+   "end": 11.097
+  },
+  {
+   "word": "la",
+   "start": 11.121,
+   "end": 11.169
+  },
+  {
+   "word": "performance",
+   "start": 11.212,
+   "end": 11.674
+  },
+  {
+   "word": "physique",
+   "start": 11.721,
+   "end": 12.106
+  },
+  {
+   "word": "lors",
+   "start": 12.149,
+   "end": 12.322
+  },
+  {
+   "word": "d'exercices",
+   "start": 12.376,
+   "end": 12.899
+  },
+  {
+   "word": "courts",
+   "start": 12.94,
+   "end": 13.403
+  },
+  {
+   "word": "intenses",
+   "start": 13.457,
+   "end": 13.98
+  },
+  {
+   "word": "et",
+   "start": 14.004,
+   "end": 14.052
+  },
+  {
+   "word": "répétés",
+   "start": 14.1,
+   "end": 15.061
+  },
+  {
+   "word": "et",
+   "start": 15.23,
+   "end": 15.248
+  },
+  {
+   "word": "le",
+   "start": 15.258,
+   "end": 15.277
+  },
+  {
+   "word": "prix",
+   "start": 15.349,
+   "end": 15.638
+  },
+  {
+   "word": "est",
+   "start": 15.674,
+   "end": 15.782
+  },
+  {
+   "word": "barré",
+   "start": 15.839,
+   "end": 16.142
+  },
+  {
+   "word": "en",
+   "start": 16.166,
+   "end": 16.214
+  },
+  {
+   "word": "ce",
+   "start": 16.262,
+   "end": 16.358
+  },
+  {
+   "word": "moment",
+   "start": 16.389,
+   "end": 17.079
+  },
+  {
+   "word": "touche",
+   "start": 17.202,
+   "end": 17.367
+  },
+  {
+   "word": "le",
+   "start": 17.392,
+   "end": 17.439
+  },
+  {
+   "word": "panier",
+   "start": 17.475,
+   "end": 17.728
+  },
+  {
+   "word": "orange",
+   "start": 17.779,
+   "end": 18.088
+  },
+  {
+   "word": "pour",
+   "start": 18.146,
+   "end": 18.376
+  },
+  {
+   "word": "voir",
+   "start": 18.42,
+   "end": 18.593
+  },
+  {
+   "word": "le",
+   "start": 18.617,
+   "end": 18.665
+  },
+  {
+   "word": "prix",
+   "start": 18.722,
+   "end": 18.953
+  },
+  {
+   "word": "du",
+   "start": 18.977,
+   "end": 19.025
+  },
+  {
+   "word": "moment",
+   "start": 19.066,
+   "end": 19.313
+  }
+ ],
+ "durationSec": 19.435,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.11,
+  "cuts": 2
+ }
+}

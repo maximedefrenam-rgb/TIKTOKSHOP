@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "J'ai",
+   "start": 0.153,
+   "end": 0.24
+  },
+  {
+   "word": "trouvé",
+   "start": 0.286,
+   "end": 0.56
+  },
+  {
+   "word": "le",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "bon",
+   "start": 0.72,
+   "end": 0.96
+  },
+  {
+   "word": "plan",
+   "start": 1.024,
+   "end": 1.28
+  },
+  {
+   "word": "créatine",
+   "start": 1.34,
+   "end": 1.92
+  },
+  {
+   "word": "le",
+   "start": 2.027,
+   "end": 2.24
+  },
+  {
+   "word": "mieux",
+   "start": 2.307,
+   "end": 2.64
+  },
+  {
+   "word": "gardé",
+   "start": 2.704,
+   "end": 3.2
+  },
+  {
+   "word": "de",
+   "start": 3.253,
+   "end": 3.36
+  },
+  {
+   "word": "TikTok",
+   "start": 3.44,
+   "end": 3.76
+  },
+  {
+   "word": "Shop",
+   "start": 3.84,
+   "end": 4.64
+  },
+  {
+   "word": "de",
+   "start": 4.709,
+   "end": 4.72
+  },
+  {
+   "word": "la",
+   "start": 4.773,
+   "end": 4.88
+  },
+  {
+   "word": "Creapure",
+   "start": 4.94,
+   "end": 6
+  },
+  {
+   "word": "cent",
+   "start": 6.016,
+   "end": 6.08
+  },
+  {
+   "word": "pour",
+   "start": 6.128,
+   "end": 6.32
+  },
+  {
+   "word": "cent",
+   "start": 6.352,
+   "end": 6.48
+  },
+  {
+   "word": "pure",
+   "start": 6.56,
+   "end": 7.12
+  },
+  {
+   "word": "c'est",
+   "start": 7.16,
+   "end": 7.36
+  },
+  {
+   "word": "la",
+   "start": 7.44,
+   "end": 7.6
+  },
+  {
+   "word": "référence",
+   "start": 7.696,
+   "end": 8.72
+  },
+  {
+   "word": "cent",
+   "start": 8.944,
+   "end": 8.96
+  },
+  {
+   "word": "soixante-six",
+   "start": 9.013,
+   "end": 9.6
+  },
+  {
+   "word": "doses",
+   "start": 9.653,
+   "end": 9.92
+  },
+  {
+   "word": "dans",
+   "start": 9.968,
+   "end": 10.16
+  },
+  {
+   "word": "un",
+   "start": 10.213,
+   "end": 10.32
+  },
+  {
+   "word": "seul",
+   "start": 10.368,
+   "end": 10.56
+  },
+  {
+   "word": "sachet",
+   "start": 10.608,
+   "end": 11.44
+  },
+  {
+   "word": "trois",
+   "start": 11.636,
+   "end": 11.68
+  },
+  {
+   "word": "grammes",
+   "start": 11.72,
+   "end": 12
+  },
+  {
+   "word": "de",
+   "start": 12.027,
+   "end": 12.08
+  },
+  {
+   "word": "créatine",
+   "start": 12.12,
+   "end": 12.56
+  },
+  {
+   "word": "par",
+   "start": 12.6,
+   "end": 12.72
+  },
+  {
+   "word": "jour",
+   "start": 12.784,
+   "end": 13.04
+  },
+  {
+   "word": "augmentent",
+   "start": 13.12,
+   "end": 13.76
+  },
+  {
+   "word": "la",
+   "start": 13.813,
+   "end": 13.92
+  },
+  {
+   "word": "performance",
+   "start": 13.96,
+   "end": 14.4
+  },
+  {
+   "word": "physique",
+   "start": 14.453,
+   "end": 14.88
+  },
+  {
+   "word": "lors",
+   "start": 14.912,
+   "end": 15.04
+  },
+  {
+   "word": "d'exercices",
+   "start": 15.1,
+   "end": 15.68
+  },
+  {
+   "word": "courts",
+   "start": 15.726,
+   "end": 16.32
+  },
+  {
+   "word": "intenses",
+   "start": 16.38,
+   "end": 17.04
+  },
+  {
+   "word": "et",
+   "start": 17.093,
+   "end": 17.2
+  },
+  {
+   "word": "répétés",
+   "start": 17.253,
+   "end": 18.16
+  },
+  {
+   "word": "prix",
+   "start": 18.368,
+   "end": 18.4
+  },
+  {
+   "word": "barré",
+   "start": 18.448,
+   "end": 18.8
+  },
+  {
+   "word": "livraison",
+   "start": 18.9,
+   "end": 19.44
+  },
+  {
+   "word": "gratuite",
+   "start": 19.502,
+   "end": 20.4
+  },
+  {
+   "word": "touche",
+   "start": 20.545,
+   "end": 20.64
+  },
+  {
+   "word": "le",
+   "start": 20.693,
+   "end": 20.8
+  },
+  {
+   "word": "panier",
+   "start": 20.84,
+   "end": 21.12
+  },
+  {
+   "word": "orange",
+   "start": 21.177,
+   "end": 21.52
+  },
+  {
+   "word": "pour",
+   "start": 21.552,
+   "end": 21.68
+  },
+  {
+   "word": "voir",
+   "start": 21.728,
+   "end": 21.92
+  },
+  {
+   "word": "le",
+   "start": 21.947,
+   "end": 22
+  },
+  {
+   "word": "prix",
+   "start": 22.048,
+   "end": 22.24
+  },
+  {
+   "word": "du",
+   "start": 22.267,
+   "end": 22.32
+  },
+  {
+   "word": "moment",
+   "start": 22.366,
+   "end": 22.64
+  }
+ ],
+ "durationSec": 22.909,
+ "model": "eleven_v3"
+}
