@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.135,
+   "end": 0.149
+  },
+  {
+   "word": "bon",
+   "start": 0.152,
+   "end": 0.22
+  },
+  {
+   "word": "plan",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "word": "caféine",
+   "start": 0.64,
+   "end": 1.28
+  },
+  {
+   "word": "que",
+   "start": 1.387,
+   "end": 1.66
+  },
+  {
+   "word": "je",
+   "start": 1.72,
+   "end": 1.84
+  },
+  {
+   "word": "m'attendais",
+   "start": 1.893,
+   "end": 2.32
+  },
+  {
+   "word": "pas",
+   "start": 2.4,
+   "end": 2.6
+  },
+  {
+   "word": "du",
+   "start": 2.64,
+   "end": 2.72
+  },
+  {
+   "word": "tout",
+   "start": 2.747,
+   "end": 2.896
+  },
+  {
+   "word": "à",
+   "start": 2.944,
+   "end": 2.992
+  },
+  {
+   "word": "trouver",
+   "start": 3.04,
+   "end": 3.6
+  },
+  {
+   "word": "sur",
+   "start": 3.64,
+   "end": 3.76
+  },
+  {
+   "word": "TikTok",
+   "start": 3.84,
+   "end": 4.16
+  },
+  {
+   "word": "Shop",
+   "start": 4.24,
+   "end": 5.12
+  },
+  {
+   "word": "ZAP",
+   "start": 5.35,
+   "end": 5.6
+  },
+  {
+   "word": "cerise",
+   "start": 5.66,
+   "end": 6
+  },
+  {
+   "word": "noire",
+   "start": 6.053,
+   "end": 6.72
+  },
+  {
+   "word": "un",
+   "start": 6.773,
+   "end": 6.88
+  },
+  {
+   "word": "sachet",
+   "start": 6.928,
+   "end": 7.28
+  },
+  {
+   "word": "sous",
+   "start": 7.328,
+   "end": 7.52
+  },
+  {
+   "word": "la",
+   "start": 7.547,
+   "end": 7.6
+  },
+  {
+   "word": "lèvre",
+   "start": 7.627,
+   "end": 8.24
+  },
+  {
+   "word": "et",
+   "start": 8.32,
+   "end": 8.48
+  },
+  {
+   "word": "zéro",
+   "start": 8.56,
+   "end": 8.8
+  },
+  {
+   "word": "gobelet",
+   "start": 8.88,
+   "end": 9.28
+  },
+  {
+   "word": "cent",
+   "start": 9.904,
+   "end": 9.92
+  },
+  {
+   "word": "milligrammes",
+   "start": 9.968,
+   "end": 10.48
+  },
+  {
+   "word": "de",
+   "start": 10.507,
+   "end": 10.56
+  },
+  {
+   "word": "caféine",
+   "start": 10.64,
+   "end": 11.52
+  },
+  {
+   "word": "plus",
+   "start": 11.584,
+   "end": 11.84
+  },
+  {
+   "word": "qu'un",
+   "start": 11.867,
+   "end": 12
+  },
+  {
+   "word": "expresso",
+   "start": 12.06,
+   "end": 12.72
+  },
+  {
+   "word": "trente-six",
+   "start": 13.27,
+   "end": 13.6
+  },
+  {
+   "word": "sachets",
+   "start": 13.664,
+   "end": 14.16
+  },
+  {
+   "word": "et",
+   "start": 14.267,
+   "end": 14.48
+  },
+  {
+   "word": "le",
+   "start": 14.507,
+   "end": 14.56
+  },
+  {
+   "word": "prix",
+   "start": 14.624,
+   "end": 14.88
+  },
+  {
+   "word": "est",
+   "start": 14.92,
+   "end": 15.04
+  },
+  {
+   "word": "barré",
+   "start": 15.088,
+   "end": 15.44
+  },
+  {
+   "word": "goût",
+   "start": 16.067,
+   "end": 16.16
+  },
+  {
+   "word": "cerise",
+   "start": 16.22,
+   "end": 16.56
+  },
+  {
+   "word": "noire",
+   "start": 16.587,
+   "end": 16.96
+  },
+  {
+   "word": "elle-théanine",
+   "start": 17.072,
+   "end": 18.4
+  },
+  {
+   "word": "vitamines",
+   "start": 18.46,
+   "end": 18.88
+  },
+  {
+   "word": "B",
+   "start": 19,
+   "end": 19.2
+  },
+  {
+   "word": "fabriqué",
+   "start": 19.32,
+   "end": 20
+  },
+  {
+   "word": "en",
+   "start": 20.027,
+   "end": 20.08
+  },
+  {
+   "word": "Suède",
+   "start": 20.16,
+   "end": 20.96
+  },
+  {
+   "word": "touche",
+   "start": 21.105,
+   "end": 21.28
+  },
+  {
+   "word": "le",
+   "start": 21.307,
+   "end": 21.36
+  },
+  {
+   "word": "panier",
+   "start": 21.4,
+   "end": 21.68
+  },
+  {
+   "word": "orange",
+   "start": 21.737,
+   "end": 22.08
+  },
+  {
+   "word": "pour",
+   "start": 22.096,
+   "end": 22.16
+  },
+  {
+   "word": "voir",
+   "start": 22.208,
+   "end": 22.4
+  },
+  {
+   "word": "le",
+   "start": 22.427,
+   "end": 22.48
+  },
+  {
+   "word": "prix",
+   "start": 22.512,
+   "end": 22.64
+  },
+  {
+   "word": "du",
+   "start": 22.667,
+   "end": 22.72
+  },
+  {
+   "word": "moment",
+   "start": 22.766,
+   "end": 23.04
+  }
+ ],
+ "durationSec": 23.171,
+ "model": "eleven_v3"
+}

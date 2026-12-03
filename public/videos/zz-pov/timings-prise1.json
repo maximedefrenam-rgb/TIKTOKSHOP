@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.35,
+   "end": 0.72
+  },
+  {
+   "word": "on",
+   "start": 0.747,
+   "end": 0.8
+  },
+  {
+   "word": "est",
+   "start": 0.84,
+   "end": 0.96
+  },
+  {
+   "word": "en",
+   "start": 0.987,
+   "end": 1.04
+  },
+  {
+   "word": "décembre",
+   "start": 1.1,
+   "end": 1.68
+  },
+  {
+   "word": "et",
+   "start": 1.707,
+   "end": 1.76
+  },
+  {
+   "word": "t'as",
+   "start": 1.8,
+   "end": 2.08
+  },
+  {
+   "word": "toujours",
+   "start": 2.133,
+   "end": 2.56
+  },
+  {
+   "word": "pas",
+   "start": 2.58,
+   "end": 2.64
+  },
+  {
+   "word": "acheté",
+   "start": 2.68,
+   "end": 3.12
+  },
+  {
+   "word": "un",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "word": "seul",
+   "start": 3.408,
+   "end": 3.6
+  },
+  {
+   "word": "cadeau",
+   "start": 3.648,
+   "end": 4.4
+  },
+  {
+   "word": "Pour",
+   "start": 4.549,
+   "end": 4.56
+  },
+  {
+   "word": "ton",
+   "start": 4.6,
+   "end": 4.72
+  },
+  {
+   "word": "mec",
+   "start": 4.78,
+   "end": 4.96
+  },
+  {
+   "word": "qui",
+   "start": 4.98,
+   "end": 5.04
+  },
+  {
+   "word": "vit",
+   "start": 5.08,
+   "end": 5.2
+  },
+  {
+   "word": "à",
+   "start": 5.24,
+   "end": 5.28
+  },
+  {
+   "word": "la",
+   "start": 5.307,
+   "end": 5.36
+  },
+  {
+   "word": "salle",
+   "start": 5.413,
+   "end": 6.16
+  },
+  {
+   "word": "ZAP",
+   "start": 6.28,
+   "end": 6.56
+  },
+  {
+   "word": "cerise",
+   "start": 6.6,
+   "end": 6.88
+  },
+  {
+   "word": "noire",
+   "start": 6.933,
+   "end": 7.28
+  },
+  {
+   "word": "cent",
+   "start": 7.507,
+   "end": 7.539
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.571,
+   "end": 8.099
+  },
+  {
+   "word": "de",
+   "start": 8.126,
+   "end": 8.179
+  },
+  {
+   "word": "caféine",
+   "start": 8.243,
+   "end": 9.059
+  },
+  {
+   "word": "l'énergie",
+   "start": 9.099,
+   "end": 9.619
+  },
+  {
+   "word": "qui",
+   "start": 9.679,
+   "end": 9.859
+  },
+  {
+   "word": "monte",
+   "start": 9.907,
+   "end": 10.579
+  },
+  {
+   "word": "sous",
+   "start": 10.611,
+   "end": 10.739
+  },
+  {
+   "word": "la",
+   "start": 10.766,
+   "end": 10.819
+  },
+  {
+   "word": "lèvre",
+   "start": 10.859,
+   "end": 11.619
+  },
+  {
+   "word": "deux",
+   "start": 11.801,
+   "end": 11.865
+  },
+  {
+   "word": "boîtes",
+   "start": 11.945,
+   "end": 12.265
+  },
+  {
+   "word": "de",
+   "start": 12.292,
+   "end": 12.345
+  },
+  {
+   "word": "dix-huit",
+   "start": 12.385,
+   "end": 13.065
+  },
+  {
+   "word": "vingt-huit",
+   "start": 13.225,
+   "end": 13.625
+  },
+  {
+   "word": "centimes",
+   "start": 13.689,
+   "end": 14.025
+  },
+  {
+   "word": "le",
+   "start": 14.052,
+   "end": 14.105
+  },
+  {
+   "word": "sachet",
+   "start": 14.169,
+   "end": 14.985
+  },
+  {
+   "word": "elle-théanine",
+   "start": 15.108,
+   "end": 15.796
+  },
+  {
+   "word": "et",
+   "start": 15.876,
+   "end": 16.036
+  },
+  {
+   "word": "vitamines",
+   "start": 16.096,
+   "end": 16.516
+  },
+  {
+   "word": "B",
+   "start": 16.636,
+   "end": 17.156
+  },
+  {
+   "word": "touche",
+   "start": 17.263,
+   "end": 17.483
+  },
+  {
+   "word": "le",
+   "start": 17.51,
+   "end": 17.563
+  },
+  {
+   "word": "panier",
+   "start": 17.623,
+   "end": 17.883
+  },
+  {
+   "word": "orange",
+   "start": 17.94,
+   "end": 18.283
+  },
+  {
+   "word": "pour",
+   "start": 18.315,
+   "end": 18.443
+  },
+  {
+   "word": "voir",
+   "start": 18.491,
+   "end": 18.683
+  },
+  {
+   "word": "le",
+   "start": 18.71,
+   "end": 18.763
+  },
+  {
+   "word": "prix",
+   "start": 18.811,
+   "end": 19.003
+  },
+  {
+   "word": "du",
+   "start": 19.03,
+   "end": 19.083
+  },
+  {
+   "word": "moment",
+   "start": 19.117,
+   "end": 19.323
+  }
+ ],
+ "durationSec": 19.54,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

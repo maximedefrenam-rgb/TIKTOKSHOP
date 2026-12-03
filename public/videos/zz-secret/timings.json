@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.121,
+   "end": 0.133
+  },
+  {
+   "word": "bon",
+   "start": 0.136,
+   "end": 0.196
+  },
+  {
+   "word": "plan",
+   "start": 0.25,
+   "end": 0.5
+  },
+  {
+   "word": "caféine",
+   "start": 0.571,
+   "end": 1.143
+  },
+  {
+   "word": "que",
+   "start": 1.238,
+   "end": 1.482
+  },
+  {
+   "word": "je",
+   "start": 1.536,
+   "end": 1.643
+  },
+  {
+   "word": "m'attendais",
+   "start": 1.69,
+   "end": 2.071
+  },
+  {
+   "word": "pas",
+   "start": 2.143,
+   "end": 2.321
+  },
+  {
+   "word": "du",
+   "start": 2.357,
+   "end": 2.429
+  },
+  {
+   "word": "tout",
+   "start": 2.453,
+   "end": 2.586
+  },
+  {
+   "word": "à",
+   "start": 2.629,
+   "end": 2.671
+  },
+  {
+   "word": "trouver",
+   "start": 2.714,
+   "end": 3.214
+  },
+  {
+   "word": "sur",
+   "start": 3.25,
+   "end": 3.357
+  },
+  {
+   "word": "TikTok",
+   "start": 3.429,
+   "end": 3.714
+  },
+  {
+   "word": "Shop",
+   "start": 3.786,
+   "end": 4.571
+  },
+  {
+   "word": "ZAP",
+   "start": 4.777,
+   "end": 5.0
+  },
+  {
+   "word": "cerise",
+   "start": 5.054,
+   "end": 5.357
+  },
+  {
+   "word": "noire",
+   "start": 5.404,
+   "end": 6.0
+  },
+  {
+   "word": "un",
+   "start": 6.047,
+   "end": 6.143
+  },
+  {
+   "word": "sachet",
+   "start": 6.186,
+   "end": 6.5
+  },
+  {
+   "word": "sous",
+   "start": 6.543,
+   "end": 6.714
+  },
+  {
+   "word": "la",
+   "start": 6.738,
+   "end": 6.786
+  },
+  {
+   "word": "lèvre",
+   "start": 6.81,
+   "end": 7.357
+  },
+  {
+   "word": "et",
+   "start": 7.429,
+   "end": 7.571
+  },
+  {
+   "word": "zéro",
+   "start": 7.643,
+   "end": 7.857
+  },
+  {
+   "word": "gobelet",
+   "start": 7.929,
+   "end": 8.286
+  },
+  {
+   "word": "cent",
+   "start": 8.59,
+   "end": 8.604
+  },
+  {
+   "word": "milligrammes",
+   "start": 8.647,
+   "end": 9.104
+  },
+  {
+   "word": "de",
+   "start": 9.129,
+   "end": 9.176
+  },
+  {
+   "word": "caféine",
+   "start": 9.247,
+   "end": 10.033
+  },
+  {
+   "word": "plus",
+   "start": 10.09,
+   "end": 10.319
+  },
+  {
+   "word": "qu'un",
+   "start": 10.343,
+   "end": 10.462
+  },
+  {
+   "word": "expresso",
+   "start": 10.515,
+   "end": 11.104
+  },
+  {
+   "word": "trente-six",
+   "start": 11.224,
+   "end": 11.518
+  },
+  {
+   "word": "sachets",
+   "start": 11.576,
+   "end": 12.018
+  },
+  {
+   "word": "et",
+   "start": 12.077,
+   "end": 12.121
+  },
+  {
+   "word": "le",
+   "start": 12.145,
+   "end": 12.193
+  },
+  {
+   "word": "prix",
+   "start": 12.25,
+   "end": 12.478
+  },
+  {
+   "word": "est",
+   "start": 12.514,
+   "end": 12.621
+  },
+  {
+   "word": "barré",
+   "start": 12.664,
+   "end": 12.978
+  },
+  {
+   "word": "goût",
+   "start": 13.13,
+   "end": 13.213
+  },
+  {
+   "word": "cerise",
+   "start": 13.267,
+   "end": 13.57
+  },
+  {
+   "word": "noire",
+   "start": 13.594,
+   "end": 13.927
+  },
+  {
+   "word": "elle-théanine",
+   "start": 14.027,
+   "end": 15.213
+  },
+  {
+   "word": "vitamines",
+   "start": 15.267,
+   "end": 15.642
+  },
+  {
+   "word": "B",
+   "start": 15.749,
+   "end": 15.927
+  },
+  {
+   "word": "fabriqué",
+   "start": 16.034,
+   "end": 16.642
+  },
+  {
+   "word": "en",
+   "start": 16.666,
+   "end": 16.713
+  },
+  {
+   "word": "Suède",
+   "start": 16.784,
+   "end": 17.499
+  },
+  {
+   "word": "touche",
+   "start": 17.628,
+   "end": 17.784
+  },
+  {
+   "word": "le",
+   "start": 17.808,
+   "end": 17.856
+  },
+  {
+   "word": "panier",
+   "start": 17.892,
+   "end": 18.142
+  },
+  {
+   "word": "orange",
+   "start": 18.192,
+   "end": 18.499
+  },
+  {
+   "word": "pour",
+   "start": 18.513,
+   "end": 18.57
+  },
+  {
+   "word": "voir",
+   "start": 18.613,
+   "end": 18.784
+  },
+  {
+   "word": "le",
+   "start": 18.808,
+   "end": 18.856
+  },
+  {
+   "word": "prix",
+   "start": 18.884,
+   "end": 18.999
+  },
+  {
+   "word": "du",
+   "start": 19.023,
+   "end": 19.07
+  },
+  {
+   "word": "moment",
+   "start": 19.111,
+   "end": 19.356
+  }
+ ],
+ "durationSec": 19.487,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.12,
+  "cuts": 4
+ }
+}
