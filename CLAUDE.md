@@ -174,6 +174,11 @@ Produits : garder ceux qui vendent (voir `ventes.md`), en ajouter de nouveaux ; 
 - **Urgence authentique uniquement** (rappel de la brochure, = notre règle) : « rupture avant Noël », « jusqu'à épuisement »,
   « durée limitée » SEULEMENT si la fiche l'indique réellement ; sinon jamais. Vérifier les délais de livraison avant Noël
   (fiche) avant de dire « reçu avant Noël ».
+  Demande utilisateur du 03/12 : dire « achète vite avant la rupture de stock » sans info de stock → refusé (faux stock
+  limité = pratique trompeuse, risque de restriction TikTok comme la vidéo « snus »). À la place, urgences VRAIES qui
+  poussent autant : « commande maintenant pour l'avoir avant Noël » (si les délais de la fiche le permettent),
+  « n'attends pas la dernière minute », « le prix bouge, regarde celui du moment dans le panier », « garde cette vidéo
+  pour tes cadeaux », « déjà X vendus » ; et « plus que X en stock » / « bientôt en rupture » UNIQUEMENT si la fiche l'affiche.
 - **CTA clair et simple** : « Touche le lien produit / le panier orange pour voir le prix du moment » (cohérent avec les prix
   qui varient selon l'utilisateur) ; « garde cette vidéo pour tes achats de Noël ».
 - **Hashtags de Noël à ajouter dans les légendes** : #OffresDesFêtes #DéballeLesOffres (en plus de 1–3 hashtags produit,
