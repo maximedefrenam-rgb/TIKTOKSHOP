@@ -3,7 +3,7 @@ import {Img, staticFile, useCurrentFrame} from 'remotion';
 import {noise2D} from '@remotion/noise';
 import {sp, lin, easeOut} from '../lib/anim';
 import {MotionBoost} from './Camera';
-import {StudioEngine, AccentCtx} from '../studio/context';
+import {StudioEngine, AccentCtx, SceneStyleCtx, HeroSrcCtx} from '../studio/context';
 import {STUDIO, SPRINGS, rgba} from '../studio/theme';
 
 type Props = {
@@ -25,6 +25,8 @@ type Props = {
   scale?: number;
   /** image de début de la séquence parente (les temps sont absolus) */
   offset?: number;
+  /** produit « héros » du moteur studio (toujours dessiné) */
+  hero?: boolean;
 };
 
 /** Remontée du produit (px) quand une pastille de prix occupe le bas de l'écran. */
@@ -36,13 +38,17 @@ export const ProductLift = React.createContext(0);
  * seules des transformations rigides (translation, rotation, échelle uniforme) sont appliquées.
  */
 export const Product: React.FC<Props> = ({
-  src, height, cx, cy, enterAt, enter = 'rise', sweeps = [], open = 0, splitAt = 0.46, seed = 'p', scale = 1, offset = 0,
+  src, height, cx, cy, enterAt, enter = 'rise', sweeps = [], open = 0, splitAt = 0.46, seed = 'p', scale = 1, offset = 0, hero,
 }) => {
   const frame = useCurrentFrame() + offset;
   const lift = React.useContext(ProductLift);
   const m = React.useContext(MotionBoost);
   const studio = React.useContext(StudioEngine);
   const accent = React.useContext(AccentCtx);
+  const sceneStyle = React.useContext(SceneStyleCtx);
+  const heroSrc = React.useContext(HeroSrcCtx);
+  // moteur studio : le produit principal est dessiné une seule fois, en continu, par le héros du modèle
+  if (studio && !hero && sceneStyle.heroManaged && src === heroSrc) return null;
   const t = frame / 30;
   const n1 = noise2D(seed + 'ry', t * 0.35, 0);
   const n2 = noise2D(seed + 'y', t * 0.45, 3);

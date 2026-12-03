@@ -11,8 +11,13 @@ export type SceneStyle = {
   /** alignement des titres : centré, ou en drapeau à gauche (composition asymétrique) */
   align: 'center' | 'left';
   index: number;
+  /** le produit principal est dessiné par le « héros » continu du modèle (la scène ne le dessine pas) */
+  heroManaged?: boolean;
 };
 export const SceneStyleCtx = React.createContext<SceneStyle>({align: 'center', index: 0});
+
+/** Image du produit principal (pour reconnaître le produit géré par le héros). */
+export const HeroSrcCtx = React.createContext<string | null>(null);
 
 /** État de la caméra globale (sert à la parallaxe des plans de fond et du premier plan). */
 export type Cam = {s: number; x: number; y: number; r: number};

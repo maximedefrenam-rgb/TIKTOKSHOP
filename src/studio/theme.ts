@@ -14,7 +14,7 @@ export const STUDIO = {
     /** vitesse des entrées / sorties d'éléments (1 = normal) */
     speed: 1,
     /** amplitude des mouvements de caméra (0 = caméra fixe) */
-    camera: 1,
+    camera: 1.35,
     /** intensité de la parallaxe entre les plans de profondeur */
     parallax: 1,
   },

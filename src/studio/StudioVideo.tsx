@@ -12,7 +12,8 @@ import {
 import {DosesScene, MuscleScene, PowerScene, FlavorsScene, DealScene, UsageScene, BeforeAfterScene, ReviewsScene, PhotoScene} from '../components/Scenes2';
 import {s2f} from '../lib/anim';
 import type {Scene, VideoConfig} from '../types';
-import {AccentCtx, CameraCtx, SceneStyleCtx, StudioEngine, type SceneStyle} from './context';
+import {AccentCtx, CameraCtx, HeroSrcCtx, SceneStyleCtx, StudioEngine, type SceneStyle} from './context';
+import {Hero, OWN_PRODUCT} from './Hero';
 import {StageBack, StageFront, Depth} from './Stage';
 import {EASE, SPRINGS, STUDIO, mix, onAccent, rgba, type StudioTransition} from './theme';
 import {beatsOf, camAt, enterFX, exitFX, globalCam, kickCurve, transitionsOf, W, H} from './rig';
@@ -44,9 +45,10 @@ const renderScene = (scene: Scene, cfg: VideoConfig, offset: number) => {
 /** Mise en page par plan : les plans « argument » alternent titre centré et titre en drapeau à gauche. */
 const styleOf = (scenes: Scene[], i: number): SceneStyle => {
   const s = scenes[i];
-  if (s.kind !== 'benefit') return {align: 'center', index: i};
+  const heroManaged = !OWN_PRODUCT.includes(s.kind);
+  if (s.kind !== 'benefit') return {align: 'center', index: i, heroManaged};
   const n = scenes.slice(0, i).filter((x) => x.kind === 'benefit').length;
-  return {align: n % 2 === 0 ? 'left' : 'center', index: i};
+  return {align: n % 2 === 0 ? 'left' : 'center', index: i, heroManaged};
 };
 
 /** Point focal (produit) d'une scène, pour l'ouverture en iris et la lumière du décor. */
@@ -72,6 +74,7 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
   return (
     <StudioEngine.Provider value>
     <AccentCtx.Provider value={cfg.accent}>
+    <HeroSrcCtx.Provider value={cfg.productImage}>
     <MotionBoost.Provider value={cfg.motion ?? 1}>
     <ProductLift.Provider value={cfg.priceTag ? 75 : 0}>
     <CameraCtx.Provider value={cam}>
@@ -93,6 +96,8 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
             </Sequence>
           );
         })}
+        {/* le produit continu passe au-dessus des plans : il traverse les coupes */}
+        <Depth factor={1}><Hero cfg={cfg} /></Depth>
         <TransitionOverlays cfg={cfg} trans={trans} />
         {cfg.priceTag && <Depth factor={1}><StudioPriceTag cfg={cfg} /></Depth>}
         {cfg.character && <Depth factor={1.12}><StudioHost cfg={cfg} /></Depth>}
@@ -103,6 +108,7 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
     </CameraCtx.Provider>
     </ProductLift.Provider>
     </MotionBoost.Provider>
+    </HeroSrcCtx.Provider>
     </AccentCtx.Provider>
     </StudioEngine.Provider>
   );

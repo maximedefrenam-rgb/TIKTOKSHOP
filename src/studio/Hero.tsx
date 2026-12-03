@@ -1,0 +1,115 @@
+import React from 'react';
+import {AbsoluteFill, spring, useCurrentFrame} from 'remotion';
+import {SAFE_CX} from '../brand';
+import {s2f, sp} from '../lib/anim';
+import {Product, ProductLift} from '../components/Product';
+import {productCx} from '../components/Scenes';
+import type {Scene, VideoConfig} from '../types';
+import {beatsOf, kickCurve} from './rig';
+import {STUDIO} from './theme';
+
+/**
+ * Produit « héros » : UN seul produit pour toute la vidéo, posé au-dessus des plans.
+ * Il voyage d'une pose à l'autre à chaque coupe (ressort avec léger dépassement) pendant que le décor et les textes
+ * changent autour de lui, et réagit à chaque temps fort de la voix (élan qui reste acquis + petite poussée).
+ * C'est ce fil continu qui casse l'effet « diaporama ». Les poses reprennent la géométrie de chaque type de scène.
+ */
+
+/** Scènes qui gardent leur propre produit animé (le héros s'éclipse). */
+export const OWN_PRODUCT: Scene['kind'][] = ['doses'];
+
+type Pose = {cx: number; cy: number; h: number; s: number; r: number; open: number};
+const H0 = 900; // hauteur de référence : la taille passe par l'échelle (interpolable)
+
+const OPEN_SPRING = {damping: 12, stiffness: 120, mass: 0.8};
+
+/** Pose de base d'une scène (mêmes positions que les scènes d'origine). */
+const basePose = (cfg: VideoConfig, i: number, f: number, lift: number): Pose => {
+  const sc = cfg.scenes[i];
+  const ps = cfg.productScale ?? 1;
+  const cx = productCx(cfg, sc);
+  const pose = (h: number, cy: number, x = cx, mul = 1): Pose => ({cx: x, cy, h, s: (h / H0) * ps * mul, r: 0, open: 0});
+  switch (sc.kind) {
+    case 'hook': return pose(900, 1140);
+    case 'price': return pose(640, 1320 + lift + Math.max(0, ps - 1) * 700);
+    case 'myth': return pose(720, 1250);
+    case 'compare': return pose(500, 1360);
+    case 'benefit': return pose(860, 1170);
+    case 'cta': return pose(720, 1110 + lift);
+    case 'muscle': return pose(300, 1500, SAFE_CX);
+    case 'power': return pose(600, 1300);
+    case 'flavors': return pose(560, 1180, SAFE_CX);
+    case 'deal': return pose(560, 1320);
+    case 'usage': case 'beforeAfter': return pose(560, 1330);
+    case 'reviews': return pose(560, 1360);
+    case 'photo': return {...pose(700, 1420, 800), s: (700 / H0) * ps * 0.55};
+    case 'doses': return pose(620, 1300);
+    case 'cutaway': {
+      const h = 700, cutScale = Math.min(ps, 0.95);
+      const oA = s2f(sc.openAt);
+      const openS = f >= oA ? sp(f, oA, OPEN_SPRING) : 0;
+      if (sc.style === 'zoom') return {cx, cy: 1150 + lift - (1 - cutScale) * 120, h, s: (h / H0) * cutScale * (1 + 0.22 * openS), r: 0, open: 0};
+      return {cx, cy: 1260 + lift + (1 - cutScale) * h * 0.5, h, s: (h / H0) * cutScale, r: 0, open: openS};
+    }
+  }
+};
+
+/** Pose animée d'une scène : base + élans sur les temps forts (alternés gauche / droite, ils restent acquis). */
+const livePose = (cfg: VideoConfig, i: number, f: number, lift: number): Pose => {
+  const p = basePose(cfg, i, f, lift);
+  const sc = cfg.scenes[i];
+  // chaque plan a sa propre inclinaison de départ (composition moins frontale)
+  const free = sc.kind !== 'hook' && sc.kind !== 'cta';
+  const tilt = free ? (i % 2 ? -4 : 4) : 0;
+  // chaque plan déplace le produit (composition qui change d'un plan à l'autre)
+  const xOff = free ? [55, -25, 45, -15, 35][i % 5] : 0;
+  let r = tilt, dx = xOff, pulse = 0;
+  let prevX = 0, prevR = 0;
+  beatsOf(sc).forEach((b, j) => {
+    const bf = s2f(b);
+    const tx = (j % 2 ? -1 : 1) * 40, tr = (j % 2 ? -1 : 1) * 4.5;
+    const q = f >= bf ? spring({frame: f - bf, fps: 30, config: {damping: 11, stiffness: 140, mass: 0.7}}) : 0;
+    dx += (tx - prevX) * q; r += (tr - prevR) * q;
+    prevX = tx; prevR = tr;
+    pulse += kickCurve(f - bf) / STUDIO.camera.kick.scale;
+  });
+  return {...p, cx: p.cx + dx, r, s: p.s * (1 + 0.035 * pulse)};
+};
+
+const mixPose = (a: Pose, b: Pose, q: number): Pose => ({
+  cx: a.cx + (b.cx - a.cx) * q, cy: a.cy + (b.cy - a.cy) * q, h: b.h,
+  s: a.s + (b.s - a.s) * q, r: a.r + (b.r - a.r) * q, open: Math.max(0, a.open + (b.open - a.open) * Math.min(1, q)),
+});
+
+export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
+  const f = useCurrentFrame();
+  const lift = React.useContext(ProductLift);
+  const sc = cfg.scenes;
+  let i = 0;
+  sc.forEach((s, k) => { if (s2f(s.from) <= f) i = k; });
+
+  // passage d'une pose à l'autre : démarre juste avant la coupe, ressort souple avec léger dépassement
+  let pose = livePose(cfg, i, f, lift);
+  if (i > 0) {
+    const b = s2f(sc[i].from) - 4;
+    const q = spring({frame: f - b, fps: 30, config: {damping: 13, stiffness: 120, mass: 0.85}});
+    pose = mixPose(livePose(cfg, i - 1, f, lift), pose, q);
+  }
+  // le produit qui arrive au bord d'une scène « à produit propre » s'efface en douceur
+  const own = (k: number) => OWN_PRODUCT.includes(sc[k].kind);
+  let vis = 1;
+  sc.forEach((s, k) => {
+    if (!own(k)) return;
+    const f0 = s2f(s.from), f1 = s2f(s.to);
+    if (f >= f0 - 6 && f <= f1 + 6) vis = Math.min(vis, Math.max(Math.min(1, (f0 - f) / 6), Math.min(1, (f - f1) / 6)));
+  });
+  vis = Math.max(0, vis);
+  if (vis <= 0.01) return null;
+
+  const sweeps = sc.map((s) => s2f(s.from) + 6);
+  return (
+    <AbsoluteFill style={{opacity: vis, transform: `rotate(${pose.r}deg) scale(${0.9 + 0.1 * vis})`, transformOrigin: `${pose.cx}px ${pose.cy - lift}px`}}>
+      <Product hero src={cfg.productImage} height={H0} scale={pose.s} cx={pose.cx} cy={pose.cy} enterAt={0} enter="none" open={pose.open} seed="hero" sweeps={sweeps} />
+    </AbsoluteFill>
+  );
+};

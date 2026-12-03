@@ -125,9 +125,9 @@ export const CutawayScene: React.FC<P<'cutaway'>> = ({scene, cfg, offset}) => {
   const glow = lin(f, oA, oA + 8) * (1 - lin(f, oA + 20, oA + 45) * 0.5);
   return (
     <AbsoluteFill>
-      {/* lueur qui sort du produit ouvert */}
-      <div style={{position: 'absolute', left: productCx(cfg, scene), top: cy - h * 0.05, width: 700, height: 700, transform: 'translate(-50%, -50%)',
-        background: `radial-gradient(circle, ${cfg.accent}AA 0%, ${cfg.accent}00 65%)`, opacity: glow}} />
+      {/* lueur qui sort du produit ouvert (moteur studio : remplacée par le contre-jour du produit héros) */}
+      {!studio && <div style={{position: 'absolute', left: productCx(cfg, scene), top: cy - h * 0.05, width: 700, height: 700, transform: 'translate(-50%, -50%)',
+        background: `radial-gradient(circle, ${cfg.accent}AA 0%, ${cfg.accent}00 65%)`, opacity: glow}} />}
       <Product offset={offset} src={cfg.productImage} scale={cutScale * (zoom ? 1 + 0.22 * openS : 1)} height={h} cx={productCx(cfg, scene)} cy={zoom ? 1150 + lift - (1 - cutScale) * 120 : cy} enterAt={s2f(scene.from)} open={open} seed="cut" sweeps={[s2f(scene.from) + 6]} />
       <Particles frame={f} start={oA} cx={productCx(cfg, scene)} cy={cy - h * 0.04} accent={cfg.accent} />
       {studio && <StudioCutList items={scene.items} frame={f} accent={cfg.accent} />}
@@ -188,12 +188,13 @@ export const BenefitScene: React.FC<P<'benefit'>> = ({scene, cfg, offset}) => {
   const f0 = s2f(scene.from);
   const burst = sp(f, f0);
   const rot = (f - f0) * 0.25;
+  const studio = React.useContext(StudioEngine);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: productCx(cfg, scene), top: 1150, width: 1500, height: 1500, opacity: 0.22 * burst,
+      {!studio && <div style={{position: 'absolute', left: productCx(cfg, scene), top: 1150, width: 1500, height: 1500, opacity: 0.22 * burst,
         transform: `translate(-50%, -50%) scale(${burst}) rotate(${rot}deg)`,
         background: `repeating-conic-gradient(${cfg.accent} 0deg 7deg, transparent 7deg 22deg)`,
-        WebkitMaskImage: 'radial-gradient(circle, black 0%, transparent 62%)', maskImage: 'radial-gradient(circle, black 0%, transparent 62%)'}} />
+        WebkitMaskImage: 'radial-gradient(circle, black 0%, transparent 62%)', maskImage: 'radial-gradient(circle, black 0%, transparent 62%)'}} />}
       <Product offset={offset} src={cfg.productImage} scale={cfg.productScale ?? 1} height={860} cx={productCx(cfg, scene)} cy={1170} enterAt={f0} enter="rise" sweeps={[f0 + 10]} seed="ben" />
       <Keywords keywords={scene.keywords ?? []} sceneTo={scene.to} offset={offset} accent={cfg.accent} defaultY={380} />
     </AbsoluteFill>

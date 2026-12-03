@@ -173,6 +173,11 @@ Rendu : `node scripts/render.mjs <id> --studio` → `out/<id>-v<n>-studio.mp4` (
 - **Transitions** (`rig.ts` + overlays) : whip (traînée lumineuse), push (éclair), slide (filet de lumière),
   shutter (lames en biais), iris (anneau depuis le produit). Jamais deux fois la même à la suite ; le plan sortant
   s'éteint avant l'arrivée du suivant (pas de double exposition). Iris vers l'appel à l'action, push vers les prix.
+- **Produit héros continu** (`Hero.tsx`, retour utilisateur « ça fait encore diaporama ») : UN seul produit pour toute
+  la vidéo, au-dessus des plans ; il glisse d'une pose à l'autre à chaque coupe (ressort, léger dépassement) pendant que
+  décor et textes changent, chaque plan le décale / l'incline, et chaque temps fort de la voix lui donne un élan qui reste
+  acquis. Le couvercle de la coupe s'ouvre sur lui. Seule la scène `doses` garde son propre produit (`OWN_PRODUCT`).
+  Les rayons / lueurs de scène qui passaient sous le produit sont désactivés en studio (jamais de teinte sur l'emballage).
 - **Typographie** (`Type.tsx`) : mots qui montent un par un hors d'un masque (léger dépassement), sortie vers le haut,
   chaque ligne calée séparément, deux tons (1re ligne en accent, suite en blanc), premier chiffre + unité posé sur un
   bandeau d'accent, titres « argument » alternant centré / drapeau à gauche avec filet d'accent ; petites mentions
