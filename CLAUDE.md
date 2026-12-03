@@ -159,6 +159,26 @@ scène `photo` (photos d'usage dans `public/videos/photos/`), prix total estomp�
    flottent et grossissent légèrement après leur apparition (`BigText live`), produit qui dérive en x/y et « respire ».
    Tout est en bruit (noise) ou progressif : aucune boucle visible. Ne pas désactiver ces effets.
 
+## Noël 2026 — brochure TikTok Shop « Créez pour convertir » (reçue le 03/12, `docs/brochure-noel-tiktokshop.png`)
+**Style retenu par l'utilisateur pour la suite : moteur studio** (`--studio`), on teste avec la brochure puis on réajuste.
+Produits : garder ceux qui vendent (voir `ventes.md`), en ajouter de nouveaux ; l'utilisateur fournit la liste.
+- **Accroche dans les 2–3 premières secondes**, 4 familles à faire tourner :
+  1. Urgence / FMO : « Tu cherches encore le cadeau de Noël parfait ? »
+  2. POV / proche : « POV : t'as pas encore acheté tes cadeaux de Noël », « Un cadeau pour lui / elle / tout le monde ? Réglé. »
+  3. Budget / idées cadeaux : « Idées cadeaux de Noël à moins de X € », « Des idées cadeaux qui ont l'air chères sans l'être »
+  4. Curiosité / bon plan : « J'ai trouvé le secret de Noël le mieux gardé sur TikTok Shop », « Le bon plan de Noël que je m'attendais pas à trouver »
+  On garde notre ton (tutoiement, trash léger, « ouatte-de-fuck / wesh » sur une partie seulement).
+- **Formats** : guide cadeaux, routine festive, démo produit, unboxing / haul, comparatif d'offres.
+- **Angles de l'offre** : « un cadeau attentionné à moins de X € » (prix de la fiche), « a l'air plus premium que son prix »,
+  « idéal pour toute personne qui aime [catégorie] » (utile, facile à offrir, simple à choisir).
+- **Urgence authentique uniquement** (rappel de la brochure, = notre règle) : « rupture avant Noël », « jusqu'à épuisement »,
+  « durée limitée » SEULEMENT si la fiche l'indique réellement ; sinon jamais. Vérifier les délais de livraison avant Noël
+  (fiche) avant de dire « reçu avant Noël ».
+- **CTA clair et simple** : « Touche le lien produit / le panier orange pour voir le prix du moment » (cohérent avec les prix
+  qui varient selon l'utilisateur) ; « garde cette vidéo pour tes achats de Noël ».
+- **Hashtags de Noël à ajouter dans les légendes** : #OffresDesFêtes #DéballeLesOffres (en plus de 1–3 hashtags produit,
+  5 hashtags max au total).
+
 ## Moteur « studio » (03/12, demande utilisateur : rendu de studio de motion design, réutilisable)
 Deuxième modèle, à côté de l'original qui reste intact : `src/studio/` (composition `<id>-studio`, mêmes configs).
 Rendu : `node scripts/render.mjs <id> --studio` → `out/<id>-v<n>-studio.mp4` (la version d'origine n'est pas touchée).
