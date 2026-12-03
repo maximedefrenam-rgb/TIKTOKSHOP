@@ -1,0 +1,311 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.137,
+   "end": 0.164
+  },
+  {
+   "word": "cherches",
+   "start": 0.196,
+   "end": 0.484
+  },
+  {
+   "word": "encore",
+   "start": 0.518,
+   "end": 0.724
+  },
+  {
+   "word": "le",
+   "start": 0.777,
+   "end": 0.884
+  },
+  {
+   "word": "cadeau",
+   "start": 0.916,
+   "end": 1.084
+  },
+  {
+   "word": "de",
+   "start": 1.097,
+   "end": 1.124
+  },
+  {
+   "word": "Noël",
+   "start": 1.177,
+   "end": 1.364
+  },
+  {
+   "word": "de",
+   "start": 1.391,
+   "end": 1.444
+  },
+  {
+   "word": "ta",
+   "start": 1.497,
+   "end": 1.604
+  },
+  {
+   "word": "mère",
+   "start": 1.644,
+   "end": 1.844
+  },
+  {
+   "word": "Le",
+   "start": 2.067,
+   "end": 2.12
+  },
+  {
+   "word": "Pack",
+   "start": 2.168,
+   "end": 2.36
+  },
+  {
+   "word": "Beauté",
+   "start": 2.4,
+   "end": 2.68
+  },
+  {
+   "word": "Novoma",
+   "start": 2.74,
+   "end": 3.24
+  },
+  {
+   "word": "collagène",
+   "start": 3.32,
+   "end": 3.88
+  },
+  {
+   "word": "marin",
+   "start": 3.933,
+   "end": 4.44
+  },
+  {
+   "word": "acide",
+   "start": 4.493,
+   "end": 4.68
+  },
+  {
+   "word": "hyaluronique",
+   "start": 4.707,
+   "end": 5.4
+  },
+  {
+   "word": "et",
+   "start": 5.427,
+   "end": 5.48
+  },
+  {
+   "word": "biotine",
+   "start": 5.56,
+   "end": 6.44
+  },
+  {
+   "word": "la",
+   "start": 6.582,
+   "end": 6.6
+  },
+  {
+   "word": "vitamine",
+   "start": 6.64,
+   "end": 7.0
+  },
+  {
+   "word": "C",
+   "start": 7.08,
+   "end": 7.16
+  },
+  {
+   "word": "contribue",
+   "start": 7.21,
+   "end": 7.64
+  },
+  {
+   "word": "à",
+   "start": 7.68,
+   "end": 7.72
+  },
+  {
+   "word": "la",
+   "start": 7.747,
+   "end": 7.8
+  },
+  {
+   "word": "formation",
+   "start": 7.848,
+   "end": 8.28
+  },
+  {
+   "word": "normale",
+   "start": 8.344,
+   "end": 8.68
+  },
+  {
+   "word": "de",
+   "start": 8.707,
+   "end": 8.76
+  },
+  {
+   "word": "collagène",
+   "start": 8.808,
+   "end": 9.72
+  },
+  {
+   "word": "livré",
+   "start": 9.93,
+   "end": 10.12
+  },
+  {
+   "word": "entre",
+   "start": 10.173,
+   "end": 10.44
+  },
+  {
+   "word": "le",
+   "start": 10.493,
+   "end": 10.6
+  },
+  {
+   "word": "cinq",
+   "start": 10.72,
+   "end": 10.92
+  },
+  {
+   "word": "et",
+   "start": 11.0,
+   "end": 11.16
+  },
+  {
+   "word": "le",
+   "start": 11.187,
+   "end": 11.24
+  },
+  {
+   "word": "huit",
+   "start": 11.28,
+   "end": 11.4
+  },
+  {
+   "word": "décembre",
+   "start": 11.46,
+   "end": 12.2
+  },
+  {
+   "word": "bien",
+   "start": 12.28,
+   "end": 12.6
+  },
+  {
+   "word": "avant",
+   "start": 12.64,
+   "end": 12.84
+  },
+  {
+   "word": "Noël",
+   "start": 12.893,
+   "end": 13.8
+  },
+  {
+   "word": "quatre",
+   "start": 13.943,
+   "end": 13.96
+  },
+  {
+   "word": "virgule",
+   "start": 14.02,
+   "end": 14.28
+  },
+  {
+   "word": "sept",
+   "start": 14.312,
+   "end": 14.44
+  },
+  {
+   "word": "étoiles",
+   "start": 14.52,
+   "end": 15.16
+  },
+  {
+   "word": "presque",
+   "start": 15.208,
+   "end": 15.56
+  },
+  {
+   "word": "deux",
+   "start": 15.608,
+   "end": 15.8
+  },
+  {
+   "word": "mille",
+   "start": 15.88,
+   "end": 16.04
+  },
+  {
+   "word": "vendus",
+   "start": 16.104,
+   "end": 16.52
+  },
+  {
+   "word": "touche",
+   "start": 16.682,
+   "end": 16.792
+  },
+  {
+   "word": "le",
+   "start": 16.819,
+   "end": 16.872
+  },
+  {
+   "word": "panier",
+   "start": 16.932,
+   "end": 17.192
+  },
+  {
+   "word": "orange",
+   "start": 17.249,
+   "end": 17.832
+  },
+  {
+   "word": "et",
+   "start": 17.885,
+   "end": 17.992
+  },
+  {
+   "word": "garde",
+   "start": 18.052,
+   "end": 18.312
+  },
+  {
+   "word": "cette",
+   "start": 18.339,
+   "end": 18.472
+  },
+  {
+   "word": "vidéo",
+   "start": 18.525,
+   "end": 18.792
+  },
+  {
+   "word": "pour",
+   "start": 18.824,
+   "end": 18.952
+  },
+  {
+   "word": "tes",
+   "start": 18.992,
+   "end": 19.112
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.16,
+   "end": 19.432
+  }
+ ],
+ "durationSec": 19.54,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}
