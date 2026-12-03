@@ -5,6 +5,7 @@ import {BRAND} from '../brand';
 import {rand} from '../lib/anim';
 import {CameraCtx} from './context';
 import {STUDIO, mix, rgba} from './theme';
+import {useKit} from './brandkit';
 
 const W = BRAND.video.width, H = BRAND.video.height;
 
@@ -31,9 +32,17 @@ export const StageBack: React.FC<{accent: string; focusX: number}> = ({accent, f
   const frame = useCurrentFrame();
   const t = frame / 30;
   const L = STUDIO.light;
-  const bg = BRAND.colors.bg;
+  const kit = useKit();
+  const bg = kit.colors.background;
   const hx = focusX + 40 * noise2D('hx', t * 0.1, 0);
   const hy = 860 + 50 * noise2D('hy', t * 0.08, 2);
+  // fond réglable par le kit de marque : aplat, dégradé de marque, ou scène en profondeur (défaut)
+  if (kit.background.style === 'flat') return <AbsoluteFill style={{backgroundColor: bg}} />;
+  if (kit.background.style === 'gradient') return (
+    <AbsoluteFill style={{backgroundColor: bg, overflow: 'hidden'}}>
+      <AbsoluteFill style={{background: `radial-gradient(ellipse 90% 70% at ${hx / W * 100}% ${hy / H * 100}%, ${mix(bg, accent, 0.35)} 0%, ${mix(bg, accent, 0.12)} 45%, ${bg} 85%)`}} />
+    </AbsoluteFill>
+  );
   return (
     <AbsoluteFill style={{backgroundColor: bg, overflow: 'hidden'}}>
       {/* base : léger dégradé vertical teinté par l'accent */}

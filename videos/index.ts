@@ -303,6 +303,8 @@ import {config as l12_ry_petitdej} from './ry-petitdej/config';
 
 import {config as riz9000b} from './riz-9000b/config';
 
+import {config as demoKit} from './demo-kit/config';
+
 export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAutobronzant, creatineBraquage, zapSnus, vitaveaPromo, novomaDonne, novomaSquat, zapCreve, lashileFleurs, lashileBaddies, medicubePointsNoirs, medicubePromo, karacareCasquette, karacareFilles, nucleverFace, nucleverSommeil,
   v_creatine_coach, v_creatine_kebab, v_creatine_serie, v_zap_poubelle, v_zap_cardio, v_zap_poche, v_vitavea_fantome, v_vitavea_dubai, v_vitavea_uv, v_novoma_genoux, v_novoma_28000, v_novoma_3en1, v_lashile_casse, v_lashile_meuf, v_lashile_bonbons, v_medicube_ton_nez, v_medicube_coreenne, v_medicube_miroir, v_karacare_salaire, v_karacare_paille, v_karacare_elu, v_nuclever_oreiller, v_nuclever_stress, v_nuclever_55000,
   v_windboss_resine, v_windboss_centimes, v_topdon_voyant, v_topdon_coupons, v_granions_shaker, v_granions_athletes, v_granions_shampoing, v_granions_80cts, v_meelito_prix, v_meelito_rein,
@@ -318,4 +320,5 @@ export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAu
   l10_cp_noel, l10_cp_vidange, l10_cp_airbag, l10_cp_permis, l10_obx_reveillon, l10_obx_daron, l10_obx_3jours, l10_obx_corps, l10_obx_moustache, l10_tbx_frere, l10_tbx_assis, l10_tbx_cardio, l10_tbx_eau, l10_tbx_photo, l10_zx_nuit, l10_zx_famille, l10_zx_machine, l10_zx_team, l10_pk_janvier, l10_pk_creapure, l10_pk_5mois, l10_pk_avis, l10_crx_sucrant, l10_crx_santa, l10_crx_mesh,
   l11_rz_ouatte, l11_rz_pates, l11_rz_kilos, l11_rz_tupperware, l11_rz_emballage, l11_zc_moule, l11_zc_prix, l11_zc_voiture, l11_zc_froid, l11_zc_queue, l11_zm_ouatte, l11_zm_haleine, l11_zm_machine, l11_zm_ski, l11_zm_deuxcafes, l11_cx_ouatte, l11_cx_pere_noel, l11_cx_division, l11_cx_troisans, l11_cx_citron, l11_vt_neons, l11_vt_navet, l11_vt_prix, l11_vt_pull, l11_vt_routine,
   l12_zk_ouatte, l12_zk_rer, l12_zk_revisions, l12_zk_pote, l12_zk_foot, l12_zk_5h, l12_zk_avent, l12_vb_ouatte, l12_vb_date, l12_vb_pecs, l12_vb_ete, l12_vb_avale, l12_vb_mamie, l12_vb_pot, l12_nc_valide, l12_nc_routine, l12_nc_seances, l12_nc_jour, l12_cy_whey, l12_cy_findemois, l12_cy_oubli, l12_cy_debutant, l12_ry_cereales, l12_ry_ventrevide, l12_ry_petitdej,
-  riz9000b];
+  riz9000b,
+  demoKit];

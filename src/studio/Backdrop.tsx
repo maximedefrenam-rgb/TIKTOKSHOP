@@ -5,6 +5,8 @@ import {BRAND} from '../brand';
 import {s2f} from '../lib/anim';
 import type {Scene} from '../types';
 import {EASE, STUDIO, mix, rgba} from './theme';
+import {framingsOf} from './framing';
+import {useKit} from './brandkit';
 
 /**
  * Décor graphique propre à chaque plan : il entre avec le plan, vit pendant le plan et repart avec lui.
@@ -17,13 +19,19 @@ const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const W = BRAND.video.width, H = BRAND.video.height;
 
 /** Choix du décor de chaque plan (jamais deux fois le même à la suite). */
-export const backdropsOf = (scenes: Scene[]): BackdropKind[] => {
-  const cyc = STUDIO.backdrop.cycle;
+export const backdropsOf = (scenes: Scene[], allowed: readonly BackdropKind[] = STUDIO.backdrop.cycle): BackdropKind[] => {
+  const cyc = allowed.length ? allowed : STUDIO.backdrop.cycle;
+  const fr = framingsOf(scenes);
   const out: BackdropKind[] = [];
   let n = 0;
   scenes.forEach((s, i) => {
-    let k: BackdropKind = (STUDIO.backdrop.forKind as Record<string, BackdropKind>)[s.kind] ?? cyc[n++ % cyc.length];
-    if (i > 0 && k === out[i - 1]) k = cyc[n++ % cyc.length];
+    const prev = out[i - 1];
+    // 1) décor imposé par le type de scène, 2) décor préféré du cadrage, 3) rotation — toujours parmi les décors autorisés
+    const forced = (STUDIO.backdrop.forKind as Record<string, BackdropKind>)[s.kind];
+    const prefs = (STUDIO.framing.kinds[fr[i]].backdrops as readonly string[]) as BackdropKind[];
+    const cands = [forced, ...prefs].filter((k): k is BackdropKind => !!k && cyc.includes(k) && k !== prev);
+    let k = cands[0] ?? cyc[n++ % cyc.length];
+    if (k === prev) k = cyc[n++ % cyc.length];
     out.push(k);
   });
   return out;
@@ -47,7 +55,8 @@ export const Backdrop: React.FC<{kind: BackdropKind; scene: Scene; f: number; ac
   const inE = EASE.out(clamp01((d + 2) / 14));
   const [fx, fy] = focus;
   const t = f / 30;
-  const deep = mix(BRAND.colors.bg, accent, 0.28);
+  const kit = useKit();
+  const deep = mix(kit.colors.background, accent, 0.28);
 
   switch (kind) {
     case 'disc': {
@@ -76,7 +85,7 @@ export const Backdrop: React.FC<{kind: BackdropKind; scene: Scene; f: number; ac
         <AbsoluteFill style={{overflow: 'hidden'}}>
           {[0, 1].map((row) => (
             <div key={row} style={{position: 'absolute', left: W / 2 + x * (row ? -0.7 : 1), top: fy - 120 + row * size * 0.92,
-              transform: 'translate(-50%, -50%)', whiteSpace: 'nowrap', fontFamily: BRAND.fonts.title, fontSize: size, lineHeight: 1,
+              transform: 'translate(-50%, -50%)', whiteSpace: 'nowrap', fontFamily: kit.font.display, fontSize: size, lineHeight: 1,
               textTransform: 'uppercase', letterSpacing: 4, color: row ? rgba(accent, 0.1) : 'transparent',
               WebkitTextStroke: row ? undefined : `4px ${rgba(accent, 0.55)}`, opacity: inE}}>
               {word}
@@ -118,7 +127,7 @@ export const Backdrop: React.FC<{kind: BackdropKind; scene: Scene; f: number; ac
       return (
         <AbsoluteFill style={{transform: `translateX(${(1 - q) * W}px)`}}>
           <AbsoluteFill style={{clipPath: `polygon(0% ${yL}%, 100% ${yR}%, 100% 100%, 0% 100%)`,
-            background: `linear-gradient(170deg, ${rgba(accent, 0.6)} 0%, ${deep} 55%, ${BRAND.colors.bg} 100%)`}} />
+            background: `linear-gradient(170deg, ${rgba(accent, 0.6)} 0%, ${deep} 55%, ${kit.colors.background} 100%)`}} />
           <div style={{position: 'absolute', left: -100, top: fy + 20, width: W + 200, height: 10, transform: `rotate(${-Math.atan2(560, W) * 180 / Math.PI}deg)`,
             background: `linear-gradient(90deg, transparent, ${mix(accent, '#FFFFFF', 0.5)}, transparent)`, boxShadow: `0 0 30px ${accent}`}} />
         </AbsoluteFill>

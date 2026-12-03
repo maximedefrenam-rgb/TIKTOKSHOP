@@ -16,6 +16,7 @@ import {AccentCtx, CameraCtx, HeroSrcCtx, SceneStyleCtx, StudioEngine, type Scen
 import {Hero, OWN_PRODUCT, heroCenter} from './Hero';
 import {Backdrop, backdropsOf, type BackdropKind} from './Backdrop';
 import {UsageProp} from './Props';
+import {KitCtx, resolveKit, useKit} from './brandkit';
 import {Shockwave, Flash} from './Fx';
 import {StageBack, StageFront, Depth} from './Stage';
 import {EASE, SPRINGS, STUDIO, mix, onAccent, rgba, type StudioTransition} from './theme';
@@ -61,13 +62,16 @@ const focusOf = (cfg: VideoConfig, s: Scene): [number, number] => [productCx(cfg
  * Modèle « studio » : mêmes configs que ShopVideo, réalisation plus travaillée
  * (caméra virtuelle, décor en profondeur, transitions variées, typographie animée, sound design).
  */
-export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
+export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: raw}) => {
+  // kit de marque : couleur principale, mascotte, etc. (sans kit = rendu par défaut)
+  const kit = React.useMemo(() => resolveKit(raw.brandKit, raw.accent), [raw]);
+  const cfg = React.useMemo<VideoConfig>(() => ({...raw, accent: kit.primary, character: kit.mascot ? raw.character : undefined}), [raw, kit]);
   const {durationInFrames} = useVideoConfig();
   const frame = useCurrentFrame();
   const T = STUDIO.transition.frames;
   const half = Math.floor(T / 2);
   const trans = React.useMemo(() => transitionsOf(cfg.scenes), [cfg]);
-  const backs = React.useMemo(() => backdropsOf(cfg.scenes), [cfg]);
+  const backs = React.useMemo(() => backdropsOf(cfg.scenes, kit.backdrops), [cfg, kit]);
   const cam = globalCam(cfg, frame);
   // le décor suit le produit de la scène en cours
   let cur = 0;
@@ -76,13 +80,14 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
   const sfx = React.useMemo(() => buildStudioSfx(cfg, trans), [cfg, trans]);
 
   return (
+    <KitCtx.Provider value={kit}>
     <StudioEngine.Provider value>
     <AccentCtx.Provider value={cfg.accent}>
     <HeroSrcCtx.Provider value={cfg.productImage}>
     <MotionBoost.Provider value={cfg.motion ?? 1}>
     <ProductLift.Provider value={cfg.priceTag ? 75 : 0}>
     <CameraCtx.Provider value={cam}>
-    <AbsoluteFill style={{backgroundColor: BRAND.colors.bg, overflow: 'hidden'}}>
+    <AbsoluteFill style={{backgroundColor: kit.colors.background, overflow: 'hidden'}}>
       <StageBack accent={cfg.accent} focusX={focusX} />
       <Shake cfg={cfg}>
         {cfg.scenes.map((scene, i) => {
@@ -117,6 +122,7 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: cfg}) => {
     </HeroSrcCtx.Provider>
     </AccentCtx.Provider>
     </StudioEngine.Provider>
+    </KitCtx.Provider>
   );
 };
 
@@ -228,6 +234,7 @@ const TransitionOverlays: React.FC<{cfg: VideoConfig; trans: StudioTransition[]}
 /** Pastille de prix : carte en relief, entrée avec rebond, reflet qui passe sur les temps forts. */
 const StudioPriceTag: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
   const frame = useCurrentFrame();
+  const kit = useKit();
   const tag = cfg.priceTag!;
   const hideIn = tag.hideIn ?? ['price', 'deal', 'cta', 'reviews', 'cutaway', 'photo', 'doses', 'compare'];
   let vis = 1;
@@ -249,8 +256,8 @@ const StudioPriceTag: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
       opacity: clamp01(p * 3), borderRadius: 20, padding: '6px 28px 8px', overflow: 'hidden', textAlign: 'center', whiteSpace: 'nowrap', maxWidth: 480,
       background: `linear-gradient(180deg, ${mix(cfg.accent, '#FFFFFF', 0.22)} 0%, ${cfg.accent} 55%, ${mix(cfg.accent, STUDIO.ink, 0.12)} 100%)`,
       boxShadow: `inset 0 2px 0 ${rgba('#FFFFFF', 0.45)}, 0 6px 0 ${mix(cfg.accent, STUDIO.ink, 0.55)}, 0 22px 50px rgba(0,0,0,0.6), 0 0 40px ${rgba(cfg.accent, 0.35)}`}}>
-      <div style={{fontFamily: BRAND.fonts.title, fontSize: Math.min(56, 410 / (tag.text.length * 0.5)), lineHeight: 1.04, color: ink, letterSpacing: 0.5}}>{tag.text}</div>
-      {tag.sub && <div style={{fontFamily: BRAND.fonts.body, fontWeight: 800, fontSize: Math.min(26, 410 / (tag.sub.length * 0.6)), lineHeight: 1.15, color: ink, opacity: 0.82, letterSpacing: 0.3}}>{tag.sub}</div>}
+      <div style={{fontFamily: kit.font.display, fontSize: Math.min(56, 410 / (tag.text.length * kit.width.display)), lineHeight: 1.04, color: ink, letterSpacing: 0.5}}>{tag.text}</div>
+      {tag.sub && <div style={{fontFamily: kit.font.body, fontWeight: 800, fontSize: Math.min(26, 410 / (tag.sub.length * 0.6)), lineHeight: 1.15, color: ink, opacity: 0.82, letterSpacing: 0.3}}>{tag.sub}</div>}
       {sh !== undefined && (
         <div style={{position: 'absolute', top: -20, bottom: -20, width: 90, left: `${-30 + EASE.inOut(sh) * 160}%`, transform: 'skewX(-20deg)',
           background: `linear-gradient(90deg, transparent, ${rgba('#FFFFFF', 0.6)}, transparent)`}} />

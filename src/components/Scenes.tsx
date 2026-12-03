@@ -7,6 +7,7 @@ import {Product, ProductLift} from './Product';
 import {BigText, Keywords} from './Keywords';
 import {StudioEngine} from '../studio/context';
 import {Sparks} from '../studio/Fx';
+import {useKit} from '../studio/brandkit';
 
 type P<K extends Scene['kind']> = {scene: Extract<Scene, {kind: K}>; cfg: VideoConfig; offset: number};
 
@@ -118,6 +119,7 @@ export const CutawayScene: React.FC<P<'cutaway'>> = ({scene, cfg, offset}) => {
   const openS = f >= oA ? sp(f, oA, {damping: 12, stiffness: 120, mass: 0.8}) : 0;
   const zoom = scene.style === 'zoom';
   const studio = React.useContext(StudioEngine);
+  const kit = useKit();
   const open = zoom ? 0 : openS;
   // emballage large (productScale < 1) : produit plus bas pour que le couvercle ne monte pas sur les textes
   // pas de pastille pendant la coupe : on annule la remontée, et l'emballage reste ≤ 0,95 pour que le couvercle ne monte pas sur la liste
@@ -137,11 +139,13 @@ export const CutawayScene: React.FC<P<'cutaway'>> = ({scene, cfg, offset}) => {
         if (f < a) return null;
         const p = sp(f, a);
         const slotY = 300 + i * (scene.items.length > 3 ? 125 : 140);
-        const y = (cy - h * 0.05) + (slotY - (cy - h * 0.05)) * p;
+        // studio : chaque libellé apparaît À SA PLACE (il monte d'un masque) au lieu de traverser les autres
+        const y = studio ? slotY + (1 - Math.min(1, p)) * 46 : (cy - h * 0.05) + (slotY - (cy - h * 0.05)) * p;
         return (
-          <div key={i} style={{position: 'absolute', left: SAFE_CX, top: y, width: SAFE_W, transform: `translate(-50%, -50%) scale(${0.3 + 0.7 * p})`,
+          <div key={i} style={{position: 'absolute', left: SAFE_CX, top: y, width: SAFE_W,
+            transform: studio ? `translate(-50%, -50%) scale(${0.92 + 0.08 * p})` : `translate(-50%, -50%) scale(${0.3 + 0.7 * p})`,
             display: 'flex', alignItems: 'baseline', justifyContent: 'center', gap: 22, opacity: Math.min(1, p * 2)}}>
-            <span style={{fontFamily: BRAND.fonts.title, fontSize: labelSize(it), color: cfg.accent, whiteSpace: 'nowrap',
+            <span style={{fontFamily: studio ? kit.font.display : BRAND.fonts.title, fontSize: studio ? labelSize(it) * 0.5 / kit.width.display : labelSize(it), color: cfg.accent, whiteSpace: 'nowrap',
               WebkitTextStroke: '6px #0B0B0F', paintOrder: 'stroke fill', textShadow: `0 6px 24px rgba(0,0,0,0.8), 0 0 30px ${cfg.accent}55`}}>{it.label}</span>
             {it.sub && <span style={{fontFamily: BRAND.fonts.body, fontWeight: 700, fontSize: 40, color: BRAND.colors.text, whiteSpace: 'nowrap', textShadow: '0 0 6px #000, 0 2px 10px #000'}}>{it.sub}</span>}
           </div>
@@ -220,22 +224,30 @@ export const CtaScene: React.FC<P<'cta'>> = ({scene, cfg, offset}) => {
   // deux petites relances de la flèche (pas de boucle)
   const lift = React.useContext(ProductLift);
   const nudge = [aA + 24, aA + 48].reduce((acc, n) => acc + (f >= n ? Math.sin(Math.min(1, (f - n) / 10) * Math.PI) * 26 : 0), 0);
+  // studio : bouton d'action réglé par le kit de marque (couleur, libellé, icône, style plein / contour)
+  const studio = React.useContext(StudioEngine);
+  const kit = useKit();
+  const ctaColor = studio ? kit.cta.color : BRAND.colors.cart;
+  const outline = studio && kit.cta.style === 'outline';
+  const label = scene.text ?? (studio ? kit.cta.label : 'PANIER ORANGE');
+  const showIcon = !studio || kit.cta.icon;
   return (
     <AbsoluteFill>
       <Product offset={offset} src={cfg.productImage} scale={cfg.productScale ?? 1} height={720} cx={productCx(cfg, scene)} cy={1110 + lift} enterAt={f0} enter="slam" sweeps={[f0 + 8]} seed="cta" />
       <div style={{position: 'absolute', left: SAFE_CX, top: 330, transform: `translate(-50%, -50%) scale(${pT})`, display: 'flex',
-        alignItems: 'center', gap: 26, background: BRAND.colors.cart, padding: '18px 44px 18px 34px', borderRadius: 28,
-        boxShadow: `0 16px 60px ${BRAND.colors.cart}77`}}>
-        <Cart size={110} />
-        <span style={{fontFamily: BRAND.fonts.title, fontSize: 112, color: '#fff', lineHeight: 1.1, whiteSpace: 'nowrap'}}>
-          {scene.text ?? 'PANIER ORANGE'}
+        alignItems: 'center', gap: 26, background: outline ? 'rgba(0,0,0,0.35)' : ctaColor, padding: '18px 44px 18px 34px', borderRadius: 28,
+        border: outline ? `6px solid ${ctaColor}` : undefined,
+        boxShadow: `0 16px 60px ${ctaColor}77`}}>
+        {showIcon && <Cart size={110} />}
+        <span style={{fontFamily: studio ? kit.font.display : BRAND.fonts.title, fontSize: Math.min(112, (studio ? 750 / kit.width.display : 1500) / Math.max(8, label.length) * (showIcon ? 1 : 1.15)), color: '#fff', lineHeight: 1.1, whiteSpace: 'nowrap'}}>
+          {label}
         </span>
       </div>
       {/* flèche vers le lien produit (en bas à gauche, au-dessus de la légende) */}
       <svg width="260" height="260" viewBox="0 0 100 100" style={{position: 'absolute', left: cfg.character ? 330 : 90, top: SAFE_BOTTOM_Y - 230,
         transform: `translate(${-nudge * 0.5}px, ${nudge}px) scale(${pA})`, opacity: Math.min(1, pA * 2), transformOrigin: '30% 70%'}}>
-        <path d="M80 10 C 70 50, 45 70, 18 80" stroke={BRAND.colors.cart} strokeWidth="9" fill="none" strokeLinecap="round" />
-        <path d="M14 58 L 16 83 L 40 86" stroke={BRAND.colors.cart} strokeWidth="9" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M80 10 C 70 50, 45 70, 18 80" stroke={ctaColor} strokeWidth="9" fill="none" strokeLinecap="round" />
+        <path d="M14 58 L 16 83 L 40 86" stroke={ctaColor} strokeWidth="9" fill="none" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
       <Keywords keywords={scene.keywords ?? []} sceneTo={scene.to} offset={offset} accent={cfg.accent} defaultY={520} />
     </AbsoluteFill>

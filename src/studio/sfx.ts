@@ -37,7 +37,7 @@ export const buildStudioSfx = (cfg: VideoConfig, trans: StudioTransition[]): Sfx
     if (s.kind === 'deal') extra.push({name: 'shimmer', at: s.newAt + 0.45, volume: 0.36});
     if (s.kind === 'price') extra.push({name: 'shimmer', at: s.resultAt + 0.4, volume: 0.34});
     // appel à l'action : le panier monte, le produit tombe dedans
-    if (s.kind === 'cta') {
+    if (s.kind === 'cta' && (cfg.brandKit?.cta?.style ?? 'cart') === 'cart') {
       const a = s.arrowAt ?? s.from + 0.3;
       extra.push({name: 'swoosh', at: Math.max(s.from, a - 0.3), volume: 0.34}, {name: 'impact', at: a + 0.25, volume: 0.38});
     }

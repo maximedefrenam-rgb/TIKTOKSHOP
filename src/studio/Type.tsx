@@ -6,13 +6,15 @@ import {s2f, resolveColor} from '../lib/anim';
 import type {Keyword} from '../types';
 import {EASE, SPRINGS, STUDIO, mix, onAccent, rgba} from './theme';
 import {AccentCtx, SceneStyleCtx} from './context';
+import {useKit} from './brandkit';
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const fps = BRAND.video.fps;
 
 /** Taille d'une ligne pour qu'elle tienne dans la zone de sécurité (chaque ligne est calée séparément : « texte empilé »). */
-export const lineSize = (line: string, size: number, small = false, extra = 0) => {
-  const w = small ? 0.6 : STUDIO.type.charWidth;
+export const lineSize = (line: string, size: number, small = false, extra = 0, widths?: {display: number; body: number}) => {
+  // largeur par caractère de la police du kit (Anton par défaut : 0,5) ; petits textes en police de texte
+  const w = small ? (widths ? Math.max(0.6, widths.body) : 0.6) : widths?.display ?? STUDIO.type.charWidth;
   return Math.min(size, SAFE_W / ((Math.max(1, line.length) + extra) * w));
 };
 
@@ -40,6 +42,7 @@ type TextProps = {
 export const StudioText: React.FC<TextProps> = ({text, size, color, y, progress, small, rotate = 0, live, exit = 0, highlight}) => {
   const {align} = React.useContext(SceneStyleCtx);
   const accent = React.useContext(AccentCtx);
+  const kit = useKit();
   const T = STUDIO.type;
   const speed = STUDIO.motion.speed;
   // un chiffre et son unité restent ensemble (« 0,28 € », « 100 MG », « -32 % ») : espace insécable
@@ -85,9 +88,9 @@ export const StudioText: React.FC<TextProps> = ({text, size, color, y, progress,
         const words = line.split(' ').filter(Boolean);
         const hasHi = words.some((_, k) => wi + k === hiAt);
         const heroAbove = li > 0 && hiAt >= 0 && hiAt < wi;
-        const fs = lineSize(line, heroAbove ? size * 0.62 : size, small, hasHi ? 1.2 : 0);
+        const fs = lineSize(line, heroAbove ? size * 0.62 : size, small, hasHi ? 1.2 : 0, kit.width);
         // deux tons : la première ligne garde la couleur, la suite passe en blanc
-        const lineColor = !small && li > 0 && color !== BRAND.colors.text ? BRAND.colors.text : color;
+        const lineColor = !small && li > 0 && color !== kit.colors.text ? kit.colors.secondary : color;
         return (
           <div key={li} style={{lineHeight: small ? 1.15 : T.display.leading, fontSize: fs, whiteSpace: 'nowrap'}}>
             {words.map((w, k) => {
@@ -100,14 +103,14 @@ export const StudioText: React.FC<TextProps> = ({text, size, color, y, progress,
               const word = small ? (
                 <span style={{
                   display: 'inline-block', transform: `translateY(${(1 - Math.min(1, p)) * 40 - exit * 40}%)`, opacity: clamp01(p * 2) * (1 - exit),
-                  fontFamily: BRAND.fonts.body, fontWeight: T.caption.weight, letterSpacing: `${T.caption.tracking}px`,
+                  fontFamily: kit.font.body, fontWeight: T.caption.weight, letterSpacing: `${T.caption.tracking}px`,
                   color: rgba('#FFFFFF', 0.92), textShadow: '0 2px 12px rgba(0,0,0,0.85)',
                 }}>{w}</span>
               ) : (
                 <span style={{
                   display: 'inline-block', position: 'relative',
                   transform: `perspective(700px) translateY(${ty}%) rotateX(${(1 - Math.min(1, p)) * -70 + exit * 50}deg)`, transformOrigin: '50% 100%', opacity: clamp01(p * 2.2) * (1 - exit * 0.6),
-                  fontFamily: BRAND.fonts.title, textTransform: 'uppercase', letterSpacing: `${T.display.tracking}px`,
+                  fontFamily: kit.font.display, textTransform: 'uppercase', letterSpacing: `${T.display.tracking}px`,
                   color: isHi ? onAccent(accent) : lineColor,
                   padding: isHi ? T.highlight.pad : undefined,
                   WebkitTextStroke: isHi ? undefined : `${T.display.stroke}px ${STUDIO.ink}`, paintOrder: 'stroke fill',
@@ -146,28 +149,39 @@ export const StudioKeywords: React.FC<{keywords: Keyword[]; sceneTo: number; off
   keywords, sceneTo, offset, accent, defaultY,
 }) => {
   const frame = useCurrentFrame() + offset;
+  const kit = useKit();
+  // calendrier : un titre qui en remplace un autre n'entre qu'une fois le précédent complètement sorti
+  // (le précédent reste au moins 12 images, sa sortie dure 7 images) → jamais deux titres superposés
+  const outF = 7, minShow = 12;
+  const sched = React.useMemo(() => {
+    const st = keywords.map((k) => ({a: s2f(k.at), u: 0}));
+    keywords.forEach((k, i) => {
+      const j = keywords.findIndex((o, n) => n > i && (!o.stack || !k.stack));
+      if (k.stack && (j < 0 || keywords[j].stack)) { st[i].u = s2f(k.until ?? sceneTo); return; }
+      if (j < 0) { st[i].u = s2f(k.until ?? sceneTo); return; }
+      st[i].u = k.until !== undefined ? s2f(k.until) : Math.max(st[i].a + minShow, s2f(keywords[j].at) - outF);
+      st[j].a = Math.max(st[j].a, st[i].u + outF);
+    });
+    return st;
+  }, [keywords, sceneTo]);
   let stackIdx = 0;
   return (
     <>
       {keywords.map((k, i) => {
         const size = k.size ?? (k.small ? 54 : 150);
-        const next = keywords.slice(i + 1).find((o) => !o.stack || !k.stack);
-        const until = k.until ?? (k.stack ? sceneTo : next ? next.at : sceneTo);
         let y = k.y ?? defaultY;
         if (k.stack && k.y === undefined) {
           const first = k.text.split('\n')[0];
-          y = defaultY + stackIdx * lineSize(first, size, k.small) * 1.05;
+          y = defaultY + stackIdx * lineSize(first, size, k.small, 0, kit.width) * 1.05;
           stackIdx++;
         }
-        const a = s2f(k.at);
-        const u = s2f(until);
-        const outF = 7;
+        const {a, u} = sched[i];
         if (frame < a || frame > u + outF) return null;
         const exit = frame > u ? EASE.in(clamp01((frame - u) / outF)) : 0;
         return (
           <StudioText
             key={i} text={k.text} size={size} small={k.small} y={y}
-            color={resolveColor(k.color ?? 'white', accent)}
+            color={!k.color || k.color === 'white' ? kit.colors.text : resolveColor(k.color, accent)}
             progress={1}
             live={k.instant ? 10_000 : frame - a}
             exit={exit}

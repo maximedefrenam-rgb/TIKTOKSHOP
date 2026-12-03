@@ -4,6 +4,7 @@ import {s2f} from '../lib/anim';
 import type {Scene, VideoConfig} from '../types';
 import type {Cam} from './context';
 import {EASE, STUDIO, type ShotName, type StudioTransition} from './theme';
+import {framingsOf} from './framing';
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const lerp = (a: readonly number[], p: number) => a[0] + (a[1] - a[0]) * p;
@@ -14,6 +15,9 @@ export const shotOf = (scenes: Scene[], i: number): ShotName => {
   const k = scenes[i].kind;
   if (i === 0 || k === 'hook') return STUDIO.camera.hookShot;
   if (k === 'cta') return STUDIO.camera.ctaShot;
+  // le cadrage du plan impose son mouvement (gros plan = poussée, plan large = recul, typo = travelling)
+  const fr = STUDIO.framing.kinds[framingsOf(scenes)[i]].shot as ShotName | '';
+  if (fr) return fr;
   const n = scenes.slice(0, i).filter((s) => s.kind !== 'hook' && s.kind !== 'cta').length;
   const cyc = STUDIO.camera.cycle;
   return cyc[n % cyc.length];

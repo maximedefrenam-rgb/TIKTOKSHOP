@@ -53,10 +53,20 @@ export const STUDIO = {
     blur: 14,
   },
 
+  /** cadrages (framing.ts) : taille / décalage du produit, mouvement de caméra et décors préférés */
+  framing: {
+    kinds: {
+      close: {hero: 1.16, dx: 0, dy: 40, shot: 'pushIn', backdrops: ['disc', 'rays']},
+      wide: {hero: 0.86, dx: 0, dy: -10, shot: 'pullOut', backdrops: ['slab', 'split']},
+      type: {hero: 0.84, dx: 40, dy: 30, shot: 'truckL', backdrops: ['bigword', 'slab']},
+      medium: {hero: 1, dx: 0, dy: 0, shot: '', backdrops: [] as string[]},
+    },
+  },
+
   /** décor graphique propre à chaque plan (Backdrop.tsx) */
   backdrop: {
     cycle: ['bigword', 'slab', 'rays', 'split', 'disc'] as const,
-    forKind: {hook: 'disc', cta: 'rays', deal: 'slab', price: 'slab'},
+    forKind: {hook: 'disc', cta: 'rays', deal: 'slab', price: 'slab', cutaway: 'rays'},
   },
 
   /** typographie */

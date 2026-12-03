@@ -69,21 +69,21 @@ export const Flash: React.FC<{f: number; at: number; color: string; power?: numb
 
 /** Panier TikTok Shop (orange de la plateforme, identique pour toutes les marques) — arrière (dossier) et avant (panier). */
 export const CART = {w: 440, h: 300};
-export const CartBack: React.FC<{x: number; y: number; s: number}> = ({x, y, s}) => (
+export const CartBack: React.FC<{x: number; y: number; s: number; color?: string}> = ({x, y, s, color = BRAND.colors.cart}) => (
   <svg width={CART.w} height={CART.h + 120} viewBox={`0 0 ${CART.w} ${CART.h + 120}`}
     style={{position: 'absolute', left: x - CART.w / 2, top: y - 120, transform: `scale(${s})`, transformOrigin: '50% 100%', overflow: 'visible'}}>
     <path d="M 20 40 L 70 40 L 95 120" stroke={OUT} strokeWidth={26} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-    <path d="M 20 40 L 70 40 L 95 120" stroke={BRAND.colors.cart} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-    <path d="M 95 120 L 420 120 L 380 300 L 140 300 Z" fill={mix(BRAND.colors.cart, OUT, 0.55)} stroke={OUT} strokeWidth={8} />
+    <path d="M 20 40 L 70 40 L 95 120" stroke={color} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 95 120 L 420 120 L 380 300 L 140 300 Z" fill={mix(color, OUT, 0.55)} stroke={OUT} strokeWidth={8} />
   </svg>
 );
-export const CartFront: React.FC<{x: number; y: number; s: number}> = ({x, y, s}) => (
+export const CartFront: React.FC<{x: number; y: number; s: number; color?: string}> = ({x, y, s, color = BRAND.colors.cart}) => (
   <svg width={CART.w} height={CART.h + 200} viewBox={`0 0 ${CART.w} ${CART.h + 200}`}
     style={{position: 'absolute', left: x - CART.w / 2, top: y - 120, transform: `scale(${s})`, transformOrigin: `50% ${(CART.h + 120) / (CART.h + 200) * 100}%`, overflow: 'visible'}}>
     <defs>
       <linearGradient id="cartg" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stopColor={mix(BRAND.colors.cart, '#FFFFFF', 0.25)} />
-        <stop offset="1" stopColor={BRAND.colors.cart} />
+        <stop offset="0" stopColor={mix(color, '#FFFFFF', 0.25)} />
+        <stop offset="1" stopColor={color} />
       </linearGradient>
     </defs>
     <path d="M 95 170 L 420 170 L 380 300 L 140 300 Z" fill="url(#cartg)" stroke={OUT} strokeWidth={8} strokeLinejoin="round" />

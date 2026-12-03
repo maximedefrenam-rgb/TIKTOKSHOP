@@ -8,6 +8,7 @@ import {BigText, Keywords} from './Keywords';
 import {productCx} from './Scenes';
 import {StudioEngine} from '../studio/context';
 import {Sparks, Flash} from '../studio/Fx';
+import {useKit} from '../studio/brandkit';
 
 type P<K extends Scene['kind']> = {scene: Extract<Scene, {kind: K}>; cfg: VideoConfig; offset: number};
 const useAbs = (offset: number) => useCurrentFrame() + offset;
@@ -239,11 +240,13 @@ export const DealScene: React.FC<P<'deal'>> = ({scene, cfg, offset}) => {
   const pN = f >= Nw ? sp(f, Nw) : 0;
   const s = cfg.productScale ?? 1;
   const studio = React.useContext(StudioEngine);
+  const kit = useKit();
+  const titleFont = studio ? kit.font.display : BRAND.fonts.title;
   return (
     <AbsoluteFill>
       <Product offset={offset} src={cfg.productImage} height={560} scale={s} cx={productCx(cfg, scene)} cy={1320} enterAt={s2f(scene.from)} seed="deal" sweeps={[Nw + 2]} />
       <div style={{position: 'absolute', left: SAFE_CX, top: 250, transform: `translate(-50%, -50%) scale(${pB}) rotate(${(1 - pB) * -8}deg)`,
-        background: '#FFFFFF', color: OUT, fontFamily: BRAND.fonts.title, fontSize: 104, lineHeight: 1.12, padding: '4px 40px', borderRadius: 18,
+        background: '#FFFFFF', color: OUT, fontFamily: titleFont, fontSize: 104, lineHeight: 1.12, padding: '4px 40px', borderRadius: 18,
         boxShadow: `0 14px 50px ${cfg.accent}66`, whiteSpace: 'nowrap'}}>{scene.badge}</div>
       <div style={{opacity: 1 - strike * 0.5}}>
         <BigText text={euro(scene.oldPrice)} size={150} color={BRAND.colors.text} y={430} progress={sp(f, s2f(scene.from) + 2)} />
@@ -252,7 +255,7 @@ export const DealScene: React.FC<P<'deal'>> = ({scene, cfg, offset}) => {
         transform: 'translate(-50%, -50%) rotate(-7deg)', boxShadow: `0 0 30px ${BRAND.colors.alert}`}} />
       <div style={{position: 'absolute', left: 800, top: 430, transform: `translate(-50%, -50%) scale(${1.9 - 0.9 * stamp}) rotate(12deg)`, opacity: stamp, whiteSpace: 'nowrap',
         border: `8px solid ${BRAND.colors.alert}`, color: BRAND.colors.alert, background: '#0B0B0Fcc', borderRadius: 16, padding: '0 20px',
-        fontFamily: BRAND.fonts.title, fontSize: 76, lineHeight: 1.15}}>{scene.discount}</div>
+        fontFamily: titleFont, fontSize: 76, lineHeight: 1.15}}>{scene.discount}</div>
       {/* studio : le prix descend en compteur depuis l'ancien prix, éclats + éclair quand il tombe */}
       <BigText text={euro(studio && f >= Nw ? easeOut(f, Nw, Nw + 16, scene.oldPrice, scene.newPrice) : scene.newPrice)} size={250} color={cfg.accent} y={640} progress={pN} />
       {studio && <Sparks f={f} at={Nw + 14} x={SAFE_CX} y={640} color={cfg.accent} />}

@@ -1,3 +1,5 @@
+import type {BrandKitInput} from './studio/brandkit';
+
 export type Word = {word: string; start: number; end: number};
 export type Timings = {words: Word[]; durationSec: number};
 
@@ -144,4 +146,6 @@ export type VideoConfig = {
   priceTag?: {text: string; sub?: string; hideIn?: Scene['kind'][]};
   /** le présentateur (absent = vidéo sans personnage) */
   character?: CharacterConfig;
+  /** moteur studio : kit de marque (couleurs, polices, fond, mascotte, bouton d'action) — src/studio/brandkit.ts */
+  brandKit?: BrandKitInput;
 };

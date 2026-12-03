@@ -197,6 +197,15 @@ et les bruitages ; il réutilise le même fichier voix que la version d'origine.
 - **Illustrations d'usage** (`Props.tsx`, bibliothèque réutilisable) : `illustration: 'shaker' | 'bowl' | 'capsules' | 'glass'`
   sur n'importe quelle scène → objet dessiné (style du présentateur, couleurs de l'accent) à côté du produit, qui se range
   à droite ; à utiliser quand la voix évoque l'usage (« dans ton shaker de whey ») et que la fiche n'a pas de photo d'usage.
+- **Finition (03/12, v2)** : un titre qui en remplace un autre n'entre qu'une fois le précédent sorti (aucun texte superposé) ;
+  libellés de la coupe qui apparaissent à leur place (ils ne traversent plus les autres) ; contrôle image par image de
+  chaque coupe avant livraison (18 images autour de chaque transition).
+- **Cadrages** (`framing.ts`, réglages `STUDIO.framing`) : gros plan produit / plan large / plan typographique / plan moyen,
+  jamais deux fois le même à la suite ; chacun pilote la taille du produit, le mouvement de caméra et le décor.
+- **Kit de marque** (`brandkit.ts`, `config.brandKit`, optionnel) : couleurs principale / secondaire / fond / texte, polices
+  (anton, bebas, oswald, playfair, montserrat, poppins, inter, dmsans — tailles recalées selon la largeur de chaque police),
+  fond (stage / gradient / flat), mascotte on/off, bouton d'action (cart / pill / outline, couleur, libellé, icône), décors
+  autorisés. Sans kit = rendu par défaut du compte. Démo interne (ne jamais publier) : `videos/demo-kit/`.
 - **Son** (`sfx.ts`, `scripts/gen_sfx_studio.py`) : un son par type de transition (whoosh, swoosh, shimmer, shutter,
   sub), « blip » doux sur les mots, basse sous l'accroche ; volumes dans la fourchette du mixage.
 

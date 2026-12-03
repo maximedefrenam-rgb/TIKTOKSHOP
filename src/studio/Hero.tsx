@@ -7,7 +7,9 @@ import {productCx} from '../components/Scenes';
 import type {Scene, VideoConfig} from '../types';
 import {beatsOf, kickCurve, transitionsOf, W, H} from './rig';
 import {EASE} from './theme';
+import {framingsOf} from './framing';
 import {CartBack, CartFront, bounce} from './Fx';
+import {useKit, type Kit} from './brandkit';
 import {STUDIO} from './theme';
 
 /**
@@ -57,7 +59,7 @@ const basePose = (cfg: VideoConfig, i: number, f: number, lift: number): Pose =>
 };
 
 /** Pose animée d'une scène : base + élans sur les temps forts (alternés gauche / droite, ils restent acquis). */
-const livePose = (cfg: VideoConfig, i: number, f: number, lift: number): Pose => {
+const livePose = (cfg: VideoConfig, i: number, f: number, lift: number, cart = true): Pose => {
   const p = basePose(cfg, i, f, lift);
   const sc = cfg.scenes[i];
   // chaque plan a sa propre inclinaison de départ (composition moins frontale)
@@ -77,8 +79,11 @@ const livePose = (cfg: VideoConfig, i: number, f: number, lift: number): Pose =>
     prevX = tx; prevR = tr;
     pulse += kickCurve(f - bf) / STUDIO.camera.kick.scale;
   });
+  // cadrage du plan : gros plan / plan large / plan typographique
+  const fr = STUDIO.framing.kinds[framingsOf(cfg.scenes)[i]];
+  p.s *= fr.hero; dx += fr.dx; p.cy += fr.dy;
   // plan avec illustration d'usage : le produit se range à droite pour lui laisser la place
-  if (sc.illustration) { dx += 90; p.s *= 0.72; p.cy -= 40; }
+  if (sc.illustration) { dx += 90; p.s *= 0.84; p.cy -= 40; }
   // moment prix : le produit saute de joie quand le prix tombe
   const money = sc.kind === 'deal' ? s2f(sc.newAt) + 14 : sc.kind === 'price' ? s2f(sc.resultAt) + 12 : -1;
   let dy = 0;
@@ -89,7 +94,7 @@ const livePose = (cfg: VideoConfig, i: number, f: number, lift: number): Pose =>
   }
   let pose: Pose = {...p, cx: p.cx + dx, cy: p.cy + dy, r, s: p.s * (1 + 0.035 * pulse)};
   // appel à l'action : le produit plonge dans le panier TikTok Shop
-  if (sc.kind === 'cta') {
+  if (sc.kind === 'cta' && cart) {
     const c = cartOf(cfg, i, lift);
     const q = f >= c.drop ? spring({frame: f - c.drop, fps: 30, config: {damping: 12, stiffness: 120, mass: 0.8}}) : 0;
     const k = Math.min(q, 1.05);
@@ -155,16 +160,18 @@ const mixPose = (a: Pose, b: Pose, q: number): Pose => ({
 export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
   const f = useCurrentFrame();
   const lift = React.useContext(ProductLift);
+  const kit = useKit();
+  const useCart = kit.cta.style === 'cart';
   const sc = cfg.scenes;
   let i = 0;
   sc.forEach((s, k) => { if (s2f(s.from) <= f) i = k; });
 
   // passage d'une pose à l'autre : démarre juste avant la coupe, ressort souple avec léger dépassement
-  let pose = livePose(cfg, i, f, lift);
+  let pose = livePose(cfg, i, f, lift, useCart);
   if (i > 0) {
     const b = s2f(sc[i].from) - 4;
     const q = spring({frame: f - b, fps: 30, config: {damping: 13, stiffness: 120, mass: 0.85}});
-    pose = mixPose(livePose(cfg, i - 1, f, lift), pose, q);
+    pose = mixPose(livePose(cfg, i - 1, f, lift, useCart), pose, q);
   }
   // le produit qui arrive au bord d'une scène « à produit propre » s'efface en douceur
   const own = (k: number) => OWN_PRODUCT.includes(sc[k].kind);
@@ -182,13 +189,13 @@ export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
   // panier TikTok Shop (appel à l'action) : il monte, le produit tombe dedans, il rebondit
   const ci = sc.findIndex((s) => s.kind === 'cta');
   const cartNode = (layer: 'back' | 'front') => {
-    if (ci < 0 || i !== ci) return null;
+    if (ci < 0 || i !== ci || !useCart) return null;
     const c = cartOf(cfg, ci, lift);
     const up = bounce(f, c.show);
     const squash = f >= c.land ? 1 - 0.12 * Math.sin(Math.min(1, (f - c.land) / 10) * Math.PI) * Math.exp(-(f - c.land) / 14) : 1;
     const y = c.y + (1 - Math.min(1, up)) * 700;
     const sc_ = 1.2 * Math.min(1.1, up) * squash;
-    return layer === 'back' ? <CartBack x={c.x} y={y} s={sc_} /> : <CartFront x={c.x} y={y} s={sc_} />;
+    return layer === 'back' ? <CartBack x={c.x} y={y} s={sc_} color={kit.cta.color} /> : <CartFront x={c.x} y={y} s={sc_} color={kit.cta.color} />;
   };
   return (
     <>
