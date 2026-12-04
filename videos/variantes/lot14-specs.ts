@@ -101,6 +101,11 @@ const LH_CUT = cut([['BIOTINE', undefined, 'biotine'], ['VITAMINE B6', undefined
 const LH_CLAIM = big('LA BIOTINE ET LE ZINC CONTRIBUENT\nAU MAINTIEN DE CHEVEUX NORMAUX', 90);
 const LH_AVIS = (wR = 'quatre', wS = 'deux') => avis(4.6, 229, 2684, wR, wS);
 const LH_N1 = big('N°1 DES VENTES\nEN FRANCE', 170, {}, SELON('selon', 620, 'selon la marque · visuel de la fiche'));
+const LH_FICHE = big('POUSSE ACCÉLÉRÉE ET\nFORTIFICATION DES CHEVEUX', 110, {}, SELON('selon', 640, 'selon la marque · fiche produit'));
+const LH_PRELE = big('PRÊLE : CROISSANCE ET\nRENFORCEMENT DES CHEVEUX', 110, {}, SELON('selon', 640, 'selon la marque · fiche produit'));
+const LH_ETUDE = (w1: string, w2: string) => cmp('ÉTUDE DE LA MARQUE · 84 JOURS', [
+  ['Longueur : amélioration constatée', 97, '97 %', true, w1], ['Fortification : amélioration constatée', 90, '90 %', true, w2]]);
+const LH_FOURCHES = (w1: string) => cmp('ÉTUDE DE LA MARQUE · 84 JOURS', [['Fourches (constaté chez 90 % des utilisatrices)', 37, '-37 %', true, w1]]);
 
 /* ------------------------------------------------------------------ autobronzant Vitavea (mentions mot pour mot) */
 const HALE = (wSans = 'sans'): SceneFn => (a, t0) => ({kind: 'benefit', keywords: [
@@ -126,9 +131,9 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   /* ============================== LASHILÉ GOOD HAIR ×5 */
   'lh-meuf': {p: 'lh', jacket: 0, blocks: [
     B("[shouting] Nan mais allô, t'as toujours pas de cadeau pour ta meuf qui parle de ses cheveux H24 ?!", hook('LE CADEAU\nDE TA MEUF ?! 🎁', 180)),
-    B('[excited] Les gummies Good Hair de Lashilé, soixante bonbons véganes,', two('GOOD HAIR', '60 GUMMIES 🍬', 'soixante', 190, 160)),
+    B('[excited] Les gummies Good Hair de Lashilé, pousse accélérée et fortification des cheveux, selon la marque,', LH_FICHE),
     B('[enthusiastic] avec biotine, vitamine B6, prêle et zinc,', LH_CUT),
-    B('[serious] la biotine et le zinc contribuent au maintien de cheveux normaux,', LH_CLAIM),
+    B("[amazed] dans leur étude sur quatre-vingt-quatre jours, quatre-vingt-dix-sept pour cent constatent une amélioration de la longueur, et quatre-vingt-dix pour cent de la fortification,", LH_ETUDE('quatre-vingt-dix-sept', 'quatre-vingt-dix')),
     B('[excited] quatre virgule six étoiles, plus de deux mille cinq cents vendues,', LH_AVIS()),
     B(CTA_SAY, cta([['PRIX DU MOMENT 👉', 'panier']], WARN_COMP)),
   ]},
@@ -136,31 +141,31 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B("[shouting] Ouatte-de-fuck, des bonbons pour tes cheveux, c'est quoi ce délire ?!", hook('DES BONBONS POUR\nTES CHEVEUX ?! 🍬', 150)),
     B("[laughs] Ouais frérot, Good Hair de Lashilé, des gummies véganes,", two('GOOD HAIR', 'GUMMIES VÉGANES', 'véganes', 190, 130)),
     B('[enthusiastic] biotine, vitamine B6, prêle et zinc dans chaque bonbon,', LH_CUT),
-    B('[serious] la biotine et le zinc contribuent au maintien de cheveux normaux,', LH_CLAIM),
-    B("[excited] et selon la marque, c'est numéro un des ventes en France,", LH_N1),
+    B('[serious] la prêle, pour favoriser la croissance des cheveux et leur renforcement, selon la marque,', LH_PRELE),
+    B("[excited] et toujours selon la marque, c'est numéro un des ventes en France,", LH_N1),
     B("[shouting] touche le panier orange, et garde cette vidéo pour tes cadeaux !", cta([['GARDE CETTE VIDÉO 📌', 'garde']], WARN_COMP)),
   ]},
   'lh-soeur': {p: 'lh', jacket: 2, blocks: [
     B("[sarcastic] POV, ta sœur a déjà tous les masques capillaires de la terre,", hook('POV : TA SŒUR\nA DÉJÀ TOUT 🙄', 170)),
     B("[mischievously] offre-lui un truc qu'elle a pas, les gummies Good Hair de Lashilé,", two("UN TRUC QU'ELLE", "N'A PAS 😏", 'Good', 150, 180)),
+    B("[amazed] dans l'étude de la marque, moins trente-sept pour cent de fourches, constaté chez quatre-vingt-dix pour cent des utilisatrices,", LH_FOURCHES('moins')),
     B('[enthusiastic] biotine, vitamine B6, prêle et zinc,', LH_CUT),
     B('[serious] la biotine et le zinc contribuent au maintien de cheveux normaux,', LH_CLAIM),
-    B('[excited] soixante gummies, boutique officielle, quatre virgule six étoiles,', late(LH_AVIS('quatre', 'quatre'), 'quatre')),
     B(CTA_SAY, cta([['PRIX DU MOMENT 👉', 'panier']], WARN_COMP)),
   ]},
   'lh-budget': {p: 'lh', jacket: 0, blocks: [
-    B('[shouting] Une idée cadeau de Noël à moins de vingt-cinq balles qui a l\'air bien plus chère ?!', hook('UN CADEAU À\nMOINS DE 25 € ?! 🎁', 160)),
-    B('[excited] Les gummies Good Hair de Lashilé, le pot rose qui fait plaisir,', two('GOOD HAIR', 'LASHILÉ ✨', 'Lashilé', 190, 160)),
+    B("[shouting] Une idée cadeau de Noël à moins de vingt-cinq balles qui a l'air bien plus chère ?!", hook('UN CADEAU À\nMOINS DE 25 € ?! 🎁', 160)),
+    B('[excited] Les gummies Good Hair de Lashilé, pousse accélérée et fortification des cheveux, selon la marque,', LH_FICHE),
     B("[enthusiastic] des bonbons véganes, avec biotine, vitamine B6, prêle et zinc,", LH_CUT),
-    B('[serious] la biotine et le zinc contribuent au maintien de cheveux normaux,', LH_CLAIM),
-    B('[excited] plus de deux mille cinq cents vendues, quatre virgule six étoiles,', LH_AVIS('quatre', 'deux')),
+    B('[amazed] plus de deux mille cinq cents vendues, quatre virgule six étoiles,', LH_AVIS('quatre', 'deux')),
+    B("[excited] et selon la marque, c'est numéro un des ventes en France,", LH_N1),
     B(CTA_SAY, cta([['PRIX DU MOMENT 👉', 'panier']], WARN_COMP)),
   ]},
   'lh-mere': {p: 'lh', jacket: 1, blocks: [
     B('[shouting] Tu cherches encore le cadeau de Noël de ta mère ?!', hook('LE CADEAU\nDE TA MÈRE ?! 🎄', 190)),
     B("[mischievously] Cette année, oublie le parfum, offre-lui Good Hair de Lashilé,", two('OUBLIE LE PARFUM', 'GOOD HAIR 💗', 'Good', 140, 190)),
+    B("[amazed] étude de la marque sur quatre-vingt-quatre jours, quatre-vingt-dix-sept pour cent d'amélioration constatée sur la longueur, quatre-vingt-dix sur la fortification,", LH_ETUDE('quatre-vingt-dix-sept', 'quatre-vingt-dix')),
     B('[enthusiastic] soixante gummies véganes, biotine, vitamine B6, prêle et zinc,', LH_CUT),
-    B('[serious] la biotine et le zinc contribuent au maintien de cheveux normaux,', LH_CLAIM),
     B('[excited] quatre virgule six étoiles, boutique officielle,', LH_AVIS('quatre', 'boutique')),
     B("[shouting] touche le panier orange, et garde cette vidéo pour tes cadeaux !", cta([['GARDE CETTE VIDÉO 📌', 'garde']], WARN_COMP)),
   ]},
