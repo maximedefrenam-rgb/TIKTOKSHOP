@@ -101,8 +101,8 @@ const LH_CUT = cut([['BIOTINE', undefined, 'biotine'], ['VITAMINE B6', undefined
 const LH_CLAIM = big('LA BIOTINE ET LE ZINC CONTRIBUENT\nAU MAINTIEN DE CHEVEUX NORMAUX', 90);
 const LH_AVIS = (wR = 'quatre', wS = 'deux') => avis(4.6, 229, 2684, wR, wS);
 const LH_N1 = big('N°1 DES VENTES\nEN FRANCE', 170, {}, SELON('selon', 620, 'selon la marque · visuel de la fiche'));
-const LH_FICHE = big('POUSSE ACCÉLÉRÉE ET\nFORTIFICATION DES CHEVEUX', 110, {}, SELON('selon', 640, 'selon la marque · fiche produit'));
-const LH_PRELE = big('PRÊLE : CROISSANCE ET\nRENFORCEMENT DES CHEVEUX', 110, {}, SELON('selon', 640, 'selon la marque · fiche produit'));
+const LH_FICHE = big('POUSSE ACCÉLÉRÉE\n& FORTIFICATION\nDES CHEVEUX', 150, {}, SELON('selon', 580, 'selon la marque · fiche produit'));
+const LH_PRELE = big('PRÊLE : CROISSANCE\n& RENFORCEMENT\nDES CHEVEUX', 150, {}, SELON('selon', 580, 'selon la marque · fiche produit'));
 const LH_ETUDE = (w1: string, w2: string) => cmp('ÉTUDE DE LA MARQUE · 84 JOURS', [
   ['Longueur : amélioration constatée', 97, '97 %', true, w1], ['Fortification : amélioration constatée', 90, '90 %', true, w2]]);
 const LH_FOURCHES = (w1: string) => cmp('ÉTUDE DE LA MARQUE · 84 JOURS', [['Fourches (constaté chez 90 % des utilisatrices)', 37, '-37 %', true, w1]]);
