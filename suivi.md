@@ -345,18 +345,18 @@
 | 2026-12-04 | Gummies Good Hair Lashilé | Lot 14 (studio, brochure Noël) | POV : ta sœur a déjà tous les masques capillaires 🙄 Offre-lui les gumm | v1-studio (lh-soeur) |  |  |  |
 | 2026-12-04 | Gummies Good Hair Lashilé | Lot 14 (studio, brochure Noël) | Une idée cadeau à moins de 25 € qui a l'air plus chère ✨ Good Hair Las | v1-studio (lh-budget) |  |  |  |
 | 2026-12-04 | Gummies Good Hair Lashilé | Lot 14 (studio, brochure Noël) | Le cadeau de Noël de ta mère 🎄 Oublie le parfum : gummies Good Hair de | v1-studio (lh-mere) |  |  |  |
-| 2026-12-04 | Autobronzant Vitavea | Lot 14 (studio, brochure Noël) | 2 mois d'autobronzant qui s'avale ?! 💊 Vitavea : hâle naturel et unifo | v1-studio (va-ouatte) |  |  |  |
-| 2026-12-04 | Autobronzant Vitavea | Lot 14 (studio, brochure Noël) | POV : elle revient du ski toute dorée et toi couleur radiateur 🥶 Autob | v1-studio (va-ski) |  |  |  |
-| 2026-12-04 | Autobronzant Vitavea | Lot 14 (studio, brochure Noël) | Le bon plan bronzage de l'hiver 🤫 Autobronzant Vitavea : 0 crème, 0 tr | v1-studio (va-secret) |  |  |  |
+| 2026-12-04 | Autobronzant Vitavea | Lot 14 (studio, brochure Noël) | 2 mois d'autobronzant qui s'avale ?! 💊 Vitavea : hâle naturel et unifo | v2-studio (va-ouatte) — accroche en 2 titres |  |  |  |
+| 2026-12-04 | Autobronzant Vitavea | Lot 14 (studio, brochure Noël) | POV : elle revient du ski toute dorée et toi couleur radiateur 🥶 Autob | v2-studio (va-ski) — accroche en 2 titres |  |  |  |
+| 2026-12-04 | Autobronzant Vitavea | Lot 14 (studio, brochure Noël) | Le bon plan bronzage de l'hiver 🤫 Autobronzant Vitavea : 0 crème, 0 tr | v2-studio (va-secret) — accroche en 2 titres |  |  |  |
 | 2026-12-04 | Autobronzant Vitavea | Lot 14 (studio, brochure Noël) | Ta meuf a perdu son bronzage de l'été ? 😩 Son cadeau de Noël est trouv | v1-studio (va-meuf) |  |  |  |
 | 2026-12-04 | Autobronzant Vitavea | Lot 14 (studio, brochure Noël) | T'as vu ton teint en caméra frontale ? 📱 Autobronzant Vitavea, 1 gélul | v1-studio (va-teint) |  |  |  |
 | 2026-12-04 | Créatine OstroVit (jaune) | Lot 14 (studio, brochure Noël) | 5 centimes la dose de créatine, qui a validé ce prix ?! 😱 OstroVit, 10 | v1-studio (ox-ouatte) |  |  |  |
 | 2026-12-04 | Créatine OstroVit (jaune) | Lot 14 (studio, brochure Noël) | Un cadeau de Noël à moins de 5 € pour ton pote de salle 🎁 Créatine Ost | v1-studio (ox-cadeau) |  |  |  |
-| 2026-12-04 | Créatine OstroVit (jaune) | Lot 14 (studio, brochure Noël) | Citron, mangue, melon, pomme verte ou naturel ? 🤔 Dis-moi ton goût de  | v1-studio (ox-gouts) |  |  |  |
+| 2026-12-04 | Créatine OstroVit (jaune) | Lot 14 (studio, brochure Noël) | Citron, mangue, melon, pomme verte ou naturel ? 🤔 Dis-moi ton goût de  | v2-studio (ox-gouts) — accroche en 2 titres |  |  |  |
 | 2026-12-04 | Créatine OstroVit (jaune) | Lot 14 (studio, brochure Noël) | POV : plus de budget cadeaux et il reste ton pote de salle 💸 Créatine  | v1-studio (ox-pov) |  |  |  |
-| 2026-12-04 | Créatine OstroVit (jaune) | Lot 14 (studio, brochure Noël) | Le bon plan créatine que personne te montre 🤫 OstroVit ultra micronisé | v1-studio (ox-secret) |  |  |  |
+| 2026-12-04 | Créatine OstroVit (jaune) | Lot 14 (studio, brochure Noël) | Le bon plan créatine que personne te montre 🤫 OstroVit ultra micronisé | v2-studio (ox-secret) — accroche en 2 titres |  |  |  |
 | 2026-12-04 | Grippy Serum Maybelline | Lot 14 (studio, brochure Noël) | Son maquillage a disparu avant le dessert ? 💄 Offre-lui le Grippy Seru | v1-studio (gr-meuf) |  |  |  |
 | 2026-12-04 | Grippy Serum Maybelline | Lot 14 (studio, brochure Noël) | Ton teint tient pas le réveillon ? ✨ Grippy Serum Maybelline, la base  | v1-studio (gr-reveillon) |  |  |  |
 | 2026-12-04 | Grippy Serum Maybelline | Lot 14 (studio, brochure Noël) | L'idée cadeau pour ta sœur qui vit devant son miroir 💗 Grippy Serum Ma | v1-studio (gr-soeur) |  |  |  |
 | 2026-12-04 | L-Glutamine Cuure | Lot 14 (studio, brochure Noël) | 41 centimes la dose de glutamine 100 % pure 😳 L-Glutamine Cuure, végét | v1-studio (gl-prix) |  |  |  |
-| 2026-12-04 | L-Glutamine Cuure | Lot 14 (studio, brochure Noël) | Plus de 44 000 vendus ?! 😳 L-Glutamine Cuure 100 % pure, sans sucre, s | v1-studio (gl-shaker) |  |  |  |
+| 2026-12-04 | L-Glutamine Cuure | Lot 14 (studio, brochure Noël) | Plus de 44 000 vendus ?! 😳 L-Glutamine Cuure 100 % pure, sans sucre, s | v2-studio (gl-shaker) — accroche en 2 titres |  |  |  |
