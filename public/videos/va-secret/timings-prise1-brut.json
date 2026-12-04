@@ -1,0 +1,316 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.282,
+   "end": 0.297
+  },
+  {
+   "word": "bon",
+   "start": 0.303,
+   "end": 0.32
+  },
+  {
+   "word": "plan",
+   "start": 0.384,
+   "end": 0.64
+  },
+  {
+   "word": "bronzage",
+   "start": 0.693,
+   "end": 1.2
+  },
+  {
+   "word": "de",
+   "start": 1.253,
+   "end": 1.36
+  },
+  {
+   "word": "l'hiver",
+   "start": 1.4,
+   "end": 1.76
+  },
+  {
+   "word": "que",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "word": "je",
+   "start": 1.947,
+   "end": 2
+  },
+  {
+   "word": "m'attendais",
+   "start": 2.04,
+   "end": 2.56
+  },
+  {
+   "word": "pas",
+   "start": 2.6,
+   "end": 2.72
+  },
+  {
+   "word": "du",
+   "start": 2.773,
+   "end": 2.88
+  },
+  {
+   "word": "tout",
+   "start": 2.912,
+   "end": 3.04
+  },
+  {
+   "word": "à",
+   "start": 3.08,
+   "end": 3.12
+  },
+  {
+   "word": "trouver",
+   "start": 3.16,
+   "end": 3.44
+  },
+  {
+   "word": "sur",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "word": "TikTok",
+   "start": 3.68,
+   "end": 4
+  },
+  {
+   "word": "Shop",
+   "start": 4.08,
+   "end": 4.96
+  },
+  {
+   "word": "l'autobronzant",
+   "start": 5.208,
+   "end": 5.84
+  },
+  {
+   "word": "Vitavea",
+   "start": 5.9,
+   "end": 6.72
+  },
+  {
+   "word": "c'est",
+   "start": 6.76,
+   "end": 6.88
+  },
+  {
+   "word": "en",
+   "start": 6.933,
+   "end": 7.04
+  },
+  {
+   "word": "gélules",
+   "start": 7.12,
+   "end": 7.52
+  },
+  {
+   "word": "zéro",
+   "start": 7.8,
+   "end": 8.24
+  },
+  {
+   "word": "crème",
+   "start": 8.32,
+   "end": 9.04
+  },
+  {
+   "word": "zéro",
+   "start": 9.08,
+   "end": 9.2
+  },
+  {
+   "word": "traces",
+   "start": 9.269,
+   "end": 9.76
+  },
+  {
+   "word": "hâle",
+   "start": 10.417,
+   "end": 10.484
+  },
+  {
+   "word": "naturel",
+   "start": 10.553,
+   "end": 11.044
+  },
+  {
+   "word": "et",
+   "start": 11.071,
+   "end": 11.124
+  },
+  {
+   "word": "uniforme",
+   "start": 11.184,
+   "end": 11.764
+  },
+  {
+   "word": "sans",
+   "start": 11.844,
+   "end": 12.164
+  },
+  {
+   "word": "soleil",
+   "start": 12.228,
+   "end": 12.724
+  },
+  {
+   "word": "tous",
+   "start": 12.836,
+   "end": 13.284
+  },
+  {
+   "word": "types",
+   "start": 13.311,
+   "end": 13.444
+  },
+  {
+   "word": "de",
+   "start": 13.497,
+   "end": 13.604
+  },
+  {
+   "word": "peau",
+   "start": 13.631,
+   "end": 14.243
+  },
+  {
+   "word": "et",
+   "start": 14.278,
+   "end": 14.331
+  },
+  {
+   "word": "le",
+   "start": 14.384,
+   "end": 14.491
+  },
+  {
+   "word": "prix",
+   "start": 14.555,
+   "end": 14.811
+  },
+  {
+   "word": "est",
+   "start": 14.851,
+   "end": 14.971
+  },
+  {
+   "word": "barré",
+   "start": 15.019,
+   "end": 15.531
+  },
+  {
+   "word": "regarde-moi",
+   "start": 15.591,
+   "end": 16.011
+  },
+  {
+   "word": "ça",
+   "start": 16.091,
+   "end": 16.731
+  },
+  {
+   "word": "soixante",
+   "start": 16.958,
+   "end": 17.291
+  },
+  {
+   "word": "gélules",
+   "start": 17.371,
+   "end": 18.091
+  },
+  {
+   "word": "deux",
+   "start": 18.123,
+   "end": 18.251
+  },
+  {
+   "word": "mois",
+   "start": 18.283,
+   "end": 18.411
+  },
+  {
+   "word": "de",
+   "start": 18.464,
+   "end": 18.571
+  },
+  {
+   "word": "cure",
+   "start": 18.635,
+   "end": 19.131
+  },
+  {
+   "word": "produit",
+   "start": 19.181,
+   "end": 19.531
+  },
+  {
+   "word": "en",
+   "start": 19.558,
+   "end": 19.611
+  },
+  {
+   "word": "France",
+   "start": 19.668,
+   "end": 20.571
+  },
+  {
+   "word": "touche",
+   "start": 20.707,
+   "end": 20.811
+  },
+  {
+   "word": "le",
+   "start": 20.864,
+   "end": 20.971
+  },
+  {
+   "word": "panier",
+   "start": 21.031,
+   "end": 21.291
+  },
+  {
+   "word": "orange",
+   "start": 21.348,
+   "end": 21.691
+  },
+  {
+   "word": "pour",
+   "start": 21.723,
+   "end": 21.851
+  },
+  {
+   "word": "voir",
+   "start": 21.883,
+   "end": 22.011
+  },
+  {
+   "word": "le",
+   "start": 22.038,
+   "end": 22.091
+  },
+  {
+   "word": "prix",
+   "start": 22.155,
+   "end": 22.411
+  },
+  {
+   "word": "du",
+   "start": 22.438,
+   "end": 22.491
+  },
+  {
+   "word": "moment",
+   "start": 22.525,
+   "end": 22.731
+  }
+ ],
+ "durationSec": 22.909,
+ "model": "eleven_v3"
+}

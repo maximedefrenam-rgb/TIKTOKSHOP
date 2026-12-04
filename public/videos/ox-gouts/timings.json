@@ -1,0 +1,321 @@
+{
+ "words": [
+  {
+   "word": "Attends",
+   "start": 0.063,
+   "end": 0.143
+  },
+  {
+   "word": "attends",
+   "start": 0.174,
+   "end": 0.635
+  },
+  {
+   "word": "citron",
+   "start": 0.697,
+   "end": 1.312
+  },
+  {
+   "word": "mangue",
+   "start": 1.374,
+   "end": 1.743
+  },
+  {
+   "word": "melon",
+   "start": 1.789,
+   "end": 2.235
+  },
+  {
+   "word": "pomme",
+   "start": 2.266,
+   "end": 2.42
+  },
+  {
+   "word": "verte",
+   "start": 2.481,
+   "end": 2.85
+  },
+  {
+   "word": "naturel",
+   "start": 2.92,
+   "end": 3.466
+  },
+  {
+   "word": "tu",
+   "start": 3.55,
+   "end": 3.611
+  },
+  {
+   "word": "prends",
+   "start": 3.632,
+   "end": 3.796
+  },
+  {
+   "word": "lequel",
+   "start": 3.817,
+   "end": 4.042
+  },
+  {
+   "word": "La",
+   "start": 4.22,
+   "end": 4.23
+  },
+  {
+   "word": "créatine",
+   "start": 4.292,
+   "end": 4.722
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.799,
+   "end": 5.399
+  },
+  {
+   "word": "cinq",
+   "start": 5.615,
+   "end": 5.892
+  },
+  {
+   "word": "goûts",
+   "start": 5.932,
+   "end": 6.107
+  },
+  {
+   "word": "au",
+   "start": 6.117,
+   "end": 6.138
+  },
+  {
+   "word": "choix",
+   "start": 6.189,
+   "end": 6.63
+  },
+  {
+   "word": "ultra",
+   "start": 7.027,
+   "end": 7.061
+  },
+  {
+   "word": "micronisée",
+   "start": 7.114,
+   "end": 7.676
+  },
+  {
+   "word": "deux",
+   "start": 7.738,
+   "end": 7.984
+  },
+  {
+   "word": "cents",
+   "start": 8.015,
+   "end": 8.168
+  },
+  {
+   "word": "mesh",
+   "start": 8.23,
+   "end": 8.784
+  },
+  {
+   "word": "trois",
+   "start": 8.815,
+   "end": 8.968
+  },
+  {
+   "word": "grammes",
+   "start": 8.999,
+   "end": 9.215
+  },
+  {
+   "word": "par",
+   "start": 9.245,
+   "end": 9.338
+  },
+  {
+   "word": "dose",
+   "start": 9.387,
+   "end": 9.645
+  },
+  {
+   "word": "trois",
+   "start": 9.843,
+   "end": 9.894
+  },
+  {
+   "word": "grammes",
+   "start": 9.935,
+   "end": 10.202
+  },
+  {
+   "word": "de",
+   "start": 10.223,
+   "end": 10.264
+  },
+  {
+   "word": "créatine",
+   "start": 10.31,
+   "end": 10.694
+  },
+  {
+   "word": "par",
+   "start": 10.725,
+   "end": 10.817
+  },
+  {
+   "word": "jour",
+   "start": 10.867,
+   "end": 11.064
+  },
+  {
+   "word": "augmentent",
+   "start": 11.14,
+   "end": 11.74
+  },
+  {
+   "word": "la",
+   "start": 11.761,
+   "end": 11.802
+  },
+  {
+   "word": "performance",
+   "start": 11.838,
+   "end": 12.233
+  },
+  {
+   "word": "physique",
+   "start": 12.267,
+   "end": 12.54
+  },
+  {
+   "word": "lors",
+   "start": 12.577,
+   "end": 12.725
+  },
+  {
+   "word": "d'exercices",
+   "start": 12.756,
+   "end": 13.279
+  },
+  {
+   "word": "courts",
+   "start": 13.314,
+   "end": 13.894
+  },
+  {
+   "word": "intenses",
+   "start": 13.94,
+   "end": 14.387
+  },
+  {
+   "word": "et",
+   "start": 14.489,
+   "end": 14.694
+  },
+  {
+   "word": "répétés",
+   "start": 14.756,
+   "end": 15.187
+  },
+  {
+   "word": "cent",
+   "start": 15.441,
+   "end": 15.466
+  },
+  {
+   "word": "doses",
+   "start": 15.528,
+   "end": 16.205
+  },
+  {
+   "word": "et",
+   "start": 16.225,
+   "end": 16.266
+  },
+  {
+   "word": "regarde",
+   "start": 16.312,
+   "end": 16.574
+  },
+  {
+   "word": "le",
+   "start": 16.595,
+   "end": 16.635
+  },
+  {
+   "word": "prix",
+   "start": 16.66,
+   "end": 16.758
+  },
+  {
+   "word": "de",
+   "start": 16.779,
+   "end": 16.82
+  },
+  {
+   "word": "la",
+   "start": 16.841,
+   "end": 16.881
+  },
+  {
+   "word": "dose",
+   "start": 16.931,
+   "end": 17.62
+  },
+  {
+   "word": "dis-moi",
+   "start": 17.793,
+   "end": 17.928
+  },
+  {
+   "word": "ton",
+   "start": 17.974,
+   "end": 18.112
+  },
+  {
+   "word": "goût",
+   "start": 18.133,
+   "end": 18.235
+  },
+  {
+   "word": "en",
+   "start": 18.276,
+   "end": 18.358
+  },
+  {
+   "word": "commentaire",
+   "start": 18.395,
+   "end": 19.035
+  },
+  {
+   "word": "et",
+   "start": 19.097,
+   "end": 19.22
+  },
+  {
+   "word": "touche",
+   "start": 19.235,
+   "end": 19.405
+  },
+  {
+   "word": "le",
+   "start": 19.425,
+   "end": 19.466
+  },
+  {
+   "word": "panier",
+   "start": 19.512,
+   "end": 19.712
+  },
+  {
+   "word": "orange",
+   "start": 19.756,
+   "end": 20.02
+  }
+ ],
+ "durationSec": 20.193,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.3,
+  "cuts": 5
+ }
+}

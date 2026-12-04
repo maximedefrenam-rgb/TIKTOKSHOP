@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.35,
+   "end": 0.72
+  },
+  {
+   "word": "ta",
+   "start": 0.773,
+   "end": 0.88
+  },
+  {
+   "word": "meuf",
+   "start": 0.907,
+   "end": 1.12
+  },
+  {
+   "word": "revient",
+   "start": 1.16,
+   "end": 1.36
+  },
+  {
+   "word": "du",
+   "start": 1.387,
+   "end": 1.44
+  },
+  {
+   "word": "ski",
+   "start": 1.54,
+   "end": 1.84
+  },
+  {
+   "word": "toute",
+   "start": 1.867,
+   "end": 2.0
+  },
+  {
+   "word": "dorée",
+   "start": 2.06,
+   "end": 2.64
+  },
+  {
+   "word": "et",
+   "start": 2.667,
+   "end": 2.72
+  },
+  {
+   "word": "toi",
+   "start": 2.78,
+   "end": 2.96
+  },
+  {
+   "word": "t'es",
+   "start": 3.0,
+   "end": 3.12
+  },
+  {
+   "word": "resté",
+   "start": 3.168,
+   "end": 3.44
+  },
+  {
+   "word": "couleur",
+   "start": 3.48,
+   "end": 3.76
+  },
+  {
+   "word": "radiateur",
+   "start": 3.808,
+   "end": 4.8
+  },
+  {
+   "word": "Prends",
+   "start": 5.27,
+   "end": 5.36
+  },
+  {
+   "word": "de",
+   "start": 5.387,
+   "end": 5.44
+  },
+  {
+   "word": "l'avance",
+   "start": 5.48,
+   "end": 5.92
+  },
+  {
+   "word": "autobronzant",
+   "start": 6.0,
+   "end": 6.72
+  },
+  {
+   "word": "Vitavea",
+   "start": 6.78,
+   "end": 7.52
+  },
+  {
+   "word": "en",
+   "start": 7.573,
+   "end": 7.68
+  },
+  {
+   "word": "gélules",
+   "start": 7.72,
+   "end": 8.559
+  },
+  {
+   "word": "hâle",
+   "start": 8.593,
+   "end": 8.733
+  },
+  {
+   "word": "naturel",
+   "start": 8.802,
+   "end": 9.293
+  },
+  {
+   "word": "et",
+   "start": 9.32,
+   "end": 9.373
+  },
+  {
+   "word": "uniforme",
+   "start": 9.433,
+   "end": 10.013
+  },
+  {
+   "word": "sans",
+   "start": 10.045,
+   "end": 10.173
+  },
+  {
+   "word": "soleil",
+   "start": 10.221,
+   "end": 10.653
+  },
+  {
+   "word": "une",
+   "start": 10.814,
+   "end": 10.829
+  },
+  {
+   "word": "gélule",
+   "start": 10.909,
+   "end": 11.149
+  },
+  {
+   "word": "par",
+   "start": 11.189,
+   "end": 11.309
+  },
+  {
+   "word": "jour",
+   "start": 11.373,
+   "end": 11.789
+  },
+  {
+   "word": "soixante",
+   "start": 11.816,
+   "end": 12.109
+  },
+  {
+   "word": "gélules",
+   "start": 12.189,
+   "end": 12.749
+  },
+  {
+   "word": "deux",
+   "start": 12.781,
+   "end": 12.909
+  },
+  {
+   "word": "mois",
+   "start": 12.941,
+   "end": 13.069
+  },
+  {
+   "word": "de",
+   "start": 13.096,
+   "end": 13.149
+  },
+  {
+   "word": "cure",
+   "start": 13.213,
+   "end": 13.869
+  },
+  {
+   "word": "effets",
+   "start": 14.064,
+   "end": 14.229
+  },
+  {
+   "word": "visibles",
+   "start": 14.259,
+   "end": 14.589
+  },
+  {
+   "word": "dès",
+   "start": 14.629,
+   "end": 14.749
+  },
+  {
+   "word": "le",
+   "start": 14.802,
+   "end": 14.909
+  },
+  {
+   "word": "premier",
+   "start": 14.949,
+   "end": 15.229
+  },
+  {
+   "word": "mois",
+   "start": 15.261,
+   "end": 15.389
+  },
+  {
+   "word": "de",
+   "start": 15.416,
+   "end": 15.469
+  },
+  {
+   "word": "cure",
+   "start": 15.517,
+   "end": 15.789
+  },
+  {
+   "word": "selon",
+   "start": 15.829,
+   "end": 16.029
+  },
+  {
+   "word": "la",
+   "start": 16.056,
+   "end": 16.109
+  },
+  {
+   "word": "marque",
+   "start": 16.155,
+   "end": 16.509
+  },
+  {
+   "word": "touche",
+   "start": 16.617,
+   "end": 16.792
+  },
+  {
+   "word": "le",
+   "start": 16.819,
+   "end": 16.872
+  },
+  {
+   "word": "panier",
+   "start": 16.932,
+   "end": 17.192
+  },
+  {
+   "word": "orange",
+   "start": 17.249,
+   "end": 17.592
+  },
+  {
+   "word": "pour",
+   "start": 17.624,
+   "end": 17.752
+  },
+  {
+   "word": "voir",
+   "start": 17.784,
+   "end": 17.912
+  },
+  {
+   "word": "le",
+   "start": 17.965,
+   "end": 18.072
+  },
+  {
+   "word": "prix",
+   "start": 18.104,
+   "end": 18.232
+  },
+  {
+   "word": "du",
+   "start": 18.259,
+   "end": 18.312
+  },
+  {
+   "word": "moment",
+   "start": 18.358,
+   "end": 18.632
+  }
+ ],
+ "durationSec": 18.651,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.48
+  },
+  {
+   "word": "t'as",
+   "start": 0.6,
+   "end": 0.8
+  },
+  {
+   "word": "vu",
+   "start": 0.853,
+   "end": 0.96
+  },
+  {
+   "word": "ton",
+   "start": 1.0,
+   "end": 1.12
+  },
+  {
+   "word": "teint",
+   "start": 1.173,
+   "end": 1.36
+  },
+  {
+   "word": "sur",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "word": "la",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "word": "caméra",
+   "start": 1.64,
+   "end": 1.92
+  },
+  {
+   "word": "frontale",
+   "start": 1.96,
+   "end": 2.32
+  },
+  {
+   "word": "ce",
+   "start": 2.373,
+   "end": 2.48
+  },
+  {
+   "word": "matin",
+   "start": 2.52,
+   "end": 2.72
+  },
+  {
+   "word": "Frérot",
+   "start": 3.525,
+   "end": 4.058
+  },
+  {
+   "word": "on",
+   "start": 4.085,
+   "end": 4.138
+  },
+  {
+   "word": "va",
+   "start": 4.191,
+   "end": 4.298
+  },
+  {
+   "word": "régler",
+   "start": 4.338,
+   "end": 4.618
+  },
+  {
+   "word": "ça",
+   "start": 4.671,
+   "end": 5.178
+  },
+  {
+   "word": "autobronzant",
+   "start": 5.231,
+   "end": 5.818
+  },
+  {
+   "word": "Vitavea",
+   "start": 5.898,
+   "end": 6.778
+  },
+  {
+   "word": "une",
+   "start": 6.889,
+   "end": 6.949
+  },
+  {
+   "word": "gélule",
+   "start": 7.029,
+   "end": 7.349
+  },
+  {
+   "word": "par",
+   "start": 7.389,
+   "end": 7.509
+  },
+  {
+   "word": "jour",
+   "start": 7.573,
+   "end": 8.069
+  },
+  {
+   "word": "hâle",
+   "start": 8.109,
+   "end": 8.309
+  },
+  {
+   "word": "naturel",
+   "start": 8.366,
+   "end": 8.869
+  },
+  {
+   "word": "et",
+   "start": 8.922,
+   "end": 9.029
+  },
+  {
+   "word": "uniforme",
+   "start": 9.099,
+   "end": 9.829
+  },
+  {
+   "word": "sans",
+   "start": 9.877,
+   "end": 10.069
+  },
+  {
+   "word": "soleil",
+   "start": 10.117,
+   "end": 10.549
+  },
+  {
+   "word": "tous",
+   "start": 10.772,
+   "end": 10.788
+  },
+  {
+   "word": "types",
+   "start": 10.841,
+   "end": 11.108
+  },
+  {
+   "word": "de",
+   "start": 11.135,
+   "end": 11.188
+  },
+  {
+   "word": "peau",
+   "start": 11.241,
+   "end": 11.508
+  },
+  {
+   "word": "produit",
+   "start": 11.568,
+   "end": 11.988
+  },
+  {
+   "word": "en",
+   "start": 12.015,
+   "end": 12.068
+  },
+  {
+   "word": "France",
+   "start": 12.125,
+   "end": 12.868
+  },
+  {
+   "word": "soixante",
+   "start": 13.015,
+   "end": 13.348
+  },
+  {
+   "word": "gélules",
+   "start": 13.388,
+   "end": 13.908
+  },
+  {
+   "word": "divise",
+   "start": 13.948,
+   "end": 14.228
+  },
+  {
+   "word": "le",
+   "start": 14.255,
+   "end": 14.308
+  },
+  {
+   "word": "prix",
+   "start": 14.356,
+   "end": 14.548
+  },
+  {
+   "word": "par",
+   "start": 14.588,
+   "end": 14.708
+  },
+  {
+   "word": "soixante",
+   "start": 14.761,
+   "end": 15.668
+  },
+  {
+   "word": "et",
+   "start": 15.695,
+   "end": 15.748
+  },
+  {
+   "word": "voilà",
+   "start": 15.828,
+   "end": 16.188
+  },
+  {
+   "word": "ton",
+   "start": 16.218,
+   "end": 16.308
+  },
+  {
+   "word": "jour",
+   "start": 16.356,
+   "end": 17.028
+  },
+  {
+   "word": "touche",
+   "start": 17.135,
+   "end": 17.275
+  },
+  {
+   "word": "le",
+   "start": 17.302,
+   "end": 17.355
+  },
+  {
+   "word": "panier",
+   "start": 17.415,
+   "end": 17.675
+  },
+  {
+   "word": "orange",
+   "start": 17.732,
+   "end": 18.075
+  },
+  {
+   "word": "pour",
+   "start": 18.091,
+   "end": 18.155
+  },
+  {
+   "word": "voir",
+   "start": 18.203,
+   "end": 18.395
+  },
+  {
+   "word": "le",
+   "start": 18.422,
+   "end": 18.475
+  },
+  {
+   "word": "prix",
+   "start": 18.523,
+   "end": 18.715
+  },
+  {
+   "word": "du",
+   "start": 18.742,
+   "end": 18.795
+  },
+  {
+   "word": "moment",
+   "start": 18.841,
+   "end": 19.115
+  }
+ ],
+ "durationSec": 19.331,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 4
+ }
+}

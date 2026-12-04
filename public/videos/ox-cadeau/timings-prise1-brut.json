@@ -1,0 +1,366 @@
+{
+ "words": [
+  {
+   "word": "Un",
+   "start": 0.147,
+   "end": 0.16
+  },
+  {
+   "word": "cadeau",
+   "start": 0.208,
+   "end": 0.48
+  },
+  {
+   "word": "de",
+   "start": 0.507,
+   "end": 0.56
+  },
+  {
+   "word": "Noël",
+   "start": 0.613,
+   "end": 0.8
+  },
+  {
+   "word": "à",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "word": "moins",
+   "start": 0.987,
+   "end": 1.12
+  },
+  {
+   "word": "de",
+   "start": 1.173,
+   "end": 1.28
+  },
+  {
+   "word": "cinq",
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "word": "balles",
+   "start": 1.56,
+   "end": 1.76
+  },
+  {
+   "word": "pour",
+   "start": 1.792,
+   "end": 1.92
+  },
+  {
+   "word": "ton",
+   "start": 1.98,
+   "end": 2.16
+  },
+  {
+   "word": "pote",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "word": "de",
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "word": "salle",
+   "start": 2.6,
+   "end": 3.04
+  },
+  {
+   "word": "c'est",
+   "start": 3.08,
+   "end": 3.28
+  },
+  {
+   "word": "possible",
+   "start": 3.324,
+   "end": 3.68
+  },
+  {
+   "word": "La",
+   "start": 4.547,
+   "end": 4.56
+  },
+  {
+   "word": "créatine",
+   "start": 4.62,
+   "end": 5.12
+  },
+  {
+   "word": "OstroVit",
+   "start": 5.22,
+   "end": 6.4
+  },
+  {
+   "word": "cent",
+   "start": 6.432,
+   "end": 6.56
+  },
+  {
+   "word": "doses",
+   "start": 6.613,
+   "end": 6.88
+  },
+  {
+   "word": "dans",
+   "start": 6.928,
+   "end": 7.12
+  },
+  {
+   "word": "un",
+   "start": 7.173,
+   "end": 7.28
+  },
+  {
+   "word": "seul",
+   "start": 7.328,
+   "end": 7.52
+  },
+  {
+   "word": "sachet",
+   "start": 7.568,
+   "end": 8.4
+  },
+  {
+   "word": "trois",
+   "start": 8.596,
+   "end": 8.64
+  },
+  {
+   "word": "grammes",
+   "start": 8.693,
+   "end": 9
+  },
+  {
+   "word": "de",
+   "start": 9,
+   "end": 9.04
+  },
+  {
+   "word": "créatine",
+   "start": 9.067,
+   "end": 9.52
+  },
+  {
+   "word": "par",
+   "start": 9.66,
+   "end": 9.84
+  },
+  {
+   "word": "jour",
+   "start": 9.904,
+   "end": 10.16
+  },
+  {
+   "word": "augmentent",
+   "start": 10.24,
+   "end": 10.88
+  },
+  {
+   "word": "la",
+   "start": 10.907,
+   "end": 10.96
+  },
+  {
+   "word": "performance",
+   "start": 11.007,
+   "end": 11.52
+  },
+  {
+   "word": "physique",
+   "start": 11.564,
+   "end": 11.92
+  },
+  {
+   "word": "lors",
+   "start": 11.968,
+   "end": 12.16
+  },
+  {
+   "word": "d'exercices",
+   "start": 12.2,
+   "end": 12.72
+  },
+  {
+   "word": "courts",
+   "start": 12.777,
+   "end": 13.28
+  },
+  {
+   "word": "intenses",
+   "start": 13.34,
+   "end": 13.84
+  },
+  {
+   "word": "et",
+   "start": 13.893,
+   "end": 14
+  },
+  {
+   "word": "répétés",
+   "start": 14.053,
+   "end": 15.12
+  },
+  {
+   "word": "il",
+   "start": 15.259,
+   "end": 15.268
+  },
+  {
+   "word": "a",
+   "start": 15.274,
+   "end": 15.281
+  },
+  {
+   "word": "l'air",
+   "start": 15.321,
+   "end": 15.521
+  },
+  {
+   "word": "plus",
+   "start": 15.569,
+   "end": 15.761
+  },
+  {
+   "word": "cher",
+   "start": 15.809,
+   "end": 16.001
+  },
+  {
+   "word": "qu'il",
+   "start": 16.028,
+   "end": 16.241
+  },
+  {
+   "word": "ne",
+   "start": 16.268,
+   "end": 16.321
+  },
+  {
+   "word": "l'est",
+   "start": 16.361,
+   "end": 16.801
+  },
+  {
+   "word": "boutique",
+   "start": 16.845,
+   "end": 17.201
+  },
+  {
+   "word": "officielle",
+   "start": 17.254,
+   "end": 17.761
+  },
+  {
+   "word": "vérifiée",
+   "start": 17.861,
+   "end": 18.481
+  },
+  {
+   "word": "par",
+   "start": 18.501,
+   "end": 18.561
+  },
+  {
+   "word": "TikTok",
+   "start": 18.621,
+   "end": 19.601
+  },
+  {
+   "word": "et",
+   "start": 19.67,
+   "end": 19.681
+  },
+  {
+   "word": "y",
+   "start": 19.721,
+   "end": 19.761
+  },
+  {
+   "word": "a",
+   "start": 19.801,
+   "end": 19.841
+  },
+  {
+   "word": "un",
+   "start": 19.868,
+   "end": 19.921
+  },
+  {
+   "word": "prix",
+   "start": 19.969,
+   "end": 20.161
+  },
+  {
+   "word": "barré",
+   "start": 20.209,
+   "end": 20.481
+  },
+  {
+   "word": "dessus",
+   "start": 20.529,
+   "end": 20.881
+  },
+  {
+   "word": "touche",
+   "start": 21.811,
+   "end": 21.921
+  },
+  {
+   "word": "le",
+   "start": 21.948,
+   "end": 22.001
+  },
+  {
+   "word": "panier",
+   "start": 22.061,
+   "end": 22.401
+  },
+  {
+   "word": "orange",
+   "start": 22.458,
+   "end": 22.881
+  },
+  {
+   "word": "et",
+   "start": 22.988,
+   "end": 23.201
+  },
+  {
+   "word": "garde",
+   "start": 23.241,
+   "end": 23.441
+  },
+  {
+   "word": "cette",
+   "start": 23.468,
+   "end": 23.601
+  },
+  {
+   "word": "vidéo",
+   "start": 23.654,
+   "end": 23.921
+  },
+  {
+   "word": "pour",
+   "start": 23.969,
+   "end": 24.161
+  },
+  {
+   "word": "tes",
+   "start": 24.201,
+   "end": 24.321
+  },
+  {
+   "word": "cadeaux",
+   "start": 24.353,
+   "end": 24.561
+  }
+ ],
+ "durationSec": 24.764,
+ "model": "eleven_v3"
+}

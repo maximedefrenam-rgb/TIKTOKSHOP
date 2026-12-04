@@ -1,0 +1,321 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.117,
+   "end": 0.123
+  },
+  {
+   "word": "bon",
+   "start": 0.169,
+   "end": 0.308
+  },
+  {
+   "word": "plan",
+   "start": 0.357,
+   "end": 0.554
+  },
+  {
+   "word": "créatine",
+   "start": 0.615,
+   "end": 1.108
+  },
+  {
+   "word": "que",
+   "start": 1.185,
+   "end": 1.415
+  },
+  {
+   "word": "personne",
+   "start": 1.456,
+   "end": 1.785
+  },
+  {
+   "word": "te",
+   "start": 1.846,
+   "end": 1.969
+  },
+  {
+   "word": "montre",
+   "start": 1.994,
+   "end": 2.215
+  },
+  {
+   "word": "sur",
+   "start": 2.246,
+   "end": 2.338
+  },
+  {
+   "word": "TikTok",
+   "start": 2.4,
+   "end": 3.2
+  },
+  {
+   "word": "OstroVit",
+   "start": 3.412,
+   "end": 4.062
+  },
+  {
+   "word": "créatine",
+   "start": 4.092,
+   "end": 4.492
+  },
+  {
+   "word": "monohydrate",
+   "start": 4.523,
+   "end": 4.985
+  },
+  {
+   "word": "ultra",
+   "start": 5.056,
+   "end": 5.415
+  },
+  {
+   "word": "micronisée",
+   "start": 5.468,
+   "end": 6.338
+  },
+  {
+   "word": "sans",
+   "start": 6.375,
+   "end": 6.523
+  },
+  {
+   "word": "additifs",
+   "start": 6.554,
+   "end": 6.831
+  },
+  {
+   "word": "sucrants",
+   "start": 6.872,
+   "end": 7.323
+  },
+  {
+   "word": "selon",
+   "start": 7.354,
+   "end": 7.508
+  },
+  {
+   "word": "la",
+   "start": 7.528,
+   "end": 7.569
+  },
+  {
+   "word": "marque",
+   "start": 7.605,
+   "end": 8.185
+  },
+  {
+   "word": "et",
+   "start": 8.328,
+   "end": 8.345
+  },
+  {
+   "word": "la",
+   "start": 8.353,
+   "end": 8.369
+  },
+  {
+   "word": "dose",
+   "start": 8.431,
+   "end": 8.677
+  },
+  {
+   "word": "coûte",
+   "start": 8.718,
+   "end": 8.923
+  },
+  {
+   "word": "même",
+   "start": 8.972,
+   "end": 9.169
+  },
+  {
+   "word": "pas",
+   "start": 9.2,
+   "end": 9.292
+  },
+  {
+   "word": "cinq",
+   "start": 9.385,
+   "end": 9.6
+  },
+  {
+   "word": "centimes",
+   "start": 9.649,
+   "end": 10.646
+  },
+  {
+   "word": "trois",
+   "start": 10.797,
+   "end": 10.831
+  },
+  {
+   "word": "grammes",
+   "start": 10.872,
+   "end": 11.138
+  },
+  {
+   "word": "de",
+   "start": 11.159,
+   "end": 11.2
+  },
+  {
+   "word": "créatine",
+   "start": 11.231,
+   "end": 11.569
+  },
+  {
+   "word": "par",
+   "start": 11.6,
+   "end": 11.692
+  },
+  {
+   "word": "jour",
+   "start": 11.742,
+   "end": 11.938
+  },
+  {
+   "word": "augmentent",
+   "start": 12.008,
+   "end": 12.554
+  },
+  {
+   "word": "la",
+   "start": 12.575,
+   "end": 12.615
+  },
+  {
+   "word": "performance",
+   "start": 12.656,
+   "end": 13.108
+  },
+  {
+   "word": "physique",
+   "start": 13.142,
+   "end": 13.415
+  },
+  {
+   "word": "lors",
+   "start": 13.44,
+   "end": 13.538
+  },
+  {
+   "word": "d'exercices",
+   "start": 13.569,
+   "end": 14.031
+  },
+  {
+   "word": "courts",
+   "start": 14.066,
+   "end": 14.646
+  },
+  {
+   "word": "intenses",
+   "start": 14.692,
+   "end": 15.138
+  },
+  {
+   "word": "et",
+   "start": 15.159,
+   "end": 15.2
+  },
+  {
+   "word": "répétés",
+   "start": 15.241,
+   "end": 16.185
+  },
+  {
+   "word": "cent",
+   "start": 16.418,
+   "end": 16.431
+  },
+  {
+   "word": "doses",
+   "start": 16.492,
+   "end": 17.231
+  },
+  {
+   "word": "et",
+   "start": 17.252,
+   "end": 17.292
+  },
+  {
+   "word": "le",
+   "start": 17.333,
+   "end": 17.415
+  },
+  {
+   "word": "prix",
+   "start": 17.489,
+   "end": 17.785
+  },
+  {
+   "word": "est",
+   "start": 17.815,
+   "end": 17.908
+  },
+  {
+   "word": "barré",
+   "start": 17.969,
+   "end": 18.953
+  },
+  {
+   "word": "touche",
+   "start": 19.037,
+   "end": 19.145
+  },
+  {
+   "word": "le",
+   "start": 19.185,
+   "end": 19.268
+  },
+  {
+   "word": "panier",
+   "start": 19.298,
+   "end": 19.452
+  },
+  {
+   "word": "orange",
+   "start": 19.496,
+   "end": 19.76
+  },
+  {
+   "word": "pour",
+   "start": 19.772,
+   "end": 19.822
+  },
+  {
+   "word": "voir",
+   "start": 19.846,
+   "end": 19.945
+  },
+  {
+   "word": "le",
+   "start": 19.985,
+   "end": 20.068
+  },
+  {
+   "word": "prix",
+   "start": 20.092,
+   "end": 20.191
+  },
+  {
+   "word": "du",
+   "start": 20.212,
+   "end": 20.252
+  },
+  {
+   "word": "moment",
+   "start": 20.288,
+   "end": 20.498
+  }
+ ],
+ "durationSec": 20.663,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.3,
+  "cuts": 0
+ }
+}
