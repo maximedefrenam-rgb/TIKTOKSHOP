@@ -82,7 +82,7 @@ const CTA_GARDE = "[shouting] touche le panier orange, et garde cette vidéo pou
 const WARN_COMP = "Complément alimentaire. Ne remplace pas une alimentation variée et équilibrée.\nVoir précautions d'emploi sur l'emballage.";
 
 /* ------------------------------------------------------------------ collagène Novoma (mentions de la fiche, attribuées) */
-const NCUT = (w1 = 'Naticol', w2 = 'acide', w3 = 'vitamine') => cut([['COLLAGÈNE NATICOL®', 'hydrolysé', w1], ['ACIDE HYALURONIQUE', undefined, w2], ['VITAMINE C', undefined, w3]], 'lid');
+const NCUT = (w1 = 'collagène', w2 = 'acide', w3 = 'vitamine') => cut([['COLLAGÈNE NATICOL®', 'hydrolysé', w1], ['ACIDE HYALURONIQUE', undefined, w2], ['VITAMINE C', undefined, w3]], 'lid');
 const NGEL = (w1 = 'deux', w2 = 'soixante', w3 = 'mois') => cut([['2 GÉLULES', 'par jour', w1], ['60 GÉLULES', undefined, w2], ['1 MOIS', undefined, w3]], 'lid');
 const NAVIS = (wR = 'quatre', wS = 'vingt-huit') => avis(4.7, 86, 28400, wR, wS);
 const NFICHE = big('HYDRATATION DE LA PEAU\n& CONFORT ARTICULAIRE', 110, {}, SELON('selon', 640, 'selon la marque · mentions de la fiche'));
