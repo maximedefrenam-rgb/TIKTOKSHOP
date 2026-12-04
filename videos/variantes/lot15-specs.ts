@@ -23,6 +23,9 @@ const hookY = (text: string, size: number) => (text.includes('\n') ? (size >= 19
 const hook = (text: string, size = 160, sub?: string): SceneFn => () => ({kind: 'hook', from: 0, keywords: [
   T1(text, 0, {size, stack: !!sub}), ...(sub ? [SM(sub, 0.1, hookY(text, size) + size + 25)] : [])]});
 /** accroche en deux titres (le 1er est la miniature, le 2e le remplace sur un mot de la voix) : jamais 4 s sur le même titre */
+/** accroche en plusieurs titres : le 1er est la miniature (image 0), chacun des suivants le remplace sur un mot de la voix */
+const hookN = (titles: [string, number, string?][]): SceneFn => (a) => ({kind: 'hook', from: 0, keywords:
+  titles.map(([t, size, w], i) => T1(t, i && w ? a(w) : 0, {size}))});
 const hook2 = (t1: string, s1: number, t2: string, w2: string, s2: number): SceneFn => (a) => ({kind: 'hook', from: 0, keywords: [
   T1(t1, 0, {size: s1}), T1(t2, a(w2), {size: s2})]});
 const big = (text: string, size = 170, o: O = {}, extra: (a: Anchor) => K[] = () => []): SceneFn => (a, t0) => ({kind: 'benefit', keywords: [
@@ -87,7 +90,7 @@ const DUO = (w = 'acide') => two('COLLAGÈNE MARIN', '+ ACIDE HYALURONIQUE', w, 
 
 export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block[]}> = {
   'co-mere': {p: 'col', jacket: 0, blocks: [
-    B("[shouting] Nan mais allô, t'as encore rien acheté pour ta mère ?! Attends, j'ai trouvé son cadeau de Noël,", hook2('LE CADEAU\nDE TA MÈRE ?! 🎄', 180, 'TROUVÉ ✅', 'trouvé', 200)),
+    B("[shouting] Nan mais allô, t'as encore rien acheté pour ta mère ?! Attends, j'ai trouvé son cadeau de Noël,", hook2('LE CADEAU\nDE TA MÈRE ?! 🎄', 180, "J'AI TROUVÉ ✅", 'attends', 190)),
     B("[excited] le collagène marin Novoma, avec de l'acide hyaluronique,", DUO()),
     B('[serious] hydratation de la peau et confort articulaire, selon la marque,', NFICHE),
     B('[amazed] et en ce moment le prix est barré, moins vingt-quatre pour cent,', deal(PRIX.col)),
@@ -95,7 +98,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B(CTA_GARDE, cta([['GARDE CETTE VIDÉO 📌', 'garde']], WARN_COMP)),
   ]},
   'co-ouatte': {p: 'col', jacket: 1, blocks: [
-    B("[shouting] Ouatte-de-fuck, trente centimes par jour pour du collagène marin ?! Qui a validé ce prix ?!", hook2('0,30 €\nPAR JOUR ?!', 200, 'QUI A VALIDÉ\nCE PRIX ?! 😳', 'validé', 160)),
+    B("[shouting] Ouatte-de-fuck, trente centimes par jour pour du collagène marin ?! Qui a validé ce prix ?!", hookN([['0,30 €\nPAR JOUR ?!', 200], ['POUR DU\nCOLLAGÈNE MARIN', 150, 'collagène'], ['QUI A VALIDÉ\nCE PRIX ?! 😳', 160, 'validé']])),
     B('[excited] Novoma, soixante gélules, deux par jour, ça fait un mois,', NGEL('deux', 'soixante', 'mois')),
     B('[amazed] tu prends le prix, tu divises par trente jours, et voilà,', price(PRIX.col, 'divises', 'voilà')),
     B("[enthusiastic] dedans, collagène hydrolysé Naticol, acide hyaluronique et vitamine C,", NCUT()),
@@ -119,7 +122,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   ]},
   'co-secret': {p: 'col', jacket: 1, blocks: [
     B("[mischievously] Le bon plan beauté que je m'attendais pas du tout à trouver sur TikTok Shop,", hook2('LE BON PLAN\nBEAUTÉ 🤫', 190, 'TROUVÉ SUR\nTIKTOK SHOP 😳', 'trouver', 160)),
-    B('[excited] le collagène marin Novoma, plus de vingt-huit mille vendus, quatre virgule sept étoiles,', NAVIS('quatre', 'vingt-huit')),
+    B('[excited] le collagène marin Novoma,', two('COLLAGÈNE MARIN', 'NOVOMA', 'Novoma', 160, 170)),
+    B('plus de vingt-huit mille vendus, quatre virgule sept étoiles,', NAVIS('quatre', 'vingt-huit')),
     B("[enthusiastic] collagène hydrolysé Naticol, acide hyaluronique et vitamine C,", NCUT()),
     B('[amazed] et ça fait même pas quinze centimes la gélule, sérieux,', big('0,15 €\nLA GÉLULE 😳', 200)),
     B(CTA_GARDE, cta([['GARDE CETTE VIDÉO 📌', 'garde']], WARN_COMP)),

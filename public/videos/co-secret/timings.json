@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.149,
+   "end": 0.157
+  },
+  {
+   "word": "bon",
+   "start": 0.196,
+   "end": 0.314
+  },
+  {
+   "word": "plan",
+   "start": 0.361,
+   "end": 0.549
+  },
+  {
+   "word": "beauté",
+   "start": 0.588,
+   "end": 0.863
+  },
+  {
+   "word": "que",
+   "start": 0.902,
+   "end": 1.02
+  },
+  {
+   "word": "je",
+   "start": 1.072,
+   "end": 1.176
+  },
+  {
+   "word": "m'attendais",
+   "start": 1.196,
+   "end": 1.647
+  },
+  {
+   "word": "pas",
+   "start": 1.667,
+   "end": 1.725
+  },
+  {
+   "word": "du",
+   "start": 1.804,
+   "end": 1.961
+  },
+  {
+   "word": "tout",
+   "start": 1.976,
+   "end": 2.039
+  },
+  {
+   "word": "à",
+   "start": 2.118,
+   "end": 2.196
+  },
+  {
+   "word": "trouver",
+   "start": 2.235,
+   "end": 2.51
+  },
+  {
+   "word": "sur",
+   "start": 2.529,
+   "end": 2.588
+  },
+  {
+   "word": "TikTok",
+   "start": 2.667,
+   "end": 2.98
+  },
+  {
+   "word": "Shop",
+   "start": 3.059,
+   "end": 3.922
+  },
+  {
+   "word": "le",
+   "start": 4.066,
+   "end": 4.078
+  },
+  {
+   "word": "collagène",
+   "start": 4.141,
+   "end": 4.706
+  },
+  {
+   "word": "marin",
+   "start": 4.772,
+   "end": 5.098
+  },
+  {
+   "word": "Novoma",
+   "start": 5.196,
+   "end": 6.275
+  },
+  {
+   "word": "plus",
+   "start": 6.322,
+   "end": 6.51
+  },
+  {
+   "word": "de",
+   "start": 6.536,
+   "end": 6.588
+  },
+  {
+   "word": "vingt-huit",
+   "start": 6.667,
+   "end": 7.137
+  },
+  {
+   "word": "mille",
+   "start": 7.176,
+   "end": 7.294
+  },
+  {
+   "word": "vendus",
+   "start": 7.357,
+   "end": 8.0
+  },
+  {
+   "word": "quatre",
+   "start": 8.023,
+   "end": 8.157
+  },
+  {
+   "word": "virgule",
+   "start": 8.216,
+   "end": 8.471
+  },
+  {
+   "word": "sept",
+   "start": 8.502,
+   "end": 8.627
+  },
+  {
+   "word": "étoiles",
+   "start": 8.745,
+   "end": 9.176
+  },
+  {
+   "word": "collagène",
+   "start": 9.371,
+   "end": 9.627
+  },
+  {
+   "word": "hydrolysé",
+   "start": 9.679,
+   "end": 10.255
+  },
+  {
+   "word": "Naticol",
+   "start": 10.333,
+   "end": 10.96
+  },
+  {
+   "word": "acide",
+   "start": 11.117,
+   "end": 11.588
+  },
+  {
+   "word": "hyaluronique",
+   "start": 11.64,
+   "end": 12.215
+  },
+  {
+   "word": "et",
+   "start": 12.294,
+   "end": 12.451
+  },
+  {
+   "word": "vitamine",
+   "start": 12.509,
+   "end": 12.921
+  },
+  {
+   "word": "C",
+   "start": 13.039,
+   "end": 13.706
+  },
+  {
+   "word": "et",
+   "start": 13.773,
+   "end": 13.784
+  },
+  {
+   "word": "ça",
+   "start": 13.836,
+   "end": 13.941
+  },
+  {
+   "word": "fait",
+   "start": 13.988,
+   "end": 14.176
+  },
+  {
+   "word": "même",
+   "start": 14.223,
+   "end": 14.411
+  },
+  {
+   "word": "pas",
+   "start": 14.451,
+   "end": 14.568
+  },
+  {
+   "word": "quinze",
+   "start": 14.647,
+   "end": 14.96
+  },
+  {
+   "word": "centimes",
+   "start": 15.039,
+   "end": 15.431
+  },
+  {
+   "word": "la",
+   "start": 15.483,
+   "end": 15.588
+  },
+  {
+   "word": "gélule",
+   "start": 15.627,
+   "end": 16.137
+  },
+  {
+   "word": "sérieux",
+   "start": 16.163,
+   "end": 16.764
+  },
+  {
+   "word": "touche",
+   "start": 16.907,
+   "end": 17.078
+  },
+  {
+   "word": "le",
+   "start": 17.105,
+   "end": 17.157
+  },
+  {
+   "word": "panier",
+   "start": 17.196,
+   "end": 17.47
+  },
+  {
+   "word": "orange",
+   "start": 17.526,
+   "end": 17.941
+  },
+  {
+   "word": "et",
+   "start": 18.019,
+   "end": 18.11
+  },
+  {
+   "word": "garde",
+   "start": 18.149,
+   "end": 18.345
+  },
+  {
+   "word": "cette",
+   "start": 18.371,
+   "end": 18.502
+  },
+  {
+   "word": "vidéo",
+   "start": 18.554,
+   "end": 18.815
+  },
+  {
+   "word": "pour",
+   "start": 18.847,
+   "end": 18.972
+  },
+  {
+   "word": "tes",
+   "start": 19.011,
+   "end": 19.129
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.176,
+   "end": 19.443
+  }
+ ],
+ "durationSec": 19.566,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.02,
+  "cuts": 2
+ }
+}
