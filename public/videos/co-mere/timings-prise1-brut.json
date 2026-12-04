@@ -1,0 +1,341 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.136,
+   "end": 0.16
+  },
+  {
+   "word": "mais",
+   "start": 0.208,
+   "end": 0.4
+  },
+  {
+   "word": "allô",
+   "start": 0.46,
+   "end": 0.88
+  },
+  {
+   "word": "t'as",
+   "start": 0.92,
+   "end": 1.04
+  },
+  {
+   "word": "encore",
+   "start": 1.074,
+   "end": 1.28
+  },
+  {
+   "word": "rien",
+   "start": 1.328,
+   "end": 1.52
+  },
+  {
+   "word": "acheté",
+   "start": 1.56,
+   "end": 1.84
+  },
+  {
+   "word": "pour",
+   "start": 1.856,
+   "end": 1.92
+  },
+  {
+   "word": "ta",
+   "start": 1.973,
+   "end": 2.08
+  },
+  {
+   "word": "mère",
+   "start": 2.16,
+   "end": 2.4
+  },
+  {
+   "word": "Attends",
+   "start": 2.98,
+   "end": 3.84
+  },
+  {
+   "word": "j'ai",
+   "start": 3.88,
+   "end": 4
+  },
+  {
+   "word": "trouvé",
+   "start": 4.046,
+   "end": 4.32
+  },
+  {
+   "word": "son",
+   "start": 4.34,
+   "end": 4.4
+  },
+  {
+   "word": "cadeau",
+   "start": 4.448,
+   "end": 4.68
+  },
+  {
+   "word": "de",
+   "start": 4.693,
+   "end": 4.72
+  },
+  {
+   "word": "Noël",
+   "start": 4.773,
+   "end": 5.52
+  },
+  {
+   "word": "le",
+   "start": 5.667,
+   "end": 5.68
+  },
+  {
+   "word": "collagène",
+   "start": 5.744,
+   "end": 6.32
+  },
+  {
+   "word": "marin",
+   "start": 6.387,
+   "end": 6.72
+  },
+  {
+   "word": "Novoma",
+   "start": 6.8,
+   "end": 7.68
+  },
+  {
+   "word": "avec",
+   "start": 7.728,
+   "end": 7.92
+  },
+  {
+   "word": "de",
+   "start": 7.947,
+   "end": 8
+  },
+  {
+   "word": "l'acide",
+   "start": 8.04,
+   "end": 8.32
+  },
+  {
+   "word": "hyaluronique",
+   "start": 8.347,
+   "end": 9.04
+  },
+  {
+   "word": "hydratation",
+   "start": 9.557,
+   "end": 10.08
+  },
+  {
+   "word": "de",
+   "start": 10.133,
+   "end": 10.24
+  },
+  {
+   "word": "la",
+   "start": 10.267,
+   "end": 10.32
+  },
+  {
+   "word": "peau",
+   "start": 10.373,
+   "end": 10.56
+  },
+  {
+   "word": "et",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "word": "confort",
+   "start": 10.86,
+   "end": 11.28
+  },
+  {
+   "word": "articulaire",
+   "start": 11.347,
+   "end": 12.08
+  },
+  {
+   "word": "selon",
+   "start": 12.12,
+   "end": 12.32
+  },
+  {
+   "word": "la",
+   "start": 12.347,
+   "end": 12.4
+  },
+  {
+   "word": "marque",
+   "start": 12.446,
+   "end": 13.2
+  },
+  {
+   "word": "et",
+   "start": 13.347,
+   "end": 13.36
+  },
+  {
+   "word": "en",
+   "start": 13.387,
+   "end": 13.44
+  },
+  {
+   "word": "ce",
+   "start": 13.493,
+   "end": 13.6
+  },
+  {
+   "word": "moment",
+   "start": 13.634,
+   "end": 13.84
+  },
+  {
+   "word": "le",
+   "start": 13.947,
+   "end": 14.16
+  },
+  {
+   "word": "prix",
+   "start": 14.224,
+   "end": 14.48
+  },
+  {
+   "word": "est",
+   "start": 14.52,
+   "end": 14.64
+  },
+  {
+   "word": "barré",
+   "start": 14.688,
+   "end": 15.04
+  },
+  {
+   "word": "moins",
+   "start": 15.147,
+   "end": 15.68
+  },
+  {
+   "word": "vingt-quatre",
+   "start": 15.76,
+   "end": 16.24
+  },
+  {
+   "word": "pour",
+   "start": 16.288,
+   "end": 16.48
+  },
+  {
+   "word": "cent",
+   "start": 16.528,
+   "end": 17.28
+  },
+  {
+   "word": "quatre",
+   "start": 17.486,
+   "end": 17.52
+  },
+  {
+   "word": "virgule",
+   "start": 17.58,
+   "end": 17.84
+  },
+  {
+   "word": "sept",
+   "start": 17.888,
+   "end": 18.08
+  },
+  {
+   "word": "étoiles",
+   "start": 18.16,
+   "end": 18.56
+  },
+  {
+   "word": "plus",
+   "start": 18.64,
+   "end": 18.96
+  },
+  {
+   "word": "de",
+   "start": 19.013,
+   "end": 19.12
+  },
+  {
+   "word": "vingt-huit",
+   "start": 19.16,
+   "end": 19.52
+  },
+  {
+   "word": "mille",
+   "start": 19.56,
+   "end": 19.68
+  },
+  {
+   "word": "vendus",
+   "start": 19.728,
+   "end": 20.16
+  },
+  {
+   "word": "touche",
+   "start": 20.77,
+   "end": 20.88
+  },
+  {
+   "word": "le",
+   "start": 20.907,
+   "end": 20.96
+  },
+  {
+   "word": "panier",
+   "start": 21.02,
+   "end": 21.28
+  },
+  {
+   "word": "orange",
+   "start": 21.337,
+   "end": 21.76
+  },
+  {
+   "word": "et",
+   "start": 21.92,
+   "end": 22.24
+  },
+  {
+   "word": "garde",
+   "start": 22.3,
+   "end": 22.56
+  },
+  {
+   "word": "cette",
+   "start": 22.6,
+   "end": 22.8
+  },
+  {
+   "word": "vidéo",
+   "start": 22.853,
+   "end": 23.12
+  },
+  {
+   "word": "pour",
+   "start": 23.152,
+   "end": 23.28
+  },
+  {
+   "word": "tes",
+   "start": 23.32,
+   "end": 23.44
+  },
+  {
+   "word": "cadeaux",
+   "start": 23.472,
+   "end": 23.68
+  }
+ ],
+ "durationSec": 23.798,
+ "model": "eleven_v3"
+}
