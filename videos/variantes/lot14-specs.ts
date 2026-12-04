@@ -23,6 +23,9 @@ const hookY = (text: string, size: number) => (text.includes('\n') ? (size >= 19
 /* ------------------------------------------------------------------ scènes génériques (mêmes que les lots 8-10) */
 const hook = (text: string, size = 160, sub?: string): SceneFn => () => ({kind: 'hook', from: 0, keywords: [
   T1(text, 0, {size, stack: !!sub}), ...(sub ? [SM(sub, 0.1, hookY(text, size) + size + 25)] : [])]});
+/** accroche en deux titres (le 1er est la miniature, le 2e le remplace sur un mot de la voix) : jamais 4 s sur le même titre */
+const hook2 = (t1: string, s1: number, t2: string, w2: string, s2: number): SceneFn => (a) => ({kind: 'hook', from: 0, keywords: [
+  T1(t1, 0, {size: s1}), T1(t2, a(w2), {size: s2})]});
 const big = (text: string, size = 170, o: O = {}, extra: (a: Anchor) => K[] = () => []): SceneFn => (a, t0) => ({kind: 'benefit', keywords: [
   T1(text, t0, {size, impact: true, stack: true, ...o}), ...extra(a)]});
 const two = (t1: string, t2: string, w2: string, s1 = 150, s2 = 130, extra: (a: Anchor) => K[] = () => []): SceneFn => (a, t0) => ({kind: 'benefit', keywords: [
@@ -172,7 +175,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
 
   /* ============================== AUTOBRONZANT VITAVEA ×5 */
   'va-ouatte': {p: 'vit', jacket: 2, blocks: [
-    B("[shouting] Ouatte-de-fuck, deux mois d'autobronzant dans un seul pot, et ça s'avale ?!", hook("2 MOIS D'AUTOBRONZANT\nQUI S'AVALE ?! 💊", 130)),
+    B("[shouting] Ouatte-de-fuck, deux mois d'autobronzant dans un seul pot, et ça s'avale ?!", hook2("2 MOIS D'AUTOBRONZANT\nQUI S'AVALE ?! 💊", 130, "DANS UN SEUL POT\nET ÇA S'AVALE 💊", 'seul', 130)),
     B('[excited] Vitavea, soixante gélules, une par jour,', GEL('une', 'soixante', 'jour')),
     B("[enthusiastic] hâle naturel et uniforme, sans soleil, c'est écrit sur la boîte,", HALE()),
     B('[serious] effets visibles dès le premier mois de cure, selon la marque,', VISIBLE),
@@ -180,7 +183,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B(CTA_SAY, cta([['PRIX DU MOMENT 👉', 'panier']], WARN_COMP)),
   ]},
   'va-ski': {p: 'vit', jacket: 0, blocks: [
-    B('[sarcastic] POV, ta meuf revient du ski toute dorée, et toi t\'es resté couleur radiateur,', hook('POV : TOI,\nCOULEUR RADIATEUR 🥶', 150)),
+    B('[sarcastic] POV, ta meuf revient du ski toute dorée, et toi t\'es resté couleur radiateur,', hook2('POV : ELLE REVIENT\nDU SKI TOUTE DORÉE ⛷️', 155, 'ET TOI,\nCOULEUR RADIATEUR 🥶', 'toi', 150)),
     B("[mischievously] Prends de l'avance, autobronzant Vitavea, en gélules,", two('AUTOBRONZANT', 'EN GÉLULES 💊', 'gélules', 170, 140)),
     B('[enthusiastic] hâle naturel et uniforme, sans soleil,', HALE()),
     B('[excited] une gélule par jour, soixante gélules, deux mois de cure,', GEL()),
@@ -188,7 +191,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B(CTA_SAY, cta([['PRIX DU MOMENT 👉', 'panier']], WARN_COMP)),
   ]},
   'va-secret': {p: 'vit', jacket: 1, blocks: [
-    B("[mischievously] Le bon plan bronzage de l'hiver que je m'attendais pas du tout à trouver sur TikTok Shop,", hook("LE BON PLAN\nBRONZAGE D'HIVER 🤫", 160)),
+    B("[mischievously] Le bon plan bronzage de l'hiver que je m'attendais pas du tout à trouver sur TikTok Shop,", hook2("LE BON PLAN\nBRONZAGE D'HIVER 🤫", 160, 'TROUVÉ SUR\nTIKTOK SHOP 😳', 'trouver', 160)),
     B("[excited] l'autobronzant Vitavea, c'est en gélules, zéro crème, zéro traces,", big('0 CRÈME\n0 TRACES ✋', 190)),
     B('[enthusiastic] hâle naturel et uniforme, sans soleil, tous types de peau,', HALE()),
     B('[amazed] et le prix est barré, regarde-moi ça,', deal(PRIX.vit)),
@@ -230,7 +233,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B("[shouting] touche le panier orange, et garde cette vidéo pour tes cadeaux !", cta([['GARDE CETTE VIDÉO 📌', 'garde']], WARN_CRE)),
   ]},
   'ox-gouts': {p: 'cre', jacket: 0, blocks: [
-    B("[shouting] Attends attends, citron, mangue, melon, pomme verte, naturel, tu prends lequel ?!", hook('TU PRENDS\nQUEL GOÛT ?! 🤔', 190)),
+    B("[shouting] Attends attends, citron, mangue, melon, pomme verte, naturel, tu prends lequel ?!", hook2('TU PRENDS\nQUEL GOÛT ?! 🤔', 190, 'CITRON · MANGUE · MELON\nPOMME VERTE · NATUREL', 'mangue', 100)),
     B('[excited] La créatine OstroVit, cinq goûts au choix,', FLAV('cinq')),
     B('[enthusiastic] ultra micronisée, deux cents mesh, trois grammes par dose,', three([['ULTRA MICRONISÉE', 'micronisée', 120], ['200 MESH', 'mesh', 150], ['3 G PAR DOSE', 'trois', 140]])),
     B(ALLEG_SAY, ALLEG),
@@ -246,7 +249,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B(CTA_SAY, cta([['PRIX DU MOMENT 👉', 'panier']], WARN_CRE)),
   ]},
   'ox-secret': {p: 'cre', jacket: 2, blocks: [
-    B('[mischievously] Le bon plan créatine que personne te montre sur TikTok,', hook('LE BON PLAN\nQUE PERSONNE\nTE MONTRE 🤫', 150)),
+    B('[mischievously] Le bon plan créatine que personne te montre sur TikTok,', hook2('LE BON PLAN\nCRÉATINE 🤫', 170, 'QUE PERSONNE\nTE MONTRE 🤐', 'personne', 150)),
     B('[excited] OstroVit, créatine monohydrate ultra micronisée, sans additifs sucrants, selon la marque,', two('OSTROVIT', 'SANS ADDITIFS\nSUCRANTS', 'additifs', 190, 130, SELON('selon', 700))),
     B('[amazed] et la dose coûte même pas cinq centimes,', big('MÊME PAS\n5 CENTIMES 😳', 180)),
     B(ALLEG_SAY, ALLEG),
@@ -290,7 +293,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B(CTA_SAY, cta([['PRIX DU MOMENT 👉', 'panier']], WARN_COMP)),
   ]},
   'gl-shaker': {p: 'gl', jacket: 1, blocks: [
-    B("[shouting] Ouatte-de-fuck, plus de quarante-quatre mille sachets de glutamine vendus ?!", hook('44 100 VENDUS\n?! 😳', 200)),
+    B("[shouting] Ouatte-de-fuck, plus de quarante-quatre mille sachets de glutamine vendus ?!", hook2('44 100 VENDUS\n?! 😳', 200, 'SACHETS DE\nGLUTAMINE 🤯', 'sachets', 170)),
     B("[excited] L-Glutamine Cuure, cent pour cent pure, sans arôme,", two('L-GLUTAMINE', '100 % PURE', 'pure', 180, 170)),
     B('[enthusiastic] deux grammes dans cent millilitres de boisson froide, et tu remues,', ill(two('2 G', 'DANS 100 ML', 'millilitres', 200, 150), 'glass')),
     B("[amazed] végétale, vegan, sans sucre, fabriquée en France,", three([['VÉGÉTALE · VEGAN', 'végétale', 130], ['SANS SUCRE', 'sucre', 150], ['FABRIQUÉE EN FRANCE 🇫🇷', 'fabriquée', 110]])),
