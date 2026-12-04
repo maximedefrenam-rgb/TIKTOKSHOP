@@ -360,3 +360,8 @@
 | 2026-12-04 | Grippy Serum Maybelline | Lot 14 (studio, brochure Noël) | L'idée cadeau pour ta sœur qui vit devant son miroir 💗 Grippy Serum Ma | v1-studio (gr-soeur) |  |  |  |
 | 2026-12-04 | L-Glutamine Cuure | Lot 14 (studio, brochure Noël) | 41 centimes la dose de glutamine 100 % pure 😳 L-Glutamine Cuure, végét | v1-studio (gl-prix) |  |  |  |
 | 2026-12-04 | L-Glutamine Cuure | Lot 14 (studio, brochure Noël) | Plus de 44 000 vendus ?! 😳 L-Glutamine Cuure 100 % pure, sans sucre, s | v2-studio (gl-shaker) — accroche en 2 titres |  |  |  |
+| 2026-12-04 | Collagène marin Novoma | Lot 15 (studio, brochure Noël) | Le cadeau de Noël de ta mère est trouvé 🎄 Collagène marin + acide hyal | v1-studio (co-mere) |  |  |  |
+| 2026-12-04 | Collagène marin Novoma | Lot 15 (studio, brochure Noël) | 30 centimes par jour pour du collagène marin, qui a validé ce prix ?!  | v1-studio (co-ouatte) |  |  |  |
+| 2026-12-04 | Collagène marin Novoma | Lot 15 (studio, brochure Noël) | Ton pote soulève lourd 4 fois par semaine ? 🏋️ Son cadeau de Noël : le | v1-studio (co-salle) |  |  |  |
+| 2026-12-04 | Collagène marin Novoma | Lot 15 (studio, brochure Noël) | POV : 10 crèmes dans ta salle de bain et 0 pour l'intérieur 🧴 Collagèn | v1-studio (co-pov) |  |  |  |
+| 2026-12-04 | Collagène marin Novoma | Lot 15 (studio, brochure Noël) | Le bon plan beauté que je m'attendais pas à trouver 🤫 Collagène marin  | v1-studio (co-secret) |  |  |  |
