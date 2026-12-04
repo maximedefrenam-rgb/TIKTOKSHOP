@@ -1,0 +1,336 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.08,
+   "end": 0.097
+  },
+  {
+   "word": "cherches",
+   "start": 0.123,
+   "end": 0.355
+  },
+  {
+   "word": "encore",
+   "start": 0.392,
+   "end": 0.613
+  },
+  {
+   "word": "le",
+   "start": 0.635,
+   "end": 0.678
+  },
+  {
+   "word": "cadeau",
+   "start": 0.716,
+   "end": 0.903
+  },
+  {
+   "word": "de",
+   "start": 0.914,
+   "end": 0.936
+  },
+  {
+   "word": "Noël",
+   "start": 0.978,
+   "end": 1.129
+  },
+  {
+   "word": "de",
+   "start": 1.151,
+   "end": 1.194
+  },
+  {
+   "word": "ta",
+   "start": 1.236,
+   "end": 1.323
+  },
+  {
+   "word": "mère",
+   "start": 1.355,
+   "end": 1.516
+  },
+  {
+   "word": "Cette",
+   "start": 1.808,
+   "end": 1.843
+  },
+  {
+   "word": "année",
+   "start": 1.875,
+   "end": 2.23
+  },
+  {
+   "word": "oublie",
+   "start": 2.273,
+   "end": 2.488
+  },
+  {
+   "word": "le",
+   "start": 2.51,
+   "end": 2.553
+  },
+  {
+   "word": "parfum",
+   "start": 2.601,
+   "end": 3.133
+  },
+  {
+   "word": "offre-lui",
+   "start": 3.176,
+   "end": 3.585
+  },
+  {
+   "word": "Good",
+   "start": 3.624,
+   "end": 3.779
+  },
+  {
+   "word": "Hair",
+   "start": 3.83,
+   "end": 4.037
+  },
+  {
+   "word": "de",
+   "start": 4.058,
+   "end": 4.101
+  },
+  {
+   "word": "Lashilé",
+   "start": 4.133,
+   "end": 4.811
+  },
+  {
+   "word": "étude",
+   "start": 4.983,
+   "end": 5.133
+  },
+  {
+   "word": "de",
+   "start": 5.155,
+   "end": 5.198
+  },
+  {
+   "word": "la",
+   "start": 5.22,
+   "end": 5.262
+  },
+  {
+   "word": "marque",
+   "start": 5.3,
+   "end": 5.52
+  },
+  {
+   "word": "sur",
+   "start": 5.553,
+   "end": 5.65
+  },
+  {
+   "word": "quatre-vingt-quatre",
+   "start": 5.687,
+   "end": 6.166
+  },
+  {
+   "word": "jours",
+   "start": 6.208,
+   "end": 6.746
+  },
+  {
+   "word": "quatre-vingt-dix-sept",
+   "start": 6.774,
+   "end": 7.327
+  },
+  {
+   "word": "pour",
+   "start": 7.353,
+   "end": 7.456
+  },
+  {
+   "word": "cent",
+   "start": 7.482,
+   "end": 7.585
+  },
+  {
+   "word": "d'amélioration",
+   "start": 7.617,
+   "end": 8.166
+  },
+  {
+   "word": "constatée",
+   "start": 8.208,
+   "end": 8.617
+  },
+  {
+   "word": "sur",
+   "start": 8.65,
+   "end": 8.746
+  },
+  {
+   "word": "la",
+   "start": 8.768,
+   "end": 8.811
+  },
+  {
+   "word": "longueur",
+   "start": 8.837,
+   "end": 9.456
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 9.483,
+   "end": 9.908
+  },
+  {
+   "word": "sur",
+   "start": 9.94,
+   "end": 10.037
+  },
+  {
+   "word": "la",
+   "start": 10.079,
+   "end": 10.166
+  },
+  {
+   "word": "fortification",
+   "start": 10.191,
+   "end": 11.133
+  },
+  {
+   "word": "soixante",
+   "start": 11.191,
+   "end": 11.391
+  },
+  {
+   "word": "gummies",
+   "start": 11.456,
+   "end": 11.714
+  },
+  {
+   "word": "véganes",
+   "start": 11.746,
+   "end": 12.101
+  },
+  {
+   "word": "biotine",
+   "start": 12.208,
+   "end": 12.94
+  },
+  {
+   "word": "vitamine",
+   "start": 12.988,
+   "end": 13.262
+  },
+  {
+   "word": "B6",
+   "start": 13.391,
+   "end": 13.779
+  },
+  {
+   "word": "prêle",
+   "start": 13.865,
+   "end": 14.23
+  },
+  {
+   "word": "et",
+   "start": 14.316,
+   "end": 14.394
+  },
+  {
+   "word": "zinc",
+   "start": 14.471,
+   "end": 15.167
+  },
+  {
+   "word": "quatre",
+   "start": 15.202,
+   "end": 15.368
+  },
+  {
+   "word": "virgule",
+   "start": 15.433,
+   "end": 15.691
+  },
+  {
+   "word": "six",
+   "start": 15.723,
+   "end": 15.82
+  },
+  {
+   "word": "étoiles",
+   "start": 15.916,
+   "end": 16.271
+  },
+  {
+   "word": "boutique",
+   "start": 16.307,
+   "end": 16.594
+  },
+  {
+   "word": "officielle",
+   "start": 16.637,
+   "end": 17.11
+  },
+  {
+   "word": "touche",
+   "start": 17.239,
+   "end": 17.38
+  },
+  {
+   "word": "le",
+   "start": 17.402,
+   "end": 17.445
+  },
+  {
+   "word": "panier",
+   "start": 17.493,
+   "end": 17.703
+  },
+  {
+   "word": "orange",
+   "start": 17.749,
+   "end": 18.283
+  },
+  {
+   "word": "et",
+   "start": 18.305,
+   "end": 18.348
+  },
+  {
+   "word": "garde",
+   "start": 18.396,
+   "end": 18.606
+  },
+  {
+   "word": "cette",
+   "start": 18.616,
+   "end": 18.67
+  },
+  {
+   "word": "vidéo",
+   "start": 18.713,
+   "end": 18.929
+  },
+  {
+   "word": "pour",
+   "start": 18.967,
+   "end": 19.122
+  },
+  {
+   "word": "tes",
+   "start": 19.154,
+   "end": 19.251
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.277,
+   "end": 19.445
+  }
+ ],
+ "durationSec": 19.54,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.24,
+  "cuts": 4
+ }
+}

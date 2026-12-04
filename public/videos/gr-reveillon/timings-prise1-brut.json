@@ -1,0 +1,361 @@
+{
+ "words": [
+  {
+   "word": "Réveillon",
+   "start": 0.139,
+   "end": 0.4
+  },
+  {
+   "word": "jusqu'au",
+   "start": 0.453,
+   "end": 0.8
+  },
+  {
+   "word": "bout",
+   "start": 0.848,
+   "end": 1.04
+  },
+  {
+   "word": "de",
+   "start": 1.067,
+   "end": 1.12
+  },
+  {
+   "word": "la",
+   "start": 1.147,
+   "end": 1.2
+  },
+  {
+   "word": "nuit",
+   "start": 1.248,
+   "end": 1.52
+  },
+  {
+   "word": "et",
+   "start": 1.653,
+   "end": 1.92
+  },
+  {
+   "word": "ton",
+   "start": 1.98,
+   "end": 2.16
+  },
+  {
+   "word": "teint",
+   "start": 2.213,
+   "end": 2.4
+  },
+  {
+   "word": "tient",
+   "start": 2.44,
+   "end": 2.64
+  },
+  {
+   "word": "pas",
+   "start": 2.68,
+   "end": 2.8
+  },
+  {
+   "word": "jusqu'au",
+   "start": 2.84,
+   "end": 3.12
+  },
+  {
+   "word": "dessert",
+   "start": 3.17,
+   "end": 3.52
+  },
+  {
+   "word": "Grippy",
+   "start": 4.45,
+   "end": 4.64
+  },
+  {
+   "word": "Serum",
+   "start": 4.707,
+   "end": 5.04
+  },
+  {
+   "word": "de",
+   "start": 5.067,
+   "end": 5.12
+  },
+  {
+   "word": "Maybelline",
+   "start": 5.18,
+   "end": 6.08
+  },
+  {
+   "word": "la",
+   "start": 6.107,
+   "end": 6.16
+  },
+  {
+   "word": "base",
+   "start": 6.224,
+   "end": 6.48
+  },
+  {
+   "word": "qui",
+   "start": 6.52,
+   "end": 6.64
+  },
+  {
+   "word": "accroche",
+   "start": 6.68,
+   "end": 7.04
+  },
+  {
+   "word": "le",
+   "start": 7.067,
+   "end": 7.12
+  },
+  {
+   "word": "maquillage",
+   "start": 7.147,
+   "end": 7.92
+  },
+  {
+   "word": "tenue",
+   "start": 8.14,
+   "end": 8.24
+  },
+  {
+   "word": "jusqu'à",
+   "start": 8.28,
+   "end": 8.56
+  },
+  {
+   "word": "vingt-quatre",
+   "start": 8.64,
+   "end": 9.04
+  },
+  {
+   "word": "heures",
+   "start": 9.074,
+   "end": 9.28
+  },
+  {
+   "word": "selon",
+   "start": 9.32,
+   "end": 9.52
+  },
+  {
+   "word": "la",
+   "start": 9.547,
+   "end": 9.6
+  },
+  {
+   "word": "marque",
+   "start": 9.657,
+   "end": 10.08
+  },
+  {
+   "word": "base",
+   "start": 10.16,
+   "end": 10.48
+  },
+  {
+   "word": "de",
+   "start": 10.533,
+   "end": 10.64
+  },
+  {
+   "word": "maquillage",
+   "start": 10.667,
+   "end": 11.52
+  },
+  {
+   "word": "deux",
+   "start": 11.536,
+   "end": 11.6
+  },
+  {
+   "word": "pour",
+   "start": 11.648,
+   "end": 11.84
+  },
+  {
+   "word": "cent",
+   "start": 11.888,
+   "end": 12.08
+  },
+  {
+   "word": "de",
+   "start": 12.133,
+   "end": 12.24
+  },
+  {
+   "word": "niacinamide",
+   "start": 12.293,
+   "end": 13.36
+  },
+  {
+   "word": "quatre",
+   "start": 13.493,
+   "end": 13.52
+  },
+  {
+   "word": "virgule",
+   "start": 13.6,
+   "end": 13.92
+  },
+  {
+   "word": "huit",
+   "start": 14,
+   "end": 14.16
+  },
+  {
+   "word": "étoiles",
+   "start": 14.28,
+   "end": 14.8
+  },
+  {
+   "word": "et",
+   "start": 14.853,
+   "end": 14.96
+  },
+  {
+   "word": "plus",
+   "start": 14.992,
+   "end": 15.12
+  },
+  {
+   "word": "de",
+   "start": 15.2,
+   "end": 15.36
+  },
+  {
+   "word": "sept",
+   "start": 15.392,
+   "end": 15.52
+  },
+  {
+   "word": "mille",
+   "start": 15.56,
+   "end": 15.68
+  },
+  {
+   "word": "vendus",
+   "start": 15.728,
+   "end": 16.48
+  },
+  {
+   "word": "et",
+   "start": 16.72,
+   "end": 16.752
+  },
+  {
+   "word": "avec",
+   "start": 16.762,
+   "end": 16.8
+  },
+  {
+   "word": "deux",
+   "start": 16.832,
+   "end": 16.96
+  },
+  {
+   "word": "produits",
+   "start": 17.004,
+   "end": 17.6
+  },
+  {
+   "word": "t'as",
+   "start": 17.64,
+   "end": 17.84
+  },
+  {
+   "word": "moins",
+   "start": 17.867,
+   "end": 18
+  },
+  {
+   "word": "vingt",
+   "start": 18.08,
+   "end": 18.28
+  },
+  {
+   "word": "pour",
+   "start": 18.304,
+   "end": 18.4
+  },
+  {
+   "word": "cent",
+   "start": 18.432,
+   "end": 18.56
+  },
+  {
+   "word": "au-delà",
+   "start": 18.667,
+   "end": 19.2
+  },
+  {
+   "word": "de",
+   "start": 19.227,
+   "end": 19.28
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 19.32,
+   "end": 19.602
+  },
+  {
+   "word": "euros",
+   "start": 19.668,
+   "end": 20.561
+  },
+  {
+   "word": "touche",
+   "start": 20.706,
+   "end": 20.881
+  },
+  {
+   "word": "le",
+   "start": 20.908,
+   "end": 20.961
+  },
+  {
+   "word": "panier",
+   "start": 21.001,
+   "end": 21.281
+  },
+  {
+   "word": "orange",
+   "start": 21.338,
+   "end": 21.681
+  },
+  {
+   "word": "pour",
+   "start": 21.729,
+   "end": 21.921
+  },
+  {
+   "word": "voir",
+   "start": 21.969,
+   "end": 22.161
+  },
+  {
+   "word": "le",
+   "start": 22.188,
+   "end": 22.241
+  },
+  {
+   "word": "prix",
+   "start": 22.289,
+   "end": 22.481
+  },
+  {
+   "word": "du",
+   "start": 22.508,
+   "end": 22.561
+  },
+  {
+   "word": "moment",
+   "start": 22.607,
+   "end": 22.881
+  }
+ ],
+ "durationSec": 22.988,
+ "model": "eleven_v3"
+}

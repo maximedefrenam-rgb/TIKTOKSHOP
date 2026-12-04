@@ -1,0 +1,331 @@
+{
+ "words": [
+  {
+   "word": "L'idée",
+   "start": 0.154,
+   "end": 0.4
+  },
+  {
+   "word": "cadeau",
+   "start": 0.448,
+   "end": 0.8
+  },
+  {
+   "word": "pour",
+   "start": 0.832,
+   "end": 0.96
+  },
+  {
+   "word": "ta",
+   "start": 1.013,
+   "end": 1.12
+  },
+  {
+   "word": "sœur",
+   "start": 1.2,
+   "end": 1.44
+  },
+  {
+   "word": "qui",
+   "start": 1.48,
+   "end": 1.6
+  },
+  {
+   "word": "passe",
+   "start": 1.653,
+   "end": 1.92
+  },
+  {
+   "word": "une",
+   "start": 1.96,
+   "end": 2.08
+  },
+  {
+   "word": "heure",
+   "start": 2.12,
+   "end": 2.32
+  },
+  {
+   "word": "devant",
+   "start": 2.354,
+   "end": 2.56
+  },
+  {
+   "word": "le",
+   "start": 2.587,
+   "end": 2.639
+  },
+  {
+   "word": "miroir",
+   "start": 2.64,
+   "end": 3.6
+  },
+  {
+   "word": "le",
+   "start": 3.747,
+   "end": 3.76
+  },
+  {
+   "word": "Grippy",
+   "start": 3.84,
+   "end": 4.32
+  },
+  {
+   "word": "Serum",
+   "start": 4.387,
+   "end": 4.72
+  },
+  {
+   "word": "Maybelline",
+   "start": 4.78,
+   "end": 5.36
+  },
+  {
+   "word": "boutique",
+   "start": 5.422,
+   "end": 5.92
+  },
+  {
+   "word": "officielle",
+   "start": 5.973,
+   "end": 6.959
+  },
+  {
+   "word": "une",
+   "start": 7.099,
+   "end": 7.123
+  },
+  {
+   "word": "base",
+   "start": 7.171,
+   "end": 7.363
+  },
+  {
+   "word": "de",
+   "start": 7.39,
+   "end": 7.443
+  },
+  {
+   "word": "maquillage",
+   "start": 7.496,
+   "end": 8.163
+  },
+  {
+   "word": "tenue",
+   "start": 8.203,
+   "end": 8.403
+  },
+  {
+   "word": "jusqu'à",
+   "start": 8.443,
+   "end": 8.723
+  },
+  {
+   "word": "vingt-quatre",
+   "start": 8.763,
+   "end": 9.203
+  },
+  {
+   "word": "heures",
+   "start": 9.226,
+   "end": 9.363
+  },
+  {
+   "word": "selon",
+   "start": 9.403,
+   "end": 9.603
+  },
+  {
+   "word": "la",
+   "start": 9.656,
+   "end": 9.763
+  },
+  {
+   "word": "marque",
+   "start": 9.797,
+   "end": 10.403
+  },
+  {
+   "word": "avec",
+   "start": 10.451,
+   "end": 10.643
+  },
+  {
+   "word": "de",
+   "start": 10.67,
+   "end": 10.723
+  },
+  {
+   "word": "la",
+   "start": 10.776,
+   "end": 10.883
+  },
+  {
+   "word": "niacinamide",
+   "start": 10.936,
+   "end": 12.242
+  },
+  {
+   "word": "quatre",
+   "start": 12.359,
+   "end": 12.405
+  },
+  {
+   "word": "virgule",
+   "start": 12.465,
+   "end": 12.725
+  },
+  {
+   "word": "huit",
+   "start": 12.805,
+   "end": 13.005
+  },
+  {
+   "word": "étoiles",
+   "start": 13.065,
+   "end": 13.765
+  },
+  {
+   "word": "sixième",
+   "start": 13.845,
+   "end": 14.165
+  },
+  {
+   "word": "au",
+   "start": 14.192,
+   "end": 14.245
+  },
+  {
+   "word": "classement",
+   "start": 14.291,
+   "end": 14.645
+  },
+  {
+   "word": "des",
+   "start": 14.685,
+   "end": 14.805
+  },
+  {
+   "word": "meilleurs",
+   "start": 14.837,
+   "end": 15.125
+  },
+  {
+   "word": "avis",
+   "start": 15.173,
+   "end": 15.925
+  },
+  {
+   "word": "livré",
+   "start": 16.135,
+   "end": 16.325
+  },
+  {
+   "word": "entre",
+   "start": 16.365,
+   "end": 16.565
+  },
+  {
+   "word": "le",
+   "start": 16.618,
+   "end": 16.725
+  },
+  {
+   "word": "sept",
+   "start": 16.789,
+   "end": 17.045
+  },
+  {
+   "word": "et",
+   "start": 17.098,
+   "end": 17.205
+  },
+  {
+   "word": "le",
+   "start": 17.232,
+   "end": 17.285
+  },
+  {
+   "word": "dix",
+   "start": 17.365,
+   "end": 17.565
+  },
+  {
+   "word": "décembre",
+   "start": 17.595,
+   "end": 18.325
+  },
+  {
+   "word": "bien",
+   "start": 18.373,
+   "end": 18.565
+  },
+  {
+   "word": "avant",
+   "start": 18.605,
+   "end": 18.805
+  },
+  {
+   "word": "Noël",
+   "start": 18.858,
+   "end": 19.685
+  },
+  {
+   "word": "touche",
+   "start": 19.825,
+   "end": 20.005
+  },
+  {
+   "word": "le",
+   "start": 20.032,
+   "end": 20.085
+  },
+  {
+   "word": "panier",
+   "start": 20.145,
+   "end": 20.405
+  },
+  {
+   "word": "orange",
+   "start": 20.462,
+   "end": 21.205
+  },
+  {
+   "word": "et",
+   "start": 21.232,
+   "end": 21.285
+  },
+  {
+   "word": "garde",
+   "start": 21.345,
+   "end": 21.605
+  },
+  {
+   "word": "cette",
+   "start": 21.632,
+   "end": 21.765
+  },
+  {
+   "word": "vidéo",
+   "start": 21.832,
+   "end": 22.165
+  },
+  {
+   "word": "pour",
+   "start": 22.197,
+   "end": 22.325
+  },
+  {
+   "word": "tes",
+   "start": 22.365,
+   "end": 22.485
+  },
+  {
+   "word": "cadeaux",
+   "start": 22.533,
+   "end": 22.805
+  }
+ ],
+ "durationSec": 22.988,
+ "model": "eleven_v3"
+}

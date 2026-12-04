@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.48
+  },
+  {
+   "word": "quarante",
+   "start": 0.512,
+   "end": 0.8
+  },
+  {
+   "word": "et",
+   "start": 0.827,
+   "end": 0.88
+  },
+  {
+   "word": "un",
+   "start": 0.907,
+   "end": 0.96
+  },
+  {
+   "word": "centimes",
+   "start": 1.024,
+   "end": 1.36
+  },
+  {
+   "word": "la",
+   "start": 1.413,
+   "end": 1.52
+  },
+  {
+   "word": "dose",
+   "start": 1.552,
+   "end": 1.68
+  },
+  {
+   "word": "de",
+   "start": 1.707,
+   "end": 1.76
+  },
+  {
+   "word": "glutamine",
+   "start": 1.808,
+   "end": 2.24
+  },
+  {
+   "word": "cent",
+   "start": 2.288,
+   "end": 2.48
+  },
+  {
+   "word": "pour",
+   "start": 2.528,
+   "end": 2.72
+  },
+  {
+   "word": "cent",
+   "start": 2.752,
+   "end": 2.88
+  },
+  {
+   "word": "pure",
+   "start": 2.96,
+   "end": 3.24
+  },
+  {
+   "word": "L-Glutamine",
+   "start": 3.99,
+   "end": 4.56
+  },
+  {
+   "word": "de",
+   "start": 4.613,
+   "end": 4.72
+  },
+  {
+   "word": "chez",
+   "start": 4.752,
+   "end": 4.88
+  },
+  {
+   "word": "Cuure",
+   "start": 4.96,
+   "end": 5.6
+  },
+  {
+   "word": "soixante",
+   "start": 5.653,
+   "end": 6
+  },
+  {
+   "word": "grammes",
+   "start": 6.04,
+   "end": 6.64
+  },
+  {
+   "word": "trente",
+   "start": 6.68,
+   "end": 6.88
+  },
+  {
+   "word": "doses",
+   "start": 6.947,
+   "end": 7.68
+  },
+  {
+   "word": "cent",
+   "start": 7.909,
+   "end": 7.92
+  },
+  {
+   "word": "pour",
+   "start": 7.968,
+   "end": 8.16
+  },
+  {
+   "word": "cent",
+   "start": 8.192,
+   "end": 8.32
+  },
+  {
+   "word": "pure",
+   "start": 8.4,
+   "end": 8.8
+  },
+  {
+   "word": "d'origine",
+   "start": 8.96,
+   "end": 9.44
+  },
+  {
+   "word": "végétale",
+   "start": 9.48,
+   "end": 10.08
+  },
+  {
+   "word": "sans",
+   "start": 10.176,
+   "end": 10.56
+  },
+  {
+   "word": "sucre",
+   "start": 10.64,
+   "end": 11.2
+  },
+  {
+   "word": "sans",
+   "start": 11.232,
+   "end": 11.36
+  },
+  {
+   "word": "édulcorant",
+   "start": 11.4,
+   "end": 12.32
+  },
+  {
+   "word": "fabriqué",
+   "start": 12.61,
+   "end": 12.96
+  },
+  {
+   "word": "en",
+   "start": 12.987,
+   "end": 13.04
+  },
+  {
+   "word": "France",
+   "start": 13.12,
+   "end": 13.92
+  },
+  {
+   "word": "et",
+   "start": 13.973,
+   "end": 14.08
+  },
+  {
+   "word": "plus",
+   "start": 14.128,
+   "end": 14.32
+  },
+  {
+   "word": "de",
+   "start": 14.347,
+   "end": 14.4
+  },
+  {
+   "word": "quarante-quatre",
+   "start": 14.464,
+   "end": 15.12
+  },
+  {
+   "word": "mille",
+   "start": 15.16,
+   "end": 15.28
+  },
+  {
+   "word": "vendus",
+   "start": 15.344,
+   "end": 16.08
+  },
+  {
+   "word": "et",
+   "start": 16.267,
+   "end": 16.288
+  },
+  {
+   "word": "le",
+   "start": 16.299,
+   "end": 16.32
+  },
+  {
+   "word": "prix",
+   "start": 16.368,
+   "end": 16.56
+  },
+  {
+   "word": "est",
+   "start": 16.6,
+   "end": 16.72
+  },
+  {
+   "word": "barré",
+   "start": 16.784,
+   "end": 17.2
+  },
+  {
+   "word": "en",
+   "start": 17.227,
+   "end": 17.28
+  },
+  {
+   "word": "ce",
+   "start": 17.307,
+   "end": 17.36
+  },
+  {
+   "word": "moment",
+   "start": 17.394,
+   "end": 18.16
+  },
+  {
+   "word": "touche",
+   "start": 18.305,
+   "end": 18.48
+  },
+  {
+   "word": "le",
+   "start": 18.507,
+   "end": 18.56
+  },
+  {
+   "word": "panier",
+   "start": 18.6,
+   "end": 18.88
+  },
+  {
+   "word": "orange",
+   "start": 18.937,
+   "end": 19.28
+  },
+  {
+   "word": "pour",
+   "start": 19.312,
+   "end": 19.44
+  },
+  {
+   "word": "voir",
+   "start": 19.472,
+   "end": 19.6
+  },
+  {
+   "word": "le",
+   "start": 19.627,
+   "end": 19.68
+  },
+  {
+   "word": "prix",
+   "start": 19.712,
+   "end": 19.84
+  },
+  {
+   "word": "du",
+   "start": 19.867,
+   "end": 19.92
+  },
+  {
+   "word": "moment",
+   "start": 19.966,
+   "end": 20.24
+  }
+ ],
+ "durationSec": 20.428,
+ "model": "eleven_v3"
+}

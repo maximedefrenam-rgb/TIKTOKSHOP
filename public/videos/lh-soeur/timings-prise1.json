@@ -2,305 +2,355 @@
  "words": [
   {
    "word": "POV",
-   "start": 0.327,
-   "end": 0.673
+   "start": 0.353,
+   "end": 0.471
   },
   {
    "word": "ta",
-   "start": 0.722,
-   "end": 0.822
+   "start": 0.515,
+   "end": 0.605
   },
   {
    "word": "sœur",
-   "start": 0.897,
-   "end": 1.121
+   "start": 0.672,
+   "end": 0.874
   },
   {
    "word": "a",
-   "start": 1.159,
-   "end": 1.196
+   "start": 0.908,
+   "end": 0.941
   },
   {
    "word": "déjà",
-   "start": 1.256,
-   "end": 1.495
+   "start": 0.995,
+   "end": 1.21
   },
   {
    "word": "tous",
-   "start": 1.555,
-   "end": 1.794
+   "start": 1.264,
+   "end": 1.479
   },
   {
    "word": "les",
-   "start": 1.832,
-   "end": 1.944
+   "start": 1.496,
+   "end": 1.546
   },
   {
    "word": "masques",
-   "start": 2.0,
-   "end": 2.243
+   "start": 1.58,
+   "end": 1.815
   },
   {
    "word": "capillaires",
-   "start": 2.299,
-   "end": 2.766
+   "start": 1.849,
+   "end": 2.151
   },
   {
    "word": "de",
-   "start": 2.792,
-   "end": 2.841
+   "start": 2.174,
+   "end": 2.218
   },
   {
    "word": "la",
-   "start": 2.866,
-   "end": 2.916
+   "start": 2.241,
+   "end": 2.286
   },
   {
    "word": "terre",
-   "start": 2.979,
-   "end": 3.42
+   "start": 2.33,
+   "end": 2.622
   },
   {
    "word": "offre-lui",
-   "start": 3.645,
-   "end": 3.836
+   "start": 2.829,
+   "end": 2.991
   },
   {
    "word": "un",
-   "start": 3.861,
-   "end": 3.911
+   "start": 3.013,
+   "end": 3.058
   },
   {
    "word": "truc",
-   "start": 3.96,
-   "end": 4.135
+   "start": 3.103,
+   "end": 3.259
   },
   {
    "word": "qu'elle",
-   "start": 4.16,
-   "end": 4.284
+   "start": 3.26,
+   "end": 3.395
   },
   {
    "word": "a",
-   "start": 4.322,
-   "end": 4.359
+   "start": 3.429,
+   "end": 3.462
   },
   {
    "word": "pas",
-   "start": 4.397,
-   "end": 5.032
+   "start": 3.479,
+   "end": 4.0
   },
   {
    "word": "les",
-   "start": 5.069,
-   "end": 5.182
+   "start": 4.05,
+   "end": 4.202
   },
   {
    "word": "gummies",
-   "start": 5.256,
-   "end": 5.705
+   "start": 4.269,
+   "end": 4.605
   },
   {
    "word": "Good",
-   "start": 5.75,
-   "end": 5.929
+   "start": 4.645,
+   "end": 4.807
   },
   {
    "word": "Hair",
-   "start": 5.989,
-   "end": 6.228
+   "start": 4.847,
+   "end": 5.008
   },
   {
    "word": "de",
-   "start": 6.278,
-   "end": 6.378
+   "start": 5.031,
+   "end": 5.076
   },
   {
    "word": "Lashilé",
-   "start": 6.415,
-   "end": 6.901
+   "start": 5.143,
+   "end": 6.084
   },
   {
-   "word": "biotine",
-   "start": 7.099,
-   "end": 7.556
+   "word": "dans",
+   "start": 6.14,
+   "end": 6.151
   },
   {
-   "word": "vitamine",
-   "start": 7.649,
-   "end": 8.154
-  },
-  {
-   "word": "B6",
-   "start": 8.266,
-   "end": 8.677
-  },
-  {
-   "word": "prêle",
-   "start": 8.801,
-   "end": 9.2
-  },
-  {
-   "word": "et",
-   "start": 9.325,
-   "end": 9.574
-  },
-  {
-   "word": "zinc",
-   "start": 9.649,
-   "end": 10.545
-  },
-  {
-   "word": "la",
-   "start": 10.604,
-   "end": 10.621
-  },
-  {
-   "word": "biotine",
-   "start": 10.696,
-   "end": 11.144
-  },
-  {
-   "word": "et",
-   "start": 11.17,
-   "end": 11.219
-  },
-  {
-   "word": "le",
-   "start": 11.244,
-   "end": 11.294
-  },
-  {
-   "word": "zinc",
-   "start": 11.354,
-   "end": 11.593
-  },
-  {
-   "word": "contribuent",
-   "start": 11.649,
-   "end": 12.116
-  },
-  {
-   "word": "au",
-   "start": 12.142,
-   "end": 12.191
-  },
-  {
-   "word": "maintien",
-   "start": 12.229,
-   "end": 12.565
+   "word": "l'étude",
+   "start": 6.185,
+   "end": 6.42
   },
   {
    "word": "de",
-   "start": 12.59,
-   "end": 12.64
+   "start": 6.443,
+   "end": 6.487
   },
   {
-   "word": "cheveux",
-   "start": 12.696,
-   "end": 13.014
+   "word": "la",
+   "start": 6.532,
+   "end": 6.622
   },
   {
-   "word": "normaux",
-   "start": 13.088,
-   "end": 14.06
+   "word": "marque",
+   "start": 6.661,
+   "end": 7.16
   },
   {
-   "word": "soixante",
-   "start": 14.166,
-   "end": 14.44
+   "word": "moins",
+   "start": 7.182,
+   "end": 7.294
   },
   {
-   "word": "gummies",
-   "start": 14.477,
-   "end": 14.888
-  },
-  {
-   "word": "boutique",
-   "start": 14.938,
-   "end": 15.337
-  },
-  {
-   "word": "officielle",
-   "start": 15.386,
-   "end": 16.159
-  },
-  {
-   "word": "quatre",
-   "start": 16.181,
-   "end": 16.309
-  },
-  {
-   "word": "virgule",
-   "start": 16.365,
-   "end": 16.608
-  },
-  {
-   "word": "six",
-   "start": 16.645,
-   "end": 16.757
-  },
-  {
-   "word": "étoiles",
-   "start": 16.832,
-   "end": 17.206
-  },
-  {
-   "word": "touche",
-   "start": 17.379,
-   "end": 17.64
-  },
-  {
-   "word": "le",
-   "start": 17.666,
-   "end": 17.715
-  },
-  {
-   "word": "panier",
-   "start": 17.752,
-   "end": 18.014
-  },
-  {
-   "word": "orange",
-   "start": 18.057,
-   "end": 18.313
+   "word": "trente-sept",
+   "start": 7.345,
+   "end": 7.765
   },
   {
    "word": "pour",
-   "start": 18.343,
-   "end": 18.463
+   "start": 7.805,
+   "end": 7.966
   },
   {
-   "word": "voir",
-   "start": 18.493,
-   "end": 18.612
+   "word": "cent",
+   "start": 7.993,
+   "end": 8.101
+  },
+  {
+   "word": "de",
+   "start": 8.124,
+   "end": 8.168
+  },
+  {
+   "word": "fourches",
+   "start": 8.222,
+   "end": 8.84
+  },
+  {
+   "word": "constaté",
+   "start": 8.874,
+   "end": 9.176
+  },
+  {
+   "word": "chez",
+   "start": 9.203,
+   "end": 9.311
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 9.359,
+   "end": 9.85
+  },
+  {
+   "word": "pour",
+   "start": 9.876,
+   "end": 9.983
+  },
+  {
+   "word": "cent",
+   "start": 10.01,
+   "end": 10.118
+  },
+  {
+   "word": "des",
+   "start": 10.151,
+   "end": 10.252
+  },
+  {
+   "word": "utilisatrices",
+   "start": 10.3,
+   "end": 11.394
+  },
+  {
+   "word": "biotine",
+   "start": 11.495,
+   "end": 12.01
+  },
+  {
+   "word": "vitamine",
+   "start": 12.061,
+   "end": 12.346
+  },
+  {
+   "word": "B6",
+   "start": 12.481,
+   "end": 12.884
+  },
+  {
+   "word": "prêle",
+   "start": 12.996,
+   "end": 13.422
+  },
+  {
+   "word": "et",
+   "start": 13.512,
+   "end": 13.691
+  },
+  {
+   "word": "zinc",
+   "start": 13.771,
+   "end": 14.161
+  },
+  {
+   "word": "la",
+   "start": 14.273,
+   "end": 14.289
+  },
+  {
+   "word": "biotine",
+   "start": 14.333,
+   "end": 14.692
+  },
+  {
+   "word": "et",
+   "start": 14.715,
+   "end": 14.759
   },
   {
    "word": "le",
-   "start": 18.662,
-   "end": 18.762
+   "start": 14.782,
+   "end": 14.826
+  },
+  {
+   "word": "zinc",
+   "start": 14.894,
+   "end": 15.162
+  },
+  {
+   "word": "contribuent",
+   "start": 15.23,
+   "end": 15.835
+  },
+  {
+   "word": "au",
+   "start": 15.857,
+   "end": 15.902
+  },
+  {
+   "word": "maintien",
+   "start": 15.936,
+   "end": 16.238
+  },
+  {
+   "word": "de",
+   "start": 16.261,
+   "end": 16.305
+  },
+  {
+   "word": "cheveux",
+   "start": 16.339,
+   "end": 16.574
+  },
+  {
+   "word": "normaux",
+   "start": 16.641,
+   "end": 17.448
+  },
+  {
+   "word": "touche",
+   "start": 17.637,
+   "end": 17.784
+  },
+  {
+   "word": "le",
+   "start": 17.829,
+   "end": 17.919
+  },
+  {
+   "word": "panier",
+   "start": 17.952,
+   "end": 18.12
+  },
+  {
+   "word": "orange",
+   "start": 18.168,
+   "end": 18.457
+  },
+  {
+   "word": "pour",
+   "start": 18.483,
+   "end": 18.591
+  },
+  {
+   "word": "voir",
+   "start": 18.618,
+   "end": 18.726
+  },
+  {
+   "word": "le",
+   "start": 18.748,
+   "end": 18.793
   },
   {
    "word": "prix",
-   "start": 18.792,
-   "end": 18.911
+   "start": 18.82,
+   "end": 18.927
   },
   {
    "word": "du",
-   "start": 18.961,
-   "end": 19.061
+   "start": 18.972,
+   "end": 19.062
   },
   {
    "word": "moment",
-   "start": 19.093,
-   "end": 19.285
+   "start": 19.1,
+   "end": 19.331
   }
  ],
- "durationSec": 19.461,
+ "durationSec": 19.513,
  "model": "eleven_v3",
  "tightened": {
   "maxGap": 0.1,
-  "tempo": 1.07,
-  "cuts": 3
+  "tempo": 1.19,
+  "cuts": 2
  }
 }

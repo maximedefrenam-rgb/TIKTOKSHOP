@@ -1,0 +1,416 @@
+{
+ "words": [
+  {
+   "word": "Nan",
+   "start": 0.136,
+   "end": 0.16
+  },
+  {
+   "word": "mais",
+   "start": 0.192,
+   "end": 0.32
+  },
+  {
+   "word": "allô",
+   "start": 0.36,
+   "end": 0.72
+  },
+  {
+   "word": "t'as",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "word": "toujours",
+   "start": 0.907,
+   "end": 1.12
+  },
+  {
+   "word": "pas",
+   "start": 1.14,
+   "end": 1.2
+  },
+  {
+   "word": "de",
+   "start": 1.253,
+   "end": 1.36
+  },
+  {
+   "word": "cadeau",
+   "start": 1.392,
+   "end": 1.6
+  },
+  {
+   "word": "pour",
+   "start": 1.632,
+   "end": 1.76
+  },
+  {
+   "word": "ta",
+   "start": 1.813,
+   "end": 1.92
+  },
+  {
+   "word": "meuf",
+   "start": 1.947,
+   "end": 2.16
+  },
+  {
+   "word": "qui",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "word": "parle",
+   "start": 2.34,
+   "end": 2.48
+  },
+  {
+   "word": "de",
+   "start": 2.507,
+   "end": 2.56
+  },
+  {
+   "word": "ses",
+   "start": 2.6,
+   "end": 2.72
+  },
+  {
+   "word": "cheveux",
+   "start": 2.76,
+   "end": 3.04
+  },
+  {
+   "word": "H24",
+   "start": 3.2,
+   "end": 3.84
+  },
+  {
+   "word": "Les",
+   "start": 4.745,
+   "end": 4.805
+  },
+  {
+   "word": "gummies",
+   "start": 4.845,
+   "end": 5.285
+  },
+  {
+   "word": "Good",
+   "start": 5.333,
+   "end": 5.525
+  },
+  {
+   "word": "Hair",
+   "start": 5.573,
+   "end": 5.765
+  },
+  {
+   "word": "de",
+   "start": 5.818,
+   "end": 5.925
+  },
+  {
+   "word": "Lashilé",
+   "start": 5.965,
+   "end": 6.485
+  },
+  {
+   "word": "pousse",
+   "start": 6.685,
+   "end": 7.045
+  },
+  {
+   "word": "accélérée",
+   "start": 7.125,
+   "end": 7.765
+  },
+  {
+   "word": "et",
+   "start": 7.792,
+   "end": 7.845
+  },
+  {
+   "word": "fortification",
+   "start": 7.909,
+   "end": 8.645
+  },
+  {
+   "word": "des",
+   "start": 8.685,
+   "end": 8.805
+  },
+  {
+   "word": "cheveux",
+   "start": 8.865,
+   "end": 9.285
+  },
+  {
+   "word": "selon",
+   "start": 9.312,
+   "end": 9.445
+  },
+  {
+   "word": "la",
+   "start": 9.498,
+   "end": 9.605
+  },
+  {
+   "word": "marque",
+   "start": 9.639,
+   "end": 10.245
+  },
+  {
+   "word": "avec",
+   "start": 10.384,
+   "end": 10.576
+  },
+  {
+   "word": "biotine",
+   "start": 10.629,
+   "end": 11.296
+  },
+  {
+   "word": "vitamine",
+   "start": 11.356,
+   "end": 11.696
+  },
+  {
+   "word": "B6",
+   "start": 11.856,
+   "end": 12.336
+  },
+  {
+   "word": "prêle",
+   "start": 12.416,
+   "end": 12.736
+  },
+  {
+   "word": "et",
+   "start": 12.789,
+   "end": 12.896
+  },
+  {
+   "word": "zinc",
+   "start": 12.976,
+   "end": 13.376
+  },
+  {
+   "word": "dans",
+   "start": 13.92,
+   "end": 13.936
+  },
+  {
+   "word": "leur",
+   "start": 13.968,
+   "end": 14.096
+  },
+  {
+   "word": "étude",
+   "start": 14.149,
+   "end": 14.416
+  },
+  {
+   "word": "sur",
+   "start": 14.456,
+   "end": 14.576
+  },
+  {
+   "word": "quatre-vingt-quatre",
+   "start": 14.61,
+   "end": 15.216
+  },
+  {
+   "word": "jours",
+   "start": 15.283,
+   "end": 16.016
+  },
+  {
+   "word": "quatre-vingt-dix-sept",
+   "start": 16.062,
+   "end": 16.859
+  },
+  {
+   "word": "pour",
+   "start": 16.883,
+   "end": 16.979
+  },
+  {
+   "word": "cent",
+   "start": 17.027,
+   "end": 17.219
+  },
+  {
+   "word": "constatent",
+   "start": 17.272,
+   "end": 17.699
+  },
+  {
+   "word": "une",
+   "start": 17.719,
+   "end": 17.779
+  },
+  {
+   "word": "amélioration",
+   "start": 17.832,
+   "end": 18.419
+  },
+  {
+   "word": "de",
+   "start": 18.472,
+   "end": 18.579
+  },
+  {
+   "word": "la",
+   "start": 18.606,
+   "end": 18.659
+  },
+  {
+   "word": "longueur",
+   "start": 18.707,
+   "end": 19.219
+  },
+  {
+   "word": "et",
+   "start": 19.352,
+   "end": 19.619
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 19.676,
+   "end": 20.379
+  },
+  {
+   "word": "pour",
+   "start": 20.403,
+   "end": 20.499
+  },
+  {
+   "word": "cent",
+   "start": 20.531,
+   "end": 20.659
+  },
+  {
+   "word": "de",
+   "start": 20.686,
+   "end": 20.739
+  },
+  {
+   "word": "la",
+   "start": 20.792,
+   "end": 20.899
+  },
+  {
+   "word": "fortification",
+   "start": 20.947,
+   "end": 22.259
+  },
+  {
+   "word": "quatre",
+   "start": 22.368,
+   "end": 22.505
+  },
+  {
+   "word": "virgule",
+   "start": 22.585,
+   "end": 22.905
+  },
+  {
+   "word": "six",
+   "start": 22.965,
+   "end": 23.145
+  },
+  {
+   "word": "étoiles",
+   "start": 23.265,
+   "end": 24.025
+  },
+  {
+   "word": "plus",
+   "start": 24.057,
+   "end": 24.185
+  },
+  {
+   "word": "de",
+   "start": 24.265,
+   "end": 24.425
+  },
+  {
+   "word": "deux",
+   "start": 24.457,
+   "end": 24.585
+  },
+  {
+   "word": "mille",
+   "start": 24.625,
+   "end": 24.745
+  },
+  {
+   "word": "cinq",
+   "start": 24.865,
+   "end": 25.105
+  },
+  {
+   "word": "cents",
+   "start": 25.125,
+   "end": 25.225
+  },
+  {
+   "word": "vendues",
+   "start": 25.273,
+   "end": 26.105
+  },
+  {
+   "word": "touche",
+   "start": 26.212,
+   "end": 26.432
+  },
+  {
+   "word": "le",
+   "start": 26.459,
+   "end": 26.512
+  },
+  {
+   "word": "panier",
+   "start": 26.552,
+   "end": 26.752
+  },
+  {
+   "word": "orange",
+   "start": 26.809,
+   "end": 27.152
+  },
+  {
+   "word": "pour",
+   "start": 27.184,
+   "end": 27.312
+  },
+  {
+   "word": "voir",
+   "start": 27.344,
+   "end": 27.472
+  },
+  {
+   "word": "le",
+   "start": 27.499,
+   "end": 27.552
+  },
+  {
+   "word": "prix",
+   "start": 27.6,
+   "end": 27.792
+  },
+  {
+   "word": "du",
+   "start": 27.819,
+   "end": 27.872
+  },
+  {
+   "word": "moment",
+   "start": 27.906,
+   "end": 28.112
+  }
+ ],
+ "durationSec": 28.291,
+ "model": "eleven_v3"
+}

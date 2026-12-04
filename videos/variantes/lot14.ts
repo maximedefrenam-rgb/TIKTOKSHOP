@@ -1,0 +1,30 @@
+/** Lot 14 (30/11) : configs construites depuis lot14-specs.ts (blocs) + timings. */
+import {fromBlocks} from '../../src/lib/blocks';
+import {JACKETS} from '../../src/lib/variant';
+import {SPECS, PRODUCTS} from './lot14-specs';
+import t_lh_meuf from '../../public/videos/lh-meuf/timings.json';
+import t_lh_bonbon from '../../public/videos/lh-bonbon/timings.json';
+import t_lh_soeur from '../../public/videos/lh-soeur/timings.json';
+import t_lh_budget from '../../public/videos/lh-budget/timings.json';
+import t_lh_mere from '../../public/videos/lh-mere/timings.json';
+import t_va_ouatte from '../../public/videos/va-ouatte/timings.json';
+import t_va_ski from '../../public/videos/va-ski/timings.json';
+import t_va_secret from '../../public/videos/va-secret/timings.json';
+import t_va_meuf from '../../public/videos/va-meuf/timings.json';
+import t_va_teint from '../../public/videos/va-teint/timings.json';
+import t_ox_ouatte from '../../public/videos/ox-ouatte/timings.json';
+import t_ox_cadeau from '../../public/videos/ox-cadeau/timings.json';
+import t_ox_gouts from '../../public/videos/ox-gouts/timings.json';
+import t_ox_pov from '../../public/videos/ox-pov/timings.json';
+import t_ox_secret from '../../public/videos/ox-secret/timings.json';
+import t_gr_meuf from '../../public/videos/gr-meuf/timings.json';
+import t_gr_reveillon from '../../public/videos/gr-reveillon/timings.json';
+import t_gr_soeur from '../../public/videos/gr-soeur/timings.json';
+import t_gl_prix from '../../public/videos/gl-prix/timings.json';
+import t_gl_shaker from '../../public/videos/gl-shaker/timings.json';
+const T = {'lh-meuf': t_lh_meuf, 'lh-bonbon': t_lh_bonbon, 'lh-soeur': t_lh_soeur, 'lh-budget': t_lh_budget, 'lh-mere': t_lh_mere, 'va-ouatte': t_va_ouatte, 'va-ski': t_va_ski, 'va-secret': t_va_secret, 'va-meuf': t_va_meuf, 'va-teint': t_va_teint, 'ox-ouatte': t_ox_ouatte, 'ox-cadeau': t_ox_cadeau, 'ox-gouts': t_ox_gouts, 'ox-pov': t_ox_pov, 'ox-secret': t_ox_secret, 'gr-meuf': t_gr_meuf, 'gr-reveillon': t_gr_reveillon, 'gr-soeur': t_gr_soeur, 'gl-prix': t_gl_prix, 'gl-shaker': t_gl_shaker};
+const mk = (id: keyof typeof T) => {
+  const s = SPECS[id];
+  return fromBlocks({id, timings: T[id], ...PRODUCTS[s.p], jacket: JACKETS[s.jacket % 3], blocks: s.blocks});
+};
+export const L14 = Object.fromEntries((Object.keys(T) as (keyof typeof T)[]).map((id) => [id, mk(id)]));

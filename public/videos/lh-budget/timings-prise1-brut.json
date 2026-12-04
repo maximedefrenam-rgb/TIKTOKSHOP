@@ -1,0 +1,371 @@
+{
+ "words": [
+  {
+   "word": "Une",
+   "start": 0.21,
+   "end": 0.24
+  },
+  {
+   "word": "idée",
+   "start": 0.293,
+   "end": 0.48
+  },
+  {
+   "word": "cadeau",
+   "start": 0.528,
+   "end": 0.76
+  },
+  {
+   "word": "de",
+   "start": 0.773,
+   "end": 0.8
+  },
+  {
+   "word": "Noël",
+   "start": 0.853,
+   "end": 1.28
+  },
+  {
+   "word": "à",
+   "start": 1.32,
+   "end": 1.36
+  },
+  {
+   "word": "moins",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "word": "de",
+   "start": 1.653,
+   "end": 1.76
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 1.8,
+   "end": 2.08
+  },
+  {
+   "word": "balles",
+   "start": 2.14,
+   "end": 2.48
+  },
+  {
+   "word": "qui",
+   "start": 2.5,
+   "end": 2.56
+  },
+  {
+   "word": "a",
+   "start": 2.6,
+   "end": 2.639
+  },
+  {
+   "word": "l'air",
+   "start": 2.64,
+   "end": 2.88
+  },
+  {
+   "word": "bien",
+   "start": 2.912,
+   "end": 3.04
+  },
+  {
+   "word": "plus",
+   "start": 3.088,
+   "end": 3.28
+  },
+  {
+   "word": "chère",
+   "start": 3.307,
+   "end": 3.52
+  },
+  {
+   "word": "Les",
+   "start": 4.346,
+   "end": 4.406
+  },
+  {
+   "word": "gummies",
+   "start": 4.486,
+   "end": 4.886
+  },
+  {
+   "word": "Good",
+   "start": 4.934,
+   "end": 5.126
+  },
+  {
+   "word": "Hair",
+   "start": 5.19,
+   "end": 5.446
+  },
+  {
+   "word": "de",
+   "start": 5.473,
+   "end": 5.526
+  },
+  {
+   "word": "Lashilé",
+   "start": 5.606,
+   "end": 6.086
+  },
+  {
+   "word": "pousse",
+   "start": 6.406,
+   "end": 6.966
+  },
+  {
+   "word": "accélérée",
+   "start": 7.026,
+   "end": 7.526
+  },
+  {
+   "word": "et",
+   "start": 7.579,
+   "end": 7.686
+  },
+  {
+   "word": "fortification",
+   "start": 7.75,
+   "end": 8.486
+  },
+  {
+   "word": "des",
+   "start": 8.526,
+   "end": 8.646
+  },
+  {
+   "word": "cheveux",
+   "start": 8.686,
+   "end": 9.086
+  },
+  {
+   "word": "selon",
+   "start": 9.106,
+   "end": 9.206
+  },
+  {
+   "word": "la",
+   "start": 9.233,
+   "end": 9.286
+  },
+  {
+   "word": "marque",
+   "start": 9.332,
+   "end": 9.686
+  },
+  {
+   "word": "des",
+   "start": 10.236,
+   "end": 10.246
+  },
+  {
+   "word": "bonbons",
+   "start": 10.306,
+   "end": 10.646
+  },
+  {
+   "word": "véganes",
+   "start": 10.726,
+   "end": 11.286
+  },
+  {
+   "word": "avec",
+   "start": 11.398,
+   "end": 11.846
+  },
+  {
+   "word": "biotine",
+   "start": 11.926,
+   "end": 12.806
+  },
+  {
+   "word": "vitamine",
+   "start": 12.866,
+   "end": 13.206
+  },
+  {
+   "word": "B6",
+   "start": 13.366,
+   "end": 14.046
+  },
+  {
+   "word": "prêle",
+   "start": 14.113,
+   "end": 14.486
+  },
+  {
+   "word": "et",
+   "start": 14.593,
+   "end": 14.806
+  },
+  {
+   "word": "zinc",
+   "start": 14.902,
+   "end": 15.766
+  },
+  {
+   "word": "plus",
+   "start": 15.946,
+   "end": 16.01
+  },
+  {
+   "word": "de",
+   "start": 16.063,
+   "end": 16.17
+  },
+  {
+   "word": "deux",
+   "start": 16.218,
+   "end": 16.41
+  },
+  {
+   "word": "mille",
+   "start": 16.49,
+   "end": 16.65
+  },
+  {
+   "word": "cinq",
+   "start": 16.73,
+   "end": 16.89
+  },
+  {
+   "word": "cents",
+   "start": 16.93,
+   "end": 17.13
+  },
+  {
+   "word": "vendues",
+   "start": 17.178,
+   "end": 17.531
+  },
+  {
+   "word": "quatre",
+   "start": 17.621,
+   "end": 18.17
+  },
+  {
+   "word": "virgule",
+   "start": 18.23,
+   "end": 18.61
+  },
+  {
+   "word": "six",
+   "start": 18.64,
+   "end": 18.73
+  },
+  {
+   "word": "étoiles",
+   "start": 18.81,
+   "end": 19.69
+  },
+  {
+   "word": "et",
+   "start": 19.828,
+   "end": 19.855
+  },
+  {
+   "word": "selon",
+   "start": 19.895,
+   "end": 20.095
+  },
+  {
+   "word": "la",
+   "start": 20.122,
+   "end": 20.175
+  },
+  {
+   "word": "marque",
+   "start": 20.221,
+   "end": 20.575
+  },
+  {
+   "word": "c'est",
+   "start": 20.735,
+   "end": 21.055
+  },
+  {
+   "word": "numéro",
+   "start": 21.112,
+   "end": 21.455
+  },
+  {
+   "word": "un",
+   "start": 21.508,
+   "end": 21.615
+  },
+  {
+   "word": "des",
+   "start": 21.655,
+   "end": 21.775
+  },
+  {
+   "word": "ventes",
+   "start": 21.807,
+   "end": 22.015
+  },
+  {
+   "word": "en",
+   "start": 22.042,
+   "end": 22.095
+  },
+  {
+   "word": "France",
+   "start": 22.164,
+   "end": 23.215
+  },
+  {
+   "word": "touche",
+   "start": 23.36,
+   "end": 23.535
+  },
+  {
+   "word": "le",
+   "start": 23.562,
+   "end": 23.615
+  },
+  {
+   "word": "panier",
+   "start": 23.655,
+   "end": 23.855
+  },
+  {
+   "word": "orange",
+   "start": 23.912,
+   "end": 24.255
+  },
+  {
+   "word": "pour",
+   "start": 24.287,
+   "end": 24.415
+  },
+  {
+   "word": "voir",
+   "start": 24.463,
+   "end": 24.655
+  },
+  {
+   "word": "le",
+   "start": 24.682,
+   "end": 24.735
+  },
+  {
+   "word": "prix",
+   "start": 24.767,
+   "end": 24.895
+  },
+  {
+   "word": "du",
+   "start": 24.948,
+   "end": 25.055
+  },
+  {
+   "word": "moment",
+   "start": 25.089,
+   "end": 25.295
+  }
+ ],
+ "durationSec": 25.469,
+ "model": "eleven_v3"
+}

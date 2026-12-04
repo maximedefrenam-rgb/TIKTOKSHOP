@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.147,
+   "end": 0.471
+  },
+  {
+   "word": "quarante",
+   "start": 0.502,
+   "end": 0.784
+  },
+  {
+   "word": "et",
+   "start": 0.811,
+   "end": 0.863
+  },
+  {
+   "word": "un",
+   "start": 0.889,
+   "end": 0.941
+  },
+  {
+   "word": "centimes",
+   "start": 1.004,
+   "end": 1.333
+  },
+  {
+   "word": "la",
+   "start": 1.385,
+   "end": 1.49
+  },
+  {
+   "word": "dose",
+   "start": 1.522,
+   "end": 1.647
+  },
+  {
+   "word": "de",
+   "start": 1.674,
+   "end": 1.725
+  },
+  {
+   "word": "glutamine",
+   "start": 1.773,
+   "end": 2.196
+  },
+  {
+   "word": "cent",
+   "start": 2.243,
+   "end": 2.431
+  },
+  {
+   "word": "pour",
+   "start": 2.478,
+   "end": 2.667
+  },
+  {
+   "word": "cent",
+   "start": 2.698,
+   "end": 2.824
+  },
+  {
+   "word": "pure",
+   "start": 2.902,
+   "end": 3.176
+  },
+  {
+   "word": "L-Glutamine",
+   "start": 3.372,
+   "end": 3.931
+  },
+  {
+   "word": "de",
+   "start": 3.983,
+   "end": 4.088
+  },
+  {
+   "word": "chez",
+   "start": 4.119,
+   "end": 4.244
+  },
+  {
+   "word": "Cuure",
+   "start": 4.323,
+   "end": 4.95
+  },
+  {
+   "word": "soixante",
+   "start": 5.002,
+   "end": 5.343
+  },
+  {
+   "word": "grammes",
+   "start": 5.382,
+   "end": 5.97
+  },
+  {
+   "word": "trente",
+   "start": 6.009,
+   "end": 6.205
+  },
+  {
+   "word": "doses",
+   "start": 6.271,
+   "end": 6.99
+  },
+  {
+   "word": "cent",
+   "start": 7.214,
+   "end": 7.225
+  },
+  {
+   "word": "pour",
+   "start": 7.272,
+   "end": 7.46
+  },
+  {
+   "word": "cent",
+   "start": 7.492,
+   "end": 7.617
+  },
+  {
+   "word": "pure",
+   "start": 7.695,
+   "end": 8.088
+  },
+  {
+   "word": "d'origine",
+   "start": 8.244,
+   "end": 8.715
+  },
+  {
+   "word": "végétale",
+   "start": 8.754,
+   "end": 9.343
+  },
+  {
+   "word": "sans",
+   "start": 9.437,
+   "end": 9.813
+  },
+  {
+   "word": "sucre",
+   "start": 9.892,
+   "end": 10.441
+  },
+  {
+   "word": "sans",
+   "start": 10.472,
+   "end": 10.597
+  },
+  {
+   "word": "édulcorant",
+   "start": 10.637,
+   "end": 11.539
+  },
+  {
+   "word": "fabriqué",
+   "start": 11.823,
+   "end": 12.166
+  },
+  {
+   "word": "en",
+   "start": 12.193,
+   "end": 12.244
+  },
+  {
+   "word": "France",
+   "start": 12.323,
+   "end": 13.107
+  },
+  {
+   "word": "et",
+   "start": 13.159,
+   "end": 13.264
+  },
+  {
+   "word": "plus",
+   "start": 13.311,
+   "end": 13.499
+  },
+  {
+   "word": "de",
+   "start": 13.526,
+   "end": 13.578
+  },
+  {
+   "word": "quarante-quatre",
+   "start": 13.641,
+   "end": 14.284
+  },
+  {
+   "word": "mille",
+   "start": 14.323,
+   "end": 14.441
+  },
+  {
+   "word": "vendus",
+   "start": 14.503,
+   "end": 15.225
+  },
+  {
+   "word": "et",
+   "start": 15.408,
+   "end": 15.429
+  },
+  {
+   "word": "le",
+   "start": 15.44,
+   "end": 15.46
+  },
+  {
+   "word": "prix",
+   "start": 15.507,
+   "end": 15.695
+  },
+  {
+   "word": "est",
+   "start": 15.735,
+   "end": 15.852
+  },
+  {
+   "word": "barré",
+   "start": 15.915,
+   "end": 16.323
+  },
+  {
+   "word": "en",
+   "start": 16.349,
+   "end": 16.401
+  },
+  {
+   "word": "ce",
+   "start": 16.428,
+   "end": 16.48
+  },
+  {
+   "word": "moment",
+   "start": 16.513,
+   "end": 17.264
+  },
+  {
+   "word": "touche",
+   "start": 17.406,
+   "end": 17.578
+  },
+  {
+   "word": "le",
+   "start": 17.604,
+   "end": 17.656
+  },
+  {
+   "word": "panier",
+   "start": 17.695,
+   "end": 17.97
+  },
+  {
+   "word": "orange",
+   "start": 18.026,
+   "end": 18.362
+  },
+  {
+   "word": "pour",
+   "start": 18.394,
+   "end": 18.519
+  },
+  {
+   "word": "voir",
+   "start": 18.55,
+   "end": 18.676
+  },
+  {
+   "word": "le",
+   "start": 18.702,
+   "end": 18.754
+  },
+  {
+   "word": "prix",
+   "start": 18.786,
+   "end": 18.911
+  },
+  {
+   "word": "du",
+   "start": 18.938,
+   "end": 18.99
+  },
+  {
+   "word": "moment",
+   "start": 19.035,
+   "end": 19.303
+  }
+ ],
+ "durationSec": 19.487,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.02,
+  "cuts": 1
+ }
+}
