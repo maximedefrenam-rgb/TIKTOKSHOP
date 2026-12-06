@@ -270,7 +270,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   /* ============================== AUTOBRONZANT VITAVEA ×5 (2 « problème d'abord ») */
   'ab-cul': {p: 'vit', jacket: 2, blocks: [
     B("[shouting] Putain frérot, t'es blanc comme un cul en plein mois de décembre !",
-      prob([['BLANC COMME\nUN CUL ?! 🥶', 190], ['EN PLEIN\nDÉCEMBRE ❄️', 170, 'décembre']], [['pale']])),
+      prob([['BLANC COMME\nUN CUL ?! 🥶', 160], ['EN PLEIN\nDÉCEMBRE ❄️', 170, 'décembre']], [['pale']])),
     B("[mischievously] avale plutôt une gélule d'autobronzant Vitavea par jour,", two('AUTOBRONZANT', '1 GÉLULE PAR JOUR 💊', 'gélule', 170, 120)),
     B('[enthusiastic] hâle naturel et uniforme, sans soleil,', HALE()),
     B('[serious] effets visibles dès le premier mois de cure, selon la marque,', VISIBLE),
@@ -279,7 +279,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   ]},
   'ab-uv': {p: 'vit', jacket: 0, blocks: [
     B("[sarcastic] Toi devant le miroir de la salle, couleur radiateur, et les séances d'UV qui te ruinent ?!",
-      prob([['COULEUR\nRADIATEUR ?! 🥶', 180], ["ET LES UV\nQUI TE RUINENT 💸", 160, 'UV']], [['pale'], ['wallet', 'UV']])),
+      prob([['COULEUR\nRADIATEUR ?! 🥶', 150], ["ET LES UV\nQUI TE RUINENT 💸", 160, 'UV']], [['pale'], ['wallet', 'UV']])),
     B("[excited] l'autobronzant Vitavea, en gélules, zéro crème, zéro traces,", big('0 CRÈME\n0 TRACES ✋', 190)),
     B('[amazed] six euros quarante, divise par soixante, et voilà ton jour,', price(PRIX.vit, 'divise', 'voilà')),
     B('[enthusiastic] hâle naturel et uniforme, sans soleil,', HALE()),
@@ -330,7 +330,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   ]},
   'tn-rasoir': {p: 'ob', jacket: 0, blocks: [
     B("[shouting] T'en as pas marre de ton rasoir jetable qui te laisse des coupures partout ?!",
-      prob([['TON RASOIR\nJETABLE ?! 🪒', 190], ['DES COUPURES\nPARTOUT 😖', 160, 'coupures']], [['razor'], ['irritation', 'coupures']])),
+      prob([['TON RASOIR\nJETABLE ?! 🪒', 170], ['DES COUPURES\nPARTOUT 😖', 160, 'coupures']], [['razor'], ['irritation', 'coupures']])),
     B("[mischievously] passe au Philips OneBlade, protection de la peau pour les zones sensibles, selon la marque,", PEAU()),
     B("[excited] visage et corps, avec le peigne corps et le sabot réglable,", vig(two('VISAGE + CORPS', 'PEIGNE · SABOT', 'peigne', 170, 150), 'stubble')),
     B("[amazed] et l'appli te prévient quand la lame perd en efficacité, selon la marque,", big('ALERTE\nLAME USÉE 📱', 180, {}, SELON('selon', 600, 'selon la marque · fiche produit'))),
