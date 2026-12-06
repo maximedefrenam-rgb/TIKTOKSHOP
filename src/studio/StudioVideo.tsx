@@ -16,6 +16,7 @@ import {AccentCtx, CameraCtx, HeroSrcCtx, SceneStyleCtx, StudioEngine, type Scen
 import {Hero, OWN_PRODUCT, heroCenter} from './Hero';
 import {Backdrop, backdropsOf, type BackdropKind} from './Backdrop';
 import {UsageProp} from './Props';
+import {Vignettes} from './Vignettes';
 import {KitCtx, resolveKit, useKit} from './brandkit';
 import {Shockwave, Flash} from './Fx';
 import {StageBack, StageFront, Depth} from './Stage';
@@ -157,6 +158,7 @@ const Shot: React.FC<{cfg: VideoConfig; i: number; start: number; dur: number; e
     }}>
       <Backdrop kind={back} scene={scene} f={f} accent={cfg.accent} focus={heroCenter(cfg, i, lift)} seed={i} />
       {scene.illustration && <UsageProp kind={scene.illustration} f={f} at={s2f(scene.from) + 4} x={300} y={1060} accent={cfg.accent} from={heroCenter(cfg, i, lift)} />}
+      {scene.vignettes?.length ? <Vignettes items={scene.vignettes} f={f} accent={cfg.accent} /> : null}
       {renderScene(scene, cfg, start)}
     </AbsoluteFill>
   );

@@ -1,0 +1,321 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.097,
+   "end": 0.353
+  },
+  {
+   "word": "t'as",
+   "start": 0.393,
+   "end": 0.553
+  },
+  {
+   "word": "une",
+   "start": 0.563,
+   "end": 0.593
+  },
+  {
+   "word": "barbe",
+   "start": 0.633,
+   "end": 0.833
+  },
+  {
+   "word": "de",
+   "start": 0.86,
+   "end": 0.913
+  },
+  {
+   "word": "naufragé",
+   "start": 0.953,
+   "end": 1.473
+  },
+  {
+   "word": "et",
+   "start": 1.553,
+   "end": 1.713
+  },
+  {
+   "word": "le",
+   "start": 1.74,
+   "end": 1.793
+  },
+  {
+   "word": "réveillon",
+   "start": 1.82,
+   "end": 2.113
+  },
+  {
+   "word": "c'est",
+   "start": 2.153,
+   "end": 2.273
+  },
+  {
+   "word": "dans",
+   "start": 2.305,
+   "end": 2.433
+  },
+  {
+   "word": "moins",
+   "start": 2.46,
+   "end": 2.593
+  },
+  {
+   "word": "de",
+   "start": 2.62,
+   "end": 2.673
+  },
+  {
+   "word": "trois",
+   "start": 2.7,
+   "end": 2.833
+  },
+  {
+   "word": "semaines",
+   "start": 2.873,
+   "end": 3.153
+  },
+  {
+   "word": "le",
+   "start": 3.44,
+   "end": 3.467
+  },
+  {
+   "word": "OneBlade",
+   "start": 3.547,
+   "end": 4.027
+  },
+  {
+   "word": "trois",
+   "start": 4.067,
+   "end": 4.267
+  },
+  {
+   "word": "cent",
+   "start": 4.315,
+   "end": 4.507
+  },
+  {
+   "word": "soixante",
+   "start": 4.56,
+   "end": 4.987
+  },
+  {
+   "word": "de",
+   "start": 5.04,
+   "end": 5.147
+  },
+  {
+   "word": "Philips",
+   "start": 5.207,
+   "end": 5.707
+  },
+  {
+   "word": "sabot",
+   "start": 5.814,
+   "end": 6.347
+  },
+  {
+   "word": "réglable",
+   "start": 6.4,
+   "end": 6.907
+  },
+  {
+   "word": "pour",
+   "start": 6.923,
+   "end": 6.987
+  },
+  {
+   "word": "ta",
+   "start": 7.04,
+   "end": 7.147
+  },
+  {
+   "word": "barbe",
+   "start": 7.187,
+   "end": 7.387
+  },
+  {
+   "word": "de",
+   "start": 7.414,
+   "end": 7.467
+  },
+  {
+   "word": "trois",
+   "start": 7.507,
+   "end": 7.707
+  },
+  {
+   "word": "jours",
+   "start": 7.76,
+   "end": 8.427
+  },
+  {
+   "word": "et",
+   "start": 8.496,
+   "end": 8.507
+  },
+  {
+   "word": "l'appli",
+   "start": 8.547,
+   "end": 8.907
+  },
+  {
+   "word": "en",
+   "start": 8.934,
+   "end": 8.987
+  },
+  {
+   "word": "Bluetooth",
+   "start": 9.035,
+   "end": 9.467
+  },
+  {
+   "word": "te",
+   "start": 9.52,
+   "end": 9.627
+  },
+  {
+   "word": "guide",
+   "start": 9.654,
+   "end": 9.787
+  },
+  {
+   "word": "pas",
+   "start": 9.847,
+   "end": 10.027
+  },
+  {
+   "word": "à",
+   "start": 10.107,
+   "end": 10.187
+  },
+  {
+   "word": "pas",
+   "start": 10.227,
+   "end": 10.587
+  },
+  {
+   "word": "selon",
+   "start": 10.627,
+   "end": 10.827
+  },
+  {
+   "word": "la",
+   "start": 10.854,
+   "end": 10.907
+  },
+  {
+   "word": "marque",
+   "start": 10.953,
+   "end": 11.627
+  },
+  {
+   "word": "quatre",
+   "start": 11.844,
+   "end": 11.867
+  },
+  {
+   "word": "virgule",
+   "start": 11.907,
+   "end": 12.187
+  },
+  {
+   "word": "cinq",
+   "start": 12.227,
+   "end": 12.347
+  },
+  {
+   "word": "étoiles",
+   "start": 12.467,
+   "end": 13.187
+  },
+  {
+   "word": "deuxième",
+   "start": 13.211,
+   "end": 13.547
+  },
+  {
+   "word": "au",
+   "start": 13.6,
+   "end": 13.707
+  },
+  {
+   "word": "classement",
+   "start": 13.73,
+   "end": 13.947
+  },
+  {
+   "word": "des",
+   "start": 13.987,
+   "end": 14.107
+  },
+  {
+   "word": "ventes",
+   "start": 14.155,
+   "end": 14.667
+  },
+  {
+   "word": "touche",
+   "start": 14.812,
+   "end": 14.907
+  },
+  {
+   "word": "le",
+   "start": 14.934,
+   "end": 14.987
+  },
+  {
+   "word": "panier",
+   "start": 15.047,
+   "end": 15.307
+  },
+  {
+   "word": "orange",
+   "start": 15.364,
+   "end": 16.027
+  },
+  {
+   "word": "et",
+   "start": 16.08,
+   "end": 16.187
+  },
+  {
+   "word": "garde",
+   "start": 16.267,
+   "end": 16.587
+  },
+  {
+   "word": "cette",
+   "start": 16.614,
+   "end": 16.747
+  },
+  {
+   "word": "vidéo",
+   "start": 16.8,
+   "end": 17.067
+  },
+  {
+   "word": "pour",
+   "start": 17.099,
+   "end": 17.227
+  },
+  {
+   "word": "tes",
+   "start": 17.267,
+   "end": 17.387
+  },
+  {
+   "word": "cadeaux",
+   "start": 17.419,
+   "end": 17.627
+  }
+ ],
+ "durationSec": 17.868,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

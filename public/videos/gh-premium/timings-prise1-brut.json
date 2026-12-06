@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "L'idée",
+   "start": 0.29,
+   "end": 0.4
+  },
+  {
+   "word": "cadeau",
+   "start": 0.448,
+   "end": 0.68
+  },
+  {
+   "word": "de",
+   "start": 0.693,
+   "end": 0.72
+  },
+  {
+   "word": "Noël",
+   "start": 0.773,
+   "end": 1.04
+  },
+  {
+   "word": "qui",
+   "start": 1.08,
+   "end": 1.2
+  },
+  {
+   "word": "a",
+   "start": 1.24,
+   "end": 1.28
+  },
+  {
+   "word": "l'air",
+   "start": 1.3,
+   "end": 1.52
+  },
+  {
+   "word": "chère",
+   "start": 1.547,
+   "end": 1.84
+  },
+  {
+   "word": "mais",
+   "start": 1.856,
+   "end": 1.92
+  },
+  {
+   "word": "qui",
+   "start": 1.96,
+   "end": 2.08
+  },
+  {
+   "word": "l'est",
+   "start": 2.12,
+   "end": 2.4
+  },
+  {
+   "word": "pas",
+   "start": 2.42,
+   "end": 2.48
+  },
+  {
+   "word": "du",
+   "start": 2.533,
+   "end": 2.64
+  },
+  {
+   "word": "tout",
+   "start": 2.672,
+   "end": 2.88
+  },
+  {
+   "word": "Good",
+   "start": 3.648,
+   "end": 3.68
+  },
+  {
+   "word": "Hair",
+   "start": 3.728,
+   "end": 3.92
+  },
+  {
+   "word": "de",
+   "start": 3.973,
+   "end": 4.08
+  },
+  {
+   "word": "Lashilé",
+   "start": 4.12,
+   "end": 4.8
+  },
+  {
+   "word": "le",
+   "start": 4.827,
+   "end": 4.88
+  },
+  {
+   "word": "pot",
+   "start": 4.94,
+   "end": 5.12
+  },
+  {
+   "word": "rose",
+   "start": 5.2,
+   "end": 5.84
+  },
+  {
+   "word": "soixante",
+   "start": 5.92,
+   "end": 6.4
+  },
+  {
+   "word": "gummies",
+   "start": 6.48,
+   "end": 7.04
+  },
+  {
+   "word": "la",
+   "start": 7.662,
+   "end": 7.68
+  },
+  {
+   "word": "prêle",
+   "start": 7.76,
+   "end": 8.08
+  },
+  {
+   "word": "pour",
+   "start": 8.144,
+   "end": 8.4
+  },
+  {
+   "word": "favoriser",
+   "start": 8.453,
+   "end": 8.96
+  },
+  {
+   "word": "la",
+   "start": 8.987,
+   "end": 9.04
+  },
+  {
+   "word": "croissance",
+   "start": 9.08,
+   "end": 9.6
+  },
+  {
+   "word": "des",
+   "start": 9.62,
+   "end": 9.68
+  },
+  {
+   "word": "cheveux",
+   "start": 9.74,
+   "end": 10.08
+  },
+  {
+   "word": "et",
+   "start": 10.213,
+   "end": 10.48
+  },
+  {
+   "word": "leur",
+   "start": 10.512,
+   "end": 10.64
+  },
+  {
+   "word": "renforcement",
+   "start": 10.74,
+   "end": 11.76
+  },
+  {
+   "word": "selon",
+   "start": 11.8,
+   "end": 12
+  },
+  {
+   "word": "la",
+   "start": 12.027,
+   "end": 12.08
+  },
+  {
+   "word": "marque",
+   "start": 12.126,
+   "end": 13.12
+  },
+  {
+   "word": "quatre",
+   "start": 13.326,
+   "end": 13.36
+  },
+  {
+   "word": "virgule",
+   "start": 13.44,
+   "end": 13.76
+  },
+  {
+   "word": "six",
+   "start": 13.82,
+   "end": 14
+  },
+  {
+   "word": "étoiles",
+   "start": 14.12,
+   "end": 14.88
+  },
+  {
+   "word": "plus",
+   "start": 14.928,
+   "end": 15.12
+  },
+  {
+   "word": "de",
+   "start": 15.147,
+   "end": 15.2
+  },
+  {
+   "word": "deux",
+   "start": 15.248,
+   "end": 15.44
+  },
+  {
+   "word": "mille",
+   "start": 15.52,
+   "end": 15.68
+  },
+  {
+   "word": "six",
+   "start": 15.74,
+   "end": 15.92
+  },
+  {
+   "word": "cents",
+   "start": 15.96,
+   "end": 16.16
+  },
+  {
+   "word": "vendues",
+   "start": 16.208,
+   "end": 16.96
+  },
+  {
+   "word": "touche",
+   "start": 17.096,
+   "end": 17.28
+  },
+  {
+   "word": "le",
+   "start": 17.307,
+   "end": 17.36
+  },
+  {
+   "word": "panier",
+   "start": 17.4,
+   "end": 17.68
+  },
+  {
+   "word": "orange",
+   "start": 17.737,
+   "end": 18.32
+  },
+  {
+   "word": "et",
+   "start": 18.347,
+   "end": 18.4
+  },
+  {
+   "word": "garde",
+   "start": 18.46,
+   "end": 18.72
+  },
+  {
+   "word": "cette",
+   "start": 18.747,
+   "end": 18.88
+  },
+  {
+   "word": "vidéo",
+   "start": 18.933,
+   "end": 19.2
+  },
+  {
+   "word": "pour",
+   "start": 19.232,
+   "end": 19.36
+  },
+  {
+   "word": "tes",
+   "start": 19.4,
+   "end": 19.52
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.552,
+   "end": 19.76
+  }
+ ],
+ "durationSec": 19.879,
+ "model": "eleven_v3"
+}

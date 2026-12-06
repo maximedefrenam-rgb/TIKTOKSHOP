@@ -41,6 +41,13 @@ export const buildStudioSfx = (cfg: VideoConfig, trans: StudioTransition[]): Sfx
       const a = s.arrowAt ?? s.from + 0.3;
       extra.push({name: 'swoosh', at: Math.max(s.from, a - 0.3), volume: 0.34}, {name: 'impact', at: a + 0.25, volume: 0.38});
     }
+    // vignettes du problème : « pop » à chaque vignette (sauf la miniature), petit son propre à certaines
+    (s.vignettes ?? []).forEach((v, k) => {
+      if (v.at > 0.1) extra.push({name: 'swoosh', at: Math.max(0, v.at - 0.12), volume: 0.3}, {name: 'pop', at: v.at + 0.05, volume: 0.36});
+      if (v.kind === 'coffee') [0, 0.23, 0.46, 0.7].forEach((d) => extra.push({name: 'tick', at: v.at + d, volume: 0.34}));
+      if (v.kind === 'irritation' || v.kind === 'razor') extra.push({name: 'impact', at: v.at + 0.45, volume: 0.3});
+      if (k === 0 && v.at <= 0.1) extra.push({name: 'pop', at: 0.35, volume: 0.32});
+    });
     // illustration d'usage : versement puis secousse
     if (s.illustration) {
       extra.push({name: 'swoosh', at: s.from + 0.2, volume: 0.32});

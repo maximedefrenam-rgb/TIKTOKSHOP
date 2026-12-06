@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Il",
+   "start": 0.058,
+   "end": 0.071
+  },
+  {
+   "word": "fait",
+   "start": 0.119,
+   "end": 0.311
+  },
+  {
+   "word": "moins",
+   "start": 0.338,
+   "end": 0.471
+  },
+  {
+   "word": "deux",
+   "start": 0.519,
+   "end": 0.711
+  },
+  {
+   "word": "dehors",
+   "start": 0.764,
+   "end": 1.351
+  },
+  {
+   "word": "et",
+   "start": 1.378,
+   "end": 1.431
+  },
+  {
+   "word": "toi",
+   "start": 1.471,
+   "end": 1.591
+  },
+  {
+   "word": "tu",
+   "start": 1.618,
+   "end": 1.671
+  },
+  {
+   "word": "manges",
+   "start": 1.711,
+   "end": 1.911
+  },
+  {
+   "word": "des",
+   "start": 1.931,
+   "end": 1.991
+  },
+  {
+   "word": "tartines",
+   "start": 2.039,
+   "end": 2.391
+  },
+  {
+   "word": "froides",
+   "start": 2.431,
+   "end": 2.631
+  },
+  {
+   "word": "avant",
+   "start": 2.658,
+   "end": 2.791
+  },
+  {
+   "word": "la",
+   "start": 2.818,
+   "end": 2.871
+  },
+  {
+   "word": "salle",
+   "start": 2.924,
+   "end": 3.191
+  },
+  {
+   "word": "fais-toi",
+   "start": 3.46,
+   "end": 3.711
+  },
+  {
+   "word": "une",
+   "start": 3.731,
+   "end": 3.791
+  },
+  {
+   "word": "crème",
+   "start": 3.844,
+   "end": 4.031
+  },
+  {
+   "word": "de",
+   "start": 4.084,
+   "end": 4.191
+  },
+  {
+   "word": "riz",
+   "start": 4.231,
+   "end": 4.351
+  },
+  {
+   "word": "bien",
+   "start": 4.399,
+   "end": 4.591
+  },
+  {
+   "word": "chaude",
+   "start": 4.631,
+   "end": 4.991
+  },
+  {
+   "word": "saveur",
+   "start": 5.071,
+   "end": 5.471
+  },
+  {
+   "word": "biscuit",
+   "start": 5.519,
+   "end": 6.271
+  },
+  {
+   "word": "cinquante",
+   "start": 6.416,
+   "end": 6.591
+  },
+  {
+   "word": "grammes",
+   "start": 6.644,
+   "end": 7.311
+  },
+  {
+   "word": "trente",
+   "start": 7.331,
+   "end": 7.471
+  },
+  {
+   "word": "de",
+   "start": 7.524,
+   "end": 7.631
+  },
+  {
+   "word": "whey",
+   "start": 7.691,
+   "end": 8.351
+  },
+  {
+   "word": "deux",
+   "start": 8.367,
+   "end": 8.431
+  },
+  {
+   "word": "cents",
+   "start": 8.471,
+   "end": 8.671
+  },
+  {
+   "word": "millilitres",
+   "start": 8.719,
+   "end": 9.231
+  },
+  {
+   "word": "de",
+   "start": 9.258,
+   "end": 9.311
+  },
+  {
+   "word": "lait",
+   "start": 9.338,
+   "end": 9.871
+  },
+  {
+   "word": "et",
+   "start": 9.898,
+   "end": 9.951
+  },
+  {
+   "word": "à",
+   "start": 10.031,
+   "end": 10.111
+  },
+  {
+   "word": "feu",
+   "start": 10.151,
+   "end": 10.271
+  },
+  {
+   "word": "doux",
+   "start": 10.311,
+   "end": 10.831
+  },
+  {
+   "word": "zéro",
+   "start": 11.037,
+   "end": 11.071
+  },
+  {
+   "word": "sucres",
+   "start": 11.151,
+   "end": 11.711
+  },
+  {
+   "word": "vegan",
+   "start": 11.791,
+   "end": 12.271
+  },
+  {
+   "word": "sans",
+   "start": 12.351,
+   "end": 12.671
+  },
+  {
+   "word": "gluten",
+   "start": 12.74,
+   "end": 13.791
+  },
+  {
+   "word": "deux",
+   "start": 13.858,
+   "end": 13.871
+  },
+  {
+   "word": "kilos",
+   "start": 13.951,
+   "end": 14.751
+  },
+  {
+   "word": "soixante-six",
+   "start": 14.778,
+   "end": 15.471
+  },
+  {
+   "word": "doses",
+   "start": 15.538,
+   "end": 16.111
+  },
+  {
+   "word": "prix",
+   "start": 16.143,
+   "end": 16.271
+  },
+  {
+   "word": "barré",
+   "start": 16.303,
+   "end": 17.07
+  },
+  {
+   "word": "touche",
+   "start": 17.179,
+   "end": 17.319
+  },
+  {
+   "word": "le",
+   "start": 17.346,
+   "end": 17.399
+  },
+  {
+   "word": "panier",
+   "start": 17.439,
+   "end": 17.639
+  },
+  {
+   "word": "orange",
+   "start": 17.685,
+   "end": 17.959
+  },
+  {
+   "word": "pour",
+   "start": 17.991,
+   "end": 18.119
+  },
+  {
+   "word": "voir",
+   "start": 18.151,
+   "end": 18.279
+  },
+  {
+   "word": "le",
+   "start": 18.306,
+   "end": 18.359
+  },
+  {
+   "word": "prix",
+   "start": 18.391,
+   "end": 18.519
+  },
+  {
+   "word": "du",
+   "start": 18.546,
+   "end": 18.599
+  },
+  {
+   "word": "moment",
+   "start": 18.633,
+   "end": 18.839
+  }
+ ],
+ "durationSec": 19.017,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

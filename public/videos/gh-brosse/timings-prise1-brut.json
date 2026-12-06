@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Ta",
+   "start": 0.213,
+   "end": 0.24
+  },
+  {
+   "word": "brosse",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "word": "est",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "word": "pleine",
+   "start": 0.74,
+   "end": 0.96
+  },
+  {
+   "word": "de",
+   "start": 0.987,
+   "end": 1.04
+  },
+  {
+   "word": "cheveux",
+   "start": 1.08,
+   "end": 1.28
+  },
+  {
+   "word": "cassés",
+   "start": 1.328,
+   "end": 1.76
+  },
+  {
+   "word": "et",
+   "start": 1.84,
+   "end": 2
+  },
+  {
+   "word": "tes",
+   "start": 2.04,
+   "end": 2.16
+  },
+  {
+   "word": "pointes",
+   "start": 2.187,
+   "end": 2.4
+  },
+  {
+   "word": "fourchent",
+   "start": 2.432,
+   "end": 2.64
+  },
+  {
+   "word": "de",
+   "start": 2.667,
+   "end": 2.72
+  },
+  {
+   "word": "partout",
+   "start": 2.768,
+   "end": 3.04
+  },
+  {
+   "word": "les",
+   "start": 3.83,
+   "end": 3.84
+  },
+  {
+   "word": "gummies",
+   "start": 3.92,
+   "end": 4.32
+  },
+  {
+   "word": "Good",
+   "start": 4.368,
+   "end": 4.56
+  },
+  {
+   "word": "Hair",
+   "start": 4.624,
+   "end": 4.88
+  },
+  {
+   "word": "de",
+   "start": 4.907,
+   "end": 4.96
+  },
+  {
+   "word": "Lashilé",
+   "start": 5,
+   "end": 5.839
+  },
+  {
+   "word": "dans",
+   "start": 5.901,
+   "end": 5.922
+  },
+  {
+   "word": "leur",
+   "start": 5.954,
+   "end": 6.082
+  },
+  {
+   "word": "étude",
+   "start": 6.135,
+   "end": 6.402
+  },
+  {
+   "word": "sur",
+   "start": 6.422,
+   "end": 6.482
+  },
+  {
+   "word": "quatre-vingt-quatre",
+   "start": 6.528,
+   "end": 7.122
+  },
+  {
+   "word": "jours",
+   "start": 7.189,
+   "end": 7.922
+  },
+  {
+   "word": "moins",
+   "start": 7.962,
+   "end": 8.162
+  },
+  {
+   "word": "trente-sept",
+   "start": 8.202,
+   "end": 8.762
+  },
+  {
+   "word": "pour",
+   "start": 8.786,
+   "end": 8.882
+  },
+  {
+   "word": "cent",
+   "start": 8.914,
+   "end": 9.042
+  },
+  {
+   "word": "de",
+   "start": 9.069,
+   "end": 9.122
+  },
+  {
+   "word": "fourches",
+   "start": 9.186,
+   "end": 10.002
+  },
+  {
+   "word": "biotine",
+   "start": 10.153,
+   "end": 10.722
+  },
+  {
+   "word": "vitamine",
+   "start": 10.822,
+   "end": 11.282
+  },
+  {
+   "word": "B6",
+   "start": 11.442,
+   "end": 12.122
+  },
+  {
+   "word": "prêle",
+   "start": 12.189,
+   "end": 12.482
+  },
+  {
+   "word": "et",
+   "start": 12.562,
+   "end": 12.722
+  },
+  {
+   "word": "zinc",
+   "start": 12.802,
+   "end": 13.602
+  },
+  {
+   "word": "la",
+   "start": 13.74,
+   "end": 13.767
+  },
+  {
+   "word": "biotine",
+   "start": 13.82,
+   "end": 14.167
+  },
+  {
+   "word": "et",
+   "start": 14.194,
+   "end": 14.247
+  },
+  {
+   "word": "le",
+   "start": 14.274,
+   "end": 14.327
+  },
+  {
+   "word": "zinc",
+   "start": 14.407,
+   "end": 14.727
+  },
+  {
+   "word": "contribuent",
+   "start": 14.797,
+   "end": 15.447
+  },
+  {
+   "word": "au",
+   "start": 15.5,
+   "end": 15.607
+  },
+  {
+   "word": "maintien",
+   "start": 15.634,
+   "end": 15.847
+  },
+  {
+   "word": "de",
+   "start": 15.874,
+   "end": 15.927
+  },
+  {
+   "word": "cheveux",
+   "start": 15.987,
+   "end": 16.407
+  },
+  {
+   "word": "normaux",
+   "start": 16.439,
+   "end": 17.287
+  },
+  {
+   "word": "touche",
+   "start": 17.432,
+   "end": 17.607
+  },
+  {
+   "word": "le",
+   "start": 17.66,
+   "end": 17.767
+  },
+  {
+   "word": "panier",
+   "start": 17.807,
+   "end": 18.007
+  },
+  {
+   "word": "orange",
+   "start": 18.076,
+   "end": 18.487
+  },
+  {
+   "word": "pour",
+   "start": 18.551,
+   "end": 18.807
+  },
+  {
+   "word": "voir",
+   "start": 18.839,
+   "end": 18.967
+  },
+  {
+   "word": "le",
+   "start": 19.02,
+   "end": 19.127
+  },
+  {
+   "word": "prix",
+   "start": 19.159,
+   "end": 19.287
+  },
+  {
+   "word": "du",
+   "start": 19.314,
+   "end": 19.367
+  },
+  {
+   "word": "moment",
+   "start": 19.413,
+   "end": 19.687
+  }
+ ],
+ "durationSec": 20.036,
+ "model": "eleven_v3"
+}

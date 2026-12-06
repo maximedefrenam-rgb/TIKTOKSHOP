@@ -1,0 +1,256 @@
+{
+ "words": [
+  {
+   "word": "Toi",
+   "start": 0.149,
+   "end": 0.24
+  },
+  {
+   "word": "devant",
+   "start": 0.286,
+   "end": 0.56
+  },
+  {
+   "word": "le",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "miroir",
+   "start": 0.68,
+   "end": 1.04
+  },
+  {
+   "word": "de",
+   "start": 1.067,
+   "end": 1.12
+  },
+  {
+   "word": "la",
+   "start": 1.173,
+   "end": 1.28
+  },
+  {
+   "word": "salle",
+   "start": 1.347,
+   "end": 1.84
+  },
+  {
+   "word": "couleur",
+   "start": 1.88,
+   "end": 2.16
+  },
+  {
+   "word": "radiateur",
+   "start": 2.24,
+   "end": 3.12
+  },
+  {
+   "word": "et",
+   "start": 3.307,
+   "end": 3.68
+  },
+  {
+   "word": "les",
+   "start": 3.72,
+   "end": 3.84
+  },
+  {
+   "word": "séances",
+   "start": 3.893,
+   "end": 4.24
+  },
+  {
+   "word": "d'UV",
+   "start": 4.26,
+   "end": 4.56
+  },
+  {
+   "word": "qui",
+   "start": 4.58,
+   "end": 4.64
+  },
+  {
+   "word": "te",
+   "start": 4.693,
+   "end": 4.8
+  },
+  {
+   "word": "ruinent",
+   "start": 4.853,
+   "end": 5.12
+  },
+  {
+   "word": "l'autobronzant",
+   "start": 6.15,
+   "end": 6.8
+  },
+  {
+   "word": "Vitavea",
+   "start": 6.88,
+   "end": 7.6
+  },
+  {
+   "word": "en",
+   "start": 7.653,
+   "end": 7.76
+  },
+  {
+   "word": "gélules",
+   "start": 7.84,
+   "end": 8.32
+  },
+  {
+   "word": "zéro",
+   "start": 8.56,
+   "end": 8.96
+  },
+  {
+   "word": "crème",
+   "start": 9.04,
+   "end": 9.44
+  },
+  {
+   "word": "zéro",
+   "start": 9.64,
+   "end": 10
+  },
+  {
+   "word": "traces",
+   "start": 10.069,
+   "end": 10.56
+  },
+  {
+   "word": "six",
+   "start": 11.145,
+   "end": 11.205
+  },
+  {
+   "word": "euros",
+   "start": 11.258,
+   "end": 11.525
+  },
+  {
+   "word": "quarante",
+   "start": 11.557,
+   "end": 12.085
+  },
+  {
+   "word": "divise",
+   "start": 12.205,
+   "end": 12.725
+  },
+  {
+   "word": "par",
+   "start": 12.785,
+   "end": 12.965
+  },
+  {
+   "word": "soixante",
+   "start": 12.992,
+   "end": 13.525
+  },
+  {
+   "word": "et",
+   "start": 13.712,
+   "end": 14.085
+  },
+  {
+   "word": "voilà",
+   "start": 14.165,
+   "end": 14.485
+  },
+  {
+   "word": "ton",
+   "start": 14.545,
+   "end": 14.725
+  },
+  {
+   "word": "jour",
+   "start": 14.789,
+   "end": 15.205
+  },
+  {
+   "word": "hâle",
+   "start": 15.618,
+   "end": 15.858
+  },
+  {
+   "word": "naturel",
+   "start": 15.927,
+   "end": 16.418
+  },
+  {
+   "word": "et",
+   "start": 16.445,
+   "end": 16.498
+  },
+  {
+   "word": "uniforme",
+   "start": 16.568,
+   "end": 17.418
+  },
+  {
+   "word": "sans",
+   "start": 17.474,
+   "end": 17.698
+  },
+  {
+   "word": "soleil",
+   "start": 17.762,
+   "end": 18.258
+  },
+  {
+   "word": "touche",
+   "start": 18.803,
+   "end": 18.978
+  },
+  {
+   "word": "le",
+   "start": 19.005,
+   "end": 19.058
+  },
+  {
+   "word": "panier",
+   "start": 19.118,
+   "end": 19.378
+  },
+  {
+   "word": "orange",
+   "start": 19.435,
+   "end": 19.778
+  },
+  {
+   "word": "pour",
+   "start": 19.794,
+   "end": 19.858
+  },
+  {
+   "word": "voir",
+   "start": 19.906,
+   "end": 20.098
+  },
+  {
+   "word": "le",
+   "start": 20.151,
+   "end": 20.258
+  },
+  {
+   "word": "prix",
+   "start": 20.29,
+   "end": 20.418
+  },
+  {
+   "word": "du",
+   "start": 20.445,
+   "end": 20.498
+  },
+  {
+   "word": "moment",
+   "start": 20.532,
+   "end": 20.738
+  }
+ ],
+ "durationSec": 20.924,
+ "model": "eleven_v3"
+}

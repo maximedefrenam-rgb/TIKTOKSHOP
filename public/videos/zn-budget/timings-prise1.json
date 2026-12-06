@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Une",
+   "start": 0.084,
+   "end": 0.108
+  },
+  {
+   "word": "idée",
+   "start": 0.161,
+   "end": 0.348
+  },
+  {
+   "word": "cadeau",
+   "start": 0.396,
+   "end": 0.668
+  },
+  {
+   "word": "de",
+   "start": 0.695,
+   "end": 0.748
+  },
+  {
+   "word": "Noël",
+   "start": 0.801,
+   "end": 1.148
+  },
+  {
+   "word": "à",
+   "start": 1.228,
+   "end": 1.308
+  },
+  {
+   "word": "moins",
+   "start": 1.335,
+   "end": 1.468
+  },
+  {
+   "word": "de",
+   "start": 1.521,
+   "end": 1.628
+  },
+  {
+   "word": "onze",
+   "start": 1.66,
+   "end": 1.788
+  },
+  {
+   "word": "balles",
+   "start": 1.848,
+   "end": 2.108
+  },
+  {
+   "word": "pour",
+   "start": 2.124,
+   "end": 2.188
+  },
+  {
+   "word": "ton",
+   "start": 2.248,
+   "end": 2.428
+  },
+  {
+   "word": "pote",
+   "start": 2.468,
+   "end": 2.588
+  },
+  {
+   "word": "de",
+   "start": 2.641,
+   "end": 2.748
+  },
+  {
+   "word": "salle",
+   "start": 2.788,
+   "end": 2.988
+  },
+  {
+   "word": "deux",
+   "start": 3.318,
+   "end": 3.327
+  },
+  {
+   "word": "boîtes",
+   "start": 3.38,
+   "end": 3.727
+  },
+  {
+   "word": "de",
+   "start": 3.754,
+   "end": 3.807
+  },
+  {
+   "word": "ZAP",
+   "start": 3.887,
+   "end": 4.127
+  },
+  {
+   "word": "cerise",
+   "start": 4.187,
+   "end": 4.527
+  },
+  {
+   "word": "noire",
+   "start": 4.554,
+   "end": 5.247
+  },
+  {
+   "word": "ça",
+   "start": 5.3,
+   "end": 5.407
+  },
+  {
+   "word": "a",
+   "start": 5.427,
+   "end": 5.447
+  },
+  {
+   "word": "l'air",
+   "start": 5.467,
+   "end": 5.647
+  },
+  {
+   "word": "bien",
+   "start": 5.695,
+   "end": 5.887
+  },
+  {
+   "word": "plus",
+   "start": 5.919,
+   "end": 6.047
+  },
+  {
+   "word": "cher",
+   "start": 6.079,
+   "end": 6.207
+  },
+  {
+   "word": "que",
+   "start": 6.247,
+   "end": 6.367
+  },
+  {
+   "word": "ça",
+   "start": 6.42,
+   "end": 6.607
+  },
+  {
+   "word": "dix",
+   "start": 6.849,
+   "end": 7.059
+  },
+  {
+   "word": "euros",
+   "start": 7.092,
+   "end": 7.259
+  },
+  {
+   "word": "seize",
+   "start": 7.299,
+   "end": 7.499
+  },
+  {
+   "word": "au",
+   "start": 7.579,
+   "end": 7.739
+  },
+  {
+   "word": "lieu",
+   "start": 7.771,
+   "end": 7.899
+  },
+  {
+   "word": "de",
+   "start": 7.952,
+   "end": 8.059
+  },
+  {
+   "word": "quatorze",
+   "start": 8.086,
+   "end": 8.379
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 8.413,
+   "end": 9.539
+  },
+  {
+   "word": "elle-théanine",
+   "start": 10.194,
+   "end": 10.94
+  },
+  {
+   "word": "vitamines",
+   "start": 10.98,
+   "end": 11.42
+  },
+  {
+   "word": "B",
+   "start": 11.5,
+   "end": 11.66
+  },
+  {
+   "word": "fabriqué",
+   "start": 11.76,
+   "end": 12.3
+  },
+  {
+   "word": "en",
+   "start": 12.353,
+   "end": 12.46
+  },
+  {
+   "word": "Suède",
+   "start": 12.513,
+   "end": 13.18
+  },
+  {
+   "word": "touche",
+   "start": 13.325,
+   "end": 13.5
+  },
+  {
+   "word": "le",
+   "start": 13.527,
+   "end": 13.58
+  },
+  {
+   "word": "panier",
+   "start": 13.62,
+   "end": 13.9
+  },
+  {
+   "word": "orange",
+   "start": 13.957,
+   "end": 14.54
+  },
+  {
+   "word": "et",
+   "start": 14.593,
+   "end": 14.7
+  },
+  {
+   "word": "garde",
+   "start": 14.74,
+   "end": 14.94
+  },
+  {
+   "word": "cette",
+   "start": 14.953,
+   "end": 15.02
+  },
+  {
+   "word": "vidéo",
+   "start": 15.087,
+   "end": 15.42
+  },
+  {
+   "word": "pour",
+   "start": 15.436,
+   "end": 15.5
+  },
+  {
+   "word": "tes",
+   "start": 15.54,
+   "end": 15.66
+  },
+  {
+   "word": "cadeaux",
+   "start": 15.708,
+   "end": 15.98
+  }
+ ],
+ "durationSec": 16.091,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

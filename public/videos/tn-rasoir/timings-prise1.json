@@ -1,0 +1,351 @@
+{
+ "words": [
+  {
+   "word": "T'en",
+   "start": 0.071,
+   "end": 0.158
+  },
+  {
+   "word": "as",
+   "start": 0.211,
+   "end": 0.317
+  },
+  {
+   "word": "pas",
+   "start": 0.356,
+   "end": 0.475
+  },
+  {
+   "word": "marre",
+   "start": 0.495,
+   "end": 0.634
+  },
+  {
+   "word": "de",
+   "start": 0.66,
+   "end": 0.713
+  },
+  {
+   "word": "ton",
+   "start": 0.752,
+   "end": 0.871
+  },
+  {
+   "word": "rasoir",
+   "start": 0.931,
+   "end": 1.267
+  },
+  {
+   "word": "jetable",
+   "start": 1.327,
+   "end": 1.743
+  },
+  {
+   "word": "qui",
+   "start": 1.782,
+   "end": 1.901
+  },
+  {
+   "word": "te",
+   "start": 1.928,
+   "end": 1.98
+  },
+  {
+   "word": "laisse",
+   "start": 2.014,
+   "end": 2.218
+  },
+  {
+   "word": "des",
+   "start": 2.257,
+   "end": 2.376
+  },
+  {
+   "word": "coupures",
+   "start": 2.408,
+   "end": 2.772
+  },
+  {
+   "word": "partout",
+   "start": 2.82,
+   "end": 3.089
+  },
+  {
+   "word": "passe",
+   "start": 3.388,
+   "end": 3.409
+  },
+  {
+   "word": "au",
+   "start": 3.436,
+   "end": 3.489
+  },
+  {
+   "word": "Philips",
+   "start": 3.548,
+   "end": 3.964
+  },
+  {
+   "word": "OneBlade",
+   "start": 4.043,
+   "end": 4.914
+  },
+  {
+   "word": "protection",
+   "start": 4.965,
+   "end": 5.469
+  },
+  {
+   "word": "de",
+   "start": 5.495,
+   "end": 5.548
+  },
+  {
+   "word": "la",
+   "start": 5.575,
+   "end": 5.627
+  },
+  {
+   "word": "peau",
+   "start": 5.68,
+   "end": 5.865
+  },
+  {
+   "word": "pour",
+   "start": 5.896,
+   "end": 6.023
+  },
+  {
+   "word": "les",
+   "start": 6.063,
+   "end": 6.182
+  },
+  {
+   "word": "zones",
+   "start": 6.221,
+   "end": 6.419
+  },
+  {
+   "word": "sensibles",
+   "start": 6.467,
+   "end": 7.053
+  },
+  {
+   "word": "selon",
+   "start": 7.092,
+   "end": 7.291
+  },
+  {
+   "word": "la",
+   "start": 7.317,
+   "end": 7.37
+  },
+  {
+   "word": "marque",
+   "start": 7.415,
+   "end": 7.766
+  },
+  {
+   "word": "visage",
+   "start": 8.125,
+   "end": 8.486
+  },
+  {
+   "word": "et",
+   "start": 8.565,
+   "end": 8.724
+  },
+  {
+   "word": "corps",
+   "start": 8.803,
+   "end": 9.278
+  },
+  {
+   "word": "avec",
+   "start": 9.389,
+   "end": 9.833
+  },
+  {
+   "word": "le",
+   "start": 9.859,
+   "end": 9.912
+  },
+  {
+   "word": "peigne",
+   "start": 9.964,
+   "end": 10.229
+  },
+  {
+   "word": "corps",
+   "start": 10.295,
+   "end": 10.625
+  },
+  {
+   "word": "et",
+   "start": 10.677,
+   "end": 10.783
+  },
+  {
+   "word": "le",
+   "start": 10.81,
+   "end": 10.862
+  },
+  {
+   "word": "sabot",
+   "start": 10.929,
+   "end": 11.258
+  },
+  {
+   "word": "réglable",
+   "start": 11.285,
+   "end": 12.05
+  },
+  {
+   "word": "et",
+   "start": 12.191,
+   "end": 12.209
+  },
+  {
+   "word": "l'appli",
+   "start": 12.229,
+   "end": 12.526
+  },
+  {
+   "word": "te",
+   "start": 12.578,
+   "end": 12.684
+  },
+  {
+   "word": "prévient",
+   "start": 12.743,
+   "end": 13.159
+  },
+  {
+   "word": "quand",
+   "start": 13.186,
+   "end": 13.318
+  },
+  {
+   "word": "la",
+   "start": 13.344,
+   "end": 13.397
+  },
+  {
+   "word": "lame",
+   "start": 13.444,
+   "end": 13.635
+  },
+  {
+   "word": "perd",
+   "start": 13.682,
+   "end": 13.872
+  },
+  {
+   "word": "en",
+   "start": 13.899,
+   "end": 13.951
+  },
+  {
+   "word": "efficacité",
+   "start": 13.991,
+   "end": 14.823
+  },
+  {
+   "word": "selon",
+   "start": 14.862,
+   "end": 15.06
+  },
+  {
+   "word": "la",
+   "start": 15.113,
+   "end": 15.219
+  },
+  {
+   "word": "marque",
+   "start": 15.264,
+   "end": 15.615
+  },
+  {
+   "word": "vingt-deux",
+   "start": 15.854,
+   "end": 16.18
+  },
+  {
+   "word": "mille",
+   "start": 16.22,
+   "end": 16.339
+  },
+  {
+   "word": "sept",
+   "start": 16.386,
+   "end": 16.576
+  },
+  {
+   "word": "cents",
+   "start": 16.603,
+   "end": 16.735
+  },
+  {
+   "word": "vendus",
+   "start": 16.798,
+   "end": 17.21
+  },
+  {
+   "word": "touche",
+   "start": 17.326,
+   "end": 17.499
+  },
+  {
+   "word": "le",
+   "start": 17.526,
+   "end": 17.578
+  },
+  {
+   "word": "panier",
+   "start": 17.618,
+   "end": 17.895
+  },
+  {
+   "word": "orange",
+   "start": 17.951,
+   "end": 18.291
+  },
+  {
+   "word": "pour",
+   "start": 18.323,
+   "end": 18.45
+  },
+  {
+   "word": "voir",
+   "start": 18.481,
+   "end": 18.608
+  },
+  {
+   "word": "le",
+   "start": 18.635,
+   "end": 18.687
+  },
+  {
+   "word": "prix",
+   "start": 18.735,
+   "end": 18.925
+  },
+  {
+   "word": "du",
+   "start": 18.951,
+   "end": 19.004
+  },
+  {
+   "word": "moment",
+   "start": 19.038,
+   "end": 19.242
+  }
+ ],
+ "durationSec": 19.435,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.01,
+  "cuts": 4
+ }
+}

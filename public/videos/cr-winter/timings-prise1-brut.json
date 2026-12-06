@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.136,
+   "end": 0.16
+  },
+  {
+   "word": "pote",
+   "start": 0.2,
+   "end": 0.4
+  },
+  {
+   "word": "est",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "word": "en",
+   "start": 0.613,
+   "end": 0.72
+  },
+  {
+   "word": "plein",
+   "start": 0.76,
+   "end": 0.96
+  },
+  {
+   "word": "winter",
+   "start": 1.017,
+   "end": 1.36
+  },
+  {
+   "word": "arc",
+   "start": 1.42,
+   "end": 1.6
+  },
+  {
+   "word": "et",
+   "start": 1.68,
+   "end": 1.84
+  },
+  {
+   "word": "tu",
+   "start": 1.893,
+   "end": 2
+  },
+  {
+   "word": "sais",
+   "start": 2.048,
+   "end": 2.24
+  },
+  {
+   "word": "pas",
+   "start": 2.26,
+   "end": 2.32
+  },
+  {
+   "word": "quoi",
+   "start": 2.368,
+   "end": 2.56
+  },
+  {
+   "word": "lui",
+   "start": 2.58,
+   "end": 2.64
+  },
+  {
+   "word": "offrir",
+   "start": 2.68,
+   "end": 3.04
+  },
+  {
+   "word": "la",
+   "start": 3.743,
+   "end": 3.761
+  },
+  {
+   "word": "crème",
+   "start": 3.841,
+   "end": 4.081
+  },
+  {
+   "word": "de",
+   "start": 4.134,
+   "end": 4.241
+  },
+  {
+   "word": "riz",
+   "start": 4.281,
+   "end": 4.401
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.461,
+   "end": 5.441
+  },
+  {
+   "word": "deux",
+   "start": 5.457,
+   "end": 5.521
+  },
+  {
+   "word": "kilos",
+   "start": 5.601,
+   "end": 6.001
+  },
+  {
+   "word": "saveur",
+   "start": 6.049,
+   "end": 6.321
+  },
+  {
+   "word": "biscuit",
+   "start": 6.385,
+   "end": 7.201
+  },
+  {
+   "word": "et",
+   "start": 7.266,
+   "end": 7.284
+  },
+  {
+   "word": "le",
+   "start": 7.311,
+   "end": 7.364
+  },
+  {
+   "word": "prix",
+   "start": 7.428,
+   "end": 7.684
+  },
+  {
+   "word": "est",
+   "start": 7.704,
+   "end": 7.764
+  },
+  {
+   "word": "barré",
+   "start": 7.844,
+   "end": 8.564
+  },
+  {
+   "word": "moins",
+   "start": 8.604,
+   "end": 8.804
+  },
+  {
+   "word": "douze",
+   "start": 8.864,
+   "end": 9.124
+  },
+  {
+   "word": "pour",
+   "start": 9.172,
+   "end": 9.364
+  },
+  {
+   "word": "cent",
+   "start": 9.396,
+   "end": 10.084
+  },
+  {
+   "word": "quatre",
+   "start": 10.224,
+   "end": 10.244
+  },
+  {
+   "word": "virgule",
+   "start": 10.284,
+   "end": 10.484
+  },
+  {
+   "word": "cinq",
+   "start": 10.564,
+   "end": 10.724
+  },
+  {
+   "word": "étoiles",
+   "start": 10.804,
+   "end": 11.444
+  },
+  {
+   "word": "près",
+   "start": 11.46,
+   "end": 11.524
+  },
+  {
+   "word": "de",
+   "start": 11.604,
+   "end": 11.764
+  },
+  {
+   "word": "neuf",
+   "start": 11.817,
+   "end": 12.004
+  },
+  {
+   "word": "mille",
+   "start": 12.084,
+   "end": 12.244
+  },
+  {
+   "word": "vendus",
+   "start": 12.308,
+   "end": 12.724
+  },
+  {
+   "word": "touche",
+   "start": 13.349,
+   "end": 13.524
+  },
+  {
+   "word": "le",
+   "start": 13.551,
+   "end": 13.604
+  },
+  {
+   "word": "panier",
+   "start": 13.664,
+   "end": 13.924
+  },
+  {
+   "word": "orange",
+   "start": 13.97,
+   "end": 14.644
+  },
+  {
+   "word": "et",
+   "start": 14.697,
+   "end": 14.804
+  },
+  {
+   "word": "garde",
+   "start": 14.864,
+   "end": 15.124
+  },
+  {
+   "word": "cette",
+   "start": 15.151,
+   "end": 15.284
+  },
+  {
+   "word": "vidéo",
+   "start": 15.337,
+   "end": 15.604
+  },
+  {
+   "word": "pour",
+   "start": 15.652,
+   "end": 15.844
+  },
+  {
+   "word": "tes",
+   "start": 15.884,
+   "end": 16.004
+  },
+  {
+   "word": "cadeaux",
+   "start": 16.052,
+   "end": 16.246
+  }
+ ],
+ "durationSec": 16.431,
+ "model": "eleven_v3"
+}

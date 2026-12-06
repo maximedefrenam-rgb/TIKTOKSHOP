@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.204,
+   "end": 0.32
+  },
+  {
+   "word": "frérot",
+   "start": 0.4,
+   "end": 0.88
+  },
+  {
+   "word": "quinze",
+   "start": 0.907,
+   "end": 1.12
+  },
+  {
+   "word": "heures",
+   "start": 1.154,
+   "end": 1.44
+  },
+  {
+   "word": "t'es",
+   "start": 1.48,
+   "end": 1.68
+  },
+  {
+   "word": "K.O",
+   "start": 1.76,
+   "end": 2.04
+  },
+  {
+   "word": "devant",
+   "start": 2.057,
+   "end": 2.16
+  },
+  {
+   "word": "ton",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "word": "écran",
+   "start": 2.36,
+   "end": 2.88
+  },
+  {
+   "word": "et",
+   "start": 2.933,
+   "end": 3.04
+  },
+  {
+   "word": "t'en",
+   "start": 3.08,
+   "end": 3.2
+  },
+  {
+   "word": "es",
+   "start": 3.227,
+   "end": 3.28
+  },
+  {
+   "word": "à",
+   "start": 3.34,
+   "end": 3.4
+  },
+  {
+   "word": "ton",
+   "start": 3.43,
+   "end": 3.52
+  },
+  {
+   "word": "quatrième",
+   "start": 3.573,
+   "end": 4.08
+  },
+  {
+   "word": "café",
+   "start": 4.144,
+   "end": 4.4
+  },
+  {
+   "word": "prends",
+   "start": 5.268,
+   "end": 5.361
+  },
+  {
+   "word": "plutôt",
+   "start": 5.407,
+   "end": 5.681
+  },
+  {
+   "word": "un",
+   "start": 5.708,
+   "end": 5.761
+  },
+  {
+   "word": "ZAP",
+   "start": 5.841,
+   "end": 6.001
+  },
+  {
+   "word": "cerise",
+   "start": 6.061,
+   "end": 6.321
+  },
+  {
+   "word": "noire",
+   "start": 6.374,
+   "end": 6.881
+  },
+  {
+   "word": "sous",
+   "start": 6.913,
+   "end": 7.041
+  },
+  {
+   "word": "la",
+   "start": 7.094,
+   "end": 7.201
+  },
+  {
+   "word": "lèvre",
+   "start": 7.241,
+   "end": 7.841
+  },
+  {
+   "word": "cent",
+   "start": 8.059,
+   "end": 8.091
+  },
+  {
+   "word": "milligrammes",
+   "start": 8.139,
+   "end": 8.651
+  },
+  {
+   "word": "de",
+   "start": 8.678,
+   "end": 8.731
+  },
+  {
+   "word": "caféine",
+   "start": 8.795,
+   "end": 9.451
+  },
+  {
+   "word": "plus",
+   "start": 9.499,
+   "end": 9.691
+  },
+  {
+   "word": "qu'un",
+   "start": 9.718,
+   "end": 9.851
+  },
+  {
+   "word": "expresso",
+   "start": 9.901,
+   "end": 10.811
+  },
+  {
+   "word": "et",
+   "start": 10.998,
+   "end": 11.019
+  },
+  {
+   "word": "ça",
+   "start": 11.03,
+   "end": 11.051
+  },
+  {
+   "word": "te",
+   "start": 11.104,
+   "end": 11.211
+  },
+  {
+   "word": "coûte",
+   "start": 11.264,
+   "end": 11.451
+  },
+  {
+   "word": "vingt-huit",
+   "start": 11.531,
+   "end": 12.011
+  },
+  {
+   "word": "centimes",
+   "start": 12.043,
+   "end": 12.251
+  },
+  {
+   "word": "le",
+   "start": 12.278,
+   "end": 12.331
+  },
+  {
+   "word": "sachet",
+   "start": 12.379,
+   "end": 13.211
+  },
+  {
+   "word": "avec",
+   "start": 13.329,
+   "end": 13.457
+  },
+  {
+   "word": "de",
+   "start": 13.51,
+   "end": 13.617
+  },
+  {
+   "word": "la",
+   "start": 13.644,
+   "end": 13.697
+  },
+  {
+   "word": "elle-théanine",
+   "start": 13.713,
+   "end": 14.257
+  },
+  {
+   "word": "et",
+   "start": 14.337,
+   "end": 14.497
+  },
+  {
+   "word": "des",
+   "start": 14.517,
+   "end": 14.577
+  },
+  {
+   "word": "vitamines",
+   "start": 14.617,
+   "end": 14.977
+  },
+  {
+   "word": "B",
+   "start": 15.097,
+   "end": 15.297
+  },
+  {
+   "word": "touche",
+   "start": 16.002,
+   "end": 16.177
+  },
+  {
+   "word": "le",
+   "start": 16.204,
+   "end": 16.257
+  },
+  {
+   "word": "panier",
+   "start": 16.297,
+   "end": 16.577
+  },
+  {
+   "word": "orange",
+   "start": 16.623,
+   "end": 16.897
+  },
+  {
+   "word": "pour",
+   "start": 16.945,
+   "end": 17.137
+  },
+  {
+   "word": "voir",
+   "start": 17.185,
+   "end": 17.377
+  },
+  {
+   "word": "le",
+   "start": 17.43,
+   "end": 17.537
+  },
+  {
+   "word": "prix",
+   "start": 17.569,
+   "end": 17.697
+  },
+  {
+   "word": "du",
+   "start": 17.724,
+   "end": 17.777
+  },
+  {
+   "word": "moment",
+   "start": 17.823,
+   "end": 18.097
+  }
+ ],
+ "durationSec": 18.207,
+ "model": "eleven_v3"
+}

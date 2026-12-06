@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.154,
+   "end": 0.27
+  },
+  {
+   "word": "frérot",
+   "start": 0.35,
+   "end": 0.83
+  },
+  {
+   "word": "quinze",
+   "start": 0.857,
+   "end": 1.07
+  },
+  {
+   "word": "heures",
+   "start": 1.104,
+   "end": 1.39
+  },
+  {
+   "word": "t'es",
+   "start": 1.43,
+   "end": 1.63
+  },
+  {
+   "word": "K.O",
+   "start": 1.71,
+   "end": 1.99
+  },
+  {
+   "word": "devant",
+   "start": 2.007,
+   "end": 2.11
+  },
+  {
+   "word": "ton",
+   "start": 2.15,
+   "end": 2.27
+  },
+  {
+   "word": "écran",
+   "start": 2.31,
+   "end": 2.83
+  },
+  {
+   "word": "et",
+   "start": 2.883,
+   "end": 2.99
+  },
+  {
+   "word": "t'en",
+   "start": 3.03,
+   "end": 3.15
+  },
+  {
+   "word": "es",
+   "start": 3.177,
+   "end": 3.23
+  },
+  {
+   "word": "à",
+   "start": 3.29,
+   "end": 3.35
+  },
+  {
+   "word": "ton",
+   "start": 3.38,
+   "end": 3.47
+  },
+  {
+   "word": "quatrième",
+   "start": 3.523,
+   "end": 4.03
+  },
+  {
+   "word": "café",
+   "start": 4.094,
+   "end": 4.35
+  },
+  {
+   "word": "prends",
+   "start": 4.586,
+   "end": 4.679
+  },
+  {
+   "word": "plutôt",
+   "start": 4.725,
+   "end": 4.999
+  },
+  {
+   "word": "un",
+   "start": 5.026,
+   "end": 5.079
+  },
+  {
+   "word": "ZAP",
+   "start": 5.159,
+   "end": 5.319
+  },
+  {
+   "word": "cerise",
+   "start": 5.379,
+   "end": 5.639
+  },
+  {
+   "word": "noire",
+   "start": 5.692,
+   "end": 6.199
+  },
+  {
+   "word": "sous",
+   "start": 6.231,
+   "end": 6.359
+  },
+  {
+   "word": "la",
+   "start": 6.412,
+   "end": 6.519
+  },
+  {
+   "word": "lèvre",
+   "start": 6.559,
+   "end": 7.159
+  },
+  {
+   "word": "cent",
+   "start": 7.377,
+   "end": 7.409
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.457,
+   "end": 7.969
+  },
+  {
+   "word": "de",
+   "start": 7.996,
+   "end": 8.049
+  },
+  {
+   "word": "caféine",
+   "start": 8.113,
+   "end": 8.769
+  },
+  {
+   "word": "plus",
+   "start": 8.817,
+   "end": 9.009
+  },
+  {
+   "word": "qu'un",
+   "start": 9.036,
+   "end": 9.169
+  },
+  {
+   "word": "expresso",
+   "start": 9.219,
+   "end": 10.129
+  },
+  {
+   "word": "et",
+   "start": 10.316,
+   "end": 10.337
+  },
+  {
+   "word": "ça",
+   "start": 10.348,
+   "end": 10.369
+  },
+  {
+   "word": "te",
+   "start": 10.422,
+   "end": 10.529
+  },
+  {
+   "word": "coûte",
+   "start": 10.582,
+   "end": 10.769
+  },
+  {
+   "word": "vingt-huit",
+   "start": 10.849,
+   "end": 11.329
+  },
+  {
+   "word": "centimes",
+   "start": 11.361,
+   "end": 11.569
+  },
+  {
+   "word": "le",
+   "start": 11.596,
+   "end": 11.649
+  },
+  {
+   "word": "sachet",
+   "start": 11.697,
+   "end": 12.529
+  },
+  {
+   "word": "avec",
+   "start": 12.647,
+   "end": 12.775
+  },
+  {
+   "word": "de",
+   "start": 12.828,
+   "end": 12.935
+  },
+  {
+   "word": "la",
+   "start": 12.962,
+   "end": 13.015
+  },
+  {
+   "word": "elle-théanine",
+   "start": 13.031,
+   "end": 13.575
+  },
+  {
+   "word": "et",
+   "start": 13.655,
+   "end": 13.815
+  },
+  {
+   "word": "des",
+   "start": 13.835,
+   "end": 13.895
+  },
+  {
+   "word": "vitamines",
+   "start": 13.935,
+   "end": 14.295
+  },
+  {
+   "word": "B",
+   "start": 14.415,
+   "end": 14.615
+  },
+  {
+   "word": "touche",
+   "start": 14.729,
+   "end": 14.904
+  },
+  {
+   "word": "le",
+   "start": 14.931,
+   "end": 14.984
+  },
+  {
+   "word": "panier",
+   "start": 15.024,
+   "end": 15.304
+  },
+  {
+   "word": "orange",
+   "start": 15.35,
+   "end": 15.624
+  },
+  {
+   "word": "pour",
+   "start": 15.672,
+   "end": 15.864
+  },
+  {
+   "word": "voir",
+   "start": 15.912,
+   "end": 16.104
+  },
+  {
+   "word": "le",
+   "start": 16.157,
+   "end": 16.264
+  },
+  {
+   "word": "prix",
+   "start": 16.296,
+   "end": 16.424
+  },
+  {
+   "word": "du",
+   "start": 16.451,
+   "end": 16.504
+  },
+  {
+   "word": "moment",
+   "start": 16.55,
+   "end": 16.824
+  }
+ ],
+ "durationSec": 16.927,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

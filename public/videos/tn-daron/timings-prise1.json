@@ -1,0 +1,326 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.136,
+   "end": 0.148
+  },
+  {
+   "word": "rasoir",
+   "start": 0.204,
+   "end": 0.519
+  },
+  {
+   "word": "de",
+   "start": 0.568,
+   "end": 0.667
+  },
+  {
+   "word": "ton",
+   "start": 0.722,
+   "end": 0.889
+  },
+  {
+   "word": "daron",
+   "start": 0.926,
+   "end": 1.407
+  },
+  {
+   "word": "il",
+   "start": 1.456,
+   "end": 1.556
+  },
+  {
+   "word": "date",
+   "start": 1.6,
+   "end": 1.778
+  },
+  {
+   "word": "de",
+   "start": 1.803,
+   "end": 1.852
+  },
+  {
+   "word": "l'an",
+   "start": 1.889,
+   "end": 2.074
+  },
+  {
+   "word": "deux",
+   "start": 2.089,
+   "end": 2.148
+  },
+  {
+   "word": "mille",
+   "start": 2.185,
+   "end": 2.37
+  },
+  {
+   "word": "Son",
+   "start": 2.61,
+   "end": 2.721
+  },
+  {
+   "word": "cadeau",
+   "start": 2.765,
+   "end": 3.017
+  },
+  {
+   "word": "de",
+   "start": 3.042,
+   "end": 3.091
+  },
+  {
+   "word": "Noël",
+   "start": 3.14,
+   "end": 3.314
+  },
+  {
+   "word": "est",
+   "start": 3.332,
+   "end": 3.388
+  },
+  {
+   "word": "trouvé",
+   "start": 3.44,
+   "end": 4.277
+  },
+  {
+   "word": "le",
+   "start": 4.413,
+   "end": 4.425
+  },
+  {
+   "word": "Philips",
+   "start": 4.499,
+   "end": 5.017
+  },
+  {
+   "word": "OneBlade",
+   "start": 5.091,
+   "end": 5.684
+  },
+  {
+   "word": "trois",
+   "start": 5.721,
+   "end": 5.906
+  },
+  {
+   "word": "cent",
+   "start": 5.951,
+   "end": 6.128
+  },
+  {
+   "word": "soixante",
+   "start": 6.177,
+   "end": 7.017
+  },
+  {
+   "word": "visage",
+   "start": 7.073,
+   "end": 7.388
+  },
+  {
+   "word": "et",
+   "start": 7.437,
+   "end": 7.536
+  },
+  {
+   "word": "corps",
+   "start": 7.585,
+   "end": 7.906
+  },
+  {
+   "word": "lame",
+   "start": 8.186,
+   "end": 8.205
+  },
+  {
+   "word": "de",
+   "start": 8.254,
+   "end": 8.353
+  },
+  {
+   "word": "rechange",
+   "start": 8.428,
+   "end": 9.168
+  },
+  {
+   "word": "peigne",
+   "start": 9.217,
+   "end": 9.465
+  },
+  {
+   "word": "corps",
+   "start": 9.539,
+   "end": 9.983
+  },
+  {
+   "word": "et",
+   "start": 10.057,
+   "end": 10.205
+  },
+  {
+   "word": "sabot",
+   "start": 10.267,
+   "end": 10.576
+  },
+  {
+   "word": "réglable",
+   "start": 10.65,
+   "end": 11.094
+  },
+  {
+   "word": "dans",
+   "start": 11.139,
+   "end": 11.316
+  },
+  {
+   "word": "la",
+   "start": 11.341,
+   "end": 11.39
+  },
+  {
+   "word": "boîte",
+   "start": 11.44,
+   "end": 12.279
+  },
+  {
+   "word": "et",
+   "start": 12.357,
+   "end": 12.369
+  },
+  {
+   "word": "même",
+   "start": 12.414,
+   "end": 12.591
+  },
+  {
+   "word": "une",
+   "start": 12.628,
+   "end": 12.74
+  },
+  {
+   "word": "appli",
+   "start": 12.784,
+   "end": 13.036
+  },
+  {
+   "word": "qui",
+   "start": 13.073,
+   "end": 13.184
+  },
+  {
+   "word": "lui",
+   "start": 13.221,
+   "end": 13.332
+  },
+  {
+   "word": "montre",
+   "start": 13.362,
+   "end": 13.628
+  },
+  {
+   "word": "sa",
+   "start": 13.677,
+   "end": 13.777
+  },
+  {
+   "word": "barbe",
+   "start": 13.832,
+   "end": 14.147
+  },
+  {
+   "word": "avant",
+   "start": 14.209,
+   "end": 14.517
+  },
+  {
+   "word": "de",
+   "start": 14.542,
+   "end": 14.591
+  },
+  {
+   "word": "couper",
+   "start": 14.628,
+   "end": 15.184
+  },
+  {
+   "word": "selon",
+   "start": 15.233,
+   "end": 15.48
+  },
+  {
+   "word": "la",
+   "start": 15.505,
+   "end": 15.554
+  },
+  {
+   "word": "marque",
+   "start": 15.607,
+   "end": 16.517
+  },
+  {
+   "word": "touche",
+   "start": 16.643,
+   "end": 16.814
+  },
+  {
+   "word": "le",
+   "start": 16.839,
+   "end": 16.888
+  },
+  {
+   "word": "panier",
+   "start": 16.943,
+   "end": 17.184
+  },
+  {
+   "word": "orange",
+   "start": 17.258,
+   "end": 17.777
+  },
+  {
+   "word": "et",
+   "start": 17.851,
+   "end": 17.934
+  },
+  {
+   "word": "garde",
+   "start": 17.99,
+   "end": 18.23
+  },
+  {
+   "word": "cette",
+   "start": 18.267,
+   "end": 18.452
+  },
+  {
+   "word": "vidéo",
+   "start": 18.502,
+   "end": 18.749
+  },
+  {
+   "word": "pour",
+   "start": 18.793,
+   "end": 18.971
+  },
+  {
+   "word": "tes",
+   "start": 19.008,
+   "end": 19.119
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.149,
+   "end": 19.341
+  }
+ ],
+ "durationSec": 19.513,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.08,
+  "cuts": 4
+ }
+}

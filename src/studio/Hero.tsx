@@ -85,6 +85,8 @@ const livePose = (cfg: VideoConfig, i: number, f: number, lift: number, cart = t
   p.s *= fr.hero; dx += fr.dx; p.cy += fr.dy;
   // plan avec illustration d'usage : le produit se range à droite pour lui laisser la place
   if (sc.illustration) { dx += 90; p.s *= 0.84; p.cy -= 40; }
+  // format « problème d'abord » : pendant les vignettes, le produit se range en bas à droite (toujours visible)
+  if (sc.vignettes?.length) { p.s = 0.42 * (cfg.productScale ?? 1); dx = (dx - fr.dx) * 0.4 + 290 - (p.cx - 540); p.cy = 1400; r *= 0.6; }
   // moment prix : le produit saute de joie quand le prix tombe
   const money = sc.kind === 'deal' ? s2f(sc.newAt) + 14 : sc.kind === 'price' ? s2f(sc.resultAt) + 12 : -1;
   let dy = 0;

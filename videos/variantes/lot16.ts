@@ -1,0 +1,35 @@
+/** Lot 16 (04/12) : configs construites depuis lot16-specs.ts (blocs) + timings. */
+import {fromBlocks} from '../../src/lib/blocks';
+import {JACKETS} from '../../src/lib/variant';
+import {SPECS, PRODUCTS} from './lot16-specs';
+import t_zn_barre from '../../public/videos/zn-barre/timings.json';
+import t_zn_portemonnaie from '../../public/videos/zn-portemonnaie/timings.json';
+import t_zn_mec from '../../public/videos/zn-mec/timings.json';
+import t_zn_budget from '../../public/videos/zn-budget/timings.json';
+import t_zn_expresso from '../../public/videos/zn-expresso/timings.json';
+import t_cr_carton from '../../public/videos/cr-carton/timings.json';
+import t_cr_winter from '../../public/videos/cr-winter/timings.json';
+import t_cr_ouatte from '../../public/videos/cr-ouatte/timings.json';
+import t_cr_froid from '../../public/videos/cr-froid/timings.json';
+import t_cr_mec from '../../public/videos/cr-mec/timings.json';
+import t_gh_brosse from '../../public/videos/gh-brosse/timings.json';
+import t_gh_pote from '../../public/videos/gh-pote/timings.json';
+import t_gh_n1 from '../../public/videos/gh-n1/timings.json';
+import t_gh_premium from '../../public/videos/gh-premium/timings.json';
+import t_gh_secret from '../../public/videos/gh-secret/timings.json';
+import t_ab_cul from '../../public/videos/ab-cul/timings.json';
+import t_ab_uv from '../../public/videos/ab-uv/timings.json';
+import t_ab_budget from '../../public/videos/ab-budget/timings.json';
+import t_ab_ouatte from '../../public/videos/ab-ouatte/timings.json';
+import t_ab_photos from '../../public/videos/ab-photos/timings.json';
+import t_tn_irrite from '../../public/videos/tn-irrite/timings.json';
+import t_tn_naufrage from '../../public/videos/tn-naufrage/timings.json';
+import t_tn_rasoir from '../../public/videos/tn-rasoir/timings.json';
+import t_tn_daron from '../../public/videos/tn-daron/timings.json';
+import t_tn_mec from '../../public/videos/tn-mec/timings.json';
+const T = {'zn-barre': t_zn_barre, 'zn-portemonnaie': t_zn_portemonnaie, 'zn-mec': t_zn_mec, 'zn-budget': t_zn_budget, 'zn-expresso': t_zn_expresso, 'cr-carton': t_cr_carton, 'cr-winter': t_cr_winter, 'cr-ouatte': t_cr_ouatte, 'cr-froid': t_cr_froid, 'cr-mec': t_cr_mec, 'gh-brosse': t_gh_brosse, 'gh-pote': t_gh_pote, 'gh-n1': t_gh_n1, 'gh-premium': t_gh_premium, 'gh-secret': t_gh_secret, 'ab-cul': t_ab_cul, 'ab-uv': t_ab_uv, 'ab-budget': t_ab_budget, 'ab-ouatte': t_ab_ouatte, 'ab-photos': t_ab_photos, 'tn-irrite': t_tn_irrite, 'tn-naufrage': t_tn_naufrage, 'tn-rasoir': t_tn_rasoir, 'tn-daron': t_tn_daron, 'tn-mec': t_tn_mec};
+const mk = (id: keyof typeof T) => {
+  const s = SPECS[id];
+  return fromBlocks({id, timings: T[id], ...PRODUCTS[s.p], jacket: JACKETS[s.jacket % 3], blocks: s.blocks});
+};
+export const L16 = Object.fromEntries((Object.keys(T) as (keyof typeof T)[]).map((id) => [id, mk(id)]));

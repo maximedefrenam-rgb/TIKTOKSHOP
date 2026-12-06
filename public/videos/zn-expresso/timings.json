@@ -1,0 +1,236 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.144,
+   "end": 1.12
+  },
+  {
+   "word": "plus",
+   "start": 1.216,
+   "end": 1.6
+  },
+  {
+   "word": "de",
+   "start": 1.627,
+   "end": 1.68
+  },
+  {
+   "word": "caféine",
+   "start": 1.744,
+   "end": 2.08
+  },
+  {
+   "word": "qu'un",
+   "start": 2.107,
+   "end": 2.24
+  },
+  {
+   "word": "expresso",
+   "start": 2.29,
+   "end": 2.88
+  },
+  {
+   "word": "pour",
+   "start": 2.944,
+   "end": 3.2
+  },
+  {
+   "word": "vingt-huit",
+   "start": 3.24,
+   "end": 3.6
+  },
+  {
+   "word": "centimes",
+   "start": 3.664,
+   "end": 4.08
+  },
+  {
+   "word": "ZAP",
+   "start": 4.44,
+   "end": 4.61
+  },
+  {
+   "word": "cerise",
+   "start": 4.67,
+   "end": 5.01
+  },
+  {
+   "word": "noire",
+   "start": 5.037,
+   "end": 5.33
+  },
+  {
+   "word": "cent",
+   "start": 5.426,
+   "end": 5.81
+  },
+  {
+   "word": "milligrammes",
+   "start": 5.842,
+   "end": 6.21
+  },
+  {
+   "word": "par",
+   "start": 6.25,
+   "end": 6.37
+  },
+  {
+   "word": "sachet",
+   "start": 6.418,
+   "end": 6.85
+  },
+  {
+   "word": "tu",
+   "start": 7.038,
+   "end": 7.056
+  },
+  {
+   "word": "le",
+   "start": 7.083,
+   "end": 7.136
+  },
+  {
+   "word": "mets",
+   "start": 7.176,
+   "end": 7.296
+  },
+  {
+   "word": "sous",
+   "start": 7.328,
+   "end": 7.456
+  },
+  {
+   "word": "la",
+   "start": 7.483,
+   "end": 7.536
+  },
+  {
+   "word": "lèvre",
+   "start": 7.616,
+   "end": 7.936
+  },
+  {
+   "word": "zéro",
+   "start": 8.096,
+   "end": 8.416
+  },
+  {
+   "word": "gobelet",
+   "start": 8.496,
+   "end": 9.136
+  },
+  {
+   "word": "zéro",
+   "start": 9.216,
+   "end": 9.376
+  },
+  {
+   "word": "file",
+   "start": 9.44,
+   "end": 9.696
+  },
+  {
+   "word": "au",
+   "start": 9.789,
+   "end": 9.976
+  },
+  {
+   "word": "distributeur",
+   "start": 10.001,
+   "end": 10.416
+  },
+  {
+   "word": "trente-six",
+   "start": 10.563,
+   "end": 10.978
+  },
+  {
+   "word": "sachets",
+   "start": 11.026,
+   "end": 11.458
+  },
+  {
+   "word": "et",
+   "start": 11.538,
+   "end": 11.698
+  },
+  {
+   "word": "le",
+   "start": 11.725,
+   "end": 11.778
+  },
+  {
+   "word": "prix",
+   "start": 11.842,
+   "end": 12.098
+  },
+  {
+   "word": "est",
+   "start": 12.138,
+   "end": 12.258
+  },
+  {
+   "word": "barré",
+   "start": 12.306,
+   "end": 13.058
+  },
+  {
+   "word": "touche",
+   "start": 13.203,
+   "end": 13.378
+  },
+  {
+   "word": "le",
+   "start": 13.405,
+   "end": 13.458
+  },
+  {
+   "word": "panier",
+   "start": 13.518,
+   "end": 13.778
+  },
+  {
+   "word": "orange",
+   "start": 13.835,
+   "end": 14.178
+  },
+  {
+   "word": "pour",
+   "start": 14.194,
+   "end": 14.258
+  },
+  {
+   "word": "voir",
+   "start": 14.306,
+   "end": 14.498
+  },
+  {
+   "word": "le",
+   "start": 14.525,
+   "end": 14.578
+  },
+  {
+   "word": "prix",
+   "start": 14.61,
+   "end": 14.738
+  },
+  {
+   "word": "du",
+   "start": 14.765,
+   "end": 14.818
+  },
+  {
+   "word": "moment",
+   "start": 14.864,
+   "end": 15.138
+  }
+ ],
+ "durationSec": 15.256,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

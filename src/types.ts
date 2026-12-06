@@ -39,6 +39,8 @@ type SceneBase = {
   transition?: 'whip' | 'zoom' | 'none';
   /** moteur studio : illustration d'usage dessinée à côté du produit (bibliothèque src/studio/Props.tsx) */
   illustration?: 'shaker' | 'bowl' | 'capsules' | 'glass';
+  /** moteur studio, format « problème d'abord » : vignettes illustrées du problème (src/studio/Vignettes.tsx) */
+  vignettes?: {kind: 'stubble' | 'irritation' | 'razor' | 'tired' | 'coffee' | 'pale' | 'hairbrush' | 'oats' | 'wallet'; at: number}[];
 };
 
 export type Scene =

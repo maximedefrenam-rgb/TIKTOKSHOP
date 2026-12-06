@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "T'as",
+   "start": 0.056,
+   "end": 0.16
+  },
+  {
+   "word": "toujours",
+   "start": 0.204,
+   "end": 0.56
+  },
+  {
+   "word": "pas",
+   "start": 0.58,
+   "end": 0.64
+  },
+  {
+   "word": "de",
+   "start": 0.667,
+   "end": 0.72
+  },
+  {
+   "word": "cadeau",
+   "start": 0.768,
+   "end": 1.04
+  },
+  {
+   "word": "pour",
+   "start": 1.056,
+   "end": 1.12
+  },
+  {
+   "word": "ton",
+   "start": 1.18,
+   "end": 1.36
+  },
+  {
+   "word": "mec",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "word": "qui",
+   "start": 1.54,
+   "end": 1.6
+  },
+  {
+   "word": "vit",
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "word": "à",
+   "start": 1.86,
+   "end": 1.88
+  },
+  {
+   "word": "la",
+   "start": 1.893,
+   "end": 1.92
+  },
+  {
+   "word": "salle",
+   "start": 1.973,
+   "end": 2.24
+  },
+  {
+   "word": "Attends",
+   "start": 2.77,
+   "end": 3.44
+  },
+  {
+   "word": "j'ai",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "word": "trouvé",
+   "start": 3.646,
+   "end": 4.64
+  },
+  {
+   "word": "trente-six",
+   "start": 4.785,
+   "end": 5.04
+  },
+  {
+   "word": "sachets",
+   "start": 5.088,
+   "end": 5.44
+  },
+  {
+   "word": "ZAP",
+   "start": 5.48,
+   "end": 5.68
+  },
+  {
+   "word": "cerise",
+   "start": 5.72,
+   "end": 6.0
+  },
+  {
+   "word": "noire",
+   "start": 6.027,
+   "end": 6.56
+  },
+  {
+   "word": "cent",
+   "start": 6.608,
+   "end": 6.8
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.832,
+   "end": 7.28
+  },
+  {
+   "word": "de",
+   "start": 7.307,
+   "end": 7.36
+  },
+  {
+   "word": "caféine",
+   "start": 7.424,
+   "end": 7.84
+  },
+  {
+   "word": "chacun",
+   "start": 7.888,
+   "end": 8.56
+  },
+  {
+   "word": "sous",
+   "start": 8.827,
+   "end": 8.891
+  },
+  {
+   "word": "la",
+   "start": 8.918,
+   "end": 8.971
+  },
+  {
+   "word": "lèvre",
+   "start": 9.051,
+   "end": 9.371
+  },
+  {
+   "word": "avant",
+   "start": 9.438,
+   "end": 9.771
+  },
+  {
+   "word": "sa",
+   "start": 9.824,
+   "end": 9.931
+  },
+  {
+   "word": "séance",
+   "start": 9.984,
+   "end": 10.731
+  },
+  {
+   "word": "et",
+   "start": 10.784,
+   "end": 10.891
+  },
+  {
+   "word": "il",
+   "start": 10.944,
+   "end": 11.051
+  },
+  {
+   "word": "est",
+   "start": 11.111,
+   "end": 11.291
+  },
+  {
+   "word": "dans",
+   "start": 11.323,
+   "end": 11.451
+  },
+  {
+   "word": "sa",
+   "start": 11.504,
+   "end": 11.611
+  },
+  {
+   "word": "zone",
+   "start": 11.675,
+   "end": 12.411
+  },
+  {
+   "word": "et",
+   "start": 12.598,
+   "end": 12.619
+  },
+  {
+   "word": "le",
+   "start": 12.63,
+   "end": 12.651
+  },
+  {
+   "word": "prix",
+   "start": 12.715,
+   "end": 12.971
+  },
+  {
+   "word": "est",
+   "start": 13.011,
+   "end": 13.131
+  },
+  {
+   "word": "barré",
+   "start": 13.179,
+   "end": 13.851
+  },
+  {
+   "word": "moins",
+   "start": 13.891,
+   "end": 14.091
+  },
+  {
+   "word": "trente-deux",
+   "start": 14.151,
+   "end": 14.691
+  },
+  {
+   "word": "pour",
+   "start": 14.715,
+   "end": 14.811
+  },
+  {
+   "word": "cent",
+   "start": 14.843,
+   "end": 15.451
+  },
+  {
+   "word": "touche",
+   "start": 15.519,
+   "end": 15.611
+  },
+  {
+   "word": "le",
+   "start": 15.664,
+   "end": 15.771
+  },
+  {
+   "word": "panier",
+   "start": 15.811,
+   "end": 16.011
+  },
+  {
+   "word": "orange",
+   "start": 16.068,
+   "end": 16.811
+  },
+  {
+   "word": "et",
+   "start": 16.864,
+   "end": 16.971
+  },
+  {
+   "word": "garde",
+   "start": 17.011,
+   "end": 17.211
+  },
+  {
+   "word": "cette",
+   "start": 17.238,
+   "end": 17.371
+  },
+  {
+   "word": "vidéo",
+   "start": 17.424,
+   "end": 17.691
+  },
+  {
+   "word": "pour",
+   "start": 17.723,
+   "end": 17.851
+  },
+  {
+   "word": "tes",
+   "start": 17.891,
+   "end": 18.011
+  },
+  {
+   "word": "cadeaux",
+   "start": 18.043,
+   "end": 18.251
+  }
+ ],
+ "durationSec": 18.469,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

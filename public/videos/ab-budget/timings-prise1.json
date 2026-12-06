@@ -1,0 +1,261 @@
+{
+ "words": [
+  {
+   "word": "Une",
+   "start": 0.103,
+   "end": 0.127
+  },
+  {
+   "word": "idée",
+   "start": 0.18,
+   "end": 0.367
+  },
+  {
+   "word": "cadeau",
+   "start": 0.415,
+   "end": 0.647
+  },
+  {
+   "word": "de",
+   "start": 0.66,
+   "end": 0.687
+  },
+  {
+   "word": "Noël",
+   "start": 0.74,
+   "end": 1.007
+  },
+  {
+   "word": "à",
+   "start": 1.047,
+   "end": 1.087
+  },
+  {
+   "word": "moins",
+   "start": 1.114,
+   "end": 1.247
+  },
+  {
+   "word": "de",
+   "start": 1.3,
+   "end": 1.407
+  },
+  {
+   "word": "sept",
+   "start": 1.439,
+   "end": 1.567
+  },
+  {
+   "word": "balles",
+   "start": 1.627,
+   "end": 1.887
+  },
+  {
+   "word": "pour",
+   "start": 1.903,
+   "end": 1.967
+  },
+  {
+   "word": "ta",
+   "start": 2.047,
+   "end": 2.207
+  },
+  {
+   "word": "pote",
+   "start": 2.247,
+   "end": 2.367
+  },
+  {
+   "word": "toute",
+   "start": 2.407,
+   "end": 2.607
+  },
+  {
+   "word": "pâle",
+   "start": 2.647,
+   "end": 2.847
+  },
+  {
+   "word": "l'autobronzant",
+   "start": 3.213,
+   "end": 3.807
+  },
+  {
+   "word": "Vitavea",
+   "start": 3.887,
+   "end": 4.847
+  },
+  {
+   "word": "soixante",
+   "start": 4.874,
+   "end": 5.247
+  },
+  {
+   "word": "gélules",
+   "start": 5.287,
+   "end": 5.887
+  },
+  {
+   "word": "deux",
+   "start": 5.903,
+   "end": 5.967
+  },
+  {
+   "word": "mois",
+   "start": 6.015,
+   "end": 6.207
+  },
+  {
+   "word": "de",
+   "start": 6.234,
+   "end": 6.287
+  },
+  {
+   "word": "cure",
+   "start": 6.351,
+   "end": 7.087
+  },
+  {
+   "word": "hâle",
+   "start": 7.161,
+   "end": 7.327
+  },
+  {
+   "word": "naturel",
+   "start": 7.384,
+   "end": 7.807
+  },
+  {
+   "word": "et",
+   "start": 7.834,
+   "end": 7.887
+  },
+  {
+   "word": "uniforme",
+   "start": 7.967,
+   "end": 8.687
+  },
+  {
+   "word": "sans",
+   "start": 8.719,
+   "end": 8.847
+  },
+  {
+   "word": "soleil",
+   "start": 8.911,
+   "end": 9.407
+  },
+  {
+   "word": "tous",
+   "start": 9.471,
+   "end": 9.727
+  },
+  {
+   "word": "types",
+   "start": 9.767,
+   "end": 9.967
+  },
+  {
+   "word": "de",
+   "start": 9.994,
+   "end": 10.047
+  },
+  {
+   "word": "peau",
+   "start": 10.1,
+   "end": 10.367
+  },
+  {
+   "word": "treize",
+   "start": 10.611,
+   "end": 10.801
+  },
+  {
+   "word": "quatre-vingt-neuf",
+   "start": 10.858,
+   "end": 11.524
+  },
+  {
+   "word": "barré",
+   "start": 11.604,
+   "end": 12.644
+  },
+  {
+   "word": "six",
+   "start": 12.704,
+   "end": 12.884
+  },
+  {
+   "word": "euros",
+   "start": 12.964,
+   "end": 13.364
+  },
+  {
+   "word": "quarante",
+   "start": 13.396,
+   "end": 14.084
+  },
+  {
+   "word": "touche",
+   "start": 14.197,
+   "end": 14.337
+  },
+  {
+   "word": "le",
+   "start": 14.39,
+   "end": 14.497
+  },
+  {
+   "word": "panier",
+   "start": 14.537,
+   "end": 14.817
+  },
+  {
+   "word": "orange",
+   "start": 14.886,
+   "end": 15.377
+  },
+  {
+   "word": "et",
+   "start": 15.457,
+   "end": 15.553
+  },
+  {
+   "word": "garde",
+   "start": 15.593,
+   "end": 15.793
+  },
+  {
+   "word": "cette",
+   "start": 15.82,
+   "end": 15.953
+  },
+  {
+   "word": "vidéo",
+   "start": 15.993,
+   "end": 16.193
+  },
+  {
+   "word": "pour",
+   "start": 16.225,
+   "end": 16.353
+  },
+  {
+   "word": "tes",
+   "start": 16.393,
+   "end": 16.513
+  },
+  {
+   "word": "cadeaux",
+   "start": 16.561,
+   "end": 16.833
+  }
+ ],
+ "durationSec": 16.927,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 5
+ }
+}

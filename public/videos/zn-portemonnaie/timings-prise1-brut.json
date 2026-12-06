@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.22,
+   "end": 0.56
+  },
+  {
+   "word": "tu",
+   "start": 0.64,
+   "end": 0.8
+  },
+  {
+   "word": "claques",
+   "start": 0.86,
+   "end": 1.2
+  },
+  {
+   "word": "tout",
+   "start": 1.216,
+   "end": 1.28
+  },
+  {
+   "word": "ton",
+   "start": 1.32,
+   "end": 1.44
+  },
+  {
+   "word": "fric",
+   "start": 1.493,
+   "end": 1.76
+  },
+  {
+   "word": "en",
+   "start": 1.787,
+   "end": 1.84
+  },
+  {
+   "word": "café",
+   "start": 1.904,
+   "end": 2.4
+  },
+  {
+   "word": "et",
+   "start": 2.427,
+   "end": 2.48
+  },
+  {
+   "word": "ton",
+   "start": 2.54,
+   "end": 2.72
+  },
+  {
+   "word": "porte-monnaie",
+   "start": 2.747,
+   "end": 3.2
+  },
+  {
+   "word": "il",
+   "start": 3.227,
+   "end": 3.28
+  },
+  {
+   "word": "pleure",
+   "start": 3.32,
+   "end": 3.6
+  },
+  {
+   "word": "ZAP",
+   "start": 4.686,
+   "end": 4.72
+  },
+  {
+   "word": "cerise",
+   "start": 4.78,
+   "end": 5.12
+  },
+  {
+   "word": "noire",
+   "start": 5.147,
+   "end": 5.52
+  },
+  {
+   "word": "deux",
+   "start": 5.648,
+   "end": 6.16
+  },
+  {
+   "word": "boîtes",
+   "start": 6.213,
+   "end": 6.48
+  },
+  {
+   "word": "de",
+   "start": 6.507,
+   "end": 6.56
+  },
+  {
+   "word": "dix-huit",
+   "start": 6.6,
+   "end": 6.88
+  },
+  {
+   "word": "sachets",
+   "start": 6.928,
+   "end": 7.36
+  },
+  {
+   "word": "tu",
+   "start": 8.067,
+   "end": 8.08
+  },
+  {
+   "word": "prends",
+   "start": 8.107,
+   "end": 8.32
+  },
+  {
+   "word": "le",
+   "start": 8.347,
+   "end": 8.4
+  },
+  {
+   "word": "prix",
+   "start": 8.448,
+   "end": 8.72
+  },
+  {
+   "word": "tu",
+   "start": 8.933,
+   "end": 9.36
+  },
+  {
+   "word": "divises",
+   "start": 9.4,
+   "end": 9.76
+  },
+  {
+   "word": "par",
+   "start": 9.78,
+   "end": 9.84
+  },
+  {
+   "word": "trente-six",
+   "start": 9.9,
+   "end": 10.64
+  },
+  {
+   "word": "et",
+   "start": 10.853,
+   "end": 11.28
+  },
+  {
+   "word": "voilà",
+   "start": 11.333,
+   "end": 12.32
+  },
+  {
+   "word": "et",
+   "start": 12.471,
+   "end": 12.48
+  },
+  {
+   "word": "dans",
+   "start": 12.528,
+   "end": 12.72
+  },
+  {
+   "word": "chaque",
+   "start": 12.766,
+   "end": 13.04
+  },
+  {
+   "word": "sachet",
+   "start": 13.104,
+   "end": 13.92
+  },
+  {
+   "word": "cent",
+   "start": 13.968,
+   "end": 14.16
+  },
+  {
+   "word": "milligrammes",
+   "start": 14.208,
+   "end": 14.72
+  },
+  {
+   "word": "de",
+   "start": 14.747,
+   "end": 14.8
+  },
+  {
+   "word": "caféine",
+   "start": 14.88,
+   "end": 15.52
+  },
+  {
+   "word": "plus",
+   "start": 15.632,
+   "end": 16.08
+  },
+  {
+   "word": "qu'un",
+   "start": 16.107,
+   "end": 16.24
+  },
+  {
+   "word": "expresso",
+   "start": 16.29,
+   "end": 17.24
+  },
+  {
+   "word": "touche",
+   "start": 17.81,
+   "end": 17.92
+  },
+  {
+   "word": "le",
+   "start": 17.947,
+   "end": 18
+  },
+  {
+   "word": "panier",
+   "start": 18.06,
+   "end": 18.32
+  },
+  {
+   "word": "orange",
+   "start": 18.366,
+   "end": 18.64
+  },
+  {
+   "word": "pour",
+   "start": 18.672,
+   "end": 18.8
+  },
+  {
+   "word": "voir",
+   "start": 18.832,
+   "end": 18.96
+  },
+  {
+   "word": "le",
+   "start": 18.987,
+   "end": 19.04
+  },
+  {
+   "word": "prix",
+   "start": 19.072,
+   "end": 19.2
+  },
+  {
+   "word": "du",
+   "start": 19.227,
+   "end": 19.28
+  },
+  {
+   "word": "moment",
+   "start": 19.314,
+   "end": 19.52
+  }
+ ],
+ "durationSec": 19.722,
+ "model": "eleven_v3"
+}

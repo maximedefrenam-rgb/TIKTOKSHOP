@@ -1,0 +1,256 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.216,
+   "end": 0.946
+  },
+  {
+   "word": "quarante-sept",
+   "start": 0.962,
+   "end": 1.546
+  },
+  {
+   "word": "centimes",
+   "start": 1.586,
+   "end": 1.826
+  },
+  {
+   "word": "ton",
+   "start": 1.866,
+   "end": 1.986
+  },
+  {
+   "word": "petit-déj",
+   "start": 2.026,
+   "end": 2.386
+  },
+  {
+   "word": "de",
+   "start": 2.413,
+   "end": 2.466
+  },
+  {
+   "word": "prise",
+   "start": 2.519,
+   "end": 2.786
+  },
+  {
+   "word": "de",
+   "start": 2.813,
+   "end": 2.866
+  },
+  {
+   "word": "masse",
+   "start": 2.919,
+   "end": 3.186
+  },
+  {
+   "word": "deux",
+   "start": 3.54,
+   "end": 3.551
+  },
+  {
+   "word": "kilos",
+   "start": 3.611,
+   "end": 4.031
+  },
+  {
+   "word": "tu",
+   "start": 4.101,
+   "end": 4.246
+  },
+  {
+   "word": "divises",
+   "start": 4.306,
+   "end": 4.646
+  },
+  {
+   "word": "par",
+   "start": 4.666,
+   "end": 4.726
+  },
+  {
+   "word": "soixante-six",
+   "start": 4.806,
+   "end": 5.366
+  },
+  {
+   "word": "doses",
+   "start": 5.433,
+   "end": 6.006
+  },
+  {
+   "word": "et",
+   "start": 6.033,
+   "end": 6.086
+  },
+  {
+   "word": "voilà",
+   "start": 6.139,
+   "end": 6.726
+  },
+  {
+   "word": "cinquante",
+   "start": 7.031,
+   "end": 7.286
+  },
+  {
+   "word": "grammes",
+   "start": 7.326,
+   "end": 7.606
+  },
+  {
+   "word": "de",
+   "start": 7.633,
+   "end": 7.686
+  },
+  {
+   "word": "crème",
+   "start": 7.739,
+   "end": 7.926
+  },
+  {
+   "word": "de",
+   "start": 7.979,
+   "end": 8.086
+  },
+  {
+   "word": "riz",
+   "start": 8.126,
+   "end": 8.726
+  },
+  {
+   "word": "trente",
+   "start": 8.766,
+   "end": 9.046
+  },
+  {
+   "word": "de",
+   "start": 9.099,
+   "end": 9.206
+  },
+  {
+   "word": "whey",
+   "start": 9.246,
+   "end": 9.926
+  },
+  {
+   "word": "deux",
+   "start": 9.958,
+   "end": 10.086
+  },
+  {
+   "word": "cents",
+   "start": 10.113,
+   "end": 10.246
+  },
+  {
+   "word": "millilitres",
+   "start": 10.294,
+   "end": 10.806
+  },
+  {
+   "word": "de",
+   "start": 10.859,
+   "end": 10.966
+  },
+  {
+   "word": "lait",
+   "start": 11.019,
+   "end": 11.526
+  },
+  {
+   "word": "saveur",
+   "start": 11.745,
+   "end": 11.846
+  },
+  {
+   "word": "biscuit",
+   "start": 11.91,
+   "end": 12.406
+  },
+  {
+   "word": "et",
+   "start": 12.449,
+   "end": 12.49
+  },
+  {
+   "word": "zéro",
+   "start": 12.65,
+   "end": 12.89
+  },
+  {
+   "word": "gramme",
+   "start": 12.954,
+   "end": 13.29
+  },
+  {
+   "word": "de",
+   "start": 13.317,
+   "end": 13.37
+  },
+  {
+   "word": "sucres",
+   "start": 13.45,
+   "end": 14.33
+  },
+  {
+   "word": "touche",
+   "start": 14.47,
+   "end": 14.65
+  },
+  {
+   "word": "le",
+   "start": 14.677,
+   "end": 14.73
+  },
+  {
+   "word": "panier",
+   "start": 14.79,
+   "end": 15.05
+  },
+  {
+   "word": "orange",
+   "start": 15.119,
+   "end": 15.53
+  },
+  {
+   "word": "pour",
+   "start": 15.594,
+   "end": 15.85
+  },
+  {
+   "word": "voir",
+   "start": 15.898,
+   "end": 16.09
+  },
+  {
+   "word": "le",
+   "start": 16.117,
+   "end": 16.17
+  },
+  {
+   "word": "prix",
+   "start": 16.218,
+   "end": 16.41
+  },
+  {
+   "word": "du",
+   "start": 16.463,
+   "end": 16.57
+  },
+  {
+   "word": "moment",
+   "start": 16.604,
+   "end": 16.81
+  }
+ ],
+ "durationSec": 17.084,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 4
+ }
+}

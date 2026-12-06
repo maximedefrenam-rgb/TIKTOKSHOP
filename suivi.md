@@ -365,3 +365,28 @@
 | 2026-12-04 | Collagène marin Novoma | Lot 15 (studio, brochure Noël) | Ton pote soulève lourd 4 fois par semaine ? 🏋️ Son cadeau de Noël : le | v1-studio (co-salle) |  |  |  |
 | 2026-12-04 | Collagène marin Novoma | Lot 15 (studio, brochure Noël) | POV : 10 crèmes dans ta salle de bain et 0 pour l'intérieur 🧴 Collagèn | v1-studio (co-pov) |  |  |  |
 | 2026-12-04 | Collagène marin Novoma | Lot 15 (studio, brochure Noël) | Le bon plan beauté que je m'attendais pas à trouver 🤫 Collagène marin  | v1-studio (co-secret) |  |  |  |
+| 2026-12-06 | ZAP cerise noire (2×18) | Lot 16 (studio, problème d'abord + vignettes) | 15 h et t'es déjà K.O. au 4e café ? ⚡ ZAP cerise noire : 100 mg de caf | v1-studio (zn-barre) |  |  |  |
+| 2026-12-06 | ZAP cerise noire (2×18) | Lot 16 (studio, problème d'abord + vignettes) | Tout ton fric part en café ? ☕ 36 sachets ZAP cerise noire, fais le ca | v1-studio (zn-portemonnaie) |  |  |  |
+| 2026-12-06 | ZAP cerise noire (2×18) | Lot 16 (studio, brochure Noël) | Le cadeau de ton mec qui vit à la salle 🎁 36 sachets ZAP cerise noire, | v1-studio (zn-mec) |  |  |  |
+| 2026-12-06 | ZAP cerise noire (2×18) | Lot 16 (studio, brochure Noël) | Un cadeau à moins de 11 € pour ton pote de salle 🎁 2 boîtes ZAP cerise | v1-studio (zn-budget) |  |  |  |
+| 2026-12-06 | ZAP cerise noire (2×18) | Lot 16 (studio, brochure Noël) | Plus de caféine qu'un expresso, 28 centimes le sachet 😳 ZAP cerise noi | v1-studio (zn-expresso) |  |  |  |
+| 2026-12-06 | Crème de riz Nutrimea | Lot 16 (studio, problème d'abord + vignettes) | Tes flocons d'avoine secs, on dirait du carton 🤢 Crème de riz Nutrimea | v1-studio (cr-carton) |  |  |  |
+| 2026-12-06 | Crème de riz Nutrimea | Lot 16 (studio, brochure Noël) | Ton pote est en plein winter arc ❄️ Son cadeau : 2 kg de crème de riz  | v1-studio (cr-winter) |  |  |  |
+| 2026-12-06 | Crème de riz Nutrimea | Lot 16 (studio, brochure Noël) | 47 centimes ton petit-déj de prise de masse ?! 😳 Crème de riz Nutrimea | v1-studio (cr-ouatte) |  |  |  |
+| 2026-12-06 | Crème de riz Nutrimea | Lot 16 (studio, brochure Noël) | -2° dehors et des tartines froides ? 🥶 Crème de riz bien chaude avant  | v1-studio (cr-froid) |  |  |  |
+| 2026-12-06 | Crème de riz Nutrimea | Lot 16 (studio, brochure Noël) | Le cadeau de ton mec qui vit à la salle 🎁 Crème de riz Nutrimea 2 kg,  | v1-studio (cr-mec) |  |  |  |
+| 2026-12-06 | Lashilé Good Hair | Lot 16 (studio, problème d'abord + vignettes) | Ta brosse pleine de cheveux cassés ? 😩 Gummies Good Hair Lashilé : bio | v1-studio (gh-brosse) |  |  |  |
+| 2026-12-06 | Lashilé Good Hair | Lot 16 (studio, brochure Noël) | Ta pote accro au coiffeur ? 💇 Son cadeau à moins de 25 € : Good Hair d | v1-studio (gh-pote) |  |  |  |
+| 2026-12-06 | Lashilé Good Hair | Lot 16 (studio, brochure Noël) | Des bonbons pour les cheveux 🍬 Good Hair de Lashilé : biotine, B6, prê | v1-studio (gh-n1) |  |  |  |
+| 2026-12-06 | Lashilé Good Hair | Lot 16 (studio, brochure Noël) | L'idée cadeau qui a l'air chère sans l'être 💎 Good Hair de Lashilé, 60 | v1-studio (gh-premium) |  |  |  |
+| 2026-12-06 | Lashilé Good Hair | Lot 16 (studio, brochure Noël) | Le secret cheveux le mieux gardé de TikTok Shop 🤫 Les gummies Good Hai | v1-studio (gh-secret) |  |  |  |
+| 2026-12-06 | Autobronzant Vitavea | Lot 16 (studio, problème d'abord + vignettes) | Blanc comme un cul en plein décembre ? 🥶 1 gélule Vitavea par jour, hâ | v1-studio (ab-cul) |  |  |  |
+| 2026-12-06 | Autobronzant Vitavea | Lot 16 (studio, problème d'abord + vignettes) | Couleur radiateur et les UV qui te ruinent ? 💸 Autobronzant Vitavea en | v1-studio (ab-uv) |  |  |  |
+| 2026-12-06 | Autobronzant Vitavea | Lot 16 (studio, brochure Noël) | Un cadeau à moins de 7 € pour ta pote toute pâle 🎁 Autobronzant Vitave | v1-studio (ab-budget) |  |  |  |
+| 2026-12-06 | Autobronzant Vitavea | Lot 16 (studio, brochure Noël) | 11 centimes par jour pour un hâle sans soleil ?! 😳 Autobronzant Vitave | v1-studio (ab-ouatte) |  |  |  |
+| 2026-12-06 | Autobronzant Vitavea | Lot 16 (studio, brochure Noël) | POV : t'es le seul tout blanc sur les photos du réveillon 📸 Autobronza | v1-studio (ab-photos) |  |  |  |
+| 2026-12-06 | Philips OneBlade 360 | Lot 16 (studio, problème d'abord + vignettes) | Rasé = irrité à mort ? 🔥 Philips OneBlade 360 : protection de la peau, | v1-studio (tn-irrite) |  |  |  |
+| 2026-12-06 | Philips OneBlade 360 | Lot 16 (studio, problème d'abord + vignettes) | Barbe de naufragé et le réveillon arrive 🏝️ Philips OneBlade 360 + app | v1-studio (tn-naufrage) |  |  |  |
+| 2026-12-06 | Philips OneBlade 360 | Lot 16 (studio, problème d'abord + vignettes) | Ton rasoir jetable te laisse des coupures partout ? 🪒 Passe au Philips | v1-studio (tn-rasoir) |  |  |  |
+| 2026-12-06 | Philips OneBlade 360 | Lot 16 (studio, problème d'abord + vignettes) | Le rasoir de ton daron date de l'an 2000 ? 👴 Son cadeau de Noël : Phil | v1-studio (tn-daron) |  |  |  |
+| 2026-12-06 | Philips OneBlade 360 | Lot 16 (studio, brochure Noël) | Le cadeau de ton mec est trouvé 🎁 Philips OneBlade 360 visage + corps, | v1-studio (tn-mec) |  |  |  |

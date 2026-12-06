@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Il",
+   "start": 0.147,
+   "end": 0.16
+  },
+  {
+   "word": "fait",
+   "start": 0.208,
+   "end": 0.4
+  },
+  {
+   "word": "moins",
+   "start": 0.427,
+   "end": 0.56
+  },
+  {
+   "word": "deux",
+   "start": 0.608,
+   "end": 0.8
+  },
+  {
+   "word": "dehors",
+   "start": 0.853,
+   "end": 1.44
+  },
+  {
+   "word": "et",
+   "start": 1.467,
+   "end": 1.52
+  },
+  {
+   "word": "toi",
+   "start": 1.56,
+   "end": 1.68
+  },
+  {
+   "word": "tu",
+   "start": 1.707,
+   "end": 1.76
+  },
+  {
+   "word": "manges",
+   "start": 1.8,
+   "end": 2
+  },
+  {
+   "word": "des",
+   "start": 2.02,
+   "end": 2.08
+  },
+  {
+   "word": "tartines",
+   "start": 2.128,
+   "end": 2.48
+  },
+  {
+   "word": "froides",
+   "start": 2.52,
+   "end": 2.72
+  },
+  {
+   "word": "avant",
+   "start": 2.747,
+   "end": 2.88
+  },
+  {
+   "word": "la",
+   "start": 2.907,
+   "end": 2.96
+  },
+  {
+   "word": "salle",
+   "start": 3.013,
+   "end": 3.28
+  },
+  {
+   "word": "fais-toi",
+   "start": 4.069,
+   "end": 4.32
+  },
+  {
+   "word": "une",
+   "start": 4.34,
+   "end": 4.4
+  },
+  {
+   "word": "crème",
+   "start": 4.453,
+   "end": 4.64
+  },
+  {
+   "word": "de",
+   "start": 4.693,
+   "end": 4.8
+  },
+  {
+   "word": "riz",
+   "start": 4.84,
+   "end": 4.96
+  },
+  {
+   "word": "bien",
+   "start": 5.008,
+   "end": 5.2
+  },
+  {
+   "word": "chaude",
+   "start": 5.24,
+   "end": 5.6
+  },
+  {
+   "word": "saveur",
+   "start": 5.68,
+   "end": 6.08
+  },
+  {
+   "word": "biscuit",
+   "start": 6.128,
+   "end": 6.88
+  },
+  {
+   "word": "cinquante",
+   "start": 7.025,
+   "end": 7.2
+  },
+  {
+   "word": "grammes",
+   "start": 7.253,
+   "end": 7.92
+  },
+  {
+   "word": "trente",
+   "start": 7.94,
+   "end": 8.08
+  },
+  {
+   "word": "de",
+   "start": 8.133,
+   "end": 8.24
+  },
+  {
+   "word": "whey",
+   "start": 8.3,
+   "end": 8.96
+  },
+  {
+   "word": "deux",
+   "start": 8.976,
+   "end": 9.04
+  },
+  {
+   "word": "cents",
+   "start": 9.08,
+   "end": 9.28
+  },
+  {
+   "word": "millilitres",
+   "start": 9.328,
+   "end": 9.84
+  },
+  {
+   "word": "de",
+   "start": 9.867,
+   "end": 9.92
+  },
+  {
+   "word": "lait",
+   "start": 9.947,
+   "end": 10.48
+  },
+  {
+   "word": "et",
+   "start": 10.507,
+   "end": 10.56
+  },
+  {
+   "word": "à",
+   "start": 10.64,
+   "end": 10.72
+  },
+  {
+   "word": "feu",
+   "start": 10.76,
+   "end": 10.88
+  },
+  {
+   "word": "doux",
+   "start": 10.92,
+   "end": 11.44
+  },
+  {
+   "word": "zéro",
+   "start": 11.646,
+   "end": 11.68
+  },
+  {
+   "word": "sucres",
+   "start": 11.76,
+   "end": 12.32
+  },
+  {
+   "word": "vegan",
+   "start": 12.4,
+   "end": 12.88
+  },
+  {
+   "word": "sans",
+   "start": 12.96,
+   "end": 13.28
+  },
+  {
+   "word": "gluten",
+   "start": 13.349,
+   "end": 14.4
+  },
+  {
+   "word": "deux",
+   "start": 14.467,
+   "end": 14.48
+  },
+  {
+   "word": "kilos",
+   "start": 14.56,
+   "end": 15.36
+  },
+  {
+   "word": "soixante-six",
+   "start": 15.387,
+   "end": 16.08
+  },
+  {
+   "word": "doses",
+   "start": 16.147,
+   "end": 16.72
+  },
+  {
+   "word": "prix",
+   "start": 16.752,
+   "end": 16.88
+  },
+  {
+   "word": "barré",
+   "start": 16.912,
+   "end": 17.679
+  },
+  {
+   "word": "touche",
+   "start": 17.788,
+   "end": 17.928
+  },
+  {
+   "word": "le",
+   "start": 17.955,
+   "end": 18.008
+  },
+  {
+   "word": "panier",
+   "start": 18.048,
+   "end": 18.248
+  },
+  {
+   "word": "orange",
+   "start": 18.294,
+   "end": 18.568
+  },
+  {
+   "word": "pour",
+   "start": 18.6,
+   "end": 18.728
+  },
+  {
+   "word": "voir",
+   "start": 18.76,
+   "end": 18.888
+  },
+  {
+   "word": "le",
+   "start": 18.915,
+   "end": 18.968
+  },
+  {
+   "word": "prix",
+   "start": 19,
+   "end": 19.128
+  },
+  {
+   "word": "du",
+   "start": 19.155,
+   "end": 19.208
+  },
+  {
+   "word": "moment",
+   "start": 19.242,
+   "end": 19.448
+  }
+ ],
+ "durationSec": 19.644,
+ "model": "eleven_v3"
+}

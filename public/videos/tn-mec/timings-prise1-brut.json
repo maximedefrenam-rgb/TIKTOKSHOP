@@ -1,0 +1,376 @@
+{
+ "words": [
+  {
+   "word": "T'as",
+   "start": 0.136,
+   "end": 0.24
+  },
+  {
+   "word": "toujours",
+   "start": 0.267,
+   "end": 0.48
+  },
+  {
+   "word": "pas",
+   "start": 0.52,
+   "end": 0.64
+  },
+  {
+   "word": "de",
+   "start": 0.667,
+   "end": 0.72
+  },
+  {
+   "word": "cadeau",
+   "start": 0.752,
+   "end": 0.881
+  },
+  {
+   "word": "pour",
+   "start": 0.912,
+   "end": 1.04
+  },
+  {
+   "word": "ton",
+   "start": 1.08,
+   "end": 1.2
+  },
+  {
+   "word": "mec",
+   "start": 1.26,
+   "end": 1.44
+  },
+  {
+   "word": "Attends",
+   "start": 2.02,
+   "end": 2.88
+  },
+  {
+   "word": "regarde",
+   "start": 2.92,
+   "end": 3.2
+  },
+  {
+   "word": "ça",
+   "start": 3.253,
+   "end": 4.08
+  },
+  {
+   "word": "fini",
+   "start": 4.296,
+   "end": 4.4
+  },
+  {
+   "word": "la",
+   "start": 4.453,
+   "end": 4.56
+  },
+  {
+   "word": "barbe",
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "word": "de",
+   "start": 4.827,
+   "end": 4.88
+  },
+  {
+   "word": "naufragé",
+   "start": 4.92,
+   "end": 5.36
+  },
+  {
+   "word": "et",
+   "start": 5.387,
+   "end": 5.44
+  },
+  {
+   "word": "les",
+   "start": 5.48,
+   "end": 5.6
+  },
+  {
+   "word": "poils",
+   "start": 5.627,
+   "end": 5.76
+  },
+  {
+   "word": "qui",
+   "start": 5.78,
+   "end": 5.84
+  },
+  {
+   "word": "grattent",
+   "start": 5.893,
+   "end": 6.64
+  },
+  {
+   "word": "le",
+   "start": 6.787,
+   "end": 6.8
+  },
+  {
+   "word": "Philips",
+   "start": 6.86,
+   "end": 7.28
+  },
+  {
+   "word": "OneBlade",
+   "start": 7.34,
+   "end": 7.76
+  },
+  {
+   "word": "trois",
+   "start": 7.787,
+   "end": 7.92
+  },
+  {
+   "word": "cent",
+   "start": 7.952,
+   "end": 8.08
+  },
+  {
+   "word": "soixante",
+   "start": 8.133,
+   "end": 8.64
+  },
+  {
+   "word": "visage",
+   "start": 8.74,
+   "end": 9.2
+  },
+  {
+   "word": "et",
+   "start": 9.227,
+   "end": 9.28
+  },
+  {
+   "word": "corps",
+   "start": 9.333,
+   "end": 9.68
+  },
+  {
+   "word": "avec",
+   "start": 9.776,
+   "end": 10.16
+  },
+  {
+   "word": "protection",
+   "start": 10.211,
+   "end": 10.72
+  },
+  {
+   "word": "de",
+   "start": 10.747,
+   "end": 10.8
+  },
+  {
+   "word": "la",
+   "start": 10.827,
+   "end": 10.88
+  },
+  {
+   "word": "peau",
+   "start": 10.933,
+   "end": 11.2
+  },
+  {
+   "word": "selon",
+   "start": 11.227,
+   "end": 11.36
+  },
+  {
+   "word": "la",
+   "start": 11.387,
+   "end": 11.44
+  },
+  {
+   "word": "marque",
+   "start": 11.497,
+   "end": 12.24
+  },
+  {
+   "word": "il",
+   "start": 12.281,
+   "end": 12.334
+  },
+  {
+   "word": "se",
+   "start": 12.387,
+   "end": 12.494
+  },
+  {
+   "word": "connecte",
+   "start": 12.534,
+   "end": 12.854
+  },
+  {
+   "word": "en",
+   "start": 12.867,
+   "end": 12.894
+  },
+  {
+   "word": "Bluetooth",
+   "start": 12.934,
+   "end": 13.294
+  },
+  {
+   "word": "à",
+   "start": 13.334,
+   "end": 13.374
+  },
+  {
+   "word": "l'appli",
+   "start": 13.414,
+   "end": 13.854
+  },
+  {
+   "word": "qui",
+   "start": 13.874,
+   "end": 13.934
+  },
+  {
+   "word": "le",
+   "start": 13.987,
+   "end": 14.094
+  },
+  {
+   "word": "guide",
+   "start": 14.134,
+   "end": 14.334
+  },
+  {
+   "word": "pas",
+   "start": 14.394,
+   "end": 14.574
+  },
+  {
+   "word": "à",
+   "start": 14.614,
+   "end": 14.654
+  },
+  {
+   "word": "pas",
+   "start": 14.714,
+   "end": 15.134
+  },
+  {
+   "word": "selon",
+   "start": 15.161,
+   "end": 15.294
+  },
+  {
+   "word": "la",
+   "start": 15.347,
+   "end": 15.454
+  },
+  {
+   "word": "marque",
+   "start": 15.5,
+   "end": 16.174
+  },
+  {
+   "word": "quatre",
+   "start": 16.317,
+   "end": 16.334
+  },
+  {
+   "word": "virgule",
+   "start": 16.394,
+   "end": 16.654
+  },
+  {
+   "word": "cinq",
+   "start": 16.734,
+   "end": 16.934
+  },
+  {
+   "word": "étoiles",
+   "start": 16.994,
+   "end": 17.574
+  },
+  {
+   "word": "deuxième",
+   "start": 17.598,
+   "end": 17.854
+  },
+  {
+   "word": "au",
+   "start": 17.881,
+   "end": 17.934
+  },
+  {
+   "word": "classement",
+   "start": 17.968,
+   "end": 18.254
+  },
+  {
+   "word": "des",
+   "start": 18.274,
+   "end": 18.334
+  },
+  {
+   "word": "ventes",
+   "start": 18.382,
+   "end": 19.053
+  },
+  {
+   "word": "touche",
+   "start": 19.116,
+   "end": 19.296
+  },
+  {
+   "word": "le",
+   "start": 19.323,
+   "end": 19.376
+  },
+  {
+   "word": "panier",
+   "start": 19.416,
+   "end": 19.616
+  },
+  {
+   "word": "orange",
+   "start": 19.685,
+   "end": 20.416
+  },
+  {
+   "word": "et",
+   "start": 20.496,
+   "end": 20.656
+  },
+  {
+   "word": "garde",
+   "start": 20.696,
+   "end": 20.817
+  },
+  {
+   "word": "cette",
+   "start": 20.856,
+   "end": 21.056
+  },
+  {
+   "word": "vidéo",
+   "start": 21.096,
+   "end": 21.296
+  },
+  {
+   "word": "pour",
+   "start": 21.328,
+   "end": 21.456
+  },
+  {
+   "word": "tes",
+   "start": 21.496,
+   "end": 21.616
+  },
+  {
+   "word": "cadeaux",
+   "start": 21.648,
+   "end": 21.856
+  }
+ ],
+ "durationSec": 22.047,
+ "model": "eleven_v3"
+}
