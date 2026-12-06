@@ -260,6 +260,10 @@ et les bruitages ; il réutilise le même fichier voix que la version d'origine.
 - **Finition (03/12, v2)** : un titre qui en remplace un autre n'entre qu'une fois le précédent sorti (aucun texte superposé) ;
   libellés de la coupe qui apparaissent à leur place (ils ne traversent plus les autres) ; contrôle image par image de
   chaque coupe avant livraison (18 images autour de chaque transition).
+- **Largeur des titres (06/12)** : `lineSize` (`Type.tsx`) pondère chaque lettre (M/W larges, I/ponctuation étroits) ; avant,
+  « BLANC COMME » débordait du bord gauche sur la miniature. Contrôle : image 0 de chaque vidéo, aucun texte dans les 14 px du bord.
+- **Vignettes « problème d'abord »** (`Vignettes.tsx`, `scene.vignettes`) : cercle illustré (barbe, irritation, rasoir, fatigue,
+  cafés, peau pâle, brosse, flocons secs, portefeuille) ; le produit se range en bas à droite (échelle 0,42) pendant la vignette.
 - **Cadrages** (`framing.ts`, réglages `STUDIO.framing`) : gros plan produit / plan large / plan typographique / plan moyen,
   jamais deux fois le même à la suite ; chacun pilote la taille du produit, le mouvement de caméra et le décor.
 - **Kit de marque** (`brandkit.ts`, `config.brandKit`, optionnel) : couleurs principale / secondaire / fond / texte, polices
