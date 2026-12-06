@@ -193,6 +193,22 @@ Produits : garder ceux qui vendent (voir `ventes.md`), en ajouter de nouveaux ; 
 - **Hashtags de Noël à ajouter dans les légendes** : #OffresDesFêtes #DéballeLesOffres (en plus de 1–3 hashtags produit,
   5 hashtags max au total).
 
+## Format « problème d'abord » (décision utilisateur du 06/12) — 1 vidéo sur 3 dans chaque lot
+Type de vidéo permanent, à côté des formats habituels : dans chaque lot, environ 1 vidéo sur 3 suit ce format, les autres
+restent sur la brochure Noël TikTok Shop. Ce format garde AUSSI les éléments Noël (angle « à offrir à … », CTA « prix du
+moment », « garde cette vidéo pour tes cadeaux », hashtags #OffresDesFêtes #DéballeLesOffres).
+- **Accroche = le problème**, dit cash en tutoiement, ton pote de salle trash (« Putain frérot, ton chewing-gum il fond en
+  deux minutes, ta mâchoire elle fout RIEN ! »), puis « prends ça » → le produit.
+- **Illustrations motion design du problème** (0–6 s, 2–3 vignettes de ~2 s, style cartoon du présentateur, exagérées et drôles) :
+  mâchoire molle, barre qui retombe + jauge vide, batterie vide / coup de barre, peau pâle, portefeuille vide…
+  Le produit reste visible dès l'image 0 (dans un coin, avec sa pastille de prix), puis prend l'écran sur « prends ça ».
+- **Garde-fous** : le problème ne promet jamais un effet non autorisé (il doit coller à l'allégation autorisée : créatine →
+  « tu lâches à la 8e rep » = performance lors d'exercices courts, intenses et répétés ; magnésium → fatigue si la fiche
+  l'autorise ; protéines → masse musculaire). Refusé le 06/12 : créatine « t'es skinny, tu vas avoir l'air plus rempli »
+  (eau intramusculaire réelle mais allégation non autorisée en UE + promesse de transformation physique surveillée par
+  TikTok) → l'angle « skinny » est réservé aux protéines / whey. Pas de moquerie du physique du spectateur : le problème
+  est montré sur un personnage dessiné (risque de restriction « image corporelle négative »).
+
 ## ⚠ Restriction « slideshow / still-frame » TikTok Shop (03/12) — PRIORITÉ ABSOLUE
 La vidéo meelito-copine (ancien moteur) a été sanctionnée : « slideshow or scrolling images… animated text with little
 movement ». Encore ~2 restrictions = pénalités sur le compte. Donc :
