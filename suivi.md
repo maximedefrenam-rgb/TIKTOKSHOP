@@ -390,3 +390,43 @@
 | 2026-12-06 | Philips OneBlade 360 | Lot 16 (studio, problème d'abord + vignettes) | Ton rasoir jetable te laisse des coupures partout ? 🪒 Passe au Philips | v1-studio (tn-rasoir) |  |  |  |
 | 2026-12-06 | Philips OneBlade 360 | Lot 16 (studio, problème d'abord + vignettes) | Le rasoir de ton daron date de l'an 2000 ? 👴 Son cadeau de Noël : Phil | v1-studio (tn-daron) |  |  |  |
 | 2026-12-06 | Philips OneBlade 360 | Lot 16 (studio, brochure Noël) | Le cadeau de ton mec est trouvé 🎁 Philips OneBlade 360 visage + corps, | v1-studio (tn-mec) |  |  |  |
+| 2026-12-08 | Créatine OstroVit citron | Lot 17 (studio, problème d'abord + vignettes) | Tu lâches à la 8e rep, à chaque série ? 🏋️ Créatine OstroVit, même pas | v1-studio (cj-rep) |  |  |  |
+| 2026-12-08 | Créatine OstroVit citron | Lot 17 (studio, problème d'abord + vignettes) | Ta créatine à plus de 20 centimes la dose ? 💸 OstroVit : 0,05 € la dos | v1-studio (cj-cher) |  |  |  |
+| 2026-12-08 | Créatine OstroVit citron | Lot 17 (studio, brochure Noël) | Même pas 5 centimes la dose de créatine, qui a validé ce prix ?! 😳 Ost | v1-studio (cj-ouatte) |  |  |  |
+| 2026-12-08 | Créatine OstroVit citron | Lot 17 (studio, brochure Noël) | Un cadeau à moins de 5 € pour ton pote de salle 🎁 Créatine OstroVit, 1 | v1-studio (cj-cadeau) |  |  |  |
+| 2026-12-08 | Créatine OstroVit citron | Lot 17 (studio, brochure Noël) | Citron, mangue, melon, pomme verte ou naturel : tu prends lequel ? 🤔 C | v1-studio (cj-gouts) |  |  |  |
+| 2026-12-08 | Créatine OstroVit citron | Lot 17 (studio, brochure Noël) | Ta dose de créatine coûte combien ? 🤔 OstroVit : 0,05 € contre 0,23 €  | v1-studio (cj-moyenne) |  |  |  |
+| 2026-12-08 | Créatine OstroVit citron | Lot 17 (studio, brochure Noël) | Le cadeau de ton frère qui vit à la salle 🎁 Créatine OstroVit citron,  | v1-studio (cj-frere) |  |  |  |
+| 2026-12-08 | Shilajit WindBoss | Lot 17 (studio, problème d'abord + vignettes) | Ta résine de shilajit à la cuillère, ça colle de partout 🤢 WindBoss :  | v1-studio (sj-resine) |  |  |  |
+| 2026-12-08 | Shilajit WindBoss | Lot 17 (studio, problème d'abord + vignettes) | Ton pot de résine dans le sac de sport ? 🎒 Shilajit WindBoss en bonbon | v1-studio (sj-sac) |  |  |  |
+| 2026-12-08 | Shilajit WindBoss | Lot 17 (studio, brochure Noël) | 63 centimes par jour le shilajit en bonbons ?! 😳 WindBoss, 60 bonbons, | v1-studio (sj-ouatte) |  |  |  |
+| 2026-12-08 | Shilajit WindBoss | Lot 17 (studio, brochure Noël) | Ton pote de salle parle que de shilajit ? 🎁 Son cadeau : WindBoss en b | v1-studio (sj-pote) |  |  |  |
+| 2026-12-08 | Shilajit WindBoss | Lot 17 (studio, brochure Noël) | Le cadeau insolite pour ton frère qui a déjà tout 🎁 Shilajit WindBoss  | v1-studio (sj-frere) |  |  |  |
+| 2026-12-08 | Shilajit WindBoss | Lot 17 (studio, brochure Noël) | Le bon plan shilajit que personne te montre 🤫 WindBoss en bonbons, +10 | v1-studio (sj-secret) |  |  |  |
+| 2026-12-08 | FitGum | Lot 17 (studio, problème d'abord + vignettes) | Ton chewing-gum tout mou au bout de 2 minutes ? 😩 FitGum ultra hard, s | v1-studio (fm-mou) |  |  |  |
+| 2026-12-08 | FitGum | Lot 17 (studio, problème d'abord + vignettes) | Des chewing-gums qui tiennent même pas 5 minutes ? 💸 FitGum ultra hard | v1-studio (fm-paquets) |  |  |  |
+| 2026-12-08 | FitGum | Lot 17 (studio, brochure Noël) | 10 minutes sans lâcher ce chewing-gum, défi accepté ? 😤 FitGum ultra h | v1-studio (fm-defi) |  |  |  |
+| 2026-12-08 | FitGum | Lot 17 (studio, brochure Noël) | Le cadeau insolite pour ton pote de salle à moins de 30 € 🎁 FitGum ult | v1-studio (fm-pote) |  |  |  |
+| 2026-12-08 | FitGum | Lot 17 (studio, brochure Noël) | 75 centimes le chewing-gum de gigachad ?! 🗿 FitGum ultra hard, 40 pièc | v1-studio (fm-ouatte) |  |  |  |
+| 2026-12-08 | FitGum | Lot 17 (studio, brochure Noël) | Ton mec mâche toute la journée ? 🎁 Son cadeau : FitGum ultra hard, men | v1-studio (fm-mec) |  |  |  |
+| 2026-12-08 | Crème de riz Nutrimea | Lot 17 (studio, problème d'abord + vignettes) | Ton porridge du matin, on dirait du ciment 🤢 Crème de riz Nutrimea sav | v1-studio (rc-ciment) |  |  |  |
+| 2026-12-08 | Crème de riz Nutrimea | Lot 17 (studio, problème d'abord + vignettes) | 4 € de viennoiseries chaque matin ? 🥐 Crème de riz Nutrimea : 0,47 € l | v1-studio (rc-viennoiserie) |  |  |  |
+| 2026-12-08 | Crème de riz Nutrimea | Lot 17 (studio, brochure Noël) | 47 centimes la dose de crème de riz ?! 😳 Nutrimea saveur biscuit, prix | v1-studio (rc-ouatte) |  |  |  |
+| 2026-12-08 | Crème de riz Nutrimea | Lot 17 (studio, brochure Noël) | Mon petit-déj de prise de masse 🍽️ 50 g de crème de riz, 30 g de whey, | v1-studio (rc-recette) |  |  |  |
+| 2026-12-08 | Crème de riz Nutrimea | Lot 17 (studio, brochure Noël) | Ton frère en prise de masse ? 🎁 Son cadeau : 2 kg de crème de riz Nutr | v1-studio (rc-frere) |  |  |  |
+| 2026-12-08 | Crème de riz Nutrimea | Lot 17 (studio, brochure Noël) | Le secret du petit-déj que personne te montre 🤫 Crème de riz Nutrimea, | v1-studio (rc-secret) |  |  |  |
+| 2026-12-08 | Lashilé Good Hair | Lot 17 (studio, problème d'abord + vignettes) | Tes pointes fourchues et ta brosse pleine ? 😩 Gummies Good Hair Lashil | v1-studio (ls-fourches) |  |  |  |
+| 2026-12-08 | Lashilé Good Hair | Lot 17 (studio, problème d'abord + vignettes) | Un shampoing par mois et ça casse toujours ? 🧴 Good Hair Lashilé : bio | v1-studio (ls-shampoing) |  |  |  |
+| 2026-12-08 | Lashilé Good Hair | Lot 17 (studio, brochure Noël) | Le cadeau de ta meuf, elle va adorer 😍 Gummies Good Hair de Lashilé, 4 | v1-studio (ls-meuf) |  |  |  |
+| 2026-12-08 | Lashilé Good Hair | Lot 17 (studio, brochure Noël) | Le cadeau de ta sœur à moins de 25 € 🎁 Des bonbons pour les cheveux, G | v1-studio (ls-soeur) |  |  |  |
+| 2026-12-08 | Lashilé Good Hair | Lot 17 (studio, brochure Noël) | 97 % d'amélioration de la longueur constatée dans l'étude de la marque | v1-studio (ls-etude) |  |  |  |
+| 2026-12-08 | Autobronzant Vitavea | Lot 17 (studio, problème d'abord + vignettes) | Blanc comme la neige sur les photos du réveillon ? ❄️ 1 gélule Vitavea | v1-studio (bz-fantome) |  |  |  |
+| 2026-12-08 | Autobronzant Vitavea | Lot 17 (studio, problème d'abord + vignettes) | Tes thunes en cabine d'UV ? 💸 Autobronzant Vitavea en gélules, 0 crème | v1-studio (bz-cabine) |  |  |  |
+| 2026-12-08 | Autobronzant Vitavea | Lot 17 (studio, brochure Noël) | Un cadeau à moins de 7 € pour ta sœur toute pâle 🎁 Autobronzant Vitave | v1-studio (bz-soeur) |  |  |  |
+| 2026-12-08 | Autobronzant Vitavea | Lot 17 (studio, brochure Noël) | 11 centimes par jour pour avoir bonne mine en hiver ?! 😳 Autobronzant  | v1-studio (bz-ouatte) |  |  |  |
+| 2026-12-08 | Autobronzant Vitavea | Lot 17 (studio, brochure Noël) | POV : le nouvel an arrive et t'as la couleur d'un yaourt 🥛 Autobronzan | v1-studio (bz-nouvelan) |  |  |  |
+| 2026-12-08 | Philips OneBlade 360 | Lot 17 (studio, problème d'abord + vignettes) | Après le rasage ça brûle et t'as des boutons partout ? 🔥 Philips OneBl | v1-studio (rs-feu) |  |  |  |
+| 2026-12-08 | Philips OneBlade 360 | Lot 17 (studio, problème d'abord + vignettes) | Ta barbe pousse dans tous les sens ? 🪨 Philips OneBlade 360 + sabot ré | v1-studio (rs-caverne) |  |  |  |
+| 2026-12-08 | Philips OneBlade 360 | Lot 17 (studio, brochure Noël) | Le cadeau de Noël de ton frère, il va kiffer 😎 Philips OneBlade 360 vi | v1-studio (rs-frere) |  |  |  |
+| 2026-12-08 | Philips OneBlade 360 | Lot 17 (studio, brochure Noël) | Une tondeuse connectée à ton téléphone ?! 📱 Philips OneBlade 360, appl | v1-studio (rs-appli) |  |  |  |
+| 2026-12-08 | Philips OneBlade 360 | Lot 17 (studio, brochure Noël) | Son vieux rasoir lui arrache la peau ? 🎁 Le cadeau de ton mec : Philip | v1-studio (rs-mec) |  |  |  |
