@@ -463,7 +463,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
       prob([['APRÈS LE RASAGE\nÇA BRÛLE ?! 🔥', 150], ['DES BOUTONS\nPARTOUT 😖', 170, 'boutons']], [['razor'], ['irritation', 'boutons']])),
     B('[mischievously] prends ça, le Philips OneBlade, protection de la peau pour les zones sensibles, selon la marque,', PEAU()),
     B('[excited] dans la boîte, lame de rechange, peigne corps, et sabot réglable,', KIT('lame', 'peigne', 'sabot')),
-    B('[enthusiastic] quatre virgule cinq étoiles, vingt-deux mille sept cents vendus,', (a, t0) => ({...OBAVIS()(a, t0), keywords: [ST('VISAGE + CORPS', a('vendus'), 820, {size: 110, color: 'accent'})]})),
+    B('[enthusiastic] quatre virgule cinq étoiles, vingt-deux mille sept cents vendus,', (a, t0) => ({...OBAVIS()(a, t0), keywords: [ST('VISAGE + CORPS', a('vendus'), 900, {size: 110, color: 'accent'})]})),
     B(CTA_SAY, cta([['PRIX DU MOMENT 👉', 'panier']])),
   ]},
   'rs-caverne': {p: 'ob', jacket: 0, blocks: [
