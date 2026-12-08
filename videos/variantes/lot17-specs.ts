@@ -365,7 +365,8 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   'rc-secret': {p: 'riz', jacket: 0, blocks: [
     B("[mischievously] Le secret des petits-déj de la salle que personne te montre,",
       hook2('LE SECRET\nDU PETIT-DÉJ 🤫', 180, 'QUE PERSONNE\nTE MONTRE 🤐', 'personne', 150)),
-    B('[excited] la crème de riz Nutrimea, saveur biscuit, en crème dans ton bol,', ill(two('CRÈME DE RIZ', 'SAVEUR BISCUIT 🍪', 'biscuit', 170, 140), 'bowl')),
+    B('[excited] la crème de riz Nutrimea, saveur biscuit, en crème dans ton bol,', ill(two('CRÈME DE RIZ', 'SAVEUR BISCUIT 🍪', 'biscuit', 170, 140,
+      (a) => [ST('DANS TON BOL 🥣', a('bol'), 640, {size: 120, color: 'accent'})]), 'bowl')),
     B('[enthusiastic] quatre virgule cinq étoiles, près de neuf mille vendus,', RAVIS('quatre', 'neuf')),
     B('[amazed] deux kilos, soixante-six doses, et le prix est barré,', deal(PRIX.riz)),
     B(CTA_SAY, cta([['PRIX DU MOMENT 👉', 'panier']])),
