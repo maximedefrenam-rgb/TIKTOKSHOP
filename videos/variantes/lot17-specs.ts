@@ -453,7 +453,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B("[mischievously] prends de l'avance, autobronzant Vitavea en gélules,", two('AUTOBRONZANT', 'EN GÉLULES 💊', 'gélules', 170, 150)),
     B('[enthusiastic] hâle naturel et uniforme, sans soleil,', HALE()),
     B('[excited] produit en France, tous types de peau,', two('PRODUIT EN FRANCE 🇫🇷', 'TOUS TYPES DE PEAU', 'types', 130, 120)),
-    B('[amazed] et le prix est barré, moins cinquante-quatre pour cent,', deal(PRIX.vit)),
+    B('[amazed] et le prix est barré, moins cinquante-quatre pour cent,', deal(PRIX.vit, (a) => [ST('60 GÉLULES · 2 MOIS', a('cent'), 800, {size: 100, color: 'accent'})])),
     B(CTA_GARDE, cta([['GARDE CETTE VIDÉO 📌', 'garde']], WARN_COMP)),
   ]},
 
