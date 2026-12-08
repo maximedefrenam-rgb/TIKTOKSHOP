@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Un",
+   "start": 0.068,
+   "end": 0.079
+  },
+  {
+   "word": "cadeau",
+   "start": 0.143,
+   "end": 0.475
+  },
+  {
+   "word": "de",
+   "start": 0.502,
+   "end": 0.554
+  },
+  {
+   "word": "Noël",
+   "start": 0.607,
+   "end": 0.871
+  },
+  {
+   "word": "à",
+   "start": 0.911,
+   "end": 0.95
+  },
+  {
+   "word": "moins",
+   "start": 0.977,
+   "end": 1.109
+  },
+  {
+   "word": "de",
+   "start": 1.188,
+   "end": 1.347
+  },
+  {
+   "word": "cinq",
+   "start": 1.386,
+   "end": 1.584
+  },
+  {
+   "word": "balles",
+   "start": 1.624,
+   "end": 1.822
+  },
+  {
+   "word": "pour",
+   "start": 1.853,
+   "end": 1.98
+  },
+  {
+   "word": "ton",
+   "start": 2.02,
+   "end": 2.139
+  },
+  {
+   "word": "pote",
+   "start": 2.178,
+   "end": 2.297
+  },
+  {
+   "word": "de",
+   "start": 2.35,
+   "end": 2.455
+  },
+  {
+   "word": "salle",
+   "start": 2.508,
+   "end": 2.772
+  },
+  {
+   "word": "Attends",
+   "start": 2.952,
+   "end": 3.275
+  },
+  {
+   "word": "la",
+   "start": 3.457,
+   "end": 3.47
+  },
+  {
+   "word": "créatine",
+   "start": 3.549,
+   "end": 4.024
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.084,
+   "end": 4.975
+  },
+  {
+   "word": "cent",
+   "start": 5.022,
+   "end": 5.212
+  },
+  {
+   "word": "doses",
+   "start": 5.279,
+   "end": 5.925
+  },
+  {
+   "word": "boutique",
+   "start": 5.969,
+   "end": 6.321
+  },
+  {
+   "word": "officielle",
+   "start": 6.374,
+   "end": 6.955
+  },
+  {
+   "word": "trois",
+   "start": 7.196,
+   "end": 7.239
+  },
+  {
+   "word": "grammes",
+   "start": 7.292,
+   "end": 7.635
+  },
+  {
+   "word": "de",
+   "start": 7.675,
+   "end": 7.754
+  },
+  {
+   "word": "créatine",
+   "start": 7.784,
+   "end": 8.111
+  },
+  {
+   "word": "par",
+   "start": 8.17,
+   "end": 8.348
+  },
+  {
+   "word": "jour",
+   "start": 8.412,
+   "end": 8.665
+  },
+  {
+   "word": "augmentent",
+   "start": 8.714,
+   "end": 9.14
+  },
+  {
+   "word": "la",
+   "start": 9.193,
+   "end": 9.299
+  },
+  {
+   "word": "performance",
+   "start": 9.338,
+   "end": 9.774
+  },
+  {
+   "word": "physique",
+   "start": 9.817,
+   "end": 10.17
+  },
+  {
+   "word": "lors",
+   "start": 10.202,
+   "end": 10.328
+  },
+  {
+   "word": "d'exercices",
+   "start": 10.368,
+   "end": 10.962
+  },
+  {
+   "word": "courts",
+   "start": 11.008,
+   "end": 11.675
+  },
+  {
+   "word": "intenses",
+   "start": 11.734,
+   "end": 12.467
+  },
+  {
+   "word": "et",
+   "start": 12.494,
+   "end": 12.546
+  },
+  {
+   "word": "répétés",
+   "start": 12.625,
+   "end": 13.813
+  },
+  {
+   "word": "et",
+   "start": 13.959,
+   "end": 13.972
+  },
+  {
+   "word": "le",
+   "start": 13.999,
+   "end": 14.051
+  },
+  {
+   "word": "prix",
+   "start": 14.13,
+   "end": 14.447
+  },
+  {
+   "word": "est",
+   "start": 14.546,
+   "end": 14.843
+  },
+  {
+   "word": "barré",
+   "start": 14.907,
+   "end": 15.952
+  },
+  {
+   "word": "touche",
+   "start": 16.175,
+   "end": 16.348
+  },
+  {
+   "word": "le",
+   "start": 16.375,
+   "end": 16.427
+  },
+  {
+   "word": "panier",
+   "start": 16.487,
+   "end": 16.744
+  },
+  {
+   "word": "orange",
+   "start": 16.801,
+   "end": 17.378
+  },
+  {
+   "word": "et",
+   "start": 17.405,
+   "end": 17.457
+  },
+  {
+   "word": "garde",
+   "start": 17.536,
+   "end": 17.853
+  },
+  {
+   "word": "cette",
+   "start": 17.88,
+   "end": 18.012
+  },
+  {
+   "word": "vidéo",
+   "start": 18.078,
+   "end": 18.408
+  },
+  {
+   "word": "pour",
+   "start": 18.471,
+   "end": 18.724
+  },
+  {
+   "word": "tes",
+   "start": 18.784,
+   "end": 18.962
+  },
+  {
+   "word": "cadeaux",
+   "start": 18.994,
+   "end": 19.2
+  }
+ ],
+ "durationSec": 19.409,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.01,
+  "cuts": 3
+ }
+}

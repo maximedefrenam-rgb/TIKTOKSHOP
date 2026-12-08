@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.56
+  },
+  {
+   "word": "tu",
+   "start": 0.64,
+   "end": 0.8
+  },
+  {
+   "word": "claques",
+   "start": 0.84,
+   "end": 1.12
+  },
+  {
+   "word": "quatre",
+   "start": 1.166,
+   "end": 1.44
+  },
+  {
+   "word": "balles",
+   "start": 1.46,
+   "end": 1.6
+  },
+  {
+   "word": "de",
+   "start": 1.653,
+   "end": 1.76
+  },
+  {
+   "word": "viennoiseries",
+   "start": 1.787,
+   "end": 2.24
+  },
+  {
+   "word": "tous",
+   "start": 2.272,
+   "end": 2.4
+  },
+  {
+   "word": "les",
+   "start": 2.42,
+   "end": 2.48
+  },
+  {
+   "word": "matins",
+   "start": 2.52,
+   "end": 2.8
+  },
+  {
+   "word": "avant",
+   "start": 2.827,
+   "end": 2.96
+  },
+  {
+   "word": "la",
+   "start": 2.987,
+   "end": 3.04
+  },
+  {
+   "word": "salle",
+   "start": 3.093,
+   "end": 3.36
+  },
+  {
+   "word": "la",
+   "start": 3.667,
+   "end": 3.676
+  },
+  {
+   "word": "crème",
+   "start": 3.756,
+   "end": 3.996
+  },
+  {
+   "word": "de",
+   "start": 4.049,
+   "end": 4.156
+  },
+  {
+   "word": "riz",
+   "start": 4.196,
+   "end": 4.316
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.376,
+   "end": 5.036
+  },
+  {
+   "word": "quarante-sept",
+   "start": 5.116,
+   "end": 5.956
+  },
+  {
+   "word": "centimes",
+   "start": 5.996,
+   "end": 6.236
+  },
+  {
+   "word": "la",
+   "start": 6.263,
+   "end": 6.316
+  },
+  {
+   "word": "dose",
+   "start": 6.396,
+   "end": 7.356
+  },
+  {
+   "word": "cinquante",
+   "start": 7.581,
+   "end": 7.836
+  },
+  {
+   "word": "grammes",
+   "start": 7.876,
+   "end": 8.156
+  },
+  {
+   "word": "de",
+   "start": 8.183,
+   "end": 8.236
+  },
+  {
+   "word": "crème",
+   "start": 8.289,
+   "end": 8.556
+  },
+  {
+   "word": "de",
+   "start": 8.583,
+   "end": 8.636
+  },
+  {
+   "word": "riz",
+   "start": 8.716,
+   "end": 9.356
+  },
+  {
+   "word": "trente",
+   "start": 9.396,
+   "end": 9.676
+  },
+  {
+   "word": "de",
+   "start": 9.729,
+   "end": 9.836
+  },
+  {
+   "word": "whey",
+   "start": 9.876,
+   "end": 10.716
+  },
+  {
+   "word": "deux",
+   "start": 10.732,
+   "end": 10.796
+  },
+  {
+   "word": "cents",
+   "start": 10.836,
+   "end": 11.036
+  },
+  {
+   "word": "millilitres",
+   "start": 11.068,
+   "end": 11.596
+  },
+  {
+   "word": "de",
+   "start": 11.649,
+   "end": 11.756
+  },
+  {
+   "word": "lait",
+   "start": 11.783,
+   "end": 12.316
+  },
+  {
+   "word": "saveur",
+   "start": 12.535,
+   "end": 12.716
+  },
+  {
+   "word": "biscuit",
+   "start": 12.78,
+   "end": 13.516
+  },
+  {
+   "word": "zéro",
+   "start": 13.596,
+   "end": 13.836
+  },
+  {
+   "word": "sucres",
+   "start": 13.916,
+   "end": 14.396
+  },
+  {
+   "word": "vegan",
+   "start": 14.476,
+   "end": 15.356
+  },
+  {
+   "word": "touche",
+   "start": 15.424,
+   "end": 15.596
+  },
+  {
+   "word": "le",
+   "start": 15.623,
+   "end": 15.676
+  },
+  {
+   "word": "panier",
+   "start": 15.736,
+   "end": 15.996
+  },
+  {
+   "word": "orange",
+   "start": 16.042,
+   "end": 16.316
+  },
+  {
+   "word": "pour",
+   "start": 16.348,
+   "end": 16.476
+  },
+  {
+   "word": "voir",
+   "start": 16.508,
+   "end": 16.636
+  },
+  {
+   "word": "le",
+   "start": 16.663,
+   "end": 16.716
+  },
+  {
+   "word": "prix",
+   "start": 16.764,
+   "end": 16.956
+  },
+  {
+   "word": "du",
+   "start": 16.983,
+   "end": 17.036
+  },
+  {
+   "word": "moment",
+   "start": 17.07,
+   "end": 17.276
+  }
+ ],
+ "durationSec": 17.398,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 1
+ }
+}

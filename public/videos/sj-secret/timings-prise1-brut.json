@@ -1,0 +1,231 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.152,
+   "end": 0.16
+  },
+  {
+   "word": "bon",
+   "start": 0.22,
+   "end": 0.4
+  },
+  {
+   "word": "plan",
+   "start": 0.464,
+   "end": 0.72
+  },
+  {
+   "word": "shilajit",
+   "start": 0.773,
+   "end": 1.44
+  },
+  {
+   "word": "que",
+   "start": 1.58,
+   "end": 2
+  },
+  {
+   "word": "personne",
+   "start": 2.053,
+   "end": 2.48
+  },
+  {
+   "word": "te",
+   "start": 2.533,
+   "end": 2.64
+  },
+  {
+   "word": "montre",
+   "start": 2.688,
+   "end": 2.96
+  },
+  {
+   "word": "sur",
+   "start": 3,
+   "end": 3.12
+  },
+  {
+   "word": "TikTok",
+   "start": 3.18,
+   "end": 4.32
+  },
+  {
+   "word": "WindBoss",
+   "start": 4.47,
+   "end": 5.206
+  },
+  {
+   "word": "des",
+   "start": 5.346,
+   "end": 5.766
+  },
+  {
+   "word": "bonbons",
+   "start": 5.846,
+   "end": 6.246
+  },
+  {
+   "word": "au",
+   "start": 6.326,
+   "end": 6.486
+  },
+  {
+   "word": "shilajit",
+   "start": 6.539,
+   "end": 7.206
+  },
+  {
+   "word": "plus",
+   "start": 7.318,
+   "end": 7.766
+  },
+  {
+   "word": "de",
+   "start": 7.846,
+   "end": 8.006
+  },
+  {
+   "word": "dix",
+   "start": 8.046,
+   "end": 8.166
+  },
+  {
+   "word": "mille",
+   "start": 8.206,
+   "end": 8.406
+  },
+  {
+   "word": "vendus",
+   "start": 8.454,
+   "end": 8.886
+  },
+  {
+   "word": "vegan",
+   "start": 9.77,
+   "end": 10.217
+  },
+  {
+   "word": "sans",
+   "start": 10.273,
+   "end": 10.497
+  },
+  {
+   "word": "sucre",
+   "start": 10.524,
+   "end": 10.737
+  },
+  {
+   "word": "ajouté",
+   "start": 10.777,
+   "end": 11.217
+  },
+  {
+   "word": "et",
+   "start": 11.35,
+   "end": 11.617
+  },
+  {
+   "word": "sans",
+   "start": 11.665,
+   "end": 11.857
+  },
+  {
+   "word": "gélatine",
+   "start": 11.91,
+   "end": 12.577
+  },
+  {
+   "word": "soixante",
+   "start": 13.444,
+   "end": 13.777
+  },
+  {
+   "word": "bonbons",
+   "start": 13.837,
+   "end": 14.737
+  },
+  {
+   "word": "trente",
+   "start": 14.777,
+   "end": 14.977
+  },
+  {
+   "word": "jours",
+   "start": 15.044,
+   "end": 15.577
+  },
+  {
+   "word": "tu",
+   "start": 15.644,
+   "end": 15.777
+  },
+  {
+   "word": "divises",
+   "start": 15.817,
+   "end": 16.497
+  },
+  {
+   "word": "et",
+   "start": 16.524,
+   "end": 16.577
+  },
+  {
+   "word": "voilà",
+   "start": 16.604,
+   "end": 16.977
+  },
+  {
+   "word": "touche",
+   "start": 17.522,
+   "end": 17.697
+  },
+  {
+   "word": "le",
+   "start": 17.724,
+   "end": 17.777
+  },
+  {
+   "word": "panier",
+   "start": 17.817,
+   "end": 18.017
+  },
+  {
+   "word": "orange",
+   "start": 18.074,
+   "end": 18.417
+  },
+  {
+   "word": "pour",
+   "start": 18.449,
+   "end": 18.577
+  },
+  {
+   "word": "voir",
+   "start": 18.625,
+   "end": 18.817
+  },
+  {
+   "word": "le",
+   "start": 18.844,
+   "end": 18.897
+  },
+  {
+   "word": "prix",
+   "start": 18.945,
+   "end": 19.137
+  },
+  {
+   "word": "du",
+   "start": 19.164,
+   "end": 19.217
+  },
+  {
+   "word": "moment",
+   "start": 19.251,
+   "end": 19.457
+  }
+ ],
+ "durationSec": 19.644,
+ "model": "eleven_v3"
+}

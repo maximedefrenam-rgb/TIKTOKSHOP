@@ -1,0 +1,256 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.136,
+   "end": 0.16
+  },
+  {
+   "word": "pote",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "word": "de",
+   "start": 0.453,
+   "end": 0.56
+  },
+  {
+   "word": "salle",
+   "start": 0.613,
+   "end": 0.88
+  },
+  {
+   "word": "parle",
+   "start": 0.96,
+   "end": 1.28
+  },
+  {
+   "word": "QUE",
+   "start": 1.38,
+   "end": 1.68
+  },
+  {
+   "word": "de",
+   "start": 1.76,
+   "end": 1.92
+  },
+  {
+   "word": "shilajit",
+   "start": 1.973,
+   "end": 2.48
+  },
+  {
+   "word": "Son",
+   "start": 2.621,
+   "end": 2.819
+  },
+  {
+   "word": "cadeau",
+   "start": 2.867,
+   "end": 3.099
+  },
+  {
+   "word": "de",
+   "start": 3.112,
+   "end": 3.139
+  },
+  {
+   "word": "Noël",
+   "start": 3.192,
+   "end": 3.379
+  },
+  {
+   "word": "est",
+   "start": 3.399,
+   "end": 3.459
+  },
+  {
+   "word": "trouvé",
+   "start": 3.516,
+   "end": 4.339
+  },
+  {
+   "word": "le",
+   "start": 4.486,
+   "end": 4.499
+  },
+  {
+   "word": "shilajit",
+   "start": 4.579,
+   "end": 5.219
+  },
+  {
+   "word": "WindBoss",
+   "start": 5.299,
+   "end": 5.939
+  },
+  {
+   "word": "en",
+   "start": 6.019,
+   "end": 6.179
+  },
+  {
+   "word": "bonbons",
+   "start": 6.239,
+   "end": 7.139
+  },
+  {
+   "word": "soixante",
+   "start": 7.192,
+   "end": 7.619
+  },
+  {
+   "word": "bonbons",
+   "start": 7.699,
+   "end": 8.419
+  },
+  {
+   "word": "un",
+   "start": 8.472,
+   "end": 8.579
+  },
+  {
+   "word": "mois",
+   "start": 8.643,
+   "end": 9.299
+  },
+  {
+   "word": "vegan",
+   "start": 9.723,
+   "end": 9.859
+  },
+  {
+   "word": "sans",
+   "start": 9.939,
+   "end": 10.259
+  },
+  {
+   "word": "sucre",
+   "start": 10.339,
+   "end": 10.579
+  },
+  {
+   "word": "ajouté",
+   "start": 10.619,
+   "end": 11.299
+  },
+  {
+   "word": "sans",
+   "start": 11.331,
+   "end": 11.459
+  },
+  {
+   "word": "gélatine",
+   "start": 11.512,
+   "end": 12.419
+  },
+  {
+   "word": "quatre",
+   "start": 12.625,
+   "end": 12.659
+  },
+  {
+   "word": "virgule",
+   "start": 12.739,
+   "end": 13.059
+  },
+  {
+   "word": "un",
+   "start": 13.139,
+   "end": 13.299
+  },
+  {
+   "word": "étoiles",
+   "start": 13.419,
+   "end": 14.059
+  },
+  {
+   "word": "plus",
+   "start": 14.099,
+   "end": 14.259
+  },
+  {
+   "word": "de",
+   "start": 14.339,
+   "end": 14.499
+  },
+  {
+   "word": "dix",
+   "start": 14.539,
+   "end": 14.659
+  },
+  {
+   "word": "mille",
+   "start": 14.699,
+   "end": 14.819
+  },
+  {
+   "word": "vendus",
+   "start": 14.867,
+   "end": 15.299
+  },
+  {
+   "word": "touche",
+   "start": 15.399,
+   "end": 15.574
+  },
+  {
+   "word": "le",
+   "start": 15.601,
+   "end": 15.654
+  },
+  {
+   "word": "panier",
+   "start": 15.714,
+   "end": 15.974
+  },
+  {
+   "word": "orange",
+   "start": 16.031,
+   "end": 16.454
+  },
+  {
+   "word": "et",
+   "start": 16.544,
+   "end": 16.669
+  },
+  {
+   "word": "garde",
+   "start": 16.709,
+   "end": 16.909
+  },
+  {
+   "word": "cette",
+   "start": 16.936,
+   "end": 17.069
+  },
+  {
+   "word": "vidéo",
+   "start": 17.122,
+   "end": 17.389
+  },
+  {
+   "word": "pour",
+   "start": 17.437,
+   "end": 17.629
+  },
+  {
+   "word": "tes",
+   "start": 17.669,
+   "end": 17.789
+  },
+  {
+   "word": "cadeaux",
+   "start": 17.821,
+   "end": 18.109
+  }
+ ],
+ "durationSec": 18.233,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

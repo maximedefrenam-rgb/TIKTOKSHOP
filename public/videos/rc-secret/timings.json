@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.152,
+   "end": 0.16
+  },
+  {
+   "word": "secret",
+   "start": 0.24,
+   "end": 0.72
+  },
+  {
+   "word": "des",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "word": "petits-déj",
+   "start": 0.926,
+   "end": 1.52
+  },
+  {
+   "word": "de",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "word": "la",
+   "start": 1.627,
+   "end": 1.68
+  },
+  {
+   "word": "salle",
+   "start": 1.76,
+   "end": 2.16
+  },
+  {
+   "word": "que",
+   "start": 2.24,
+   "end": 2.48
+  },
+  {
+   "word": "personne",
+   "start": 2.551,
+   "end": 3.12
+  },
+  {
+   "word": "te",
+   "start": 3.173,
+   "end": 3.28
+  },
+  {
+   "word": "montre",
+   "start": 3.328,
+   "end": 3.68
+  },
+  {
+   "word": "la",
+   "start": 3.854,
+   "end": 3.89
+  },
+  {
+   "word": "crème",
+   "start": 3.97,
+   "end": 4.29
+  },
+  {
+   "word": "de",
+   "start": 4.317,
+   "end": 4.37
+  },
+  {
+   "word": "riz",
+   "start": 4.45,
+   "end": 4.61
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.67,
+   "end": 5.33
+  },
+  {
+   "word": "saveur",
+   "start": 5.378,
+   "end": 5.65
+  },
+  {
+   "word": "biscuit",
+   "start": 5.714,
+   "end": 6.21
+  },
+  {
+   "word": "en",
+   "start": 6.289,
+   "end": 6.35
+  },
+  {
+   "word": "crème",
+   "start": 6.457,
+   "end": 6.75
+  },
+  {
+   "word": "dans",
+   "start": 6.798,
+   "end": 6.99
+  },
+  {
+   "word": "ton",
+   "start": 7.01,
+   "end": 7.07
+  },
+  {
+   "word": "bol",
+   "start": 7.17,
+   "end": 7.95
+  },
+  {
+   "word": "quatre",
+   "start": 8.167,
+   "end": 8.19
+  },
+  {
+   "word": "virgule",
+   "start": 8.25,
+   "end": 8.51
+  },
+  {
+   "word": "cinq",
+   "start": 8.59,
+   "end": 8.75
+  },
+  {
+   "word": "étoiles",
+   "start": 8.83,
+   "end": 9.47
+  },
+  {
+   "word": "près",
+   "start": 9.486,
+   "end": 9.55
+  },
+  {
+   "word": "de",
+   "start": 9.63,
+   "end": 9.79
+  },
+  {
+   "word": "neuf",
+   "start": 9.817,
+   "end": 10.03
+  },
+  {
+   "word": "mille",
+   "start": 10.11,
+   "end": 10.27
+  },
+  {
+   "word": "vendus",
+   "start": 10.318,
+   "end": 11.31
+  },
+  {
+   "word": "deux",
+   "start": 11.454,
+   "end": 11.47
+  },
+  {
+   "word": "kilos",
+   "start": 11.55,
+   "end": 12.11
+  },
+  {
+   "word": "soixante-six",
+   "start": 12.137,
+   "end": 12.67
+  },
+  {
+   "word": "doses",
+   "start": 12.737,
+   "end": 13.39
+  },
+  {
+   "word": "et",
+   "start": 13.417,
+   "end": 13.47
+  },
+  {
+   "word": "le",
+   "start": 13.497,
+   "end": 13.55
+  },
+  {
+   "word": "prix",
+   "start": 13.614,
+   "end": 13.87
+  },
+  {
+   "word": "est",
+   "start": 13.91,
+   "end": 14.03
+  },
+  {
+   "word": "barré",
+   "start": 14.062,
+   "end": 14.75
+  },
+  {
+   "word": "touche",
+   "start": 14.895,
+   "end": 15.07
+  },
+  {
+   "word": "le",
+   "start": 15.097,
+   "end": 15.15
+  },
+  {
+   "word": "panier",
+   "start": 15.19,
+   "end": 15.39
+  },
+  {
+   "word": "orange",
+   "start": 15.459,
+   "end": 15.87
+  },
+  {
+   "word": "pour",
+   "start": 15.902,
+   "end": 16.03
+  },
+  {
+   "word": "voir",
+   "start": 16.078,
+   "end": 16.27
+  },
+  {
+   "word": "le",
+   "start": 16.323,
+   "end": 16.43
+  },
+  {
+   "word": "prix",
+   "start": 16.462,
+   "end": 16.59
+  },
+  {
+   "word": "du",
+   "start": 16.617,
+   "end": 16.67
+  },
+  {
+   "word": "moment",
+   "start": 16.716,
+   "end": 16.99
+  }
+ ],
+ "durationSec": 17.215,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

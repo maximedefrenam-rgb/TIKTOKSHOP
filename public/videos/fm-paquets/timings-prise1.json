@@ -1,0 +1,246 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.08,
+   "end": 0.33
+  },
+  {
+   "word": "tu",
+   "start": 0.463,
+   "end": 0.73
+  },
+  {
+   "word": "claques",
+   "start": 0.77,
+   "end": 0.97
+  },
+  {
+   "word": "tes",
+   "start": 0.99,
+   "end": 1.05
+  },
+  {
+   "word": "thunes",
+   "start": 1.077,
+   "end": 1.29
+  },
+  {
+   "word": "dans",
+   "start": 1.306,
+   "end": 1.37
+  },
+  {
+   "word": "des",
+   "start": 1.41,
+   "end": 1.53
+  },
+  {
+   "word": "chewing-gums",
+   "start": 1.56,
+   "end": 2.01
+  },
+  {
+   "word": "qui",
+   "start": 2.03,
+   "end": 2.09
+  },
+  {
+   "word": "tiennent",
+   "start": 2.143,
+   "end": 2.41
+  },
+  {
+   "word": "même",
+   "start": 2.442,
+   "end": 2.57
+  },
+  {
+   "word": "pas",
+   "start": 2.61,
+   "end": 2.73
+  },
+  {
+   "word": "cinq",
+   "start": 2.77,
+   "end": 2.89
+  },
+  {
+   "word": "minutes",
+   "start": 2.94,
+   "end": 3.29
+  },
+  {
+   "word": "FitGum",
+   "start": 3.677,
+   "end": 4.407
+  },
+  {
+   "word": "ultra",
+   "start": 4.474,
+   "end": 4.807
+  },
+  {
+   "word": "hard",
+   "start": 4.871,
+   "end": 5.207
+  },
+  {
+   "word": "quarante",
+   "start": 5.319,
+   "end": 5.927
+  },
+  {
+   "word": "pièces",
+   "start": 5.967,
+   "end": 6.167
+  },
+  {
+   "word": "dans",
+   "start": 6.183,
+   "end": 6.247
+  },
+  {
+   "word": "le",
+   "start": 6.274,
+   "end": 6.327
+  },
+  {
+   "word": "sachet",
+   "start": 6.375,
+   "end": 6.807
+  },
+  {
+   "word": "quinze",
+   "start": 6.924,
+   "end": 7.097
+  },
+  {
+   "word": "fois",
+   "start": 7.129,
+   "end": 7.257
+  },
+  {
+   "word": "plus",
+   "start": 7.305,
+   "end": 7.497
+  },
+  {
+   "word": "dur",
+   "start": 7.537,
+   "end": 7.657
+  },
+  {
+   "word": "qu'un",
+   "start": 7.71,
+   "end": 7.897
+  },
+  {
+   "word": "chewing-gum",
+   "start": 7.927,
+   "end": 8.377
+  },
+  {
+   "word": "normal",
+   "start": 8.446,
+   "end": 9.177
+  },
+  {
+   "word": "selon",
+   "start": 9.217,
+   "end": 9.417
+  },
+  {
+   "word": "la",
+   "start": 9.47,
+   "end": 9.577
+  },
+  {
+   "word": "marque",
+   "start": 9.623,
+   "end": 9.977
+  },
+  {
+   "word": "menthe",
+   "start": 10.251,
+   "end": 10.443
+  },
+  {
+   "word": "ou",
+   "start": 10.576,
+   "end": 10.843
+  },
+  {
+   "word": "fraise",
+   "start": 10.903,
+   "end": 11.323
+  },
+  {
+   "word": "sans",
+   "start": 11.435,
+   "end": 11.883
+  },
+  {
+   "word": "sucre",
+   "start": 11.936,
+   "end": 12.283
+  },
+  {
+   "word": "touche",
+   "start": 12.442,
+   "end": 12.552
+  },
+  {
+   "word": "le",
+   "start": 12.579,
+   "end": 12.632
+  },
+  {
+   "word": "panier",
+   "start": 12.692,
+   "end": 12.952
+  },
+  {
+   "word": "orange",
+   "start": 13.009,
+   "end": 13.352
+  },
+  {
+   "word": "pour",
+   "start": 13.432,
+   "end": 13.752
+  },
+  {
+   "word": "voir",
+   "start": 13.8,
+   "end": 13.992
+  },
+  {
+   "word": "le",
+   "start": 14.019,
+   "end": 14.072
+  },
+  {
+   "word": "prix",
+   "start": 14.104,
+   "end": 14.232
+  },
+  {
+   "word": "du",
+   "start": 14.285,
+   "end": 14.392
+  },
+  {
+   "word": "moment",
+   "start": 14.426,
+   "end": 14.632
+  }
+ ],
+ "durationSec": 14.733,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 5
+ }
+}

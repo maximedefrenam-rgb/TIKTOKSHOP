@@ -1,0 +1,246 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.142,
+   "end": 0.16
+  },
+  {
+   "word": "changes",
+   "start": 0.2,
+   "end": 0.48
+  },
+  {
+   "word": "de",
+   "start": 0.507,
+   "end": 0.56
+  },
+  {
+   "word": "shampoing",
+   "start": 0.613,
+   "end": 0.96
+  },
+  {
+   "word": "tous",
+   "start": 1.008,
+   "end": 1.2
+  },
+  {
+   "word": "les",
+   "start": 1.24,
+   "end": 1.36
+  },
+  {
+   "word": "mois",
+   "start": 1.408,
+   "end": 1.68
+  },
+  {
+   "word": "et",
+   "start": 1.813,
+   "end": 2.08
+  },
+  {
+   "word": "tes",
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "word": "cheveux",
+   "start": 2.36,
+   "end": 2.64
+  },
+  {
+   "word": "cassent",
+   "start": 2.704,
+   "end": 3.04
+  },
+  {
+   "word": "toujours",
+   "start": 3.084,
+   "end": 3.44
+  },
+  {
+   "word": "autant",
+   "start": 3.48,
+   "end": 3.68
+  },
+  {
+   "word": "essaie",
+   "start": 4.859,
+   "end": 4.96
+  },
+  {
+   "word": "plutôt",
+   "start": 5.006,
+   "end": 5.28
+  },
+  {
+   "word": "par",
+   "start": 5.32,
+   "end": 5.44
+  },
+  {
+   "word": "l'intérieur",
+   "start": 5.52,
+   "end": 6.24
+  },
+  {
+   "word": "les",
+   "start": 6.34,
+   "end": 6.64
+  },
+  {
+   "word": "gummies",
+   "start": 6.68,
+   "end": 7.04
+  },
+  {
+   "word": "Good",
+   "start": 7.088,
+   "end": 7.28
+  },
+  {
+   "word": "Hair",
+   "start": 7.328,
+   "end": 7.52
+  },
+  {
+   "word": "de",
+   "start": 7.573,
+   "end": 7.68
+  },
+  {
+   "word": "Lashilé",
+   "start": 7.72,
+   "end": 8.24
+  },
+  {
+   "word": "biotine",
+   "start": 8.791,
+   "end": 9.28
+  },
+  {
+   "word": "vitamine",
+   "start": 9.38,
+   "end": 9.92
+  },
+  {
+   "word": "B6",
+   "start": 10.08,
+   "end": 10.56
+  },
+  {
+   "word": "prêle",
+   "start": 10.693,
+   "end": 11.2
+  },
+  {
+   "word": "et",
+   "start": 11.28,
+   "end": 11.44
+  },
+  {
+   "word": "zinc",
+   "start": 11.52,
+   "end": 11.92
+  },
+  {
+   "word": "pousse",
+   "start": 12.47,
+   "end": 12.56
+  },
+  {
+   "word": "accélérée",
+   "start": 12.64,
+   "end": 13.2
+  },
+  {
+   "word": "et",
+   "start": 13.28,
+   "end": 13.44
+  },
+  {
+   "word": "fortification",
+   "start": 13.504,
+   "end": 14.24
+  },
+  {
+   "word": "des",
+   "start": 14.28,
+   "end": 14.4
+  },
+  {
+   "word": "cheveux",
+   "start": 14.46,
+   "end": 14.88
+  },
+  {
+   "word": "selon",
+   "start": 14.933,
+   "end": 15.2
+  },
+  {
+   "word": "la",
+   "start": 15.227,
+   "end": 15.28
+  },
+  {
+   "word": "marque",
+   "start": 15.326,
+   "end": 15.68
+  },
+  {
+   "word": "touche",
+   "start": 16.266,
+   "end": 16.406
+  },
+  {
+   "word": "le",
+   "start": 16.459,
+   "end": 16.566
+  },
+  {
+   "word": "panier",
+   "start": 16.606,
+   "end": 16.886
+  },
+  {
+   "word": "orange",
+   "start": 16.943,
+   "end": 17.286
+  },
+  {
+   "word": "pour",
+   "start": 17.318,
+   "end": 17.446
+  },
+  {
+   "word": "voir",
+   "start": 17.478,
+   "end": 17.606
+  },
+  {
+   "word": "le",
+   "start": 17.633,
+   "end": 17.686
+  },
+  {
+   "word": "prix",
+   "start": 17.734,
+   "end": 17.926
+  },
+  {
+   "word": "du",
+   "start": 17.953,
+   "end": 18.006
+  },
+  {
+   "word": "moment",
+   "start": 18.04,
+   "end": 18.246
+  }
+ ],
+ "durationSec": 18.442,
+ "model": "eleven_v3"
+}

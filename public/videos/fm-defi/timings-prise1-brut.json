@@ -1,0 +1,261 @@
+{
+ "words": [
+  {
+   "word": "Je",
+   "start": 0.147,
+   "end": 0.16
+  },
+  {
+   "word": "te",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "word": "mets",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "word": "au",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "défi",
+   "start": 0.773,
+   "end": 1.2
+  },
+  {
+   "word": "de",
+   "start": 1.333,
+   "end": 1.6
+  },
+  {
+   "word": "mâcher",
+   "start": 1.64,
+   "end": 1.92
+  },
+  {
+   "word": "ce",
+   "start": 1.973,
+   "end": 2.08
+  },
+  {
+   "word": "chewing-gum",
+   "start": 2.12,
+   "end": 2.64
+  },
+  {
+   "word": "dix",
+   "start": 2.68,
+   "end": 2.8
+  },
+  {
+   "word": "minutes",
+   "start": 2.86,
+   "end": 3.28
+  },
+  {
+   "word": "sans",
+   "start": 3.376,
+   "end": 3.76
+  },
+  {
+   "word": "lâcher",
+   "start": 3.8,
+   "end": 4.16
+  },
+  {
+   "word": "FitGum",
+   "start": 5.36,
+   "end": 6.16
+  },
+  {
+   "word": "quinze",
+   "start": 6.32,
+   "end": 6.8
+  },
+  {
+   "word": "fois",
+   "start": 6.832,
+   "end": 6.96
+  },
+  {
+   "word": "plus",
+   "start": 6.992,
+   "end": 7.12
+  },
+  {
+   "word": "dur",
+   "start": 7.18,
+   "end": 7.36
+  },
+  {
+   "word": "qu'un",
+   "start": 7.387,
+   "end": 7.52
+  },
+  {
+   "word": "normal",
+   "start": 7.577,
+   "end": 8.08
+  },
+  {
+   "word": "selon",
+   "start": 8.12,
+   "end": 8.32
+  },
+  {
+   "word": "la",
+   "start": 8.347,
+   "end": 8.4
+  },
+  {
+   "word": "marque",
+   "start": 8.457,
+   "end": 9.2
+  },
+  {
+   "word": "sans",
+   "start": 9.344,
+   "end": 9.36
+  },
+  {
+   "word": "sucre",
+   "start": 9.44,
+   "end": 9.84
+  },
+  {
+   "word": "sans",
+   "start": 9.904,
+   "end": 10.16
+  },
+  {
+   "word": "aspartame",
+   "start": 10.213,
+   "end": 11.04
+  },
+  {
+   "word": "vegan",
+   "start": 11.12,
+   "end": 11.6
+  },
+  {
+   "word": "et",
+   "start": 11.733,
+   "end": 12
+  },
+  {
+   "word": "des",
+   "start": 12.04,
+   "end": 12.16
+  },
+  {
+   "word": "vitamines",
+   "start": 12.2,
+   "end": 12.56
+  },
+  {
+   "word": "B",
+   "start": 12.68,
+   "end": 13.12
+  },
+  {
+   "word": "quatre",
+   "start": 13.33,
+   "end": 13.364
+  },
+  {
+   "word": "virgule",
+   "start": 13.424,
+   "end": 13.684
+  },
+  {
+   "word": "quatre",
+   "start": 13.718,
+   "end": 13.924
+  },
+  {
+   "word": "étoiles",
+   "start": 14.004,
+   "end": 14.644
+  },
+  {
+   "word": "presque",
+   "start": 14.708,
+   "end": 15.124
+  },
+  {
+   "word": "mille",
+   "start": 15.204,
+   "end": 15.364
+  },
+  {
+   "word": "cinq",
+   "start": 15.444,
+   "end": 15.604
+  },
+  {
+   "word": "cents",
+   "start": 15.631,
+   "end": 15.764
+  },
+  {
+   "word": "vendus",
+   "start": 15.828,
+   "end": 16.643
+  },
+  {
+   "word": "touche",
+   "start": 16.706,
+   "end": 16.886
+  },
+  {
+   "word": "le",
+   "start": 16.913,
+   "end": 16.966
+  },
+  {
+   "word": "panier",
+   "start": 17.006,
+   "end": 17.286
+  },
+  {
+   "word": "orange",
+   "start": 17.343,
+   "end": 17.766
+  },
+  {
+   "word": "et",
+   "start": 17.899,
+   "end": 18.166
+  },
+  {
+   "word": "défie",
+   "start": 18.246,
+   "end": 18.566
+  },
+  {
+   "word": "ton",
+   "start": 18.606,
+   "end": 18.726
+  },
+  {
+   "word": "pote",
+   "start": 18.766,
+   "end": 18.886
+  },
+  {
+   "word": "en",
+   "start": 18.939,
+   "end": 19.046
+  },
+  {
+   "word": "commentaire",
+   "start": 19.093,
+   "end": 19.606
+  }
+ ],
+ "durationSec": 19.801,
+ "model": "eleven_v3"
+}

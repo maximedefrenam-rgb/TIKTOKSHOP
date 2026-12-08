@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.135,
+   "end": 0.149
+  },
+  {
+   "word": "cadeau",
+   "start": 0.152,
+   "end": 0.416
+  },
+  {
+   "word": "insolite",
+   "start": 0.48,
+   "end": 0.88
+  },
+  {
+   "word": "pour",
+   "start": 0.933,
+   "end": 1.136
+  },
+  {
+   "word": "ton",
+   "start": 1.184,
+   "end": 1.34
+  },
+  {
+   "word": "frère",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "word": "qui",
+   "start": 1.653,
+   "end": 1.8
+  },
+  {
+   "word": "a",
+   "start": 1.84,
+   "end": 1.88
+  },
+  {
+   "word": "déjà",
+   "start": 1.92,
+   "end": 2.176
+  },
+  {
+   "word": "tout",
+   "start": 2.224,
+   "end": 2.464
+  },
+  {
+   "word": "il",
+   "start": 2.512,
+   "end": 2.684
+  },
+  {
+   "word": "va",
+   "start": 2.684,
+   "end": 2.752
+  },
+  {
+   "word": "rien",
+   "start": 2.832,
+   "end": 3.12
+  },
+  {
+   "word": "comprendre",
+   "start": 3.184,
+   "end": 3.712
+  },
+  {
+   "word": "du",
+   "start": 4.162,
+   "end": 4.189
+  },
+  {
+   "word": "shilajit",
+   "start": 4.242,
+   "end": 5.069
+  },
+  {
+   "word": "mais",
+   "start": 5.101,
+   "end": 5.229
+  },
+  {
+   "word": "en",
+   "start": 5.256,
+   "end": 5.309
+  },
+  {
+   "word": "bonbons",
+   "start": 5.369,
+   "end": 6.109
+  },
+  {
+   "word": "emballés",
+   "start": 6.189,
+   "end": 6.749
+  },
+  {
+   "word": "un",
+   "start": 6.776,
+   "end": 6.829
+  },
+  {
+   "word": "par",
+   "start": 6.909,
+   "end": 7.149
+  },
+  {
+   "word": "un",
+   "start": 7.176,
+   "end": 7.629
+  },
+  {
+   "word": "trois",
+   "start": 7.847,
+   "end": 7.869
+  },
+  {
+   "word": "mille",
+   "start": 7.949,
+   "end": 8.109
+  },
+  {
+   "word": "milligrammes",
+   "start": 8.157,
+   "end": 8.669
+  },
+  {
+   "word": "de",
+   "start": 8.722,
+   "end": 8.829
+  },
+  {
+   "word": "shilajit",
+   "start": 8.882,
+   "end": 9.469
+  },
+  {
+   "word": "selon",
+   "start": 9.509,
+   "end": 9.709
+  },
+  {
+   "word": "la",
+   "start": 9.762,
+   "end": 9.869
+  },
+  {
+   "word": "marque",
+   "start": 9.915,
+   "end": 10.589
+  },
+  {
+   "word": "avec",
+   "start": 10.637,
+   "end": 10.829
+  },
+  {
+   "word": "de",
+   "start": 10.856,
+   "end": 10.909
+  },
+  {
+   "word": "l'ashwagandha",
+   "start": 10.949,
+   "end": 11.709
+  },
+  {
+   "word": "et",
+   "start": 11.789,
+   "end": 11.949
+  },
+  {
+   "word": "du",
+   "start": 12.002,
+   "end": 12.109
+  },
+  {
+   "word": "ginseng",
+   "start": 12.149,
+   "end": 12.749
+  },
+  {
+   "word": "et",
+   "start": 12.889,
+   "end": 12.902
+  },
+  {
+   "word": "ça",
+   "start": 12.955,
+   "end": 13.062
+  },
+  {
+   "word": "fait",
+   "start": 13.126,
+   "end": 13.382
+  },
+  {
+   "word": "soixante-trois",
+   "start": 13.435,
+   "end": 14.102
+  },
+  {
+   "word": "centimes",
+   "start": 14.166,
+   "end": 14.582
+  },
+  {
+   "word": "par",
+   "start": 14.602,
+   "end": 14.662
+  },
+  {
+   "word": "jour",
+   "start": 14.726,
+   "end": 15.462
+  },
+  {
+   "word": "touche",
+   "start": 15.607,
+   "end": 15.782
+  },
+  {
+   "word": "le",
+   "start": 15.809,
+   "end": 15.862
+  },
+  {
+   "word": "panier",
+   "start": 15.922,
+   "end": 16.182
+  },
+  {
+   "word": "orange",
+   "start": 16.239,
+   "end": 16.982
+  },
+  {
+   "word": "et",
+   "start": 17.009,
+   "end": 17.062
+  },
+  {
+   "word": "garde",
+   "start": 17.122,
+   "end": 17.382
+  },
+  {
+   "word": "cette",
+   "start": 17.409,
+   "end": 17.542
+  },
+  {
+   "word": "vidéo",
+   "start": 17.595,
+   "end": 17.862
+  },
+  {
+   "word": "pour",
+   "start": 17.894,
+   "end": 18.022
+  },
+  {
+   "word": "tes",
+   "start": 18.062,
+   "end": 18.182
+  },
+  {
+   "word": "cadeaux",
+   "start": 18.23,
+   "end": 18.502
+  }
+ ],
+ "durationSec": 18.625,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

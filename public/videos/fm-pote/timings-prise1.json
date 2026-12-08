@@ -1,0 +1,246 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.147,
+   "end": 0.16
+  },
+  {
+   "word": "cadeau",
+   "start": 0.224,
+   "end": 0.56
+  },
+  {
+   "word": "de",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "Noël",
+   "start": 0.693,
+   "end": 0.96
+  },
+  {
+   "word": "insolite",
+   "start": 1.027,
+   "end": 1.6
+  },
+  {
+   "word": "pour",
+   "start": 1.648,
+   "end": 1.84
+  },
+  {
+   "word": "ton",
+   "start": 1.9,
+   "end": 2.08
+  },
+  {
+   "word": "pote",
+   "start": 2.12,
+   "end": 2.32
+  },
+  {
+   "word": "de",
+   "start": 2.373,
+   "end": 2.48
+  },
+  {
+   "word": "salle",
+   "start": 2.52,
+   "end": 3.04
+  },
+  {
+   "word": "à",
+   "start": 3.12,
+   "end": 3.2
+  },
+  {
+   "word": "moins",
+   "start": 3.24,
+   "end": 3.44
+  },
+  {
+   "word": "de",
+   "start": 3.493,
+   "end": 3.6
+  },
+  {
+   "word": "trente",
+   "start": 3.64,
+   "end": 3.84
+  },
+  {
+   "word": "balles",
+   "start": 3.9,
+   "end": 4.16
+  },
+  {
+   "word": "un",
+   "start": 4.427,
+   "end": 4.436
+  },
+  {
+   "word": "chewing-gum",
+   "start": 4.476,
+   "end": 5.076
+  },
+  {
+   "word": "de",
+   "start": 5.129,
+   "end": 5.236
+  },
+  {
+   "word": "gigachad",
+   "start": 5.296,
+   "end": 6.356
+  },
+  {
+   "word": "FitGum",
+   "start": 6.456,
+   "end": 7.076
+  },
+  {
+   "word": "ultra",
+   "start": 7.209,
+   "end": 7.876
+  },
+  {
+   "word": "hard",
+   "start": 7.956,
+   "end": 8.756
+  },
+  {
+   "word": "quinze",
+   "start": 8.889,
+   "end": 8.996
+  },
+  {
+   "word": "fois",
+   "start": 9.044,
+   "end": 9.236
+  },
+  {
+   "word": "plus",
+   "start": 9.268,
+   "end": 9.396
+  },
+  {
+   "word": "dur",
+   "start": 9.456,
+   "end": 9.636
+  },
+  {
+   "word": "qu'un",
+   "start": 9.663,
+   "end": 9.796
+  },
+  {
+   "word": "normal",
+   "start": 9.865,
+   "end": 10.436
+  },
+  {
+   "word": "selon",
+   "start": 10.463,
+   "end": 10.596
+  },
+  {
+   "word": "la",
+   "start": 10.623,
+   "end": 10.676
+  },
+  {
+   "word": "marque",
+   "start": 10.722,
+   "end": 11.556
+  },
+  {
+   "word": "menthe",
+   "start": 11.674,
+   "end": 11.962
+  },
+  {
+   "word": "ou",
+   "start": 12.042,
+   "end": 12.202
+  },
+  {
+   "word": "fraise",
+   "start": 12.262,
+   "end": 13.002
+  },
+  {
+   "word": "quarante",
+   "start": 13.05,
+   "end": 13.402
+  },
+  {
+   "word": "pièces",
+   "start": 13.462,
+   "end": 14.522
+  },
+  {
+   "word": "touche",
+   "start": 14.667,
+   "end": 14.842
+  },
+  {
+   "word": "le",
+   "start": 14.869,
+   "end": 14.922
+  },
+  {
+   "word": "panier",
+   "start": 14.962,
+   "end": 15.162
+  },
+  {
+   "word": "orange",
+   "start": 15.219,
+   "end": 15.642
+  },
+  {
+   "word": "et",
+   "start": 15.741,
+   "end": 15.838
+  },
+  {
+   "word": "garde",
+   "start": 15.898,
+   "end": 16.158
+  },
+  {
+   "word": "cette",
+   "start": 16.185,
+   "end": 16.318
+  },
+  {
+   "word": "vidéo",
+   "start": 16.385,
+   "end": 16.718
+  },
+  {
+   "word": "pour",
+   "start": 16.766,
+   "end": 16.958
+  },
+  {
+   "word": "tes",
+   "start": 16.998,
+   "end": 17.118
+  },
+  {
+   "word": "cadeaux",
+   "start": 17.15,
+   "end": 17.358
+  }
+ ],
+ "durationSec": 17.607,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

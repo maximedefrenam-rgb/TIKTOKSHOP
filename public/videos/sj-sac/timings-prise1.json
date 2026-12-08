@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.144,
+   "end": 0.4
+  },
+  {
+   "word": "ton",
+   "start": 0.5,
+   "end": 0.8
+  },
+  {
+   "word": "pot",
+   "start": 0.86,
+   "end": 1.04
+  },
+  {
+   "word": "de",
+   "start": 1.067,
+   "end": 1.12
+  },
+  {
+   "word": "résine",
+   "start": 1.16,
+   "end": 1.36
+  },
+  {
+   "word": "dans",
+   "start": 1.392,
+   "end": 1.52
+  },
+  {
+   "word": "le",
+   "start": 1.56,
+   "end": 1.64
+  },
+  {
+   "word": "sac",
+   "start": 1.67,
+   "end": 1.76
+  },
+  {
+   "word": "de",
+   "start": 1.787,
+   "end": 1.84
+  },
+  {
+   "word": "sport",
+   "start": 1.893,
+   "end": 2.4
+  },
+  {
+   "word": "ça",
+   "start": 2.453,
+   "end": 2.56
+  },
+  {
+   "word": "finit",
+   "start": 2.6,
+   "end": 2.96
+  },
+  {
+   "word": "TOUJOURS",
+   "start": 3.013,
+   "end": 3.36
+  },
+  {
+   "word": "en",
+   "start": 3.387,
+   "end": 3.44
+  },
+  {
+   "word": "catastrophe",
+   "start": 3.493,
+   "end": 4.08
+  },
+  {
+   "word": "passe",
+   "start": 4.307,
+   "end": 4.34
+  },
+  {
+   "word": "aux",
+   "start": 4.36,
+   "end": 4.42
+  },
+  {
+   "word": "bonbons",
+   "start": 4.46,
+   "end": 4.74
+  },
+  {
+   "word": "WindBoss",
+   "start": 4.788,
+   "end": 5.3
+  },
+  {
+   "word": "emballés",
+   "start": 5.487,
+   "end": 6.18
+  },
+  {
+   "word": "un",
+   "start": 6.207,
+   "end": 6.26
+  },
+  {
+   "word": "par",
+   "start": 6.34,
+   "end": 6.58
+  },
+  {
+   "word": "un",
+   "start": 6.607,
+   "end": 7.06
+  },
+  {
+   "word": "tu",
+   "start": 7.113,
+   "end": 7.22
+  },
+  {
+   "word": "les",
+   "start": 7.26,
+   "end": 7.38
+  },
+  {
+   "word": "glisses",
+   "start": 7.407,
+   "end": 7.62
+  },
+  {
+   "word": "dans",
+   "start": 7.636,
+   "end": 7.7
+  },
+  {
+   "word": "ta",
+   "start": 7.753,
+   "end": 7.86
+  },
+  {
+   "word": "poche",
+   "start": 7.913,
+   "end": 8.5
+  },
+  {
+   "word": "vegan",
+   "start": 9.089,
+   "end": 9.302
+  },
+  {
+   "word": "sans",
+   "start": 9.43,
+   "end": 9.942
+  },
+  {
+   "word": "sucre",
+   "start": 9.995,
+   "end": 10.182
+  },
+  {
+   "word": "ajouté",
+   "start": 10.235,
+   "end": 10.742
+  },
+  {
+   "word": "sans",
+   "start": 10.854,
+   "end": 11.302
+  },
+  {
+   "word": "gélatine",
+   "start": 11.355,
+   "end": 12.582
+  },
+  {
+   "word": "quatre",
+   "start": 12.722,
+   "end": 12.742
+  },
+  {
+   "word": "virgule",
+   "start": 12.802,
+   "end": 13.062
+  },
+  {
+   "word": "un",
+   "start": 13.115,
+   "end": 13.222
+  },
+  {
+   "word": "étoiles",
+   "start": 13.302,
+   "end": 13.782
+  },
+  {
+   "word": "plus",
+   "start": 13.862,
+   "end": 14.182
+  },
+  {
+   "word": "de",
+   "start": 14.262,
+   "end": 14.422
+  },
+  {
+   "word": "dix",
+   "start": 14.462,
+   "end": 14.582
+  },
+  {
+   "word": "mille",
+   "start": 14.622,
+   "end": 14.742
+  },
+  {
+   "word": "vendus",
+   "start": 14.806,
+   "end": 15.222
+  },
+  {
+   "word": "touche",
+   "start": 15.379,
+   "end": 15.474
+  },
+  {
+   "word": "le",
+   "start": 15.527,
+   "end": 15.634
+  },
+  {
+   "word": "panier",
+   "start": 15.674,
+   "end": 15.954
+  },
+  {
+   "word": "orange",
+   "start": 16.0,
+   "end": 16.274
+  },
+  {
+   "word": "pour",
+   "start": 16.306,
+   "end": 16.434
+  },
+  {
+   "word": "voir",
+   "start": 16.466,
+   "end": 16.594
+  },
+  {
+   "word": "le",
+   "start": 16.621,
+   "end": 16.674
+  },
+  {
+   "word": "prix",
+   "start": 16.706,
+   "end": 16.834
+  },
+  {
+   "word": "du",
+   "start": 16.887,
+   "end": 16.994
+  },
+  {
+   "word": "moment",
+   "start": 17.028,
+   "end": 17.234
+  }
+ ],
+ "durationSec": 17.345,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

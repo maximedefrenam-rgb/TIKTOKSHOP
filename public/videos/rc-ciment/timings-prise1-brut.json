@@ -1,0 +1,271 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.136,
+   "end": 0.24
+  },
+  {
+   "word": "frérot",
+   "start": 0.32,
+   "end": 0.8
+  },
+  {
+   "word": "ton",
+   "start": 0.84,
+   "end": 0.96
+  },
+  {
+   "word": "porridge",
+   "start": 1,
+   "end": 1.28
+  },
+  {
+   "word": "du",
+   "start": 1.307,
+   "end": 1.36
+  },
+  {
+   "word": "matin",
+   "start": 1.42,
+   "end": 1.72
+  },
+  {
+   "word": "on",
+   "start": 1.733,
+   "end": 1.76
+  },
+  {
+   "word": "dirait",
+   "start": 1.8,
+   "end": 2
+  },
+  {
+   "word": "du",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "ciment",
+   "start": 2.2,
+   "end": 2.88
+  },
+  {
+   "word": "et",
+   "start": 2.907,
+   "end": 2.96
+  },
+  {
+   "word": "t'arrives",
+   "start": 3,
+   "end": 3.28
+  },
+  {
+   "word": "même",
+   "start": 3.328,
+   "end": 3.52
+  },
+  {
+   "word": "pas",
+   "start": 3.54,
+   "end": 3.6
+  },
+  {
+   "word": "à",
+   "start": 3.64,
+   "end": 3.68
+  },
+  {
+   "word": "le",
+   "start": 3.707,
+   "end": 3.76
+  },
+  {
+   "word": "finir",
+   "start": 3.8,
+   "end": 4.16
+  },
+  {
+   "word": "prends",
+   "start": 5.012,
+   "end": 5.125
+  },
+  {
+   "word": "ça",
+   "start": 5.178,
+   "end": 5.365
+  },
+  {
+   "word": "la",
+   "start": 5.525,
+   "end": 5.845
+  },
+  {
+   "word": "crème",
+   "start": 5.925,
+   "end": 6.165
+  },
+  {
+   "word": "de",
+   "start": 6.218,
+   "end": 6.325
+  },
+  {
+   "word": "riz",
+   "start": 6.365,
+   "end": 6.485
+  },
+  {
+   "word": "Nutrimea",
+   "start": 6.525,
+   "end": 7.165
+  },
+  {
+   "word": "saveur",
+   "start": 7.189,
+   "end": 7.365
+  },
+  {
+   "word": "biscuit",
+   "start": 7.429,
+   "end": 8.245
+  },
+  {
+   "word": "zéro",
+   "start": 8.39,
+   "end": 8.57
+  },
+  {
+   "word": "gramme",
+   "start": 8.618,
+   "end": 8.89
+  },
+  {
+   "word": "de",
+   "start": 8.917,
+   "end": 8.97
+  },
+  {
+   "word": "sucres",
+   "start": 9.03,
+   "end": 9.61
+  },
+  {
+   "word": "vingt-trois",
+   "start": 9.65,
+   "end": 10.13
+  },
+  {
+   "word": "grammes",
+   "start": 10.15,
+   "end": 10.33
+  },
+  {
+   "word": "de",
+   "start": 10.357,
+   "end": 10.41
+  },
+  {
+   "word": "glucides",
+   "start": 10.458,
+   "end": 10.81
+  },
+  {
+   "word": "par",
+   "start": 10.85,
+   "end": 10.97
+  },
+  {
+   "word": "dose",
+   "start": 11.034,
+   "end": 11.61
+  },
+  {
+   "word": "et",
+   "start": 11.722,
+   "end": 11.775
+  },
+  {
+   "word": "ça",
+   "start": 11.802,
+   "end": 11.855
+  },
+  {
+   "word": "fait",
+   "start": 11.903,
+   "end": 12.095
+  },
+  {
+   "word": "quarante-sept",
+   "start": 12.127,
+   "end": 12.655
+  },
+  {
+   "word": "centimes",
+   "start": 12.703,
+   "end": 13.055
+  },
+  {
+   "word": "la",
+   "start": 13.082,
+   "end": 13.135
+  },
+  {
+   "word": "dose",
+   "start": 13.183,
+   "end": 13.855
+  },
+  {
+   "word": "touche",
+   "start": 14,
+   "end": 14.175
+  },
+  {
+   "word": "le",
+   "start": 14.202,
+   "end": 14.255
+  },
+  {
+   "word": "panier",
+   "start": 14.295,
+   "end": 14.575
+  },
+  {
+   "word": "orange",
+   "start": 14.621,
+   "end": 14.895
+  },
+  {
+   "word": "pour",
+   "start": 14.927,
+   "end": 15.055
+  },
+  {
+   "word": "voir",
+   "start": 15.087,
+   "end": 15.215
+  },
+  {
+   "word": "le",
+   "start": 15.242,
+   "end": 15.295
+  },
+  {
+   "word": "prix",
+   "start": 15.327,
+   "end": 15.455
+  },
+  {
+   "word": "du",
+   "start": 15.508,
+   "end": 15.615
+  },
+  {
+   "word": "moment",
+   "start": 15.649,
+   "end": 15.855
+  }
+ ],
+ "durationSec": 15.961,
+ "model": "eleven_v3"
+}

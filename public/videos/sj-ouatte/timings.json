@@ -1,0 +1,251 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.097,
+   "end": 0.987
+  },
+  {
+   "word": "soixante-trois",
+   "start": 1.04,
+   "end": 1.907
+  },
+  {
+   "word": "centimes",
+   "start": 1.947,
+   "end": 2.187
+  },
+  {
+   "word": "par",
+   "start": 2.247,
+   "end": 2.427
+  },
+  {
+   "word": "jour",
+   "start": 2.507,
+   "end": 2.827
+  },
+  {
+   "word": "le",
+   "start": 2.88,
+   "end": 2.987
+  },
+  {
+   "word": "shilajit",
+   "start": 3.04,
+   "end": 3.627
+  },
+  {
+   "word": "en",
+   "start": 3.68,
+   "end": 3.787
+  },
+  {
+   "word": "bonbons",
+   "start": 3.847,
+   "end": 4.187
+  },
+  {
+   "word": "soixante",
+   "start": 4.454,
+   "end": 4.867
+  },
+  {
+   "word": "bonbons",
+   "start": 4.927,
+   "end": 5.747
+  },
+  {
+   "word": "deux",
+   "start": 5.779,
+   "end": 5.907
+  },
+  {
+   "word": "par",
+   "start": 5.947,
+   "end": 6.067
+  },
+  {
+   "word": "jour",
+   "start": 6.131,
+   "end": 6.707
+  },
+  {
+   "word": "tu",
+   "start": 6.734,
+   "end": 6.787
+  },
+  {
+   "word": "divises",
+   "start": 6.827,
+   "end": 7.107
+  },
+  {
+   "word": "par",
+   "start": 7.127,
+   "end": 7.187
+  },
+  {
+   "word": "trente",
+   "start": 7.247,
+   "end": 7.987
+  },
+  {
+   "word": "et",
+   "start": 8.04,
+   "end": 8.147
+  },
+  {
+   "word": "voilà",
+   "start": 8.174,
+   "end": 8.947
+  },
+  {
+   "word": "trois",
+   "start": 9.154,
+   "end": 9.187
+  },
+  {
+   "word": "mille",
+   "start": 9.267,
+   "end": 9.427
+  },
+  {
+   "word": "milligrammes",
+   "start": 9.475,
+   "end": 10.067
+  },
+  {
+   "word": "de",
+   "start": 10.094,
+   "end": 10.147
+  },
+  {
+   "word": "shilajit",
+   "start": 10.2,
+   "end": 10.787
+  },
+  {
+   "word": "selon",
+   "start": 10.827,
+   "end": 11.027
+  },
+  {
+   "word": "la",
+   "start": 11.054,
+   "end": 11.107
+  },
+  {
+   "word": "marque",
+   "start": 11.164,
+   "end": 11.827
+  },
+  {
+   "word": "plus",
+   "start": 11.891,
+   "end": 12.147
+  },
+  {
+   "word": "ashwagandha",
+   "start": 12.207,
+   "end": 12.867
+  },
+  {
+   "word": "et",
+   "start": 12.894,
+   "end": 12.947
+  },
+  {
+   "word": "ginseng",
+   "start": 12.987,
+   "end": 13.507
+  },
+  {
+   "word": "et",
+   "start": 13.644,
+   "end": 13.662
+  },
+  {
+   "word": "plus",
+   "start": 13.726,
+   "end": 13.982
+  },
+  {
+   "word": "de",
+   "start": 14.035,
+   "end": 14.142
+  },
+  {
+   "word": "dix",
+   "start": 14.262,
+   "end": 14.462
+  },
+  {
+   "word": "mille",
+   "start": 14.502,
+   "end": 14.702
+  },
+  {
+   "word": "vendus",
+   "start": 14.766,
+   "end": 15.901
+  },
+  {
+   "word": "touche",
+   "start": 16.032,
+   "end": 16.142
+  },
+  {
+   "word": "le",
+   "start": 16.169,
+   "end": 16.222
+  },
+  {
+   "word": "panier",
+   "start": 16.282,
+   "end": 16.542
+  },
+  {
+   "word": "orange",
+   "start": 16.599,
+   "end": 16.942
+  },
+  {
+   "word": "pour",
+   "start": 16.958,
+   "end": 17.022
+  },
+  {
+   "word": "voir",
+   "start": 17.07,
+   "end": 17.262
+  },
+  {
+   "word": "le",
+   "start": 17.289,
+   "end": 17.342
+  },
+  {
+   "word": "prix",
+   "start": 17.374,
+   "end": 17.502
+  },
+  {
+   "word": "du",
+   "start": 17.555,
+   "end": 17.662
+  },
+  {
+   "word": "moment",
+   "start": 17.708,
+   "end": 17.982
+  }
+ ],
+ "durationSec": 18.103,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

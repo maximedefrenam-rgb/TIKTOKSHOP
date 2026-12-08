@@ -1,0 +1,326 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.134,
+   "end": 0.232
+  },
+  {
+   "word": "frérot",
+   "start": 0.304,
+   "end": 0.732
+  },
+  {
+   "word": "t'arrives",
+   "start": 0.75,
+   "end": 1.018
+  },
+  {
+   "word": "à",
+   "start": 1.036,
+   "end": 1.054
+  },
+  {
+   "word": "la",
+   "start": 1.065,
+   "end": 1.09
+  },
+  {
+   "word": "huitième",
+   "start": 1.161,
+   "end": 1.59
+  },
+  {
+   "word": "rep",
+   "start": 1.661,
+   "end": 1.875
+  },
+  {
+   "word": "et",
+   "start": 1.899,
+   "end": 1.947
+  },
+  {
+   "word": "tu",
+   "start": 2.018,
+   "end": 2.161
+  },
+  {
+   "word": "lâches",
+   "start": 2.197,
+   "end": 2.59
+  },
+  {
+   "word": "TOUT",
+   "start": 2.625,
+   "end": 2.947
+  },
+  {
+   "word": "à",
+   "start": 2.996,
+   "end": 3.047
+  },
+  {
+   "word": "chaque",
+   "start": 3.088,
+   "end": 3.332
+  },
+  {
+   "word": "série",
+   "start": 3.392,
+   "end": 3.69
+  },
+  {
+   "word": "prends",
+   "start": 3.909,
+   "end": 4.01
+  },
+  {
+   "word": "ça",
+   "start": 4.057,
+   "end": 4.284
+  },
+  {
+   "word": "la",
+   "start": 4.284,
+   "end": 4.386
+  },
+  {
+   "word": "créatine",
+   "start": 4.422,
+   "end": 4.815
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.85,
+   "end": 5.315
+  },
+  {
+   "word": "cent",
+   "start": 5.415,
+   "end": 5.815
+  },
+  {
+   "word": "doses",
+   "start": 5.875,
+   "end": 6.529
+  },
+  {
+   "word": "trois",
+   "start": 6.704,
+   "end": 6.743
+  },
+  {
+   "word": "grammes",
+   "start": 6.779,
+   "end": 7.029
+  },
+  {
+   "word": "de",
+   "start": 7.053,
+   "end": 7.1
+  },
+  {
+   "word": "créatine",
+   "start": 7.136,
+   "end": 7.458
+  },
+  {
+   "word": "par",
+   "start": 7.493,
+   "end": 7.6
+  },
+  {
+   "word": "jour",
+   "start": 7.7,
+   "end": 8.1
+  },
+  {
+   "word": "augmentent",
+   "start": 8.145,
+   "end": 8.529
+  },
+  {
+   "word": "la",
+   "start": 8.553,
+   "end": 8.6
+  },
+  {
+   "word": "performance",
+   "start": 8.642,
+   "end": 9.1
+  },
+  {
+   "word": "physique",
+   "start": 9.14,
+   "end": 9.458
+  },
+  {
+   "word": "lors",
+   "start": 9.5,
+   "end": 9.672
+  },
+  {
+   "word": "d'exercices",
+   "start": 9.708,
+   "end": 10.172
+  },
+  {
+   "word": "courts",
+   "start": 10.213,
+   "end": 10.672
+  },
+  {
+   "word": "intenses",
+   "start": 10.743,
+   "end": 11.243
+  },
+  {
+   "word": "et",
+   "start": 11.291,
+   "end": 11.386
+  },
+  {
+   "word": "répétés",
+   "start": 11.433,
+   "end": 12.243
+  },
+  {
+   "word": "et",
+   "start": 12.305,
+   "end": 12.315
+  },
+  {
+   "word": "la",
+   "start": 12.339,
+   "end": 12.386
+  },
+  {
+   "word": "dose",
+   "start": 12.443,
+   "end": 12.672
+  },
+  {
+   "word": "coûte",
+   "start": 12.696,
+   "end": 12.886
+  },
+  {
+   "word": "même",
+   "start": 12.943,
+   "end": 13.172
+  },
+  {
+   "word": "pas",
+   "start": 13.208,
+   "end": 13.315
+  },
+  {
+   "word": "cinq",
+   "start": 13.386,
+   "end": 13.529
+  },
+  {
+   "word": "centimes",
+   "start": 13.586,
+   "end": 14.315
+  },
+  {
+   "word": "goût",
+   "start": 14.403,
+   "end": 14.463
+  },
+  {
+   "word": "citron",
+   "start": 14.516,
+   "end": 14.891
+  },
+  {
+   "word": "ou",
+   "start": 14.931,
+   "end": 14.97
+  },
+  {
+   "word": "naturel",
+   "start": 15.021,
+   "end": 15.47
+  },
+  {
+   "word": "pomme",
+   "start": 15.595,
+   "end": 16.148
+  },
+  {
+   "word": "verte",
+   "start": 16.178,
+   "end": 16.541
+  },
+  {
+   "word": "mangue",
+   "start": 16.584,
+   "end": 17.113
+  },
+  {
+   "word": "melon",
+   "start": 17.148,
+   "end": 17.684
+  },
+  {
+   "word": "touche",
+   "start": 17.885,
+   "end": 17.97
+  },
+  {
+   "word": "le",
+   "start": 17.994,
+   "end": 18.041
+  },
+  {
+   "word": "panier",
+   "start": 18.095,
+   "end": 18.327
+  },
+  {
+   "word": "orange",
+   "start": 18.368,
+   "end": 18.613
+  },
+  {
+   "word": "pour",
+   "start": 18.641,
+   "end": 18.755
+  },
+  {
+   "word": "voir",
+   "start": 18.784,
+   "end": 18.898
+  },
+  {
+   "word": "le",
+   "start": 18.922,
+   "end": 18.97
+  },
+  {
+   "word": "prix",
+   "start": 18.998,
+   "end": 19.113
+  },
+  {
+   "word": "du",
+   "start": 19.137,
+   "end": 19.184
+  },
+  {
+   "word": "moment",
+   "start": 19.225,
+   "end": 19.47
+  }
+ ],
+ "durationSec": 19.566,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.12,
+  "cuts": 5
+ }
+}

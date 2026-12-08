@@ -1,0 +1,201 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.144,
+   "end": 1.28
+  },
+  {
+   "word": "soixante-quinze",
+   "start": 1.333,
+   "end": 2.12
+  },
+  {
+   "word": "centimes",
+   "start": 2.16,
+   "end": 2.4
+  },
+  {
+   "word": "le",
+   "start": 2.453,
+   "end": 2.56
+  },
+  {
+   "word": "chewing-gum",
+   "start": 2.59,
+   "end": 3.12
+  },
+  {
+   "word": "de",
+   "start": 3.147,
+   "end": 3.2
+  },
+  {
+   "word": "gigachad",
+   "start": 3.26,
+   "end": 3.84
+  },
+  {
+   "word": "FitGum",
+   "start": 4.835,
+   "end": 5.2
+  },
+  {
+   "word": "quarante",
+   "start": 5.296,
+   "end": 5.76
+  },
+  {
+   "word": "pièces",
+   "start": 5.84,
+   "end": 6.32
+  },
+  {
+   "word": "tu",
+   "start": 6.427,
+   "end": 6.64
+  },
+  {
+   "word": "divises",
+   "start": 6.7,
+   "end": 7.52
+  },
+  {
+   "word": "et",
+   "start": 7.547,
+   "end": 7.6
+  },
+  {
+   "word": "voilà",
+   "start": 7.653,
+   "end": 8.32
+  },
+  {
+   "word": "quinze",
+   "start": 8.467,
+   "end": 8.64
+  },
+  {
+   "word": "fois",
+   "start": 8.688,
+   "end": 8.88
+  },
+  {
+   "word": "plus",
+   "start": 8.912,
+   "end": 9.04
+  },
+  {
+   "word": "dur",
+   "start": 9.1,
+   "end": 9.28
+  },
+  {
+   "word": "qu'un",
+   "start": 9.307,
+   "end": 9.44
+  },
+  {
+   "word": "chewing-gum",
+   "start": 9.47,
+   "end": 9.84
+  },
+  {
+   "word": "normal",
+   "start": 9.897,
+   "end": 10.48
+  },
+  {
+   "word": "selon",
+   "start": 10.52,
+   "end": 10.72
+  },
+  {
+   "word": "la",
+   "start": 10.747,
+   "end": 10.8
+  },
+  {
+   "word": "marque",
+   "start": 10.846,
+   "end": 11.52
+  },
+  {
+   "word": "sans",
+   "start": 11.643,
+   "end": 11.771
+  },
+  {
+   "word": "sucre",
+   "start": 11.824,
+   "end": 12.331
+  },
+  {
+   "word": "sans",
+   "start": 12.379,
+   "end": 12.571
+  },
+  {
+   "word": "aspartame",
+   "start": 12.624,
+   "end": 13.291
+  },
+  {
+   "word": "vegan",
+   "start": 13.398,
+   "end": 14.011
+  },
+  {
+   "word": "touche",
+   "start": 14.552,
+   "end": 14.652
+  },
+  {
+   "word": "le",
+   "start": 14.705,
+   "end": 14.812
+  },
+  {
+   "word": "panier",
+   "start": 14.852,
+   "end": 15.132
+  },
+  {
+   "word": "orange",
+   "start": 15.189,
+   "end": 15.532
+  },
+  {
+   "word": "pour",
+   "start": 15.564,
+   "end": 15.692
+  },
+  {
+   "word": "voir",
+   "start": 15.74,
+   "end": 15.932
+  },
+  {
+   "word": "le",
+   "start": 15.985,
+   "end": 16.092
+  },
+  {
+   "word": "prix",
+   "start": 16.124,
+   "end": 16.252
+  },
+  {
+   "word": "du",
+   "start": 16.305,
+   "end": 16.412
+  },
+  {
+   "word": "moment",
+   "start": 16.446,
+   "end": 16.652
+  }
+ ],
+ "durationSec": 16.849,
+ "model": "eleven_v3"
+}

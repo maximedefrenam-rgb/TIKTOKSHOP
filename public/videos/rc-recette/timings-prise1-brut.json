@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Ma",
+   "start": 0.139,
+   "end": 0.16
+  },
+  {
+   "word": "recette",
+   "start": 0.22,
+   "end": 0.56
+  },
+  {
+   "word": "de",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "petit-déj",
+   "start": 0.693,
+   "end": 1.28
+  },
+  {
+   "word": "de",
+   "start": 1.307,
+   "end": 1.36
+  },
+  {
+   "word": "prise",
+   "start": 1.413,
+   "end": 1.68
+  },
+  {
+   "word": "de",
+   "start": 1.733,
+   "end": 1.84
+  },
+  {
+   "word": "masse",
+   "start": 1.907,
+   "end": 2.48
+  },
+  {
+   "word": "regarde",
+   "start": 2.52,
+   "end": 2.8
+  },
+  {
+   "word": "bien",
+   "start": 2.848,
+   "end": 3.76
+  },
+  {
+   "word": "cinquante",
+   "start": 3.99,
+   "end": 4.245
+  },
+  {
+   "word": "grammes",
+   "start": 4.298,
+   "end": 4.645
+  },
+  {
+   "word": "de",
+   "start": 4.672,
+   "end": 4.725
+  },
+  {
+   "word": "crème",
+   "start": 4.805,
+   "end": 5.045
+  },
+  {
+   "word": "de",
+   "start": 5.098,
+   "end": 5.205
+  },
+  {
+   "word": "riz",
+   "start": 5.245,
+   "end": 5.845
+  },
+  {
+   "word": "trente",
+   "start": 5.905,
+   "end": 6.165
+  },
+  {
+   "word": "de",
+   "start": 6.218,
+   "end": 6.325
+  },
+  {
+   "word": "whey",
+   "start": 6.365,
+   "end": 7.205
+  },
+  {
+   "word": "deux",
+   "start": 7.237,
+   "end": 7.365
+  },
+  {
+   "word": "cents",
+   "start": 7.405,
+   "end": 7.605
+  },
+  {
+   "word": "millilitres",
+   "start": 7.637,
+   "end": 8.165
+  },
+  {
+   "word": "de",
+   "start": 8.192,
+   "end": 8.245
+  },
+  {
+   "word": "lait",
+   "start": 8.272,
+   "end": 8.965
+  },
+  {
+   "word": "tu",
+   "start": 9.083,
+   "end": 9.136
+  },
+  {
+   "word": "mélanges",
+   "start": 9.189,
+   "end": 9.536
+  },
+  {
+   "word": "dans",
+   "start": 9.552,
+   "end": 9.616
+  },
+  {
+   "word": "ton",
+   "start": 9.676,
+   "end": 9.856
+  },
+  {
+   "word": "bol",
+   "start": 9.916,
+   "end": 10.176
+  },
+  {
+   "word": "saveur",
+   "start": 10.272,
+   "end": 10.736
+  },
+  {
+   "word": "biscuit",
+   "start": 10.8,
+   "end": 11.296
+  },
+  {
+   "word": "et",
+   "start": 11.843,
+   "end": 11.856
+  },
+  {
+   "word": "la",
+   "start": 11.883,
+   "end": 11.936
+  },
+  {
+   "word": "dose",
+   "start": 12,
+   "end": 12.256
+  },
+  {
+   "word": "de",
+   "start": 12.283,
+   "end": 12.336
+  },
+  {
+   "word": "crème",
+   "start": 12.389,
+   "end": 12.576
+  },
+  {
+   "word": "de",
+   "start": 12.629,
+   "end": 12.736
+  },
+  {
+   "word": "riz",
+   "start": 12.776,
+   "end": 12.896
+  },
+  {
+   "word": "coûte",
+   "start": 12.923,
+   "end": 13.136
+  },
+  {
+   "word": "quarante-sept",
+   "start": 13.184,
+   "end": 13.816
+  },
+  {
+   "word": "centimes",
+   "start": 13.856,
+   "end": 14.496
+  },
+  {
+   "word": "touche",
+   "start": 14.641,
+   "end": 14.736
+  },
+  {
+   "word": "le",
+   "start": 14.789,
+   "end": 14.896
+  },
+  {
+   "word": "panier",
+   "start": 14.936,
+   "end": 15.216
+  },
+  {
+   "word": "orange",
+   "start": 15.262,
+   "end": 15.616
+  },
+  {
+   "word": "et",
+   "start": 15.803,
+   "end": 16.176
+  },
+  {
+   "word": "garde",
+   "start": 16.236,
+   "end": 16.496
+  },
+  {
+   "word": "cette",
+   "start": 16.523,
+   "end": 16.656
+  },
+  {
+   "word": "vidéo",
+   "start": 16.723,
+   "end": 17.056
+  },
+  {
+   "word": "pour",
+   "start": 17.088,
+   "end": 17.216
+  },
+  {
+   "word": "tes",
+   "start": 17.256,
+   "end": 17.376
+  },
+  {
+   "word": "cadeaux",
+   "start": 17.424,
+   "end": 17.696
+  }
+ ],
+ "durationSec": 17.946,
+ "model": "eleven_v3"
+}

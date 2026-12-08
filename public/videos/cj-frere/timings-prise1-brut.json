@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.145,
+   "end": 0.16
+  },
+  {
+   "word": "frère",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "word": "vit",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "word": "à",
+   "start": 0.76,
+   "end": 0.8
+  },
+  {
+   "word": "la",
+   "start": 0.827,
+   "end": 0.88
+  },
+  {
+   "word": "salle",
+   "start": 0.933,
+   "end": 1.2
+  },
+  {
+   "word": "et",
+   "start": 1.333,
+   "end": 1.6
+  },
+  {
+   "word": "t'as",
+   "start": 1.64,
+   "end": 1.84
+  },
+  {
+   "word": "toujours",
+   "start": 1.876,
+   "end": 2.16
+  },
+  {
+   "word": "pas",
+   "start": 2.18,
+   "end": 2.24
+  },
+  {
+   "word": "son",
+   "start": 2.28,
+   "end": 2.4
+  },
+  {
+   "word": "cadeau",
+   "start": 2.448,
+   "end": 2.72
+  },
+  {
+   "word": "Je",
+   "start": 3.013,
+   "end": 3.44
+  },
+  {
+   "word": "l'ai",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "word": "trouvé",
+   "start": 3.646,
+   "end": 4.48
+  },
+  {
+   "word": "la",
+   "start": 4.627,
+   "end": 4.64
+  },
+  {
+   "word": "créatine",
+   "start": 4.72,
+   "end": 5.28
+  },
+  {
+   "word": "OstroVit",
+   "start": 5.38,
+   "end": 6.32
+  },
+  {
+   "word": "trois",
+   "start": 6.347,
+   "end": 6.48
+  },
+  {
+   "word": "cents",
+   "start": 6.52,
+   "end": 6.72
+  },
+  {
+   "word": "grammes",
+   "start": 6.773,
+   "end": 7.2
+  },
+  {
+   "word": "goût",
+   "start": 7.227,
+   "end": 7.36
+  },
+  {
+   "word": "citron",
+   "start": 7.42,
+   "end": 8.24
+  },
+  {
+   "word": "trois",
+   "start": 8.436,
+   "end": 8.48
+  },
+  {
+   "word": "grammes",
+   "start": 8.533,
+   "end": 8.88
+  },
+  {
+   "word": "de",
+   "start": 8.907,
+   "end": 8.96
+  },
+  {
+   "word": "créatine",
+   "start": 9,
+   "end": 9.36
+  },
+  {
+   "word": "par",
+   "start": 9.42,
+   "end": 9.6
+  },
+  {
+   "word": "jour",
+   "start": 9.648,
+   "end": 9.84
+  },
+  {
+   "word": "augmentent",
+   "start": 9.9,
+   "end": 10.4
+  },
+  {
+   "word": "la",
+   "start": 10.427,
+   "end": 10.48
+  },
+  {
+   "word": "performance",
+   "start": 10.533,
+   "end": 11.12
+  },
+  {
+   "word": "physique",
+   "start": 11.156,
+   "end": 11.44
+  },
+  {
+   "word": "lors",
+   "start": 11.472,
+   "end": 11.6
+  },
+  {
+   "word": "d'exercices",
+   "start": 11.64,
+   "end": 12.24
+  },
+  {
+   "word": "courts",
+   "start": 12.286,
+   "end": 12.8
+  },
+  {
+   "word": "intenses",
+   "start": 12.86,
+   "end": 13.52
+  },
+  {
+   "word": "et",
+   "start": 13.547,
+   "end": 13.6
+  },
+  {
+   "word": "répétés",
+   "start": 13.653,
+   "end": 14.8
+  },
+  {
+   "word": "cent",
+   "start": 14.934,
+   "end": 14.96
+  },
+  {
+   "word": "doses",
+   "start": 15.04,
+   "end": 15.68
+  },
+  {
+   "word": "à",
+   "start": 15.76,
+   "end": 15.84
+  },
+  {
+   "word": "même",
+   "start": 15.888,
+   "end": 16.08
+  },
+  {
+   "word": "pas",
+   "start": 16.14,
+   "end": 16.32
+  },
+  {
+   "word": "cinq",
+   "start": 16.44,
+   "end": 16.64
+  },
+  {
+   "word": "centimes",
+   "start": 16.704,
+   "end": 17.12
+  },
+  {
+   "word": "la",
+   "start": 17.147,
+   "end": 17.2
+  },
+  {
+   "word": "dose",
+   "start": 17.264,
+   "end": 17.92
+  },
+  {
+   "word": "touche",
+   "start": 18.065,
+   "end": 18.24
+  },
+  {
+   "word": "le",
+   "start": 18.267,
+   "end": 18.32
+  },
+  {
+   "word": "panier",
+   "start": 18.36,
+   "end": 18.64
+  },
+  {
+   "word": "orange",
+   "start": 18.686,
+   "end": 19.28
+  },
+  {
+   "word": "et",
+   "start": 19.333,
+   "end": 19.44
+  },
+  {
+   "word": "garde",
+   "start": 19.5,
+   "end": 19.76
+  },
+  {
+   "word": "cette",
+   "start": 19.787,
+   "end": 19.92
+  },
+  {
+   "word": "vidéo",
+   "start": 19.973,
+   "end": 20.24
+  },
+  {
+   "word": "pour",
+   "start": 20.288,
+   "end": 20.48
+  },
+  {
+   "word": "tes",
+   "start": 20.52,
+   "end": 20.64
+  },
+  {
+   "word": "cadeaux",
+   "start": 20.672,
+   "end": 20.88
+  }
+ ],
+ "durationSec": 21.238,
+ "model": "eleven_v3"
+}

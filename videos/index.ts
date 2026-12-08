@@ -385,6 +385,23 @@ import {config as l16_tn_rasoir} from './tn-rasoir/config';
 import {config as l16_tn_daron} from './tn-daron/config';
 import {config as l16_tn_mec} from './tn-mec/config';
 
+import {config as l17_cj_rep} from './cj-rep/config';
+import {config as l17_cj_cher} from './cj-cher/config';
+import {config as l17_cj_ouatte} from './cj-ouatte/config';
+import {config as l17_cj_cadeau} from './cj-cadeau/config';
+import {config as l17_cj_gouts} from './cj-gouts/config';
+import {config as l17_cj_moyenne} from './cj-moyenne/config';
+import {config as l17_cj_frere} from './cj-frere/config';
+import {config as l17_sj_resine} from './sj-resine/config';
+import {config as l17_sj_sac} from './sj-sac/config';
+import {config as l17_sj_ouatte} from './sj-ouatte/config';
+import {config as l17_sj_pote} from './sj-pote/config';
+import {config as l17_sj_frere} from './sj-frere/config';
+import {config as l17_sj_secret} from './sj-secret/config';
+import {config as l17_fm_mou} from './fm-mou/config';
+import {config as l17_fm_paquets} from './fm-paquets/config';
+import {config as l17_fm_defi} from './fm-defi/config';
+
 export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAutobronzant, creatineBraquage, zapSnus, vitaveaPromo, novomaDonne, novomaSquat, zapCreve, lashileFleurs, lashileBaddies, medicubePointsNoirs, medicubePromo, karacareCasquette, karacareFilles, nucleverFace, nucleverSommeil,
   v_creatine_coach, v_creatine_kebab, v_creatine_serie, v_zap_poubelle, v_zap_cardio, v_zap_poche, v_vitavea_fantome, v_vitavea_dubai, v_vitavea_uv, v_novoma_genoux, v_novoma_28000, v_novoma_3en1, v_lashile_casse, v_lashile_meuf, v_lashile_bonbons, v_medicube_ton_nez, v_medicube_coreenne, v_medicube_miroir, v_karacare_salaire, v_karacare_paille, v_karacare_elu, v_nuclever_oreiller, v_nuclever_stress, v_nuclever_55000,
   v_windboss_resine, v_windboss_centimes, v_topdon_voyant, v_topdon_coupons, v_granions_shaker, v_granions_athletes, v_granions_shampoing, v_granions_80cts, v_meelito_prix, v_meelito_rein,
@@ -406,4 +423,5 @@ export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAu
   l14_lh_meuf, l14_lh_bonbon, l14_lh_soeur, l14_lh_budget, l14_lh_mere, l14_va_ouatte, l14_va_ski, l14_va_secret, l14_va_meuf, l14_va_teint, l14_ox_ouatte, l14_ox_cadeau, l14_ox_gouts, l14_ox_pov, l14_ox_secret, l14_gr_meuf, l14_gr_reveillon, l14_gr_soeur, l14_gl_prix, l14_gl_shaker,
   l15_co_mere, l15_co_ouatte, l15_co_salle, l15_co_pov, l15_co_secret,
   l16_zn_barre, l16_zn_portemonnaie,
-  l16_zn_mec, l16_zn_budget, l16_zn_expresso, l16_cr_carton, l16_cr_winter, l16_cr_ouatte, l16_cr_froid, l16_cr_mec, l16_gh_brosse, l16_gh_pote, l16_gh_n1, l16_gh_premium, l16_gh_secret, l16_ab_cul, l16_ab_uv, l16_ab_budget, l16_ab_ouatte, l16_ab_photos, l16_tn_irrite, l16_tn_naufrage, l16_tn_rasoir, l16_tn_daron, l16_tn_mec];
+  l16_zn_mec, l16_zn_budget, l16_zn_expresso, l16_cr_carton, l16_cr_winter, l16_cr_ouatte, l16_cr_froid, l16_cr_mec, l16_gh_brosse, l16_gh_pote, l16_gh_n1, l16_gh_premium, l16_gh_secret, l16_ab_cul, l16_ab_uv, l16_ab_budget, l16_ab_ouatte, l16_ab_photos, l16_tn_irrite, l16_tn_naufrage, l16_tn_rasoir, l16_tn_daron, l16_tn_mec,
+  l17_cj_rep, l17_cj_cher, l17_cj_ouatte, l17_cj_cadeau, l17_cj_gouts, l17_cj_moyenne, l17_cj_frere, l17_sj_resine, l17_sj_sac, l17_sj_ouatte, l17_sj_pote, l17_sj_frere, l17_sj_secret, l17_fm_mou, l17_fm_paquets, l17_fm_defi];

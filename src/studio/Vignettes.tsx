@@ -12,7 +12,7 @@ import {bounce} from './Fx';
  * se range en bas à droite (il reste visible dès l'image 0), puis reprend l'écran au plan suivant (« prends ça »).
  * Tout bouge en permanence (bruit, progressions) mais rien ne boucle.
  */
-export type VignetteKind = 'stubble' | 'irritation' | 'razor' | 'tired' | 'coffee' | 'pale' | 'hairbrush' | 'oats' | 'wallet';
+export type VignetteKind = 'stubble' | 'irritation' | 'razor' | 'tired' | 'coffee' | 'pale' | 'hairbrush' | 'oats' | 'wallet' | 'rep' | 'gum' | 'goo';
 
 const OUT = BRAND.colors.bg;
 const RED = '#FF3B30';
@@ -126,7 +126,7 @@ const Stubble: React.FC<V> = ({f, a}) => {
         const o = clamp01((f - a - 16 - i * 5) / 6);
         return <path key={i} d={`M ${370 + i * 18} ${250 + i * 24} l 30 -12`} stroke={RED} strokeWidth={8} strokeLinecap="round" opacity={o} />;
       })}
-      <Bubble f={f} a={a + 20} x={470} y={110} text="?!" />
+      <Bubble f={f} a={a + 20} x={430} y={140} text="?!" />
     </g>
   );
 };
@@ -177,7 +177,7 @@ const Razor: React.FC<V> = ({f, a}) => {
         <rect x={-14} y={-210} width={28} height={180} rx={12} fill="#3D7BFF" stroke={OUT} strokeWidth={8} />
         <path d="M -4 -190 L -4 -60" stroke={rgba('#FFFFFF', 0.5)} strokeWidth={6} strokeLinecap="round" />
       </g>
-      <Bubble f={f} a={a + 16} x={470} y={130} text="AÏE" />
+      <Bubble f={f} a={a + 16} x={400} y={150} text="AÏE" />
     </g>
   );
 };
@@ -307,7 +307,7 @@ const Oats: React.FC<V> = ({f, a}) => (
       if (q <= 0) return null;
       return <circle key={i} cx={180 + i * 45 + 30 * q * (rand(i) - 0.5)} cy={290 - 120 * q - rand(i) * 40} r={20 + 30 * q} fill={rgba('#E2C48A', 0.5 * (1 - q))} />;
     })}
-    <Bubble f={f} a={a + 18} x={470} y={110} text="BEURK" />
+    <Bubble f={f} a={a + 18} x={165} y={200} text="BEURK" />
   </g>
 );
 
@@ -335,6 +335,97 @@ const Wallet: React.FC<V> = ({f, a}) => {
   );
 };
 
+/** Tu lâches à la 8e rep : la barre monte de moins en moins haut puis retombe, jauge qui se vide, sueur, « 8E REP ». */
+const Rep: React.FC<V> = ({f, a, accent}) => {
+  const d = f - a;
+  const drop = prog(f, a + 26, 8);
+  const amp = 70 * Math.exp(-d / 22);
+  const lift = drop > 0 ? -amp * (1 - drop) : -Math.abs(Math.sin(d * 0.32)) * amp;
+  const barY = 120 + lift + drop * 150;
+  const lvl = 0.9 - 0.82 * prog(f, a, 30);
+  return (
+    <g>
+      <g transform="translate(110 150)"><Head f={f} a={a} eyes={drop > 0.3 ? 'shock' : 'annoyed'} mouth="grimace" sweat={1} /></g>
+      {/* barre + disques */}
+      <g transform={`translate(0 ${barY}) rotate(${drop * 9} 300 0)`}>
+        <rect x={40} y={-9} width={520} height={18} rx={9} fill="#C9CED8" stroke={OUT} strokeWidth={6} />
+        {[60, 100, 460, 500].map((x, i) => <rect key={i} x={x} y={i % 3 ? -50 : -70} width={40} height={i % 3 ? 100 : 140} rx={10} fill={i % 3 ? mix(accent, OUT, 0.2) : '#2B2F3A'} stroke={OUT} strokeWidth={7} />)}
+      </g>
+      {/* jauge */}
+      <g transform="translate(500 210)">
+        <rect x={0} y={0} width={60} height={250} rx={14} fill="#1C1F27" stroke="#FFFFFF" strokeWidth={7} />
+        <rect x={9} y={9 + 232 * (1 - lvl)} width={42} height={232 * lvl} rx={8} fill={lvl < 0.25 ? RED : accent} />
+      </g>
+      <Bubble f={f} a={a + 22} x={205} y={170} text="8E REP" />
+    </g>
+  );
+};
+
+/** Chewing-gum mou : la boule rose s'affaisse et coule, le chrono file (« 2 MIN »), bulle « MOU ». */
+const Gum: React.FC<V> = ({f, a}) => {
+  const q = prog(f, a + 2, 34);
+  const wob = 6 * noise2D('gum', (f - a) * 0.08, 0);
+  const pink = '#FF8FC7';
+  const hand = -90 + 300 * prog(f, a, 40);
+  return (
+    <g>
+      {/* boule de chewing-gum qui s'affaisse */}
+      <g transform={`translate(250 ${330 + 60 * q})`}>
+        <ellipse cx={0} cy={0} rx={130 + 70 * q + wob} ry={110 - 60 * q} fill={pink} stroke={OUT} strokeWidth={10} />
+        <path d="M -60 -50 Q -20 -80 30 -62" stroke={rgba('#FFFFFF', 0.6)} strokeWidth={12} fill="none" strokeLinecap="round" opacity={1 - q} />
+        {/* coulures */}
+        {[-80, 10, 90].map((x, i) => {
+          const len = 120 * prog(f, a + 12 + i * 4, 24);
+          return len > 2 ? <path key={i} d={`M ${x - 14} ${40 - 50 * q} L ${x - 14} ${40 - 50 * q + len} Q ${x} ${60 - 50 * q + len} ${x + 14} ${40 - 50 * q + len} L ${x + 14} ${40 - 50 * q} Z`}
+            fill={pink} stroke={OUT} strokeWidth={7} strokeLinejoin="round" /> : null;
+        })}
+        {/* yeux tristes de la boule */}
+        {[-40, 40].map((x) => <g key={x}><circle cx={x} cy={-10 + 20 * q} r={16} fill="#FFFFFF" stroke={OUT} strokeWidth={5} /><circle cx={x} cy={-4 + 20 * q} r={7} fill={OUT} /></g>)}
+        <path d={`M -26 ${40 + 10 * q} Q 0 ${24 + 10 * q} 26 ${40 + 10 * q}`} stroke={OUT} strokeWidth={7} fill="none" strokeLinecap="round" />
+      </g>
+      {/* chrono */}
+      <g transform="translate(470 210)">
+        <circle r={78} fill="#FFFFFF" stroke={OUT} strokeWidth={9} />
+        <rect x={-14} y={-104} width={28} height={24} rx={6} fill={OUT} />
+        <path d={`M 0 0 L ${58 * Math.cos((hand * Math.PI) / 180)} ${58 * Math.sin((hand * Math.PI) / 180)}`} stroke={RED} strokeWidth={9} strokeLinecap="round" />
+        <circle r={10} fill={OUT} />
+        <text x={0} y={128} textAnchor="middle" fontFamily="Anton, Impact, sans-serif" fontSize={54} fill="#FFFFFF" stroke={OUT} strokeWidth={6} paintOrder="stroke">2 MIN</text>
+      </g>
+      <Bubble f={f} a={a + 20} x={130} y={120} text="MOU" />
+    </g>
+  );
+};
+
+/** Résine collante : pot de résine noire, la cuillère remonte un fil qui colle et s'étire, « BEURK ». */
+const Goo: React.FC<V> = ({f, a}) => {
+  const q = prog(f, a + 2, 30);
+  const spoonY = 330 - 220 * q;
+  const tar = '#1E1410';
+  return (
+    <g>
+      {/* pot */}
+      <path d="M 150 360 L 150 540 Q 150 570 180 570 L 420 570 Q 450 570 450 540 L 450 360 Z" fill={rgba('#DDEAF2', 0.85)} stroke={OUT} strokeWidth={10} strokeLinejoin="round" />
+      <path d="M 160 420 L 440 420 L 440 540 Q 440 560 420 560 L 180 560 Q 160 560 160 540 Z" fill={tar} />
+      <rect x={136} y={330} width={328} height={40} rx={12} fill="#B9C4CE" stroke={OUT} strokeWidth={9} />
+      {/* fil de résine qui s'étire entre le pot et la cuillère */}
+      <path d={`M 290 420 Q ${300 + 14 * noise2D('goo', f * 0.05, 0)} ${(420 + spoonY) / 2} 300 ${spoonY + 30} L 316 ${spoonY + 30} Q ${314 + 10 * noise2D('goo2', f * 0.05, 0)} ${(420 + spoonY) / 2} 322 420 Z`} fill={tar} />
+      {/* cuillère */}
+      <g transform={`translate(310 ${spoonY}) rotate(${-10 + 4 * noise2D('sp', f * 0.05, 1)})`}>
+        <ellipse cx={0} cy={20} rx={46} ry={30} fill="#D9DCE3" stroke={OUT} strokeWidth={8} />
+        <ellipse cx={0} cy={22} rx={34} ry={20} fill={tar} />
+        <rect x={-11} y={-230} width={22} height={226} rx={11} fill="#D9DCE3" stroke={OUT} strokeWidth={7} />
+      </g>
+      {/* gouttes qui retombent */}
+      {[0, 1].map((i) => {
+        const d = f - a - 20 - i * 9;
+        if (d < 0) return null;
+        return <ellipse key={i} cx={290 + i * 26} cy={spoonY + 60 + d * 6} rx={10} ry={16} fill={tar} opacity={clamp01(1 - d / 26)} />;
+      })}
+      <Bubble f={f} a={a + 18} x={165} y={200} text="BEURK" />
+    </g>
+  );
+};
+
 /** Petite bulle de BD avec un mot (« ?! », « AÏE »…), entrée en rebond. */
 const Bubble: React.FC<{f: number; a: number; x: number; y: number; text: string}> = ({f, a, x, y, text}) => {
   const s = bounce(f, a);
@@ -349,7 +440,7 @@ const Bubble: React.FC<{f: number; a: number; x: number; y: number; text: string
 };
 
 const DRAW: Record<VignetteKind, React.FC<V>> = {
-  stubble: Stubble, irritation: Irritation, razor: Razor, tired: Tired, coffee: Coffee, pale: Pale, hairbrush: Hairbrush, oats: Oats, wallet: Wallet,
+  stubble: Stubble, irritation: Irritation, razor: Razor, tired: Tired, coffee: Coffee, pale: Pale, hairbrush: Hairbrush, oats: Oats, wallet: Wallet, rep: Rep, gum: Gum, goo: Goo,
 };
 
 /**

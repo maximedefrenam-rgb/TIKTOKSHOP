@@ -1,0 +1,221 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.15,
+   "end": 1.04
+  },
+  {
+   "word": "quarante-sept",
+   "start": 1.072,
+   "end": 1.52
+  },
+  {
+   "word": "centimes",
+   "start": 1.6,
+   "end": 2
+  },
+  {
+   "word": "la",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "dose",
+   "start": 2.144,
+   "end": 2.4
+  },
+  {
+   "word": "de",
+   "start": 2.427,
+   "end": 2.48
+  },
+  {
+   "word": "crème",
+   "start": 2.533,
+   "end": 2.72
+  },
+  {
+   "word": "de",
+   "start": 2.747,
+   "end": 2.8
+  },
+  {
+   "word": "riz",
+   "start": 2.84,
+   "end": 3.04
+  },
+  {
+   "word": "deux",
+   "start": 3.829,
+   "end": 3.84
+  },
+  {
+   "word": "kilos",
+   "start": 3.92,
+   "end": 4.32
+  },
+  {
+   "word": "tu",
+   "start": 4.48,
+   "end": 4.8
+  },
+  {
+   "word": "divises",
+   "start": 4.84,
+   "end": 5.2
+  },
+  {
+   "word": "par",
+   "start": 5.22,
+   "end": 5.28
+  },
+  {
+   "word": "soixante-six",
+   "start": 5.36,
+   "end": 5.92
+  },
+  {
+   "word": "doses",
+   "start": 5.973,
+   "end": 6.64
+  },
+  {
+   "word": "et",
+   "start": 6.667,
+   "end": 6.72
+  },
+  {
+   "word": "voilà",
+   "start": 6.747,
+   "end": 7.44
+  },
+  {
+   "word": "saveur",
+   "start": 7.697,
+   "end": 7.841
+  },
+  {
+   "word": "biscuit",
+   "start": 7.905,
+   "end": 8.641
+  },
+  {
+   "word": "zéro",
+   "start": 8.721,
+   "end": 8.961
+  },
+  {
+   "word": "gramme",
+   "start": 9.009,
+   "end": 9.281
+  },
+  {
+   "word": "de",
+   "start": 9.308,
+   "end": 9.361
+  },
+  {
+   "word": "sucres",
+   "start": 9.441,
+   "end": 10.081
+  },
+  {
+   "word": "et",
+   "start": 10.268,
+   "end": 10.289
+  },
+  {
+   "word": "le",
+   "start": 10.3,
+   "end": 10.321
+  },
+  {
+   "word": "prix",
+   "start": 10.369,
+   "end": 10.561
+  },
+  {
+   "word": "est",
+   "start": 10.601,
+   "end": 10.721
+  },
+  {
+   "word": "barré",
+   "start": 10.769,
+   "end": 11.441
+  },
+  {
+   "word": "moins",
+   "start": 11.494,
+   "end": 11.761
+  },
+  {
+   "word": "douze",
+   "start": 11.801,
+   "end": 12.001
+  },
+  {
+   "word": "pour",
+   "start": 12.049,
+   "end": 12.241
+  },
+  {
+   "word": "cent",
+   "start": 12.273,
+   "end": 12.961
+  },
+  {
+   "word": "touche",
+   "start": 13.097,
+   "end": 13.201
+  },
+  {
+   "word": "le",
+   "start": 13.228,
+   "end": 13.281
+  },
+  {
+   "word": "panier",
+   "start": 13.341,
+   "end": 13.601
+  },
+  {
+   "word": "orange",
+   "start": 13.67,
+   "end": 14.081
+  },
+  {
+   "word": "pour",
+   "start": 14.113,
+   "end": 14.241
+  },
+  {
+   "word": "voir",
+   "start": 14.273,
+   "end": 14.401
+  },
+  {
+   "word": "le",
+   "start": 14.454,
+   "end": 14.561
+  },
+  {
+   "word": "prix",
+   "start": 14.593,
+   "end": 14.721
+  },
+  {
+   "word": "du",
+   "start": 14.748,
+   "end": 14.801
+  },
+  {
+   "word": "moment",
+   "start": 14.847,
+   "end": 15.121
+  }
+ ],
+ "durationSec": 15.229,
+ "model": "eleven_v3"
+}

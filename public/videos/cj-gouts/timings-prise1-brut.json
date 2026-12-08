@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Citron",
+   "start": 0.136,
+   "end": 0.64
+  },
+  {
+   "word": "mangue",
+   "start": 0.704,
+   "end": 1.12
+  },
+  {
+   "word": "melon",
+   "start": 1.18,
+   "end": 1.68
+  },
+  {
+   "word": "pomme",
+   "start": 1.72,
+   "end": 1.92
+  },
+  {
+   "word": "verte",
+   "start": 1.973,
+   "end": 2.24
+  },
+  {
+   "word": "ou",
+   "start": 2.267,
+   "end": 2.32
+  },
+  {
+   "word": "naturel",
+   "start": 2.389,
+   "end": 3.12
+  },
+  {
+   "word": "tu",
+   "start": 3.173,
+   "end": 3.28
+  },
+  {
+   "word": "prends",
+   "start": 3.307,
+   "end": 3.52
+  },
+  {
+   "word": "lequel",
+   "start": 3.547,
+   "end": 3.84
+  },
+  {
+   "word": "la",
+   "start": 4.627,
+   "end": 4.64
+  },
+  {
+   "word": "créatine",
+   "start": 4.7,
+   "end": 5.2
+  },
+  {
+   "word": "OstroVit",
+   "start": 5.28,
+   "end": 6.16
+  },
+  {
+   "word": "cinq",
+   "start": 6.2,
+   "end": 6.32
+  },
+  {
+   "word": "goûts",
+   "start": 6.373,
+   "end": 6.6
+  },
+  {
+   "word": "au",
+   "start": 6.613,
+   "end": 6.64
+  },
+  {
+   "word": "choix",
+   "start": 6.693,
+   "end": 7.36
+  },
+  {
+   "word": "trois",
+   "start": 7.556,
+   "end": 7.6
+  },
+  {
+   "word": "grammes",
+   "start": 7.653,
+   "end": 8
+  },
+  {
+   "word": "de",
+   "start": 8.027,
+   "end": 8.08
+  },
+  {
+   "word": "créatine",
+   "start": 8.14,
+   "end": 8.64
+  },
+  {
+   "word": "par",
+   "start": 8.68,
+   "end": 8.8
+  },
+  {
+   "word": "jour",
+   "start": 8.864,
+   "end": 9.12
+  },
+  {
+   "word": "augmentent",
+   "start": 9.19,
+   "end": 9.76
+  },
+  {
+   "word": "la",
+   "start": 9.787,
+   "end": 9.84
+  },
+  {
+   "word": "performance",
+   "start": 9.893,
+   "end": 10.48
+  },
+  {
+   "word": "physique",
+   "start": 10.524,
+   "end": 10.88
+  },
+  {
+   "word": "lors",
+   "start": 10.912,
+   "end": 11.04
+  },
+  {
+   "word": "d'exercices",
+   "start": 11.08,
+   "end": 11.68
+  },
+  {
+   "word": "courts",
+   "start": 11.726,
+   "end": 12.32
+  },
+  {
+   "word": "intenses",
+   "start": 12.38,
+   "end": 12.88
+  },
+  {
+   "word": "et",
+   "start": 12.96,
+   "end": 13.12
+  },
+  {
+   "word": "répétés",
+   "start": 13.173,
+   "end": 14.32
+  },
+  {
+   "word": "cent",
+   "start": 14.518,
+   "end": 14.646
+  },
+  {
+   "word": "doses",
+   "start": 14.726,
+   "end": 15.446
+  },
+  {
+   "word": "et",
+   "start": 15.473,
+   "end": 15.526
+  },
+  {
+   "word": "regarde",
+   "start": 15.566,
+   "end": 15.846
+  },
+  {
+   "word": "le",
+   "start": 15.873,
+   "end": 15.926
+  },
+  {
+   "word": "prix",
+   "start": 15.958,
+   "end": 16.086
+  },
+  {
+   "word": "de",
+   "start": 16.113,
+   "end": 16.166
+  },
+  {
+   "word": "la",
+   "start": 16.193,
+   "end": 16.246
+  },
+  {
+   "word": "dose",
+   "start": 16.31,
+   "end": 17.046
+  },
+  {
+   "word": "dis-moi",
+   "start": 17.271,
+   "end": 17.446
+  },
+  {
+   "word": "ton",
+   "start": 17.486,
+   "end": 17.606
+  },
+  {
+   "word": "goût",
+   "start": 17.659,
+   "end": 17.846
+  },
+  {
+   "word": "en",
+   "start": 17.873,
+   "end": 17.926
+  },
+  {
+   "word": "commentaire",
+   "start": 17.973,
+   "end": 18.806
+  },
+  {
+   "word": "et",
+   "start": 18.833,
+   "end": 18.886
+  },
+  {
+   "word": "touche",
+   "start": 18.946,
+   "end": 19.206
+  },
+  {
+   "word": "le",
+   "start": 19.233,
+   "end": 19.286
+  },
+  {
+   "word": "panier",
+   "start": 19.326,
+   "end": 19.526
+  },
+  {
+   "word": "orange",
+   "start": 19.595,
+   "end": 20.006
+  }
+ ],
+ "durationSec": 20.114,
+ "model": "eleven_v3"
+}

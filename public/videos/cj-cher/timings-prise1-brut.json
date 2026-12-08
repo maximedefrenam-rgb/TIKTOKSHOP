@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.56
+  },
+  {
+   "word": "tu",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "payes",
+   "start": 0.68,
+   "end": 0.88
+  },
+  {
+   "word": "encore",
+   "start": 0.914,
+   "end": 1.12
+  },
+  {
+   "word": "ta",
+   "start": 1.147,
+   "end": 1.2
+  },
+  {
+   "word": "créatine",
+   "start": 1.26,
+   "end": 1.76
+  },
+  {
+   "word": "plus",
+   "start": 1.792,
+   "end": 1.92
+  },
+  {
+   "word": "de",
+   "start": 1.947,
+   "end": 2
+  },
+  {
+   "word": "vingt",
+   "start": 2.12,
+   "end": 2.32
+  },
+  {
+   "word": "centimes",
+   "start": 2.4,
+   "end": 2.8
+  },
+  {
+   "word": "la",
+   "start": 2.853,
+   "end": 2.96
+  },
+  {
+   "word": "dose",
+   "start": 3.024,
+   "end": 3.28
+  },
+  {
+   "word": "Ton",
+   "start": 3.76,
+   "end": 4
+  },
+  {
+   "word": "porte-monnaie",
+   "start": 4.027,
+   "end": 4.4
+  },
+  {
+   "word": "pleure",
+   "start": 4.44,
+   "end": 4.72
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.863,
+   "end": 5.76
+  },
+  {
+   "word": "cinq",
+   "start": 5.84,
+   "end": 6
+  },
+  {
+   "word": "centimes",
+   "start": 6.08,
+   "end": 6.48
+  },
+  {
+   "word": "la",
+   "start": 6.507,
+   "end": 6.56
+  },
+  {
+   "word": "dose",
+   "start": 6.624,
+   "end": 7.12
+  },
+  {
+   "word": "et",
+   "start": 7.147,
+   "end": 7.2
+  },
+  {
+   "word": "la",
+   "start": 7.227,
+   "end": 7.28
+  },
+  {
+   "word": "moyenne",
+   "start": 7.32,
+   "end": 7.6
+  },
+  {
+   "word": "est",
+   "start": 7.64,
+   "end": 7.76
+  },
+  {
+   "word": "à",
+   "start": 7.8,
+   "end": 7.84
+  },
+  {
+   "word": "vingt-trois",
+   "start": 7.92,
+   "end": 8.48
+  },
+  {
+   "word": "trois",
+   "start": 8.593,
+   "end": 8.726
+  },
+  {
+   "word": "grammes",
+   "start": 8.779,
+   "end": 9.099
+  },
+  {
+   "word": "de",
+   "start": 9.126,
+   "end": 9.17
+  },
+  {
+   "word": "créatine",
+   "start": 9.188,
+   "end": 9.606
+  },
+  {
+   "word": "par",
+   "start": 9.666,
+   "end": 9.846
+  },
+  {
+   "word": "jour",
+   "start": 9.958,
+   "end": 10.406
+  },
+  {
+   "word": "augmentent",
+   "start": 10.456,
+   "end": 10.886
+  },
+  {
+   "word": "la",
+   "start": 10.913,
+   "end": 10.966
+  },
+  {
+   "word": "performance",
+   "start": 11.013,
+   "end": 11.526
+  },
+  {
+   "word": "physique",
+   "start": 11.57,
+   "end": 11.926
+  },
+  {
+   "word": "lors",
+   "start": 11.958,
+   "end": 12.086
+  },
+  {
+   "word": "d'exercices",
+   "start": 12.126,
+   "end": 12.646
+  },
+  {
+   "word": "courts",
+   "start": 12.692,
+   "end": 13.366
+  },
+  {
+   "word": "intenses",
+   "start": 13.426,
+   "end": 13.926
+  },
+  {
+   "word": "et",
+   "start": 13.979,
+   "end": 14.086
+  },
+  {
+   "word": "répétés",
+   "start": 14.139,
+   "end": 15.205
+  },
+  {
+   "word": "trois",
+   "start": 15.254,
+   "end": 15.454
+  },
+  {
+   "word": "cents",
+   "start": 15.481,
+   "end": 15.614
+  },
+  {
+   "word": "grammes",
+   "start": 15.667,
+   "end": 16.334
+  },
+  {
+   "word": "cent",
+   "start": 16.366,
+   "end": 16.494
+  },
+  {
+   "word": "doses",
+   "start": 16.561,
+   "end": 16.974
+  },
+  {
+   "word": "ultra",
+   "start": 17.067,
+   "end": 17.534
+  },
+  {
+   "word": "micronisée",
+   "start": 17.591,
+   "end": 18.574
+  },
+  {
+   "word": "touche",
+   "start": 18.719,
+   "end": 18.894
+  },
+  {
+   "word": "le",
+   "start": 18.921,
+   "end": 18.974
+  },
+  {
+   "word": "panier",
+   "start": 19.014,
+   "end": 19.294
+  },
+  {
+   "word": "orange",
+   "start": 19.34,
+   "end": 19.614
+  },
+  {
+   "word": "pour",
+   "start": 19.646,
+   "end": 19.774
+  },
+  {
+   "word": "voir",
+   "start": 19.822,
+   "end": 20.014
+  },
+  {
+   "word": "le",
+   "start": 20.041,
+   "end": 20.094
+  },
+  {
+   "word": "prix",
+   "start": 20.142,
+   "end": 20.334
+  },
+  {
+   "word": "du",
+   "start": 20.361,
+   "end": 20.414
+  },
+  {
+   "word": "moment",
+   "start": 20.46,
+   "end": 20.734
+  }
+ ],
+ "durationSec": 20.846,
+ "model": "eleven_v3"
+}

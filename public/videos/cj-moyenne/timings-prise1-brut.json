@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Ta",
+   "start": 0.142,
+   "end": 0.16
+  },
+  {
+   "word": "créatine",
+   "start": 0.22,
+   "end": 1.12
+  },
+  {
+   "word": "tu",
+   "start": 1.147,
+   "end": 1.2
+  },
+  {
+   "word": "la",
+   "start": 1.253,
+   "end": 1.36
+  },
+  {
+   "word": "payes",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "word": "combien",
+   "start": 1.648,
+   "end": 2
+  },
+  {
+   "word": "la",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "dose",
+   "start": 2.144,
+   "end": 2.4
+  },
+  {
+   "word": "La",
+   "start": 2.72,
+   "end": 3.2
+  },
+  {
+   "word": "moyenne",
+   "start": 3.24,
+   "end": 3.84
+  },
+  {
+   "word": "c'est",
+   "start": 3.92,
+   "end": 4.16
+  },
+  {
+   "word": "vingt-trois",
+   "start": 4.24,
+   "end": 5
+  },
+  {
+   "word": "centimes",
+   "start": 5.04,
+   "end": 6.08
+  },
+  {
+   "word": "OstroVit",
+   "start": 6.352,
+   "end": 7.2
+  },
+  {
+   "word": "c'est",
+   "start": 7.28,
+   "end": 7.6
+  },
+  {
+   "word": "cinq",
+   "start": 7.68,
+   "end": 7.92
+  },
+  {
+   "word": "centimes",
+   "start": 8,
+   "end": 8.88
+  },
+  {
+   "word": "quatre",
+   "start": 8.914,
+   "end": 9.12
+  },
+  {
+   "word": "fois",
+   "start": 9.184,
+   "end": 9.44
+  },
+  {
+   "word": "et",
+   "start": 9.467,
+   "end": 9.52
+  },
+  {
+   "word": "demie",
+   "start": 9.56,
+   "end": 9.76
+  },
+  {
+   "word": "moins",
+   "start": 9.787,
+   "end": 9.92
+  },
+  {
+   "word": "cher",
+   "start": 10,
+   "end": 10.8
+  },
+  {
+   "word": "trois",
+   "start": 11,
+   "end": 11.04
+  },
+  {
+   "word": "cents",
+   "start": 11.08,
+   "end": 11.28
+  },
+  {
+   "word": "grammes",
+   "start": 11.333,
+   "end": 11.76
+  },
+  {
+   "word": "ultra",
+   "start": 11.867,
+   "end": 12.4
+  },
+  {
+   "word": "micronisée",
+   "start": 12.457,
+   "end": 13.36
+  },
+  {
+   "word": "deux",
+   "start": 13.392,
+   "end": 13.52
+  },
+  {
+   "word": "cents",
+   "start": 13.547,
+   "end": 13.68
+  },
+  {
+   "word": "mesh",
+   "start": 13.76,
+   "end": 14.56
+  },
+  {
+   "word": "trois",
+   "start": 14.738,
+   "end": 14.805
+  },
+  {
+   "word": "grammes",
+   "start": 14.858,
+   "end": 15.205
+  },
+  {
+   "word": "de",
+   "start": 15.232,
+   "end": 15.285
+  },
+  {
+   "word": "créatine",
+   "start": 15.345,
+   "end": 15.765
+  },
+  {
+   "word": "par",
+   "start": 15.805,
+   "end": 15.925
+  },
+  {
+   "word": "jour",
+   "start": 15.989,
+   "end": 16.245
+  },
+  {
+   "word": "augmentent",
+   "start": 16.315,
+   "end": 16.885
+  },
+  {
+   "word": "la",
+   "start": 16.912,
+   "end": 16.965
+  },
+  {
+   "word": "performance",
+   "start": 17.012,
+   "end": 17.525
+  },
+  {
+   "word": "physique",
+   "start": 17.569,
+   "end": 17.925
+  },
+  {
+   "word": "lors",
+   "start": 17.973,
+   "end": 18.165
+  },
+  {
+   "word": "d'exercices",
+   "start": 18.205,
+   "end": 18.805
+  },
+  {
+   "word": "courts",
+   "start": 18.851,
+   "end": 19.365
+  },
+  {
+   "word": "intenses",
+   "start": 19.425,
+   "end": 20.085
+  },
+  {
+   "word": "et",
+   "start": 20.112,
+   "end": 20.165
+  },
+  {
+   "word": "répétés",
+   "start": 20.218,
+   "end": 21.364
+  },
+  {
+   "word": "touche",
+   "start": 21.473,
+   "end": 21.693
+  },
+  {
+   "word": "le",
+   "start": 21.72,
+   "end": 21.773
+  },
+  {
+   "word": "panier",
+   "start": 21.813,
+   "end": 22.093
+  },
+  {
+   "word": "orange",
+   "start": 22.139,
+   "end": 22.413
+  },
+  {
+   "word": "pour",
+   "start": 22.445,
+   "end": 22.573
+  },
+  {
+   "word": "voir",
+   "start": 22.621,
+   "end": 22.813
+  },
+  {
+   "word": "le",
+   "start": 22.84,
+   "end": 22.893
+  },
+  {
+   "word": "prix",
+   "start": 22.941,
+   "end": 23.133
+  },
+  {
+   "word": "du",
+   "start": 23.16,
+   "end": 23.213
+  },
+  {
+   "word": "moment",
+   "start": 23.259,
+   "end": 23.533
+  }
+ ],
+ "durationSec": 23.719,
+ "model": "eleven_v3"
+}

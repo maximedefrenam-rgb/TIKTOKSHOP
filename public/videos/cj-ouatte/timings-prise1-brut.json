@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.248,
+   "end": 1.28
+  },
+  {
+   "word": "même",
+   "start": 1.344,
+   "end": 1.6
+  },
+  {
+   "word": "pas",
+   "start": 1.62,
+   "end": 1.68
+  },
+  {
+   "word": "cinq",
+   "start": 1.8,
+   "end": 2
+  },
+  {
+   "word": "centimes",
+   "start": 2.08,
+   "end": 2.48
+  },
+  {
+   "word": "la",
+   "start": 2.533,
+   "end": 2.64
+  },
+  {
+   "word": "dose",
+   "start": 2.688,
+   "end": 2.88
+  },
+  {
+   "word": "de",
+   "start": 2.907,
+   "end": 2.96
+  },
+  {
+   "word": "créatine",
+   "start": 3.02,
+   "end": 3.52
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.515,
+   "end": 5.04
+  },
+  {
+   "word": "créatine",
+   "start": 5.16,
+   "end": 5.76
+  },
+  {
+   "word": "monohydrate",
+   "start": 5.8,
+   "end": 6.64
+  },
+  {
+   "word": "cent",
+   "start": 6.704,
+   "end": 6.96
+  },
+  {
+   "word": "doses",
+   "start": 7,
+   "end": 7.2
+  },
+  {
+   "word": "dans",
+   "start": 7.216,
+   "end": 7.28
+  },
+  {
+   "word": "le",
+   "start": 7.307,
+   "end": 7.36
+  },
+  {
+   "word": "sachet",
+   "start": 7.424,
+   "end": 7.84
+  },
+  {
+   "word": "tu",
+   "start": 8.387,
+   "end": 8.4
+  },
+  {
+   "word": "divises",
+   "start": 8.46,
+   "end": 8.8
+  },
+  {
+   "word": "le",
+   "start": 8.827,
+   "end": 8.88
+  },
+  {
+   "word": "prix",
+   "start": 8.928,
+   "end": 9.12
+  },
+  {
+   "word": "par",
+   "start": 9.16,
+   "end": 9.28
+  },
+  {
+   "word": "cent",
+   "start": 9.344,
+   "end": 9.92
+  },
+  {
+   "word": "et",
+   "start": 9.947,
+   "end": 10
+  },
+  {
+   "word": "voilà",
+   "start": 10.053,
+   "end": 10.68
+  },
+  {
+   "word": "trois",
+   "start": 11.156,
+   "end": 11.2
+  },
+  {
+   "word": "grammes",
+   "start": 11.24,
+   "end": 11.52
+  },
+  {
+   "word": "de",
+   "start": 11.547,
+   "end": 11.6
+  },
+  {
+   "word": "créatine",
+   "start": 11.64,
+   "end": 12.08
+  },
+  {
+   "word": "par",
+   "start": 12.12,
+   "end": 12.24
+  },
+  {
+   "word": "jour",
+   "start": 12.304,
+   "end": 12.56
+  },
+  {
+   "word": "augmentent",
+   "start": 12.62,
+   "end": 13.12
+  },
+  {
+   "word": "la",
+   "start": 13.147,
+   "end": 13.2
+  },
+  {
+   "word": "performance",
+   "start": 13.247,
+   "end": 13.76
+  },
+  {
+   "word": "physique",
+   "start": 13.804,
+   "end": 14.16
+  },
+  {
+   "word": "lors",
+   "start": 14.192,
+   "end": 14.32
+  },
+  {
+   "word": "d'exercices",
+   "start": 14.36,
+   "end": 14.88
+  },
+  {
+   "word": "courts",
+   "start": 14.926,
+   "end": 15.52
+  },
+  {
+   "word": "intenses",
+   "start": 15.58,
+   "end": 16.16
+  },
+  {
+   "word": "et",
+   "start": 16.187,
+   "end": 16.24
+  },
+  {
+   "word": "répétés",
+   "start": 16.293,
+   "end": 16.8
+  },
+  {
+   "word": "et",
+   "start": 17.501,
+   "end": 17.509
+  },
+  {
+   "word": "y",
+   "start": 17.514,
+   "end": 17.52
+  },
+  {
+   "word": "a",
+   "start": 17.6,
+   "end": 17.68
+  },
+  {
+   "word": "cinq",
+   "start": 17.76,
+   "end": 18
+  },
+  {
+   "word": "goûts",
+   "start": 18.053,
+   "end": 18.24
+  },
+  {
+   "word": "au",
+   "start": 18.267,
+   "end": 18.32
+  },
+  {
+   "word": "choix",
+   "start": 18.373,
+   "end": 19.28
+  },
+  {
+   "word": "touche",
+   "start": 19.387,
+   "end": 19.607
+  },
+  {
+   "word": "le",
+   "start": 19.634,
+   "end": 19.687
+  },
+  {
+   "word": "panier",
+   "start": 19.727,
+   "end": 20.007
+  },
+  {
+   "word": "orange",
+   "start": 20.053,
+   "end": 20.327
+  },
+  {
+   "word": "pour",
+   "start": 20.359,
+   "end": 20.487
+  },
+  {
+   "word": "voir",
+   "start": 20.519,
+   "end": 20.647
+  },
+  {
+   "word": "le",
+   "start": 20.674,
+   "end": 20.727
+  },
+  {
+   "word": "prix",
+   "start": 20.759,
+   "end": 20.887
+  },
+  {
+   "word": "du",
+   "start": 20.914,
+   "end": 20.967
+  },
+  {
+   "word": "moment",
+   "start": 21.013,
+   "end": 21.287
+  }
+ ],
+ "durationSec": 21.394,
+ "model": "eleven_v3"
+}
