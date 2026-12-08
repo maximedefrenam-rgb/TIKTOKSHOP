@@ -1,0 +1,256 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.147,
+   "end": 0.16
+  },
+  {
+   "word": "cadeau",
+   "start": 0.224,
+   "end": 0.56
+  },
+  {
+   "word": "de",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "ta",
+   "start": 0.693,
+   "end": 0.8
+  },
+  {
+   "word": "sœur",
+   "start": 0.88,
+   "end": 1.2
+  },
+  {
+   "word": "à",
+   "start": 1.32,
+   "end": 1.44
+  },
+  {
+   "word": "moins",
+   "start": 1.467,
+   "end": 1.6
+  },
+  {
+   "word": "de",
+   "start": 1.653,
+   "end": 1.76
+  },
+  {
+   "word": "vingt-cinq",
+   "start": 1.8,
+   "end": 2.16
+  },
+  {
+   "word": "balles",
+   "start": 2.2,
+   "end": 2.72
+  },
+  {
+   "word": "je",
+   "start": 2.773,
+   "end": 2.88
+  },
+  {
+   "word": "l'ai",
+   "start": 2.92,
+   "end": 3.04
+  },
+  {
+   "word": "trouvé",
+   "start": 3.086,
+   "end": 3.36
+  },
+  {
+   "word": "des",
+   "start": 4.145,
+   "end": 4.16
+  },
+  {
+   "word": "bonbons",
+   "start": 4.24,
+   "end": 4.72
+  },
+  {
+   "word": "pour",
+   "start": 4.752,
+   "end": 4.88
+  },
+  {
+   "word": "les",
+   "start": 4.9,
+   "end": 4.96
+  },
+  {
+   "word": "cheveux",
+   "start": 5.02,
+   "end": 5.76
+  },
+  {
+   "word": "Good",
+   "start": 5.824,
+   "end": 6.08
+  },
+  {
+   "word": "Hair",
+   "start": 6.16,
+   "end": 6.48
+  },
+  {
+   "word": "de",
+   "start": 6.533,
+   "end": 6.64
+  },
+  {
+   "word": "Lashilé",
+   "start": 6.68,
+   "end": 7.2
+  },
+  {
+   "word": "biotine",
+   "start": 7.831,
+   "end": 8.4
+  },
+  {
+   "word": "vitamine",
+   "start": 8.44,
+   "end": 8.8
+  },
+  {
+   "word": "B6",
+   "start": 8.92,
+   "end": 9.44
+  },
+  {
+   "word": "prêle",
+   "start": 9.573,
+   "end": 10
+  },
+  {
+   "word": "et",
+   "start": 10.16,
+   "end": 10.48
+  },
+  {
+   "word": "zinc",
+   "start": 10.56,
+   "end": 11.36
+  },
+  {
+   "word": "et",
+   "start": 11.429,
+   "end": 11.44
+  },
+  {
+   "word": "selon",
+   "start": 11.48,
+   "end": 11.68
+  },
+  {
+   "word": "la",
+   "start": 11.733,
+   "end": 11.84
+  },
+  {
+   "word": "marque",
+   "start": 11.886,
+   "end": 12.4
+  },
+  {
+   "word": "c'est",
+   "start": 12.44,
+   "end": 12.64
+  },
+  {
+   "word": "numéro",
+   "start": 12.697,
+   "end": 13.04
+  },
+  {
+   "word": "un",
+   "start": 13.12,
+   "end": 13.28
+  },
+  {
+   "word": "des",
+   "start": 13.34,
+   "end": 13.52
+  },
+  {
+   "word": "ventes",
+   "start": 13.552,
+   "end": 13.76
+  },
+  {
+   "word": "en",
+   "start": 13.787,
+   "end": 13.84
+  },
+  {
+   "word": "France",
+   "start": 13.909,
+   "end": 14.72
+  },
+  {
+   "word": "touche",
+   "start": 14.856,
+   "end": 14.96
+  },
+  {
+   "word": "le",
+   "start": 14.987,
+   "end": 15.04
+  },
+  {
+   "word": "panier",
+   "start": 15.1,
+   "end": 15.36
+  },
+  {
+   "word": "orange",
+   "start": 15.417,
+   "end": 16.08
+  },
+  {
+   "word": "et",
+   "start": 16.107,
+   "end": 16.16
+  },
+  {
+   "word": "garde",
+   "start": 16.22,
+   "end": 16.48
+  },
+  {
+   "word": "cette",
+   "start": 16.507,
+   "end": 16.64
+  },
+  {
+   "word": "vidéo",
+   "start": 16.693,
+   "end": 16.96
+  },
+  {
+   "word": "pour",
+   "start": 17.008,
+   "end": 17.2
+  },
+  {
+   "word": "tes",
+   "start": 17.26,
+   "end": 17.44
+  },
+  {
+   "word": "cadeaux",
+   "start": 17.472,
+   "end": 17.68
+  }
+ ],
+ "durationSec": 18.051,
+ "model": "eleven_v3"
+}

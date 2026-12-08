@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Une",
+   "start": 0.145,
+   "end": 0.16
+  },
+  {
+   "word": "tondeuse",
+   "start": 0.26,
+   "end": 0.8
+  },
+  {
+   "word": "qui",
+   "start": 0.82,
+   "end": 0.88
+  },
+  {
+   "word": "se",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "word": "connecte",
+   "start": 1.16,
+   "end": 1.44
+  },
+  {
+   "word": "à",
+   "start": 1.48,
+   "end": 1.52
+  },
+  {
+   "word": "ton",
+   "start": 1.56,
+   "end": 1.68
+  },
+  {
+   "word": "téléphone",
+   "start": 1.736,
+   "end": 2.24
+  },
+  {
+   "word": "Attends",
+   "start": 2.87,
+   "end": 3.44
+  },
+  {
+   "word": "regarde",
+   "start": 3.5,
+   "end": 4.479
+  },
+  {
+   "word": "le",
+   "start": 4.613,
+   "end": 4.64
+  },
+  {
+   "word": "Philips",
+   "start": 4.71,
+   "end": 5.2
+  },
+  {
+   "word": "OneBlade",
+   "start": 5.28,
+   "end": 5.76
+  },
+  {
+   "word": "trois",
+   "start": 5.813,
+   "end": 6.08
+  },
+  {
+   "word": "cent",
+   "start": 6.112,
+   "end": 6.24
+  },
+  {
+   "word": "soixante",
+   "start": 6.293,
+   "end": 7.04
+  },
+  {
+   "word": "en",
+   "start": 7.093,
+   "end": 7.2
+  },
+  {
+   "word": "Bluetooth",
+   "start": 7.256,
+   "end": 7.76
+  },
+  {
+   "word": "avec",
+   "start": 7.84,
+   "end": 8.16
+  },
+  {
+   "word": "son",
+   "start": 8.2,
+   "end": 8.32
+  },
+  {
+   "word": "appli",
+   "start": 8.368,
+   "end": 8.72
+  },
+  {
+   "word": "guide",
+   "start": 8.827,
+   "end": 9.36
+  },
+  {
+   "word": "pas",
+   "start": 9.38,
+   "end": 9.44
+  },
+  {
+   "word": "à",
+   "start": 9.52,
+   "end": 9.6
+  },
+  {
+   "word": "pas",
+   "start": 9.64,
+   "end": 9.84
+  },
+  {
+   "word": "selon",
+   "start": 9.88,
+   "end": 10.08
+  },
+  {
+   "word": "la",
+   "start": 10.133,
+   "end": 10.24
+  },
+  {
+   "word": "marque",
+   "start": 10.286,
+   "end": 10.64
+  },
+  {
+   "word": "fini",
+   "start": 11.252,
+   "end": 11.452
+  },
+  {
+   "word": "la",
+   "start": 11.505,
+   "end": 11.612
+  },
+  {
+   "word": "barbe",
+   "start": 11.652,
+   "end": 11.852
+  },
+  {
+   "word": "de",
+   "start": 11.879,
+   "end": 11.932
+  },
+  {
+   "word": "naufragé",
+   "start": 11.972,
+   "end": 13.052
+  },
+  {
+   "word": "et",
+   "start": 13.194,
+   "end": 13.212
+  },
+  {
+   "word": "l'appli",
+   "start": 13.232,
+   "end": 13.532
+  },
+  {
+   "word": "te",
+   "start": 13.585,
+   "end": 13.692
+  },
+  {
+   "word": "prévient",
+   "start": 13.752,
+   "end": 14.092
+  },
+  {
+   "word": "quand",
+   "start": 14.119,
+   "end": 14.252
+  },
+  {
+   "word": "la",
+   "start": 14.279,
+   "end": 14.332
+  },
+  {
+   "word": "lame",
+   "start": 14.38,
+   "end": 14.572
+  },
+  {
+   "word": "perd",
+   "start": 14.62,
+   "end": 14.812
+  },
+  {
+   "word": "en",
+   "start": 14.839,
+   "end": 14.892
+  },
+  {
+   "word": "efficacité",
+   "start": 14.945,
+   "end": 15.692
+  },
+  {
+   "word": "selon",
+   "start": 15.732,
+   "end": 15.932
+  },
+  {
+   "word": "la",
+   "start": 15.959,
+   "end": 16.012
+  },
+  {
+   "word": "marque",
+   "start": 16.058,
+   "end": 16.892
+  },
+  {
+   "word": "touche",
+   "start": 17.037,
+   "end": 17.132
+  },
+  {
+   "word": "le",
+   "start": 17.185,
+   "end": 17.292
+  },
+  {
+   "word": "panier",
+   "start": 17.332,
+   "end": 17.532
+  },
+  {
+   "word": "orange",
+   "start": 17.578,
+   "end": 17.852
+  },
+  {
+   "word": "pour",
+   "start": 17.884,
+   "end": 18.012
+  },
+  {
+   "word": "voir",
+   "start": 18.044,
+   "end": 18.172
+  },
+  {
+   "word": "le",
+   "start": 18.199,
+   "end": 18.252
+  },
+  {
+   "word": "prix",
+   "start": 18.284,
+   "end": 18.412
+  },
+  {
+   "word": "du",
+   "start": 18.439,
+   "end": 18.492
+  },
+  {
+   "word": "moment",
+   "start": 18.538,
+   "end": 18.812
+  }
+ ],
+ "durationSec": 19.148,
+ "model": "eleven_v3"
+}

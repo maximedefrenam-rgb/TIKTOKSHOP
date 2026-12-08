@@ -402,6 +402,31 @@ import {config as l17_fm_mou} from './fm-mou/config';
 import {config as l17_fm_paquets} from './fm-paquets/config';
 import {config as l17_fm_defi} from './fm-defi/config';
 
+import {config as l17_fm_pote} from './fm-pote/config';
+import {config as l17_fm_ouatte} from './fm-ouatte/config';
+import {config as l17_fm_mec} from './fm-mec/config';
+import {config as l17_rc_ciment} from './rc-ciment/config';
+import {config as l17_rc_viennoiserie} from './rc-viennoiserie/config';
+import {config as l17_rc_ouatte} from './rc-ouatte/config';
+import {config as l17_rc_recette} from './rc-recette/config';
+import {config as l17_rc_frere} from './rc-frere/config';
+import {config as l17_rc_secret} from './rc-secret/config';
+import {config as l17_ls_fourches} from './ls-fourches/config';
+import {config as l17_ls_shampoing} from './ls-shampoing/config';
+import {config as l17_ls_meuf} from './ls-meuf/config';
+import {config as l17_ls_soeur} from './ls-soeur/config';
+import {config as l17_ls_etude} from './ls-etude/config';
+import {config as l17_bz_fantome} from './bz-fantome/config';
+import {config as l17_bz_cabine} from './bz-cabine/config';
+import {config as l17_bz_soeur} from './bz-soeur/config';
+import {config as l17_bz_ouatte} from './bz-ouatte/config';
+import {config as l17_bz_nouvelan} from './bz-nouvelan/config';
+import {config as l17_rs_feu} from './rs-feu/config';
+import {config as l17_rs_caverne} from './rs-caverne/config';
+import {config as l17_rs_frere} from './rs-frere/config';
+import {config as l17_rs_appli} from './rs-appli/config';
+import {config as l17_rs_mec} from './rs-mec/config';
+
 export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAutobronzant, creatineBraquage, zapSnus, vitaveaPromo, novomaDonne, novomaSquat, zapCreve, lashileFleurs, lashileBaddies, medicubePointsNoirs, medicubePromo, karacareCasquette, karacareFilles, nucleverFace, nucleverSommeil,
   v_creatine_coach, v_creatine_kebab, v_creatine_serie, v_zap_poubelle, v_zap_cardio, v_zap_poche, v_vitavea_fantome, v_vitavea_dubai, v_vitavea_uv, v_novoma_genoux, v_novoma_28000, v_novoma_3en1, v_lashile_casse, v_lashile_meuf, v_lashile_bonbons, v_medicube_ton_nez, v_medicube_coreenne, v_medicube_miroir, v_karacare_salaire, v_karacare_paille, v_karacare_elu, v_nuclever_oreiller, v_nuclever_stress, v_nuclever_55000,
   v_windboss_resine, v_windboss_centimes, v_topdon_voyant, v_topdon_coupons, v_granions_shaker, v_granions_athletes, v_granions_shampoing, v_granions_80cts, v_meelito_prix, v_meelito_rein,
@@ -424,4 +449,5 @@ export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAu
   l15_co_mere, l15_co_ouatte, l15_co_salle, l15_co_pov, l15_co_secret,
   l16_zn_barre, l16_zn_portemonnaie,
   l16_zn_mec, l16_zn_budget, l16_zn_expresso, l16_cr_carton, l16_cr_winter, l16_cr_ouatte, l16_cr_froid, l16_cr_mec, l16_gh_brosse, l16_gh_pote, l16_gh_n1, l16_gh_premium, l16_gh_secret, l16_ab_cul, l16_ab_uv, l16_ab_budget, l16_ab_ouatte, l16_ab_photos, l16_tn_irrite, l16_tn_naufrage, l16_tn_rasoir, l16_tn_daron, l16_tn_mec,
-  l17_cj_rep, l17_cj_cher, l17_cj_ouatte, l17_cj_cadeau, l17_cj_gouts, l17_cj_moyenne, l17_cj_frere, l17_sj_resine, l17_sj_sac, l17_sj_ouatte, l17_sj_pote, l17_sj_frere, l17_sj_secret, l17_fm_mou, l17_fm_paquets, l17_fm_defi];
+  l17_cj_rep, l17_cj_cher, l17_cj_ouatte, l17_cj_cadeau, l17_cj_gouts, l17_cj_moyenne, l17_cj_frere, l17_sj_resine, l17_sj_sac, l17_sj_ouatte, l17_sj_pote, l17_sj_frere, l17_sj_secret, l17_fm_mou, l17_fm_paquets, l17_fm_defi,
+  l17_fm_pote, l17_fm_ouatte, l17_fm_mec, l17_rc_ciment, l17_rc_viennoiserie, l17_rc_ouatte, l17_rc_recette, l17_rc_frere, l17_rc_secret, l17_ls_fourches, l17_ls_shampoing, l17_ls_meuf, l17_ls_soeur, l17_ls_etude, l17_bz_fantome, l17_bz_cabine, l17_bz_soeur, l17_bz_ouatte, l17_bz_nouvelan, l17_rs_feu, l17_rs_caverne, l17_rs_frere, l17_rs_appli, l17_rs_mec];

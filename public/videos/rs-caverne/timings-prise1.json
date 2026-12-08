@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.48
+  },
+  {
+   "word": "ta",
+   "start": 0.587,
+   "end": 0.8
+  },
+  {
+   "word": "barbe",
+   "start": 0.84,
+   "end": 1.04
+  },
+  {
+   "word": "pousse",
+   "start": 1.12,
+   "end": 1.36
+  },
+  {
+   "word": "dans",
+   "start": 1.408,
+   "end": 1.6
+  },
+  {
+   "word": "tous",
+   "start": 1.632,
+   "end": 1.76
+  },
+  {
+   "word": "les",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "word": "sens",
+   "start": 1.984,
+   "end": 2.32
+  },
+  {
+   "word": "t'as",
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "word": "une",
+   "start": 2.58,
+   "end": 2.64
+  },
+  {
+   "word": "tête",
+   "start": 2.688,
+   "end": 2.88
+  },
+  {
+   "word": "d'homme",
+   "start": 2.92,
+   "end": 3.04
+  },
+  {
+   "word": "des",
+   "start": 3.08,
+   "end": 3.2
+  },
+  {
+   "word": "cavernes",
+   "start": 3.257,
+   "end": 3.68
+  },
+  {
+   "word": "le",
+   "start": 3.893,
+   "end": 3.946
+  },
+  {
+   "word": "OneBlade",
+   "start": 4.026,
+   "end": 4.506
+  },
+  {
+   "word": "trois",
+   "start": 4.533,
+   "end": 4.666
+  },
+  {
+   "word": "cent",
+   "start": 4.682,
+   "end": 4.746
+  },
+  {
+   "word": "soixante",
+   "start": 4.799,
+   "end": 5.146
+  },
+  {
+   "word": "de",
+   "start": 5.199,
+   "end": 5.306
+  },
+  {
+   "word": "Philips",
+   "start": 5.356,
+   "end": 5.786
+  },
+  {
+   "word": "sabot",
+   "start": 5.879,
+   "end": 6.346
+  },
+  {
+   "word": "réglable",
+   "start": 6.399,
+   "end": 6.906
+  },
+  {
+   "word": "et",
+   "start": 7.028,
+   "end": 7.041
+  },
+  {
+   "word": "l'appli",
+   "start": 7.081,
+   "end": 7.361
+  },
+  {
+   "word": "en",
+   "start": 7.388,
+   "end": 7.441
+  },
+  {
+   "word": "Bluetooth",
+   "start": 7.489,
+   "end": 7.921
+  },
+  {
+   "word": "te",
+   "start": 7.974,
+   "end": 8.081
+  },
+  {
+   "word": "guide",
+   "start": 8.121,
+   "end": 8.321
+  },
+  {
+   "word": "pas",
+   "start": 8.381,
+   "end": 8.561
+  },
+  {
+   "word": "à",
+   "start": 8.641,
+   "end": 8.721
+  },
+  {
+   "word": "pas",
+   "start": 8.761,
+   "end": 9.121
+  },
+  {
+   "word": "selon",
+   "start": 9.161,
+   "end": 9.361
+  },
+  {
+   "word": "la",
+   "start": 9.414,
+   "end": 9.521
+  },
+  {
+   "word": "marque",
+   "start": 9.555,
+   "end": 10.241
+  },
+  {
+   "word": "quatre",
+   "start": 10.39,
+   "end": 10.401
+  },
+  {
+   "word": "virgule",
+   "start": 10.441,
+   "end": 10.643
+  },
+  {
+   "word": "cinq",
+   "start": 10.722,
+   "end": 10.882
+  },
+  {
+   "word": "étoiles",
+   "start": 10.962,
+   "end": 11.722
+  },
+  {
+   "word": "deuxième",
+   "start": 11.746,
+   "end": 12.002
+  },
+  {
+   "word": "au",
+   "start": 12.029,
+   "end": 12.082
+  },
+  {
+   "word": "classement",
+   "start": 12.128,
+   "end": 12.482
+  },
+  {
+   "word": "des",
+   "start": 12.502,
+   "end": 12.562
+  },
+  {
+   "word": "ventes",
+   "start": 12.61,
+   "end": 13.362
+  },
+  {
+   "word": "touche",
+   "start": 13.507,
+   "end": 13.682
+  },
+  {
+   "word": "le",
+   "start": 13.709,
+   "end": 13.762
+  },
+  {
+   "word": "panier",
+   "start": 13.802,
+   "end": 14.082
+  },
+  {
+   "word": "orange",
+   "start": 14.128,
+   "end": 14.402
+  },
+  {
+   "word": "pour",
+   "start": 14.434,
+   "end": 14.562
+  },
+  {
+   "word": "voir",
+   "start": 14.594,
+   "end": 14.722
+  },
+  {
+   "word": "le",
+   "start": 14.775,
+   "end": 14.882
+  },
+  {
+   "word": "prix",
+   "start": 14.914,
+   "end": 15.042
+  },
+  {
+   "word": "du",
+   "start": 15.095,
+   "end": 15.202
+  },
+  {
+   "word": "moment",
+   "start": 15.236,
+   "end": 15.442
+  }
+ ],
+ "durationSec": 15.673,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

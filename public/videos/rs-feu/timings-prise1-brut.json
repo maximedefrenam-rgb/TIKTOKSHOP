@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.204,
+   "end": 0.32
+  },
+  {
+   "word": "frérot",
+   "start": 0.4,
+   "end": 1.2
+  },
+  {
+   "word": "après",
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "word": "chaque",
+   "start": 1.486,
+   "end": 1.76
+  },
+  {
+   "word": "rasage",
+   "start": 1.8,
+   "end": 2.08
+  },
+  {
+   "word": "ça",
+   "start": 2.133,
+   "end": 2.24
+  },
+  {
+   "word": "brûle",
+   "start": 2.293,
+   "end": 2.88
+  },
+  {
+   "word": "et",
+   "start": 2.907,
+   "end": 2.96
+  },
+  {
+   "word": "t'as",
+   "start": 3,
+   "end": 3.2
+  },
+  {
+   "word": "des",
+   "start": 3.22,
+   "end": 3.28
+  },
+  {
+   "word": "boutons",
+   "start": 3.312,
+   "end": 3.52
+  },
+  {
+   "word": "rouges",
+   "start": 3.56,
+   "end": 3.84
+  },
+  {
+   "word": "partout",
+   "start": 3.888,
+   "end": 4.24
+  },
+  {
+   "word": "prends",
+   "start": 5.104,
+   "end": 5.206
+  },
+  {
+   "word": "ça",
+   "start": 5.286,
+   "end": 5.686
+  },
+  {
+   "word": "le",
+   "start": 5.766,
+   "end": 5.926
+  },
+  {
+   "word": "Philips",
+   "start": 5.976,
+   "end": 6.326
+  },
+  {
+   "word": "OneBlade",
+   "start": 6.386,
+   "end": 7.366
+  },
+  {
+   "word": "protection",
+   "start": 7.41,
+   "end": 7.846
+  },
+  {
+   "word": "de",
+   "start": 7.873,
+   "end": 7.926
+  },
+  {
+   "word": "la",
+   "start": 7.953,
+   "end": 8.006
+  },
+  {
+   "word": "peau",
+   "start": 8.059,
+   "end": 8.246
+  },
+  {
+   "word": "pour",
+   "start": 8.278,
+   "end": 8.406
+  },
+  {
+   "word": "les",
+   "start": 8.426,
+   "end": 8.486
+  },
+  {
+   "word": "zones",
+   "start": 8.526,
+   "end": 8.726
+  },
+  {
+   "word": "sensibles",
+   "start": 8.774,
+   "end": 9.366
+  },
+  {
+   "word": "selon",
+   "start": 9.406,
+   "end": 9.606
+  },
+  {
+   "word": "la",
+   "start": 9.659,
+   "end": 9.766
+  },
+  {
+   "word": "marque",
+   "start": 9.812,
+   "end": 10.486
+  },
+  {
+   "word": "dans",
+   "start": 10.63,
+   "end": 10.646
+  },
+  {
+   "word": "la",
+   "start": 10.673,
+   "end": 10.726
+  },
+  {
+   "word": "boîte",
+   "start": 10.779,
+   "end": 11.366
+  },
+  {
+   "word": "lame",
+   "start": 11.414,
+   "end": 11.606
+  },
+  {
+   "word": "de",
+   "start": 11.633,
+   "end": 11.686
+  },
+  {
+   "word": "rechange",
+   "start": 11.766,
+   "end": 12.366
+  },
+  {
+   "word": "peigne",
+   "start": 12.406,
+   "end": 12.726
+  },
+  {
+   "word": "corps",
+   "start": 12.779,
+   "end": 13.206
+  },
+  {
+   "word": "et",
+   "start": 13.233,
+   "end": 13.286
+  },
+  {
+   "word": "sabot",
+   "start": 13.353,
+   "end": 13.686
+  },
+  {
+   "word": "réglable",
+   "start": 13.739,
+   "end": 14.726
+  },
+  {
+   "word": "quatre",
+   "start": 14.875,
+   "end": 14.886
+  },
+  {
+   "word": "virgule",
+   "start": 14.946,
+   "end": 15.206
+  },
+  {
+   "word": "cinq",
+   "start": 15.286,
+   "end": 15.446
+  },
+  {
+   "word": "étoiles",
+   "start": 15.526,
+   "end": 16.086
+  },
+  {
+   "word": "vingt-deux",
+   "start": 16.126,
+   "end": 16.406
+  },
+  {
+   "word": "mille",
+   "start": 16.446,
+   "end": 16.566
+  },
+  {
+   "word": "sept",
+   "start": 16.598,
+   "end": 16.726
+  },
+  {
+   "word": "cents",
+   "start": 16.753,
+   "end": 16.886
+  },
+  {
+   "word": "vendus",
+   "start": 16.934,
+   "end": 17.766
+  },
+  {
+   "word": "touche",
+   "start": 17.911,
+   "end": 18.086
+  },
+  {
+   "word": "le",
+   "start": 18.113,
+   "end": 18.166
+  },
+  {
+   "word": "panier",
+   "start": 18.206,
+   "end": 18.406
+  },
+  {
+   "word": "orange",
+   "start": 18.452,
+   "end": 18.726
+  },
+  {
+   "word": "pour",
+   "start": 18.758,
+   "end": 18.886
+  },
+  {
+   "word": "voir",
+   "start": 18.918,
+   "end": 19.046
+  },
+  {
+   "word": "le",
+   "start": 19.073,
+   "end": 19.126
+  },
+  {
+   "word": "prix",
+   "start": 19.158,
+   "end": 19.286
+  },
+  {
+   "word": "du",
+   "start": 19.313,
+   "end": 19.366
+  },
+  {
+   "word": "moment",
+   "start": 19.412,
+   "end": 19.686
+  }
+ ],
+ "durationSec": 19.801,
+ "model": "eleven_v3"
+}

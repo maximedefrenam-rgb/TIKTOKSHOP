@@ -1,0 +1,276 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.136,
+   "end": 0.16
+  },
+  {
+   "word": "mec",
+   "start": 0.2,
+   "end": 0.32
+  },
+  {
+   "word": "se",
+   "start": 0.373,
+   "end": 0.48
+  },
+  {
+   "word": "rase",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "word": "avec",
+   "start": 0.768,
+   "end": 0.96
+  },
+  {
+   "word": "un",
+   "start": 1.013,
+   "end": 1.12
+  },
+  {
+   "word": "vieux",
+   "start": 1.16,
+   "end": 1.36
+  },
+  {
+   "word": "rasoir",
+   "start": 1.42,
+   "end": 1.76
+  },
+  {
+   "word": "qui",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "word": "lui",
+   "start": 1.96,
+   "end": 2.08
+  },
+  {
+   "word": "arrache",
+   "start": 2.12,
+   "end": 2.32
+  },
+  {
+   "word": "la",
+   "start": 2.347,
+   "end": 2.4
+  },
+  {
+   "word": "peau",
+   "start": 2.453,
+   "end": 2.64
+  },
+  {
+   "word": "Son",
+   "start": 3.24,
+   "end": 3.36
+  },
+  {
+   "word": "cadeau",
+   "start": 3.408,
+   "end": 3.68
+  },
+  {
+   "word": "est",
+   "start": 3.7,
+   "end": 3.76
+  },
+  {
+   "word": "trouvé",
+   "start": 3.806,
+   "end": 4.64
+  },
+  {
+   "word": "fini",
+   "start": 4.827,
+   "end": 4.967
+  },
+  {
+   "word": "les",
+   "start": 5.007,
+   "end": 5.127
+  },
+  {
+   "word": "boutons",
+   "start": 5.159,
+   "end": 5.367
+  },
+  {
+   "word": "rouges",
+   "start": 5.407,
+   "end": 5.607
+  },
+  {
+   "word": "après",
+   "start": 5.647,
+   "end": 5.847
+  },
+  {
+   "word": "le",
+   "start": 5.874,
+   "end": 5.927
+  },
+  {
+   "word": "rasage",
+   "start": 5.967,
+   "end": 6.407
+  },
+  {
+   "word": "le",
+   "start": 6.954,
+   "end": 6.967
+  },
+  {
+   "word": "Philips",
+   "start": 7.027,
+   "end": 7.447
+  },
+  {
+   "word": "OneBlade",
+   "start": 7.507,
+   "end": 8.087
+  },
+  {
+   "word": "protection",
+   "start": 8.16,
+   "end": 8.887
+  },
+  {
+   "word": "de",
+   "start": 8.914,
+   "end": 8.967
+  },
+  {
+   "word": "la",
+   "start": 8.994,
+   "end": 9.047
+  },
+  {
+   "word": "peau",
+   "start": 9.1,
+   "end": 9.367
+  },
+  {
+   "word": "selon",
+   "start": 9.407,
+   "end": 9.607
+  },
+  {
+   "word": "la",
+   "start": 9.634,
+   "end": 9.687
+  },
+  {
+   "word": "marque",
+   "start": 9.744,
+   "end": 10.487
+  },
+  {
+   "word": "quatre",
+   "start": 10.704,
+   "end": 10.727
+  },
+  {
+   "word": "virgule",
+   "start": 10.787,
+   "end": 11.047
+  },
+  {
+   "word": "cinq",
+   "start": 11.127,
+   "end": 11.287
+  },
+  {
+   "word": "étoiles",
+   "start": 11.367,
+   "end": 11.967
+  },
+  {
+   "word": "deuxième",
+   "start": 12.007,
+   "end": 12.327
+  },
+  {
+   "word": "au",
+   "start": 12.354,
+   "end": 12.407
+  },
+  {
+   "word": "classement",
+   "start": 12.441,
+   "end": 12.727
+  },
+  {
+   "word": "des",
+   "start": 12.767,
+   "end": 12.887
+  },
+  {
+   "word": "ventes",
+   "start": 12.935,
+   "end": 13.687
+  },
+  {
+   "word": "touche",
+   "start": 13.832,
+   "end": 14.007
+  },
+  {
+   "word": "le",
+   "start": 14.034,
+   "end": 14.087
+  },
+  {
+   "word": "panier",
+   "start": 14.127,
+   "end": 14.407
+  },
+  {
+   "word": "orange",
+   "start": 14.464,
+   "end": 15.127
+  },
+  {
+   "word": "et",
+   "start": 15.18,
+   "end": 15.287
+  },
+  {
+   "word": "garde",
+   "start": 15.347,
+   "end": 15.607
+  },
+  {
+   "word": "cette",
+   "start": 15.62,
+   "end": 15.687
+  },
+  {
+   "word": "vidéo",
+   "start": 15.74,
+   "end": 16.007
+  },
+  {
+   "word": "pour",
+   "start": 16.055,
+   "end": 16.247
+  },
+  {
+   "word": "tes",
+   "start": 16.287,
+   "end": 16.407
+  },
+  {
+   "word": "cadeaux",
+   "start": 16.439,
+   "end": 16.647
+  }
+ ],
+ "durationSec": 16.771,
+ "model": "eleven_v3"
+}

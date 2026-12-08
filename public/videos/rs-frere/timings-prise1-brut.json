@@ -1,0 +1,261 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.069,
+   "end": 0.08
+  },
+  {
+   "word": "cadeau",
+   "start": 0.144,
+   "end": 0.48
+  },
+  {
+   "word": "de",
+   "start": 0.507,
+   "end": 0.56
+  },
+  {
+   "word": "Noël",
+   "start": 0.613,
+   "end": 0.88
+  },
+  {
+   "word": "de",
+   "start": 0.907,
+   "end": 0.96
+  },
+  {
+   "word": "ton",
+   "start": 1,
+   "end": 1.12
+  },
+  {
+   "word": "frère",
+   "start": 1.173,
+   "end": 1.52
+  },
+  {
+   "word": "je",
+   "start": 1.627,
+   "end": 1.84
+  },
+  {
+   "word": "l'ai",
+   "start": 1.88,
+   "end": 2
+  },
+  {
+   "word": "trouvé",
+   "start": 2.046,
+   "end": 2.72
+  },
+  {
+   "word": "et",
+   "start": 2.747,
+   "end": 2.8
+  },
+  {
+   "word": "il",
+   "start": 2.853,
+   "end": 2.96
+  },
+  {
+   "word": "va",
+   "start": 3.013,
+   "end": 3.12
+  },
+  {
+   "word": "kiffer",
+   "start": 3.2,
+   "end": 3.6
+  },
+  {
+   "word": "fini",
+   "start": 4.616,
+   "end": 4.72
+  },
+  {
+   "word": "les",
+   "start": 4.76,
+   "end": 4.88
+  },
+  {
+   "word": "coupures",
+   "start": 4.928,
+   "end": 5.2
+  },
+  {
+   "word": "du",
+   "start": 5.227,
+   "end": 5.28
+  },
+  {
+   "word": "rasoir",
+   "start": 5.34,
+   "end": 5.68
+  },
+  {
+   "word": "jetable",
+   "start": 5.74,
+   "end": 6.24
+  },
+  {
+   "word": "le",
+   "start": 6.867,
+   "end": 6.88
+  },
+  {
+   "word": "Philips",
+   "start": 6.94,
+   "end": 7.36
+  },
+  {
+   "word": "OneBlade",
+   "start": 7.44,
+   "end": 7.92
+  },
+  {
+   "word": "trois",
+   "start": 7.96,
+   "end": 8.16
+  },
+  {
+   "word": "cent",
+   "start": 8.192,
+   "end": 8.32
+  },
+  {
+   "word": "soixante",
+   "start": 8.4,
+   "end": 9.2
+  },
+  {
+   "word": "visage",
+   "start": 9.28,
+   "end": 9.68
+  },
+  {
+   "word": "et",
+   "start": 9.707,
+   "end": 9.76
+  },
+  {
+   "word": "corps",
+   "start": 9.813,
+   "end": 10.16
+  },
+  {
+   "word": "lame",
+   "start": 10.24,
+   "end": 10.56
+  },
+  {
+   "word": "de",
+   "start": 10.613,
+   "end": 10.72
+  },
+  {
+   "word": "rechange",
+   "start": 10.773,
+   "end": 11.28
+  },
+  {
+   "word": "peigne",
+   "start": 11.387,
+   "end": 11.76
+  },
+  {
+   "word": "corps",
+   "start": 11.84,
+   "end": 12.52
+  },
+  {
+   "word": "sabot",
+   "start": 12.567,
+   "end": 12.88
+  },
+  {
+   "word": "vingt-deux",
+   "start": 13.646,
+   "end": 13.92
+  },
+  {
+   "word": "mille",
+   "start": 13.96,
+   "end": 14.08
+  },
+  {
+   "word": "sept",
+   "start": 14.144,
+   "end": 14.4
+  },
+  {
+   "word": "cents",
+   "start": 14.44,
+   "end": 14.64
+  },
+  {
+   "word": "vendus",
+   "start": 14.704,
+   "end": 15.68
+  },
+  {
+   "word": "touche",
+   "start": 15.816,
+   "end": 15.92
+  },
+  {
+   "word": "le",
+   "start": 15.947,
+   "end": 16
+  },
+  {
+   "word": "panier",
+   "start": 16.06,
+   "end": 16.32
+  },
+  {
+   "word": "orange",
+   "start": 16.377,
+   "end": 17.04
+  },
+  {
+   "word": "et",
+   "start": 17.093,
+   "end": 17.2
+  },
+  {
+   "word": "garde",
+   "start": 17.26,
+   "end": 17.6
+  },
+  {
+   "word": "cette",
+   "start": 17.64,
+   "end": 17.84
+  },
+  {
+   "word": "vidéo",
+   "start": 17.893,
+   "end": 18.16
+  },
+  {
+   "word": "pour",
+   "start": 18.192,
+   "end": 18.32
+  },
+  {
+   "word": "tes",
+   "start": 18.38,
+   "end": 18.56
+  },
+  {
+   "word": "cadeaux",
+   "start": 18.592,
+   "end": 18.8
+  }
+ ],
+ "durationSec": 18.913,
+ "model": "eleven_v3"
+}

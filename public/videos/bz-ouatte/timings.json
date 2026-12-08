@@ -1,0 +1,256 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.072,
+   "end": 1.12
+  },
+  {
+   "word": "onze",
+   "start": 1.248,
+   "end": 1.76
+  },
+  {
+   "word": "centimes",
+   "start": 1.824,
+   "end": 2.32
+  },
+  {
+   "word": "par",
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "word": "jour",
+   "start": 2.528,
+   "end": 2.72
+  },
+  {
+   "word": "pour",
+   "start": 2.752,
+   "end": 2.88
+  },
+  {
+   "word": "avoir",
+   "start": 2.947,
+   "end": 3.28
+  },
+  {
+   "word": "bonne",
+   "start": 3.307,
+   "end": 3.44
+  },
+  {
+   "word": "mine",
+   "start": 3.488,
+   "end": 3.68
+  },
+  {
+   "word": "en",
+   "start": 3.76,
+   "end": 3.92
+  },
+  {
+   "word": "plein",
+   "start": 3.96,
+   "end": 4.16
+  },
+  {
+   "word": "hiver",
+   "start": 4.26,
+   "end": 4.56
+  },
+  {
+   "word": "autobronzant",
+   "start": 4.927,
+   "end": 5.314
+  },
+  {
+   "word": "Vitavea",
+   "start": 5.394,
+   "end": 6.354
+  },
+  {
+   "word": "une",
+   "start": 6.394,
+   "end": 6.514
+  },
+  {
+   "word": "gélule",
+   "start": 6.594,
+   "end": 6.914
+  },
+  {
+   "word": "par",
+   "start": 6.934,
+   "end": 6.994
+  },
+  {
+   "word": "jour",
+   "start": 7.058,
+   "end": 7.634
+  },
+  {
+   "word": "soixante",
+   "start": 7.687,
+   "end": 8.114
+  },
+  {
+   "word": "gélules",
+   "start": 8.154,
+   "end": 8.914
+  },
+  {
+   "word": "tu",
+   "start": 8.983,
+   "end": 8.994
+  },
+  {
+   "word": "divises",
+   "start": 9.054,
+   "end": 9.474
+  },
+  {
+   "word": "le",
+   "start": 9.501,
+   "end": 9.554
+  },
+  {
+   "word": "prix",
+   "start": 9.602,
+   "end": 9.794
+  },
+  {
+   "word": "par",
+   "start": 9.854,
+   "end": 10.034
+  },
+  {
+   "word": "soixante",
+   "start": 10.114,
+   "end": 11.234
+  },
+  {
+   "word": "et",
+   "start": 11.287,
+   "end": 11.394
+  },
+  {
+   "word": "voilà",
+   "start": 11.447,
+   "end": 12.274
+  },
+  {
+   "word": "effets",
+   "start": 12.474,
+   "end": 12.594
+  },
+  {
+   "word": "visibles",
+   "start": 12.654,
+   "end": 13.154
+  },
+  {
+   "word": "dès",
+   "start": 13.174,
+   "end": 13.234
+  },
+  {
+   "word": "le",
+   "start": 13.287,
+   "end": 13.394
+  },
+  {
+   "word": "premier",
+   "start": 13.434,
+   "end": 13.714
+  },
+  {
+   "word": "mois",
+   "start": 13.746,
+   "end": 13.874
+  },
+  {
+   "word": "de",
+   "start": 13.901,
+   "end": 13.954
+  },
+  {
+   "word": "cure",
+   "start": 14.018,
+   "end": 14.394
+  },
+  {
+   "word": "selon",
+   "start": 14.414,
+   "end": 14.514
+  },
+  {
+   "word": "la",
+   "start": 14.567,
+   "end": 14.674
+  },
+  {
+   "word": "marque",
+   "start": 14.72,
+   "end": 15.074
+  },
+  {
+   "word": "touche",
+   "start": 15.335,
+   "end": 15.51
+  },
+  {
+   "word": "le",
+   "start": 15.563,
+   "end": 15.67
+  },
+  {
+   "word": "panier",
+   "start": 15.71,
+   "end": 15.99
+  },
+  {
+   "word": "orange",
+   "start": 16.036,
+   "end": 16.31
+  },
+  {
+   "word": "pour",
+   "start": 16.342,
+   "end": 16.47
+  },
+  {
+   "word": "voir",
+   "start": 16.518,
+   "end": 16.71
+  },
+  {
+   "word": "le",
+   "start": 16.737,
+   "end": 16.79
+  },
+  {
+   "word": "prix",
+   "start": 16.838,
+   "end": 17.03
+  },
+  {
+   "word": "du",
+   "start": 17.083,
+   "end": 17.19
+  },
+  {
+   "word": "moment",
+   "start": 17.236,
+   "end": 17.51
+  }
+ ],
+ "durationSec": 17.633,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}
