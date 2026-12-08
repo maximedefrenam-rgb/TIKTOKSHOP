@@ -22,7 +22,7 @@ export const lineSize = (line: string, size: number, small = false, extra = 0, w
  *  (« BLANC COMME » mesuré à 0,58 em par lettre en Anton, contre 0,5 supposé), les étroites (I, 1, ponctuation) moins. */
 const glyphUnits = (line: string) => [...line.toUpperCase()].reduce((s, c) =>
   s + (/[MW]/.test(c) ? 1.6 : /[ABCDGHKNOQUVX02-9À-ÖØ-Þ]/.test(c) ? 1.2 : /[EFLPRSTYZ]/.test(c) ? 0.95
-    : /[IJ1!.,:;'’|-]/.test(c) ? 0.55 : c === ' ' ? 0.5 : /\p{Extended_Pictographic}/u.test(c) ? 2 : 1), 0);
+    : /[IJ1!.,:;'’|-]/.test(c) ? 0.55 : c === ' ' ? 0.5 : /\p{Extended_Pictographic}/u.test(c) ? 2.7 : 1), 0);
 
 /** Index du mot à mettre en évidence (premier mot qui contient un chiffre), -1 sinon. */
 const highlightIndex = (words: string[]) => words.findIndex((w) => /\d/.test(w));
