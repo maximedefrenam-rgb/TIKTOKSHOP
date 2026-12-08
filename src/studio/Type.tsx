@@ -18,11 +18,11 @@ export const lineSize = (line: string, size: number, small = false, extra = 0, w
   return Math.min(size, SAFE_W / ((Math.max(1, small ? line.length : glyphUnits(line)) + extra) * w));
 };
 
-/** Largeur relative des capitales (1 = largeur moyenne) : les lettres rondes / larges (M, W, O…) débordaient
+/** Largeur relative des capitales (1 = largeur moyenne ; ×1,04 et emoji = 3,1 d’après les miniatures du lot 17) : les lettres rondes / larges (M, W, O…) débordaient
  *  (« BLANC COMME » mesuré à 0,58 em par lettre en Anton, contre 0,5 supposé), les étroites (I, 1, ponctuation) moins. */
 const glyphUnits = (line: string) => [...line.toUpperCase()].reduce((s, c) =>
   s + (/[MW]/.test(c) ? 1.6 : /[ABCDGHKNOQUVX02-9À-ÖØ-Þ]/.test(c) ? 1.2 : /[EFLPRSTYZ]/.test(c) ? 0.95
-    : /[IJ1!.,:;'’|-]/.test(c) ? 0.55 : c === ' ' ? 0.5 : /\p{Extended_Pictographic}/u.test(c) ? 2.7 : 1), 0);
+    : /[IJ1!.,:;'’|-]/.test(c) ? 0.55 : c === ' ' ? 0.5 : /\p{Extended_Pictographic}/u.test(c) ? 3.1 : 1), 0) * 1.04;
 
 /** Index du mot à mettre en évidence (premier mot qui contient un chiffre), -1 sinon. */
 const highlightIndex = (words: string[]) => words.findIndex((w) => /\d/.test(w));
