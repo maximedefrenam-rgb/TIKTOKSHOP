@@ -108,7 +108,7 @@ const WARN_COMP = "Complément alimentaire. Ne remplace pas une alimentation var
 const WARN_CAF = WARN_CAFEINE;
 const C_PRIX = (warn?: string) => cta([['PRIX DU MOMENT 👉', 'panier']], warn);
 const C_GARDE = (warn?: string) => cta([['GARDE CETTE VIDÉO 📌', 'garde']], warn);
-const C_NOEL = (warn?: string) => cta([['COMMANDE AVANT NOËL 🎄', 'commande'], ['PANIER ORANGE 👉', 'panier']], warn);
+const C_NOEL = (warn?: string) => cta([['COMMANDE AVANT NOËL 🎄', 'commande']], warn);
 const C_VITE = (warn?: string) => cta([["N'ATTENDS PAS ⏰", 'attends'], ['PRIX DU MOMENT 👉', 'panier']], warn);
 
 /* ------------------------------------------------------------------ format « problème d'abord » */
