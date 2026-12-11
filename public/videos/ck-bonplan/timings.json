@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.145,
+   "end": 0.152
+  },
+  {
+   "word": "bon",
+   "start": 0.21,
+   "end": 0.381
+  },
+  {
+   "word": "plan",
+   "start": 0.442,
+   "end": 0.686
+  },
+  {
+   "word": "de",
+   "start": 0.736,
+   "end": 0.838
+  },
+  {
+   "word": "Noël",
+   "start": 0.914,
+   "end": 1.143
+  },
+  {
+   "word": "que",
+   "start": 1.2,
+   "end": 1.371
+  },
+  {
+   "word": "je",
+   "start": 1.397,
+   "end": 1.448
+  },
+  {
+   "word": "m'attendais",
+   "start": 1.486,
+   "end": 1.905
+  },
+  {
+   "word": "pas",
+   "start": 1.924,
+   "end": 1.981
+  },
+  {
+   "word": "à",
+   "start": 2.057,
+   "end": 2.133
+  },
+  {
+   "word": "trouver",
+   "start": 2.171,
+   "end": 2.971
+  },
+  {
+   "word": "de",
+   "start": 2.997,
+   "end": 3.048
+  },
+  {
+   "word": "la",
+   "start": 3.098,
+   "end": 3.2
+  },
+  {
+   "word": "créatine",
+   "start": 3.257,
+   "end": 3.886
+  },
+  {
+   "word": "à",
+   "start": 3.962,
+   "end": 4.038
+  },
+  {
+   "word": "cinq",
+   "start": 4.114,
+   "end": 4.267
+  },
+  {
+   "word": "centimes",
+   "start": 4.328,
+   "end": 4.724
+  },
+  {
+   "word": "la",
+   "start": 4.75,
+   "end": 4.8
+  },
+  {
+   "word": "dose",
+   "start": 4.876,
+   "end": 5.638
+  },
+  {
+   "word": "OstroVit",
+   "start": 5.9,
+   "end": 6.476
+  },
+  {
+   "word": "cent",
+   "start": 6.568,
+   "end": 6.933
+  },
+  {
+   "word": "doses",
+   "start": 7.01,
+   "end": 7.695
+  },
+  {
+   "word": "boutique",
+   "start": 7.73,
+   "end": 8.0
+  },
+  {
+   "word": "officielle",
+   "start": 8.064,
+   "end": 9.067
+  },
+  {
+   "word": "trois",
+   "start": 9.175,
+   "end": 9.302
+  },
+  {
+   "word": "grammes",
+   "start": 9.352,
+   "end": 9.683
+  },
+  {
+   "word": "de",
+   "start": 9.709,
+   "end": 9.759
+  },
+  {
+   "word": "créatine",
+   "start": 9.816,
+   "end": 10.216
+  },
+  {
+   "word": "par",
+   "start": 10.254,
+   "end": 10.369
+  },
+  {
+   "word": "jour",
+   "start": 10.445,
+   "end": 10.75
+  },
+  {
+   "word": "augmentent",
+   "start": 10.807,
+   "end": 11.283
+  },
+  {
+   "word": "la",
+   "start": 11.309,
+   "end": 11.359
+  },
+  {
+   "word": "performance",
+   "start": 11.404,
+   "end": 11.892
+  },
+  {
+   "word": "physique",
+   "start": 11.943,
+   "end": 12.35
+  },
+  {
+   "word": "lors",
+   "start": 12.441,
+   "end": 12.807
+  },
+  {
+   "word": "d'exercices",
+   "start": 12.845,
+   "end": 13.416
+  },
+  {
+   "word": "courts",
+   "start": 13.46,
+   "end": 13.95
+  },
+  {
+   "word": "intenses",
+   "start": 14.007,
+   "end": 14.559
+  },
+  {
+   "word": "et",
+   "start": 14.635,
+   "end": 14.711
+  },
+  {
+   "word": "répétés",
+   "start": 14.762,
+   "end": 15.702
+  },
+  {
+   "word": "et",
+   "start": 15.827,
+   "end": 15.84
+  },
+  {
+   "word": "y",
+   "start": 15.849,
+   "end": 15.859
+  },
+  {
+   "word": "a",
+   "start": 15.935,
+   "end": 16.011
+  },
+  {
+   "word": "cinq",
+   "start": 16.049,
+   "end": 16.24
+  },
+  {
+   "word": "goûts",
+   "start": 16.29,
+   "end": 16.468
+  },
+  {
+   "word": "au",
+   "start": 16.494,
+   "end": 16.544
+  },
+  {
+   "word": "choix",
+   "start": 16.583,
+   "end": 17.306
+  },
+  {
+   "word": "touche",
+   "start": 17.372,
+   "end": 17.538
+  },
+  {
+   "word": "le",
+   "start": 17.564,
+   "end": 17.614
+  },
+  {
+   "word": "panier",
+   "start": 17.653,
+   "end": 17.919
+  },
+  {
+   "word": "orange",
+   "start": 17.974,
+   "end": 18.3
+  },
+  {
+   "word": "pour",
+   "start": 18.361,
+   "end": 18.605
+  },
+  {
+   "word": "voir",
+   "start": 18.635,
+   "end": 18.757
+  },
+  {
+   "word": "le",
+   "start": 18.783,
+   "end": 18.834
+  },
+  {
+   "word": "prix",
+   "start": 18.864,
+   "end": 18.986
+  },
+  {
+   "word": "du",
+   "start": 19.012,
+   "end": 19.062
+  },
+  {
+   "word": "moment",
+   "start": 19.106,
+   "end": 19.367
+  }
+ ],
+ "durationSec": 19.54,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.05,
+  "cuts": 2
+ }
+}

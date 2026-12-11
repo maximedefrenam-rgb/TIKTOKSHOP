@@ -1,0 +1,271 @@
+{
+ "words": [
+  {
+   "word": "Un",
+   "start": 0.069,
+   "end": 0.08
+  },
+  {
+   "word": "cadeau",
+   "start": 0.128,
+   "end": 0.4
+  },
+  {
+   "word": "de",
+   "start": 0.427,
+   "end": 0.48
+  },
+  {
+   "word": "Noël",
+   "start": 0.533,
+   "end": 0.8
+  },
+  {
+   "word": "à",
+   "start": 0.84,
+   "end": 0.88
+  },
+  {
+   "word": "moins",
+   "start": 0.907,
+   "end": 1.04
+  },
+  {
+   "word": "de",
+   "start": 1.067,
+   "end": 1.12
+  },
+  {
+   "word": "trente",
+   "start": 1.18,
+   "end": 1.44
+  },
+  {
+   "word": "et",
+   "start": 1.467,
+   "end": 1.52
+  },
+  {
+   "word": "un",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "word": "balles",
+   "start": 1.64,
+   "end": 2.08
+  },
+  {
+   "word": "et",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "ça",
+   "start": 2.213,
+   "end": 2.32
+  },
+  {
+   "word": "fait",
+   "start": 2.368,
+   "end": 2.56
+  },
+  {
+   "word": "deux",
+   "start": 2.576,
+   "end": 2.64
+  },
+  {
+   "word": "kilos",
+   "start": 2.7,
+   "end": 2.96
+  },
+  {
+   "word": "la",
+   "start": 3.209,
+   "end": 3.216
+  },
+  {
+   "word": "crème",
+   "start": 3.323,
+   "end": 3.616
+  },
+  {
+   "word": "de",
+   "start": 3.669,
+   "end": 3.776
+  },
+  {
+   "word": "riz",
+   "start": 3.816,
+   "end": 3.936
+  },
+  {
+   "word": "Nutrimea",
+   "start": 3.976,
+   "end": 4.896
+  },
+  {
+   "word": "soixante-six",
+   "start": 4.976,
+   "end": 5.616
+  },
+  {
+   "word": "doses",
+   "start": 5.656,
+   "end": 6.016
+  },
+  {
+   "word": "tu",
+   "start": 6.069,
+   "end": 6.176
+  },
+  {
+   "word": "divises",
+   "start": 6.216,
+   "end": 6.816
+  },
+  {
+   "word": "et",
+   "start": 6.843,
+   "end": 6.896
+  },
+  {
+   "word": "voilà",
+   "start": 6.923,
+   "end": 7.536
+  },
+  {
+   "word": "zéro",
+   "start": 7.786,
+   "end": 7.866
+  },
+  {
+   "word": "sucres",
+   "start": 7.946,
+   "end": 8.426
+  },
+  {
+   "word": "vegan",
+   "start": 8.519,
+   "end": 9.066
+  },
+  {
+   "word": "sans",
+   "start": 9.114,
+   "end": 9.306
+  },
+  {
+   "word": "gluten",
+   "start": 9.375,
+   "end": 10.186
+  },
+  {
+   "word": "quatre",
+   "start": 10.381,
+   "end": 10.427
+  },
+  {
+   "word": "virgule",
+   "start": 10.467,
+   "end": 10.747
+  },
+  {
+   "word": "cinq",
+   "start": 10.787,
+   "end": 10.907
+  },
+  {
+   "word": "étoiles",
+   "start": 11.027,
+   "end": 11.467
+  },
+  {
+   "word": "près",
+   "start": 11.515,
+   "end": 11.707
+  },
+  {
+   "word": "de",
+   "start": 11.787,
+   "end": 11.947
+  },
+  {
+   "word": "neuf",
+   "start": 11.974,
+   "end": 12.187
+  },
+  {
+   "word": "mille",
+   "start": 12.267,
+   "end": 12.427
+  },
+  {
+   "word": "vendus",
+   "start": 12.491,
+   "end": 13.387
+  },
+  {
+   "word": "touche",
+   "start": 13.532,
+   "end": 13.707
+  },
+  {
+   "word": "le",
+   "start": 13.734,
+   "end": 13.787
+  },
+  {
+   "word": "panier",
+   "start": 13.847,
+   "end": 14.107
+  },
+  {
+   "word": "orange",
+   "start": 14.164,
+   "end": 14.747
+  },
+  {
+   "word": "et",
+   "start": 14.8,
+   "end": 14.907
+  },
+  {
+   "word": "garde",
+   "start": 14.967,
+   "end": 15.227
+  },
+  {
+   "word": "cette",
+   "start": 15.254,
+   "end": 15.387
+  },
+  {
+   "word": "vidéo",
+   "start": 15.44,
+   "end": 15.707
+  },
+  {
+   "word": "pour",
+   "start": 15.739,
+   "end": 15.867
+  },
+  {
+   "word": "tes",
+   "start": 15.907,
+   "end": 16.027
+  },
+  {
+   "word": "cadeaux",
+   "start": 16.059,
+   "end": 16.267
+  }
+ ],
+ "durationSec": 16.379,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 1
+ }
+}

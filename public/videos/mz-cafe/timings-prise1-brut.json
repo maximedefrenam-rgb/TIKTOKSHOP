@@ -1,0 +1,246 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.14,
+   "end": 0.16
+  },
+  {
+   "word": "cinquième",
+   "start": 0.22,
+   "end": 0.8
+  },
+  {
+   "word": "café",
+   "start": 0.88,
+   "end": 1.2
+  },
+  {
+   "word": "de",
+   "start": 1.227,
+   "end": 1.28
+  },
+  {
+   "word": "la",
+   "start": 1.307,
+   "end": 1.36
+  },
+  {
+   "word": "journée",
+   "start": 1.41,
+   "end": 2
+  },
+  {
+   "word": "et",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "t'es",
+   "start": 2.16,
+   "end": 2.48
+  },
+  {
+   "word": "toujours",
+   "start": 2.533,
+   "end": 2.96
+  },
+  {
+   "word": "aussi",
+   "start": 3,
+   "end": 3.2
+  },
+  {
+   "word": "crevé",
+   "start": 3.24,
+   "end": 3.52
+  },
+  {
+   "word": "le",
+   "start": 4.631,
+   "end": 4.64
+  },
+  {
+   "word": "magnésium",
+   "start": 4.688,
+   "end": 5.2
+  },
+  {
+   "word": "Biovigo",
+   "start": 5.28,
+   "end": 6.16
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 6.206,
+   "end": 6.8
+  },
+  {
+   "word": "gélules",
+   "start": 6.84,
+   "end": 7.84
+  },
+  {
+   "word": "le",
+   "start": 7.982,
+   "end": 8
+  },
+  {
+   "word": "magnésium",
+   "start": 8.048,
+   "end": 8.56
+  },
+  {
+   "word": "contribue",
+   "start": 8.61,
+   "end": 9.04
+  },
+  {
+   "word": "à",
+   "start": 9.12,
+   "end": 9.2
+  },
+  {
+   "word": "réduire",
+   "start": 9.253,
+   "end": 9.52
+  },
+  {
+   "word": "la",
+   "start": 9.547,
+   "end": 9.6
+  },
+  {
+   "word": "fatigue",
+   "start": 9.65,
+   "end": 10.24
+  },
+  {
+   "word": "et",
+   "start": 10.267,
+   "end": 10.32
+  },
+  {
+   "word": "au",
+   "start": 10.347,
+   "end": 10.4
+  },
+  {
+   "word": "fonctionnement",
+   "start": 10.436,
+   "end": 10.88
+  },
+  {
+   "word": "normal",
+   "start": 10.949,
+   "end": 11.36
+  },
+  {
+   "word": "du",
+   "start": 11.387,
+   "end": 11.44
+  },
+  {
+   "word": "système",
+   "start": 11.49,
+   "end": 11.84
+  },
+  {
+   "word": "musculaire",
+   "start": 11.9,
+   "end": 13.2
+  },
+  {
+   "word": "tu",
+   "start": 13.269,
+   "end": 13.28
+  },
+  {
+   "word": "divises",
+   "start": 13.34,
+   "end": 13.68
+  },
+  {
+   "word": "le",
+   "start": 13.707,
+   "end": 13.76
+  },
+  {
+   "word": "prix",
+   "start": 13.808,
+   "end": 14
+  },
+  {
+   "word": "par",
+   "start": 14.04,
+   "end": 14.16
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 14.24,
+   "end": 15.36
+  },
+  {
+   "word": "et",
+   "start": 15.467,
+   "end": 15.68
+  },
+  {
+   "word": "voilà",
+   "start": 15.707,
+   "end": 16.56
+  },
+  {
+   "word": "touche",
+   "start": 16.705,
+   "end": 16.88
+  },
+  {
+   "word": "le",
+   "start": 16.907,
+   "end": 16.96
+  },
+  {
+   "word": "panier",
+   "start": 17.02,
+   "end": 17.28
+  },
+  {
+   "word": "orange",
+   "start": 17.326,
+   "end": 17.6
+  },
+  {
+   "word": "pour",
+   "start": 17.632,
+   "end": 17.76
+  },
+  {
+   "word": "voir",
+   "start": 17.808,
+   "end": 18
+  },
+  {
+   "word": "le",
+   "start": 18.027,
+   "end": 18.08
+  },
+  {
+   "word": "prix",
+   "start": 18.112,
+   "end": 18.24
+  },
+  {
+   "word": "du",
+   "start": 18.293,
+   "end": 18.4
+  },
+  {
+   "word": "moment",
+   "start": 18.434,
+   "end": 18.64
+  }
+ ],
+ "durationSec": 18.756,
+ "model": "eleven_v3"
+}

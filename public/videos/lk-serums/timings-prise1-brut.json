@@ -1,0 +1,261 @@
+{
+ "words": [
+  {
+   "word": "Quarante",
+   "start": 0.214,
+   "end": 0.4
+  },
+  {
+   "word": "balles",
+   "start": 0.44,
+   "end": 0.64
+  },
+  {
+   "word": "de",
+   "start": 0.667,
+   "end": 0.72
+  },
+  {
+   "word": "masques",
+   "start": 0.78,
+   "end": 1.04
+  },
+  {
+   "word": "et",
+   "start": 1.067,
+   "end": 1.12
+  },
+  {
+   "word": "de",
+   "start": 1.147,
+   "end": 1.2
+  },
+  {
+   "word": "sérums",
+   "start": 1.24,
+   "end": 1.52
+  },
+  {
+   "word": "par",
+   "start": 1.56,
+   "end": 1.68
+  },
+  {
+   "word": "mois",
+   "start": 1.728,
+   "end": 2.16
+  },
+  {
+   "word": "et",
+   "start": 2.187,
+   "end": 2.24
+  },
+  {
+   "word": "tes",
+   "start": 2.28,
+   "end": 2.4
+  },
+  {
+   "word": "cheveux",
+   "start": 2.42,
+   "end": 2.64
+  },
+  {
+   "word": "s'en",
+   "start": 2.68,
+   "end": 2.8
+  },
+  {
+   "word": "foutent",
+   "start": 2.848,
+   "end": 3.12
+  },
+  {
+   "word": "essaie",
+   "start": 3.995,
+   "end": 4.171
+  },
+  {
+   "word": "par",
+   "start": 4.191,
+   "end": 4.251
+  },
+  {
+   "word": "l'intérieur",
+   "start": 4.291,
+   "end": 5.211
+  },
+  {
+   "word": "Good",
+   "start": 5.275,
+   "end": 5.531
+  },
+  {
+   "word": "Hair",
+   "start": 5.579,
+   "end": 5.771
+  },
+  {
+   "word": "de",
+   "start": 5.824,
+   "end": 5.931
+  },
+  {
+   "word": "Lashilé",
+   "start": 5.971,
+   "end": 6.811
+  },
+  {
+   "word": "soixante",
+   "start": 6.864,
+   "end": 7.211
+  },
+  {
+   "word": "gummies",
+   "start": 7.251,
+   "end": 7.611
+  },
+  {
+   "word": "véganes",
+   "start": 7.651,
+   "end": 8.091
+  },
+  {
+   "word": "biotine",
+   "start": 8.562,
+   "end": 9.051
+  },
+  {
+   "word": "vitamine",
+   "start": 9.151,
+   "end": 9.611
+  },
+  {
+   "word": "B6",
+   "start": 9.771,
+   "end": 10.251
+  },
+  {
+   "word": "prêle",
+   "start": 10.358,
+   "end": 10.811
+  },
+  {
+   "word": "et",
+   "start": 10.864,
+   "end": 10.971
+  },
+  {
+   "word": "zinc",
+   "start": 11.067,
+   "end": 12.171
+  },
+  {
+   "word": "la",
+   "start": 12.284,
+   "end": 12.337
+  },
+  {
+   "word": "biotine",
+   "start": 12.39,
+   "end": 12.737
+  },
+  {
+   "word": "et",
+   "start": 12.764,
+   "end": 12.817
+  },
+  {
+   "word": "le",
+   "start": 12.844,
+   "end": 12.897
+  },
+  {
+   "word": "zinc",
+   "start": 12.961,
+   "end": 13.217
+  },
+  {
+   "word": "contribuent",
+   "start": 13.267,
+   "end": 13.697
+  },
+  {
+   "word": "au",
+   "start": 13.724,
+   "end": 13.777
+  },
+  {
+   "word": "maintien",
+   "start": 13.817,
+   "end": 14.177
+  },
+  {
+   "word": "de",
+   "start": 14.204,
+   "end": 14.257
+  },
+  {
+   "word": "cheveux",
+   "start": 14.317,
+   "end": 14.657
+  },
+  {
+   "word": "normaux",
+   "start": 14.705,
+   "end": 15.617
+  },
+  {
+   "word": "touche",
+   "start": 15.762,
+   "end": 15.857
+  },
+  {
+   "word": "le",
+   "start": 15.884,
+   "end": 15.937
+  },
+  {
+   "word": "panier",
+   "start": 15.977,
+   "end": 16.257
+  },
+  {
+   "word": "orange",
+   "start": 16.303,
+   "end": 16.577
+  },
+  {
+   "word": "pour",
+   "start": 16.609,
+   "end": 16.737
+  },
+  {
+   "word": "voir",
+   "start": 16.769,
+   "end": 16.897
+  },
+  {
+   "word": "le",
+   "start": 16.924,
+   "end": 16.977
+  },
+  {
+   "word": "prix",
+   "start": 17.009,
+   "end": 17.137
+  },
+  {
+   "word": "du",
+   "start": 17.164,
+   "end": 17.217
+  },
+  {
+   "word": "moment",
+   "start": 17.263,
+   "end": 17.537
+  }
+ ],
+ "durationSec": 17.633,
+ "model": "eleven_v3"
+}

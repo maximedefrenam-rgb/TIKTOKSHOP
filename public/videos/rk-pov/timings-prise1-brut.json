@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.43,
+   "end": 0.8
+  },
+  {
+   "word": "ton",
+   "start": 0.84,
+   "end": 0.96
+  },
+  {
+   "word": "coloc",
+   "start": 1.027,
+   "end": 1.36
+  },
+  {
+   "word": "en",
+   "start": 1.387,
+   "end": 1.44
+  },
+  {
+   "word": "prise",
+   "start": 1.48,
+   "end": 1.68
+  },
+  {
+   "word": "de",
+   "start": 1.733,
+   "end": 1.84
+  },
+  {
+   "word": "masse",
+   "start": 1.893,
+   "end": 2.16
+  },
+  {
+   "word": "mange",
+   "start": 2.227,
+   "end": 2.56
+  },
+  {
+   "word": "que",
+   "start": 2.6,
+   "end": 2.72
+  },
+  {
+   "word": "du",
+   "start": 2.747,
+   "end": 2.8
+  },
+  {
+   "word": "riz",
+   "start": 2.84,
+   "end": 2.96
+  },
+  {
+   "word": "blanc",
+   "start": 3,
+   "end": 3.6
+  },
+  {
+   "word": "offre-lui",
+   "start": 3.653,
+   "end": 4.08
+  },
+  {
+   "word": "ça",
+   "start": 4.133,
+   "end": 4.32
+  },
+  {
+   "word": "deux",
+   "start": 5.024,
+   "end": 5.04
+  },
+  {
+   "word": "kilos",
+   "start": 5.12,
+   "end": 5.52
+  },
+  {
+   "word": "de",
+   "start": 5.547,
+   "end": 5.6
+  },
+  {
+   "word": "crème",
+   "start": 5.68,
+   "end": 5.92
+  },
+  {
+   "word": "de",
+   "start": 5.973,
+   "end": 6.08
+  },
+  {
+   "word": "riz",
+   "start": 6.12,
+   "end": 6.24
+  },
+  {
+   "word": "Nutrimea",
+   "start": 6.3,
+   "end": 6.96
+  },
+  {
+   "word": "saveur",
+   "start": 7.008,
+   "end": 7.28
+  },
+  {
+   "word": "biscuit",
+   "start": 7.344,
+   "end": 7.84
+  },
+  {
+   "word": "cinquante",
+   "start": 8.47,
+   "end": 8.64
+  },
+  {
+   "word": "grammes",
+   "start": 8.693,
+   "end": 8.961
+  },
+  {
+   "word": "de",
+   "start": 9.013,
+   "end": 9.12
+  },
+  {
+   "word": "crème",
+   "start": 9.173,
+   "end": 9.36
+  },
+  {
+   "word": "de",
+   "start": 9.413,
+   "end": 9.52
+  },
+  {
+   "word": "riz",
+   "start": 9.56,
+   "end": 10.08
+  },
+  {
+   "word": "trente",
+   "start": 10.12,
+   "end": 10.4
+  },
+  {
+   "word": "de",
+   "start": 10.453,
+   "end": 10.56
+  },
+  {
+   "word": "whey",
+   "start": 10.62,
+   "end": 11.36
+  },
+  {
+   "word": "deux",
+   "start": 11.376,
+   "end": 11.44
+  },
+  {
+   "word": "cents",
+   "start": 11.48,
+   "end": 11.68
+  },
+  {
+   "word": "millilitres",
+   "start": 11.728,
+   "end": 12.24
+  },
+  {
+   "word": "de",
+   "start": 12.293,
+   "end": 12.4
+  },
+  {
+   "word": "lait",
+   "start": 12.453,
+   "end": 13.12
+  },
+  {
+   "word": "quatre",
+   "start": 13.315,
+   "end": 13.361
+  },
+  {
+   "word": "virgule",
+   "start": 13.421,
+   "end": 13.681
+  },
+  {
+   "word": "cinq",
+   "start": 13.761,
+   "end": 13.921
+  },
+  {
+   "word": "étoiles",
+   "start": 14.001,
+   "end": 14.402
+  },
+  {
+   "word": "près",
+   "start": 14.497,
+   "end": 14.881
+  },
+  {
+   "word": "de",
+   "start": 14.961,
+   "end": 15.121
+  },
+  {
+   "word": "neuf",
+   "start": 15.148,
+   "end": 15.361
+  },
+  {
+   "word": "mille",
+   "start": 15.441,
+   "end": 15.601
+  },
+  {
+   "word": "vendus",
+   "start": 15.665,
+   "end": 16.081
+  },
+  {
+   "word": "touche",
+   "start": 16.697,
+   "end": 16.887
+  },
+  {
+   "word": "le",
+   "start": 16.914,
+   "end": 16.967
+  },
+  {
+   "word": "panier",
+   "start": 17.007,
+   "end": 17.287
+  },
+  {
+   "word": "orange",
+   "start": 17.344,
+   "end": 18.007
+  },
+  {
+   "word": "et",
+   "start": 18.06,
+   "end": 18.167
+  },
+  {
+   "word": "garde",
+   "start": 18.207,
+   "end": 18.407
+  },
+  {
+   "word": "cette",
+   "start": 18.434,
+   "end": 18.567
+  },
+  {
+   "word": "vidéo",
+   "start": 18.62,
+   "end": 18.887
+  },
+  {
+   "word": "pour",
+   "start": 18.919,
+   "end": 19.047
+  },
+  {
+   "word": "tes",
+   "start": 19.087,
+   "end": 19.207
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.239,
+   "end": 19.447
+  }
+ ],
+ "durationSec": 19.644,
+ "model": "eleven_v3"
+}

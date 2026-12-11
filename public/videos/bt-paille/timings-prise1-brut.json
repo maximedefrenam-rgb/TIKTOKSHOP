@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.204,
+   "end": 0.4
+  },
+  {
+   "word": "tes",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "word": "cheveux",
+   "start": 0.6,
+   "end": 0.84
+  },
+  {
+   "word": "c'est",
+   "start": 0.86,
+   "end": 0.96
+  },
+  {
+   "word": "de",
+   "start": 0.987,
+   "end": 1.04
+  },
+  {
+   "word": "la",
+   "start": 1.067,
+   "end": 1.12
+  },
+  {
+   "word": "paille",
+   "start": 1.2,
+   "end": 1.68
+  },
+  {
+   "word": "et",
+   "start": 1.787,
+   "end": 2
+  },
+  {
+   "word": "tu",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "claques",
+   "start": 2.12,
+   "end": 2.4
+  },
+  {
+   "word": "trente",
+   "start": 2.44,
+   "end": 2.64
+  },
+  {
+   "word": "balles",
+   "start": 2.68,
+   "end": 2.96
+  },
+  {
+   "word": "par",
+   "start": 3,
+   "end": 3.12
+  },
+  {
+   "word": "mois",
+   "start": 3.152,
+   "end": 3.28
+  },
+  {
+   "word": "en",
+   "start": 3.307,
+   "end": 3.36
+  },
+  {
+   "word": "sérums",
+   "start": 3.4,
+   "end": 3.84
+  },
+  {
+   "word": "prends",
+   "start": 4.774,
+   "end": 4.881
+  },
+  {
+   "word": "ça",
+   "start": 4.961,
+   "end": 5.441
+  },
+  {
+   "word": "la",
+   "start": 5.548,
+   "end": 5.761
+  },
+  {
+   "word": "biotine",
+   "start": 5.868,
+   "end": 6.401
+  },
+  {
+   "word": "Aldous",
+   "start": 6.441,
+   "end": 7.201
+  },
+  {
+   "word": "en",
+   "start": 7.308,
+   "end": 7.521
+  },
+  {
+   "word": "gummies",
+   "start": 7.561,
+   "end": 8.001
+  },
+  {
+   "word": "goût",
+   "start": 8.028,
+   "end": 8.161
+  },
+  {
+   "word": "cerise",
+   "start": 8.241,
+   "end": 9.081
+  },
+  {
+   "word": "la",
+   "start": 9.553,
+   "end": 9.606
+  },
+  {
+   "word": "biotine",
+   "start": 9.659,
+   "end": 10.006
+  },
+  {
+   "word": "et",
+   "start": 10.033,
+   "end": 10.086
+  },
+  {
+   "word": "le",
+   "start": 10.113,
+   "end": 10.166
+  },
+  {
+   "word": "zinc",
+   "start": 10.246,
+   "end": 10.566
+  },
+  {
+   "word": "contribuent",
+   "start": 10.636,
+   "end": 11.206
+  },
+  {
+   "word": "au",
+   "start": 11.233,
+   "end": 11.286
+  },
+  {
+   "word": "maintien",
+   "start": 11.326,
+   "end": 11.686
+  },
+  {
+   "word": "de",
+   "start": 11.713,
+   "end": 11.766
+  },
+  {
+   "word": "cheveux",
+   "start": 11.826,
+   "end": 12.166
+  },
+  {
+   "word": "normaux",
+   "start": 12.214,
+   "end": 13.126
+  },
+  {
+   "word": "cent",
+   "start": 13.27,
+   "end": 13.286
+  },
+  {
+   "word": "vingt",
+   "start": 13.366,
+   "end": 13.526
+  },
+  {
+   "word": "gummies",
+   "start": 13.606,
+   "end": 14.166
+  },
+  {
+   "word": "une",
+   "start": 14.266,
+   "end": 14.566
+  },
+  {
+   "word": "par",
+   "start": 14.626,
+   "end": 14.806
+  },
+  {
+   "word": "jour",
+   "start": 14.886,
+   "end": 15.486
+  },
+  {
+   "word": "tu",
+   "start": 15.579,
+   "end": 15.766
+  },
+  {
+   "word": "divises",
+   "start": 15.826,
+   "end": 16.726
+  },
+  {
+   "word": "et",
+   "start": 16.753,
+   "end": 16.806
+  },
+  {
+   "word": "voilà",
+   "start": 16.833,
+   "end": 17.766
+  },
+  {
+   "word": "commande",
+   "start": 18.095,
+   "end": 18.166
+  },
+  {
+   "word": "maintenant",
+   "start": 18.195,
+   "end": 18.486
+  },
+  {
+   "word": "pour",
+   "start": 18.518,
+   "end": 18.646
+  },
+  {
+   "word": "l'avoir",
+   "start": 18.686,
+   "end": 18.966
+  },
+  {
+   "word": "avant",
+   "start": 19.006,
+   "end": 19.206
+  },
+  {
+   "word": "Noël",
+   "start": 19.259,
+   "end": 19.806
+  },
+  {
+   "word": "touche",
+   "start": 19.876,
+   "end": 20.246
+  },
+  {
+   "word": "le",
+   "start": 20.273,
+   "end": 20.326
+  },
+  {
+   "word": "panier",
+   "start": 20.366,
+   "end": 20.646
+  },
+  {
+   "word": "orange",
+   "start": 20.703,
+   "end": 21.046
+  }
+ ],
+ "durationSec": 21.238,
+ "model": "eleven_v3"
+}

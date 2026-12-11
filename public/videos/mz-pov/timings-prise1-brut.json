@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.35,
+   "end": 0.8
+  },
+  {
+   "word": "ta",
+   "start": 0.827,
+   "end": 0.88
+  },
+  {
+   "word": "mère",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "word": "te",
+   "start": 1.173,
+   "end": 1.28
+  },
+  {
+   "word": "dit",
+   "start": 1.32,
+   "end": 1.44
+  },
+  {
+   "word": "encore",
+   "start": 1.543,
+   "end": 2.16
+  },
+  {
+   "word": "qu'elle",
+   "start": 2.213,
+   "end": 2.4
+  },
+  {
+   "word": "est",
+   "start": 2.42,
+   "end": 2.48
+  },
+  {
+   "word": "crevée",
+   "start": 2.52,
+   "end": 2.96
+  },
+  {
+   "word": "et",
+   "start": 3.12,
+   "end": 3.44
+  },
+  {
+   "word": "t'as",
+   "start": 3.48,
+   "end": 3.76
+  },
+  {
+   "word": "toujours",
+   "start": 3.796,
+   "end": 4.08
+  },
+  {
+   "word": "pas",
+   "start": 4.12,
+   "end": 4.24
+  },
+  {
+   "word": "son",
+   "start": 4.28,
+   "end": 4.4
+  },
+  {
+   "word": "cadeau",
+   "start": 4.448,
+   "end": 4.72
+  },
+  {
+   "word": "offre-lui",
+   "start": 5.693,
+   "end": 5.92
+  },
+  {
+   "word": "le",
+   "start": 5.947,
+   "end": 6
+  },
+  {
+   "word": "magnésium",
+   "start": 6.048,
+   "end": 6.48
+  },
+  {
+   "word": "Biovigo",
+   "start": 6.56,
+   "end": 7.44
+  },
+  {
+   "word": "vegan",
+   "start": 7.52,
+   "end": 8.16
+  },
+  {
+   "word": "huit",
+   "start": 8.2,
+   "end": 8.32
+  },
+  {
+   "word": "en",
+   "start": 8.4,
+   "end": 8.56
+  },
+  {
+   "word": "un",
+   "start": 8.587,
+   "end": 9.28
+  },
+  {
+   "word": "le",
+   "start": 9.422,
+   "end": 9.44
+  },
+  {
+   "word": "magnésium",
+   "start": 9.488,
+   "end": 10
+  },
+  {
+   "word": "contribue",
+   "start": 10.05,
+   "end": 10.48
+  },
+  {
+   "word": "à",
+   "start": 10.52,
+   "end": 10.56
+  },
+  {
+   "word": "réduire",
+   "start": 10.613,
+   "end": 10.96
+  },
+  {
+   "word": "la",
+   "start": 10.987,
+   "end": 11.04
+  },
+  {
+   "word": "fatigue",
+   "start": 11.1,
+   "end": 11.84
+  },
+  {
+   "word": "et",
+   "start": 11.893,
+   "end": 12
+  },
+  {
+   "word": "au",
+   "start": 12.027,
+   "end": 12.08
+  },
+  {
+   "word": "fonctionnement",
+   "start": 12.116,
+   "end": 12.64
+  },
+  {
+   "word": "normal",
+   "start": 12.709,
+   "end": 13.12
+  },
+  {
+   "word": "du",
+   "start": 13.173,
+   "end": 13.28
+  },
+  {
+   "word": "système",
+   "start": 13.33,
+   "end": 13.68
+  },
+  {
+   "word": "musculaire",
+   "start": 13.72,
+   "end": 14.8
+  },
+  {
+   "word": "quatre",
+   "start": 14.943,
+   "end": 14.96
+  },
+  {
+   "word": "virgule",
+   "start": 15.02,
+   "end": 15.28
+  },
+  {
+   "word": "six",
+   "start": 15.32,
+   "end": 15.44
+  },
+  {
+   "word": "étoiles",
+   "start": 15.56,
+   "end": 16.24
+  },
+  {
+   "word": "plus",
+   "start": 16.272,
+   "end": 16.4
+  },
+  {
+   "word": "de",
+   "start": 16.48,
+   "end": 16.64
+  },
+  {
+   "word": "quatre",
+   "start": 16.663,
+   "end": 16.8
+  },
+  {
+   "word": "mille",
+   "start": 16.84,
+   "end": 16.96
+  },
+  {
+   "word": "six",
+   "start": 17.02,
+   "end": 17.2
+  },
+  {
+   "word": "cents",
+   "start": 17.227,
+   "end": 17.36
+  },
+  {
+   "word": "vendus",
+   "start": 17.408,
+   "end": 18.08
+  },
+  {
+   "word": "touche",
+   "start": 18.385,
+   "end": 18.56
+  },
+  {
+   "word": "le",
+   "start": 18.587,
+   "end": 18.64
+  },
+  {
+   "word": "panier",
+   "start": 18.68,
+   "end": 18.88
+  },
+  {
+   "word": "orange",
+   "start": 18.937,
+   "end": 19.52
+  },
+  {
+   "word": "et",
+   "start": 19.573,
+   "end": 19.68
+  },
+  {
+   "word": "garde",
+   "start": 19.72,
+   "end": 19.92
+  },
+  {
+   "word": "cette",
+   "start": 19.947,
+   "end": 20.08
+  },
+  {
+   "word": "vidéo",
+   "start": 20.133,
+   "end": 20.4
+  },
+  {
+   "word": "pour",
+   "start": 20.432,
+   "end": 20.56
+  },
+  {
+   "word": "tes",
+   "start": 20.6,
+   "end": 20.72
+  },
+  {
+   "word": "cadeaux",
+   "start": 20.752,
+   "end": 20.96
+  }
+ ],
+ "durationSec": 21.081,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,271 @@
+{
+ "words": [
+  {
+   "word": "Une",
+   "start": 0.136,
+   "end": 0.16
+  },
+  {
+   "word": "idée",
+   "start": 0.213,
+   "end": 0.4
+  },
+  {
+   "word": "cadeau",
+   "start": 0.464,
+   "end": 0.76
+  },
+  {
+   "word": "de",
+   "start": 0.773,
+   "end": 0.8
+  },
+  {
+   "word": "Noël",
+   "start": 0.853,
+   "end": 1.12
+  },
+  {
+   "word": "à",
+   "start": 1.16,
+   "end": 1.2
+  },
+  {
+   "word": "moins",
+   "start": 1.227,
+   "end": 1.36
+  },
+  {
+   "word": "de",
+   "start": 1.413,
+   "end": 1.52
+  },
+  {
+   "word": "quinze",
+   "start": 1.547,
+   "end": 1.76
+  },
+  {
+   "word": "balles",
+   "start": 1.8,
+   "end": 2.4
+  },
+  {
+   "word": "pour",
+   "start": 2.432,
+   "end": 2.56
+  },
+  {
+   "word": "ton",
+   "start": 2.6,
+   "end": 2.72
+  },
+  {
+   "word": "daron",
+   "start": 2.76,
+   "end": 3.04
+  },
+  {
+   "word": "qui",
+   "start": 3.08,
+   "end": 3.2
+  },
+  {
+   "word": "pique",
+   "start": 3.24,
+   "end": 3.44
+  },
+  {
+   "word": "du",
+   "start": 3.493,
+   "end": 3.6
+  },
+  {
+   "word": "nez",
+   "start": 3.62,
+   "end": 3.68
+  },
+  {
+   "word": "devant",
+   "start": 3.714,
+   "end": 3.92
+  },
+  {
+   "word": "la",
+   "start": 3.947,
+   "end": 4
+  },
+  {
+   "word": "télé",
+   "start": 4.048,
+   "end": 4.24
+  },
+  {
+   "word": "le",
+   "start": 5.191,
+   "end": 5.2
+  },
+  {
+   "word": "magnésium",
+   "start": 5.28,
+   "end": 6
+  },
+  {
+   "word": "Biovigo",
+   "start": 6.1,
+   "end": 6.96
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 6.994,
+   "end": 7.52
+  },
+  {
+   "word": "gélules",
+   "start": 7.56,
+   "end": 8.4
+  },
+  {
+   "word": "le",
+   "start": 8.667,
+   "end": 8.72
+  },
+  {
+   "word": "magnésium",
+   "start": 8.736,
+   "end": 9.2
+  },
+  {
+   "word": "contribue",
+   "start": 9.25,
+   "end": 9.76
+  },
+  {
+   "word": "à",
+   "start": 9.8,
+   "end": 9.84
+  },
+  {
+   "word": "réduire",
+   "start": 9.893,
+   "end": 10.16
+  },
+  {
+   "word": "la",
+   "start": 10.187,
+   "end": 10.24
+  },
+  {
+   "word": "fatigue",
+   "start": 10.31,
+   "end": 11.04
+  },
+  {
+   "word": "et",
+   "start": 11.067,
+   "end": 11.12
+  },
+  {
+   "word": "au",
+   "start": 11.147,
+   "end": 11.2
+  },
+  {
+   "word": "fonctionnement",
+   "start": 11.244,
+   "end": 11.84
+  },
+  {
+   "word": "normal",
+   "start": 11.897,
+   "end": 12.24
+  },
+  {
+   "word": "du",
+   "start": 12.293,
+   "end": 12.4
+  },
+  {
+   "word": "système",
+   "start": 12.45,
+   "end": 12.8
+  },
+  {
+   "word": "musculaire",
+   "start": 12.86,
+   "end": 14.08
+  },
+  {
+   "word": "treize",
+   "start": 14.29,
+   "end": 14.48
+  },
+  {
+   "word": "centimes",
+   "start": 14.56,
+   "end": 15.04
+  },
+  {
+   "word": "la",
+   "start": 15.067,
+   "end": 15.12
+  },
+  {
+   "word": "gélule",
+   "start": 15.16,
+   "end": 16.16
+  },
+  {
+   "word": "commande",
+   "start": 16.427,
+   "end": 16.48
+  },
+  {
+   "word": "maintenant",
+   "start": 16.516,
+   "end": 16.88
+  },
+  {
+   "word": "pour",
+   "start": 16.912,
+   "end": 17.04
+  },
+  {
+   "word": "l'avoir",
+   "start": 17.08,
+   "end": 17.36
+  },
+  {
+   "word": "avant",
+   "start": 17.387,
+   "end": 17.52
+  },
+  {
+   "word": "Noël",
+   "start": 17.573,
+   "end": 18.16
+  },
+  {
+   "word": "touche",
+   "start": 18.18,
+   "end": 18.4
+  },
+  {
+   "word": "le",
+   "start": 18.453,
+   "end": 18.56
+  },
+  {
+   "word": "panier",
+   "start": 18.6,
+   "end": 18.8
+  },
+  {
+   "word": "orange",
+   "start": 18.857,
+   "end": 19.2
+  }
+ ],
+ "durationSec": 19.409,
+ "model": "eleven_v3"
+}

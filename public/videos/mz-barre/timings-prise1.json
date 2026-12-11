@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.172,
+   "end": 0.368
+  },
+  {
+   "word": "frérot",
+   "start": 0.448,
+   "end": 1.008
+  },
+  {
+   "word": "quinze",
+   "start": 1.061,
+   "end": 1.248
+  },
+  {
+   "word": "heures",
+   "start": 1.294,
+   "end": 1.648
+  },
+  {
+   "word": "coup",
+   "start": 1.68,
+   "end": 1.808
+  },
+  {
+   "word": "de",
+   "start": 1.835,
+   "end": 1.888
+  },
+  {
+   "word": "barre",
+   "start": 1.928,
+   "end": 2.128
+  },
+  {
+   "word": "de",
+   "start": 2.181,
+   "end": 2.288
+  },
+  {
+   "word": "malade",
+   "start": 2.348,
+   "end": 2.768
+  },
+  {
+   "word": "et",
+   "start": 2.877,
+   "end": 2.954
+  },
+  {
+   "word": "tu",
+   "start": 3.007,
+   "end": 3.114
+  },
+  {
+   "word": "piques",
+   "start": 3.154,
+   "end": 3.354
+  },
+  {
+   "word": "du",
+   "start": 3.407,
+   "end": 3.514
+  },
+  {
+   "word": "nez",
+   "start": 3.554,
+   "end": 3.674
+  },
+  {
+   "word": "au",
+   "start": 3.701,
+   "end": 3.754
+  },
+  {
+   "word": "bureau",
+   "start": 3.8,
+   "end": 4.074
+  },
+  {
+   "word": "prends",
+   "start": 4.291,
+   "end": 4.404
+  },
+  {
+   "word": "ça",
+   "start": 4.484,
+   "end": 4.884
+  },
+  {
+   "word": "le",
+   "start": 4.937,
+   "end": 5.044
+  },
+  {
+   "word": "magnésium",
+   "start": 5.108,
+   "end": 5.764
+  },
+  {
+   "word": "Biovigo",
+   "start": 5.864,
+   "end": 6.964
+  },
+  {
+   "word": "le",
+   "start": 7.106,
+   "end": 7.124
+  },
+  {
+   "word": "magnésium",
+   "start": 7.172,
+   "end": 7.684
+  },
+  {
+   "word": "contribue",
+   "start": 7.744,
+   "end": 8.244
+  },
+  {
+   "word": "à",
+   "start": 8.284,
+   "end": 8.324
+  },
+  {
+   "word": "réduire",
+   "start": 8.377,
+   "end": 8.644
+  },
+  {
+   "word": "la",
+   "start": 8.697,
+   "end": 8.804
+  },
+  {
+   "word": "fatigue",
+   "start": 8.844,
+   "end": 9.204
+  },
+  {
+   "word": "et",
+   "start": 9.337,
+   "end": 9.435
+  },
+  {
+   "word": "au",
+   "start": 9.462,
+   "end": 9.515
+  },
+  {
+   "word": "fonctionnement",
+   "start": 9.551,
+   "end": 9.995
+  },
+  {
+   "word": "normal",
+   "start": 10.052,
+   "end": 10.395
+  },
+  {
+   "word": "du",
+   "start": 10.448,
+   "end": 10.555
+  },
+  {
+   "word": "système",
+   "start": 10.605,
+   "end": 10.955
+  },
+  {
+   "word": "musculaire",
+   "start": 10.995,
+   "end": 11.995
+  },
+  {
+   "word": "et",
+   "start": 12.142,
+   "end": 12.155
+  },
+  {
+   "word": "la",
+   "start": 12.182,
+   "end": 12.235
+  },
+  {
+   "word": "gélule",
+   "start": 12.315,
+   "end": 12.635
+  },
+  {
+   "word": "coûte",
+   "start": 12.688,
+   "end": 12.955
+  },
+  {
+   "word": "treize",
+   "start": 12.995,
+   "end": 13.195
+  },
+  {
+   "word": "centimes",
+   "start": 13.259,
+   "end": 14.235
+  },
+  {
+   "word": "commande",
+   "start": 14.502,
+   "end": 14.555
+  },
+  {
+   "word": "maintenant",
+   "start": 14.591,
+   "end": 14.955
+  },
+  {
+   "word": "pour",
+   "start": 14.987,
+   "end": 15.115
+  },
+  {
+   "word": "l'avoir",
+   "start": 15.155,
+   "end": 15.435
+  },
+  {
+   "word": "avant",
+   "start": 15.475,
+   "end": 15.675
+  },
+  {
+   "word": "Noël",
+   "start": 15.728,
+   "end": 16.395
+  },
+  {
+   "word": "touche",
+   "start": 16.435,
+   "end": 16.635
+  },
+  {
+   "word": "le",
+   "start": 16.662,
+   "end": 16.715
+  },
+  {
+   "word": "panier",
+   "start": 16.775,
+   "end": 17.035
+  },
+  {
+   "word": "orange",
+   "start": 17.092,
+   "end": 17.435
+  }
+ ],
+ "durationSec": 17.554,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 4
+ }
+}

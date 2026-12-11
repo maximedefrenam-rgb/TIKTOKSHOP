@@ -1,0 +1,246 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.42,
+   "end": 0.56
+  },
+  {
+   "word": "ton",
+   "start": 0.62,
+   "end": 0.8
+  },
+  {
+   "word": "pote",
+   "start": 0.84,
+   "end": 1.04
+  },
+  {
+   "word": "de",
+   "start": 1.067,
+   "end": 1.12
+  },
+  {
+   "word": "salle",
+   "start": 1.173,
+   "end": 1.44
+  },
+  {
+   "word": "a",
+   "start": 1.48,
+   "end": 1.52
+  },
+  {
+   "word": "déjà",
+   "start": 1.568,
+   "end": 1.76
+  },
+  {
+   "word": "tout",
+   "start": 1.824,
+   "end": 2.4
+  },
+  {
+   "word": "sauf",
+   "start": 2.427,
+   "end": 2.64
+  },
+  {
+   "word": "ça",
+   "start": 2.693,
+   "end": 2.88
+  },
+  {
+   "word": "deux",
+   "start": 3.015,
+   "end": 3.143
+  },
+  {
+   "word": "boîtes",
+   "start": 3.196,
+   "end": 3.463
+  },
+  {
+   "word": "de",
+   "start": 3.49,
+   "end": 3.543
+  },
+  {
+   "word": "ZAP",
+   "start": 3.623,
+   "end": 3.783
+  },
+  {
+   "word": "cerise",
+   "start": 3.843,
+   "end": 4.183
+  },
+  {
+   "word": "noire",
+   "start": 4.21,
+   "end": 4.503
+  },
+  {
+   "word": "trente-six",
+   "start": 4.603,
+   "end": 5.223
+  },
+  {
+   "word": "sachets",
+   "start": 5.271,
+   "end": 5.703
+  },
+  {
+   "word": "dix",
+   "start": 5.924,
+   "end": 6.014
+  },
+  {
+   "word": "euros",
+   "start": 6.094,
+   "end": 6.494
+  },
+  {
+   "word": "seize",
+   "start": 6.534,
+   "end": 6.734
+  },
+  {
+   "word": "au",
+   "start": 6.787,
+   "end": 6.894
+  },
+  {
+   "word": "lieu",
+   "start": 6.926,
+   "end": 7.054
+  },
+  {
+   "word": "de",
+   "start": 7.107,
+   "end": 7.214
+  },
+  {
+   "word": "quatorze",
+   "start": 7.267,
+   "end": 7.774
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 7.797,
+   "end": 8.694
+  },
+  {
+   "word": "cent",
+   "start": 9.123,
+   "end": 9.134
+  },
+  {
+   "word": "milligrammes",
+   "start": 9.182,
+   "end": 9.694
+  },
+  {
+   "word": "de",
+   "start": 9.747,
+   "end": 9.854
+  },
+  {
+   "word": "caféine",
+   "start": 9.918,
+   "end": 10.414
+  },
+  {
+   "word": "plus",
+   "start": 10.478,
+   "end": 10.734
+  },
+  {
+   "word": "qu'un",
+   "start": 10.761,
+   "end": 10.894
+  },
+  {
+   "word": "expresso",
+   "start": 10.954,
+   "end": 11.534
+  },
+  {
+   "word": "avant",
+   "start": 11.667,
+   "end": 12.334
+  },
+  {
+   "word": "sa",
+   "start": 12.387,
+   "end": 12.494
+  },
+  {
+   "word": "séance",
+   "start": 12.574,
+   "end": 13.054
+  },
+  {
+   "word": "touche",
+   "start": 13.202,
+   "end": 13.297
+  },
+  {
+   "word": "le",
+   "start": 13.35,
+   "end": 13.457
+  },
+  {
+   "word": "panier",
+   "start": 13.497,
+   "end": 13.777
+  },
+  {
+   "word": "orange",
+   "start": 13.834,
+   "end": 14.417
+  },
+  {
+   "word": "et",
+   "start": 14.47,
+   "end": 14.577
+  },
+  {
+   "word": "garde",
+   "start": 14.617,
+   "end": 14.817
+  },
+  {
+   "word": "cette",
+   "start": 14.844,
+   "end": 14.977
+  },
+  {
+   "word": "vidéo",
+   "start": 15.03,
+   "end": 15.297
+  },
+  {
+   "word": "pour",
+   "start": 15.345,
+   "end": 15.537
+  },
+  {
+   "word": "tes",
+   "start": 15.577,
+   "end": 15.697
+  },
+  {
+   "word": "cadeaux",
+   "start": 15.745,
+   "end": 16.017
+  }
+ ],
+ "durationSec": 16.248,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 4
+ }
+}

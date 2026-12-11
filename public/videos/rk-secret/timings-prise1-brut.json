@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "word": "petit-déj",
+   "start": 0.36,
+   "end": 0.8
+  },
+  {
+   "word": "de",
+   "start": 0.827,
+   "end": 0.88
+  },
+  {
+   "word": "la",
+   "start": 0.907,
+   "end": 0.96
+  },
+  {
+   "word": "salle",
+   "start": 1.013,
+   "end": 1.28
+  },
+  {
+   "word": "le",
+   "start": 1.333,
+   "end": 1.44
+  },
+  {
+   "word": "mieux",
+   "start": 1.48,
+   "end": 1.68
+  },
+  {
+   "word": "gardé",
+   "start": 1.728,
+   "end": 2.08
+  },
+  {
+   "word": "de",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "TikTok",
+   "start": 2.24,
+   "end": 2.64
+  },
+  {
+   "word": "Shop",
+   "start": 2.704,
+   "end": 3.44
+  },
+  {
+   "word": "il",
+   "start": 3.467,
+   "end": 3.52
+  },
+  {
+   "word": "a",
+   "start": 3.6,
+   "end": 3.68
+  },
+  {
+   "word": "un",
+   "start": 3.707,
+   "end": 3.76
+  },
+  {
+   "word": "goût",
+   "start": 3.787,
+   "end": 4
+  },
+  {
+   "word": "de",
+   "start": 4.027,
+   "end": 4.08
+  },
+  {
+   "word": "biscuit",
+   "start": 4.144,
+   "end": 4.64
+  },
+  {
+   "word": "la",
+   "start": 5.187,
+   "end": 5.2
+  },
+  {
+   "word": "crème",
+   "start": 5.28,
+   "end": 5.52
+  },
+  {
+   "word": "de",
+   "start": 5.573,
+   "end": 5.68
+  },
+  {
+   "word": "riz",
+   "start": 5.72,
+   "end": 5.84
+  },
+  {
+   "word": "Nutrimea",
+   "start": 5.9,
+   "end": 6.88
+  },
+  {
+   "word": "tu",
+   "start": 6.907,
+   "end": 6.96
+  },
+  {
+   "word": "la",
+   "start": 7.013,
+   "end": 7.12
+  },
+  {
+   "word": "fais",
+   "start": 7.152,
+   "end": 7.28
+  },
+  {
+   "word": "en",
+   "start": 7.307,
+   "end": 7.36
+  },
+  {
+   "word": "crème",
+   "start": 7.413,
+   "end": 7.6
+  },
+  {
+   "word": "dans",
+   "start": 7.632,
+   "end": 7.76
+  },
+  {
+   "word": "ton",
+   "start": 7.82,
+   "end": 8
+  },
+  {
+   "word": "bol",
+   "start": 8.06,
+   "end": 8.72
+  },
+  {
+   "word": "vingt-trois",
+   "start": 8.863,
+   "end": 9.12
+  },
+  {
+   "word": "grammes",
+   "start": 9.16,
+   "end": 9.44
+  },
+  {
+   "word": "de",
+   "start": 9.467,
+   "end": 9.52
+  },
+  {
+   "word": "glucides",
+   "start": 9.584,
+   "end": 10
+  },
+  {
+   "word": "par",
+   "start": 10.02,
+   "end": 10.08
+  },
+  {
+   "word": "dose",
+   "start": 10.16,
+   "end": 10.56
+  },
+  {
+   "word": "zéro",
+   "start": 10.8,
+   "end": 11.2
+  },
+  {
+   "word": "gramme",
+   "start": 11.232,
+   "end": 11.44
+  },
+  {
+   "word": "de",
+   "start": 11.493,
+   "end": 11.6
+  },
+  {
+   "word": "sucres",
+   "start": 11.68,
+   "end": 12.48
+  },
+  {
+   "word": "et",
+   "start": 12.627,
+   "end": 12.64
+  },
+  {
+   "word": "le",
+   "start": 12.667,
+   "end": 12.72
+  },
+  {
+   "word": "prix",
+   "start": 12.784,
+   "end": 13.04
+  },
+  {
+   "word": "est",
+   "start": 13.12,
+   "end": 13.36
+  },
+  {
+   "word": "barré",
+   "start": 13.424,
+   "end": 14.08
+  },
+  {
+   "word": "moins",
+   "start": 14.147,
+   "end": 14.48
+  },
+  {
+   "word": "douze",
+   "start": 14.52,
+   "end": 14.72
+  },
+  {
+   "word": "pour",
+   "start": 14.768,
+   "end": 14.96
+  },
+  {
+   "word": "cent",
+   "start": 14.992,
+   "end": 15.68
+  },
+  {
+   "word": "touche",
+   "start": 15.816,
+   "end": 16.006
+  },
+  {
+   "word": "le",
+   "start": 16.033,
+   "end": 16.086
+  },
+  {
+   "word": "panier",
+   "start": 16.146,
+   "end": 16.406
+  },
+  {
+   "word": "orange",
+   "start": 16.463,
+   "end": 16.806
+  },
+  {
+   "word": "pour",
+   "start": 16.854,
+   "end": 17.046
+  },
+  {
+   "word": "voir",
+   "start": 17.078,
+   "end": 17.206
+  },
+  {
+   "word": "le",
+   "start": 17.233,
+   "end": 17.286
+  },
+  {
+   "word": "prix",
+   "start": 17.334,
+   "end": 17.526
+  },
+  {
+   "word": "du",
+   "start": 17.579,
+   "end": 17.686
+  },
+  {
+   "word": "moment",
+   "start": 17.72,
+   "end": 17.926
+  }
+ ],
+ "durationSec": 18.207,
+ "model": "eleven_v3"
+}

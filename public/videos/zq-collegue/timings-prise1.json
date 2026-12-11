@@ -1,0 +1,261 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.151,
+   "end": 0.178
+  },
+  {
+   "word": "cherches",
+   "start": 0.21,
+   "end": 0.498
+  },
+  {
+   "word": "encore",
+   "start": 0.532,
+   "end": 0.738
+  },
+  {
+   "word": "le",
+   "start": 0.765,
+   "end": 0.818
+  },
+  {
+   "word": "cadeau",
+   "start": 0.866,
+   "end": 1.138
+  },
+  {
+   "word": "parfait",
+   "start": 1.188,
+   "end": 1.538
+  },
+  {
+   "word": "pour",
+   "start": 1.57,
+   "end": 1.698
+  },
+  {
+   "word": "ton",
+   "start": 1.738,
+   "end": 1.858
+  },
+  {
+   "word": "collègue",
+   "start": 1.906,
+   "end": 2.178
+  },
+  {
+   "word": "qui",
+   "start": 2.218,
+   "end": 2.338
+  },
+  {
+   "word": "vit",
+   "start": 2.378,
+   "end": 2.498
+  },
+  {
+   "word": "à",
+   "start": 2.538,
+   "end": 2.578
+  },
+  {
+   "word": "la",
+   "start": 2.605,
+   "end": 2.658
+  },
+  {
+   "word": "machine",
+   "start": 2.698,
+   "end": 2.978
+  },
+  {
+   "word": "à",
+   "start": 3.018,
+   "end": 3.058
+  },
+  {
+   "word": "café",
+   "start": 3.122,
+   "end": 3.378
+  },
+  {
+   "word": "trente-six",
+   "start": 3.628,
+   "end": 4.043
+  },
+  {
+   "word": "sachets",
+   "start": 4.107,
+   "end": 4.523
+  },
+  {
+   "word": "de",
+   "start": 4.55,
+   "end": 4.603
+  },
+  {
+   "word": "ZAP",
+   "start": 4.683,
+   "end": 4.923
+  },
+  {
+   "word": "cerise",
+   "start": 4.963,
+   "end": 5.243
+  },
+  {
+   "word": "noire",
+   "start": 5.296,
+   "end": 5.963
+  },
+  {
+   "word": "cent",
+   "start": 6.112,
+   "end": 6.123
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.155,
+   "end": 6.603
+  },
+  {
+   "word": "de",
+   "start": 6.63,
+   "end": 6.683
+  },
+  {
+   "word": "caféine",
+   "start": 6.747,
+   "end": 7.083
+  },
+  {
+   "word": "chacun",
+   "start": 7.147,
+   "end": 7.883
+  },
+  {
+   "word": "plus",
+   "start": 7.931,
+   "end": 8.123
+  },
+  {
+   "word": "qu'un",
+   "start": 8.15,
+   "end": 8.283
+  },
+  {
+   "word": "expresso",
+   "start": 8.333,
+   "end": 9.243
+  },
+  {
+   "word": "et",
+   "start": 9.43,
+   "end": 9.451
+  },
+  {
+   "word": "le",
+   "start": 9.462,
+   "end": 9.483
+  },
+  {
+   "word": "prix",
+   "start": 9.563,
+   "end": 9.883
+  },
+  {
+   "word": "est",
+   "start": 9.923,
+   "end": 10.043
+  },
+  {
+   "word": "barré",
+   "start": 10.091,
+   "end": 10.843
+  },
+  {
+   "word": "moins",
+   "start": 10.87,
+   "end": 11.003
+  },
+  {
+   "word": "trente-deux",
+   "start": 11.063,
+   "end": 11.483
+  },
+  {
+   "word": "pour",
+   "start": 11.515,
+   "end": 11.643
+  },
+  {
+   "word": "cent",
+   "start": 11.707,
+   "end": 12.443
+  },
+  {
+   "word": "touche",
+   "start": 12.55,
+   "end": 12.77
+  },
+  {
+   "word": "le",
+   "start": 12.797,
+   "end": 12.85
+  },
+  {
+   "word": "panier",
+   "start": 12.91,
+   "end": 13.17
+  },
+  {
+   "word": "orange",
+   "start": 13.227,
+   "end": 13.81
+  },
+  {
+   "word": "et",
+   "start": 13.863,
+   "end": 13.97
+  },
+  {
+   "word": "garde",
+   "start": 14.03,
+   "end": 14.29
+  },
+  {
+   "word": "cette",
+   "start": 14.317,
+   "end": 14.45
+  },
+  {
+   "word": "vidéo",
+   "start": 14.503,
+   "end": 14.77
+  },
+  {
+   "word": "pour",
+   "start": 14.802,
+   "end": 14.93
+  },
+  {
+   "word": "tes",
+   "start": 14.97,
+   "end": 15.09
+  },
+  {
+   "word": "cadeaux",
+   "start": 15.138,
+   "end": 15.41
+  }
+ ],
+ "durationSec": 15.517,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

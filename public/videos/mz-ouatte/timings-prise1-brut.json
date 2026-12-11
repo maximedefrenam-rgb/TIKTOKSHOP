@@ -1,0 +1,231 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.144,
+   "end": 1.28
+  },
+  {
+   "word": "treize",
+   "start": 1.32,
+   "end": 1.6
+  },
+  {
+   "word": "centimes",
+   "start": 1.68,
+   "end": 2.16
+  },
+  {
+   "word": "la",
+   "start": 2.213,
+   "end": 2.32
+  },
+  {
+   "word": "gélule",
+   "start": 2.36,
+   "end": 2.64
+  },
+  {
+   "word": "de",
+   "start": 2.667,
+   "end": 2.72
+  },
+  {
+   "word": "magnésium",
+   "start": 2.768,
+   "end": 3.36
+  },
+  {
+   "word": "douze",
+   "start": 4.37,
+   "end": 4.6
+  },
+  {
+   "word": "euros",
+   "start": 4.633,
+   "end": 4.8
+  },
+  {
+   "word": "dix",
+   "start": 4.84,
+   "end": 5.44
+  },
+  {
+   "word": "et",
+   "start": 5.573,
+   "end": 5.84
+  },
+  {
+   "word": "le",
+   "start": 5.867,
+   "end": 5.92
+  },
+  {
+   "word": "prix",
+   "start": 5.968,
+   "end": 6.16
+  },
+  {
+   "word": "est",
+   "start": 6.18,
+   "end": 6.24
+  },
+  {
+   "word": "barré",
+   "start": 6.272,
+   "end": 6.56
+  },
+  {
+   "word": "mille",
+   "start": 7.51,
+   "end": 7.6
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.648,
+   "end": 8.4
+  },
+  {
+   "word": "huit",
+   "start": 8.68,
+   "end": 9.12
+  },
+  {
+   "word": "en",
+   "start": 9.2,
+   "end": 9.36
+  },
+  {
+   "word": "un",
+   "start": 9.413,
+   "end": 10.04
+  },
+  {
+   "word": "vegan",
+   "start": 10.127,
+   "end": 10.64
+  },
+  {
+   "word": "le",
+   "start": 11.742,
+   "end": 11.76
+  },
+  {
+   "word": "magnésium",
+   "start": 11.792,
+   "end": 12.32
+  },
+  {
+   "word": "contribue",
+   "start": 12.36,
+   "end": 12.72
+  },
+  {
+   "word": "à",
+   "start": 12.76,
+   "end": 12.8
+  },
+  {
+   "word": "réduire",
+   "start": 12.853,
+   "end": 13.12
+  },
+  {
+   "word": "la",
+   "start": 13.147,
+   "end": 13.2
+  },
+  {
+   "word": "fatigue",
+   "start": 13.26,
+   "end": 13.76
+  },
+  {
+   "word": "et",
+   "start": 13.893,
+   "end": 14.16
+  },
+  {
+   "word": "au",
+   "start": 14.187,
+   "end": 14.24
+  },
+  {
+   "word": "fonctionnement",
+   "start": 14.276,
+   "end": 14.72
+  },
+  {
+   "word": "normal",
+   "start": 14.777,
+   "end": 15.12
+  },
+  {
+   "word": "du",
+   "start": 15.173,
+   "end": 15.28
+  },
+  {
+   "word": "système",
+   "start": 15.33,
+   "end": 15.68
+  },
+  {
+   "word": "musculaire",
+   "start": 15.72,
+   "end": 17.12
+  },
+  {
+   "word": "touche",
+   "start": 17.265,
+   "end": 17.44
+  },
+  {
+   "word": "le",
+   "start": 17.467,
+   "end": 17.52
+  },
+  {
+   "word": "panier",
+   "start": 17.58,
+   "end": 17.84
+  },
+  {
+   "word": "orange",
+   "start": 17.897,
+   "end": 18.24
+  },
+  {
+   "word": "pour",
+   "start": 18.272,
+   "end": 18.4
+  },
+  {
+   "word": "voir",
+   "start": 18.432,
+   "end": 18.56
+  },
+  {
+   "word": "le",
+   "start": 18.587,
+   "end": 18.64
+  },
+  {
+   "word": "prix",
+   "start": 18.672,
+   "end": 18.8
+  },
+  {
+   "word": "du",
+   "start": 18.853,
+   "end": 18.96
+  },
+  {
+   "word": "moment",
+   "start": 19.006,
+   "end": 19.28
+  }
+ ],
+ "durationSec": 19.644,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Un",
+   "start": 0.069,
+   "end": 0.08
+  },
+  {
+   "word": "cadeau",
+   "start": 0.144,
+   "end": 0.48
+  },
+  {
+   "word": "qui",
+   "start": 0.5,
+   "end": 0.56
+  },
+  {
+   "word": "a",
+   "start": 0.6,
+   "end": 0.64
+  },
+  {
+   "word": "l'air",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "word": "d'un",
+   "start": 0.84,
+   "end": 0.96
+  },
+  {
+   "word": "truc",
+   "start": 1.013,
+   "end": 1.2
+  },
+  {
+   "word": "de",
+   "start": 1.253,
+   "end": 1.36
+  },
+  {
+   "word": "pro",
+   "start": 1.42,
+   "end": 2.08
+  },
+  {
+   "word": "pour",
+   "start": 2.112,
+   "end": 2.24
+  },
+  {
+   "word": "moins",
+   "start": 2.267,
+   "end": 2.4
+  },
+  {
+   "word": "de",
+   "start": 2.453,
+   "end": 2.56
+  },
+  {
+   "word": "cinq",
+   "start": 2.6,
+   "end": 2.72
+  },
+  {
+   "word": "balles",
+   "start": 2.78,
+   "end": 3.04
+  },
+  {
+   "word": "la",
+   "start": 3.911,
+   "end": 3.92
+  },
+  {
+   "word": "créatine",
+   "start": 4,
+   "end": 4.56
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.62,
+   "end": 5.28
+  },
+  {
+   "word": "ultra",
+   "start": 5.413,
+   "end": 6.08
+  },
+  {
+   "word": "micronisée",
+   "start": 6.137,
+   "end": 7.12
+  },
+  {
+   "word": "deux",
+   "start": 7.152,
+   "end": 7.28
+  },
+  {
+   "word": "cents",
+   "start": 7.32,
+   "end": 7.52
+  },
+  {
+   "word": "mesh",
+   "start": 7.6,
+   "end": 8.4
+  },
+  {
+   "word": "trois",
+   "start": 8.596,
+   "end": 8.64
+  },
+  {
+   "word": "grammes",
+   "start": 8.693,
+   "end": 9.04
+  },
+  {
+   "word": "de",
+   "start": 9.067,
+   "end": 9.12
+  },
+  {
+   "word": "créatine",
+   "start": 9.18,
+   "end": 9.6
+  },
+  {
+   "word": "par",
+   "start": 9.64,
+   "end": 9.76
+  },
+  {
+   "word": "jour",
+   "start": 9.824,
+   "end": 10.08
+  },
+  {
+   "word": "augmentent",
+   "start": 10.17,
+   "end": 10.84
+  },
+  {
+   "word": "la",
+   "start": 10.853,
+   "end": 10.88
+  },
+  {
+   "word": "performance",
+   "start": 10.94,
+   "end": 11.6
+  },
+  {
+   "word": "physique",
+   "start": 11.644,
+   "end": 12
+  },
+  {
+   "word": "lors",
+   "start": 12.096,
+   "end": 12.48
+  },
+  {
+   "word": "d'exercices",
+   "start": 12.54,
+   "end": 13.04
+  },
+  {
+   "word": "courts",
+   "start": 13.086,
+   "end": 13.68
+  },
+  {
+   "word": "intenses",
+   "start": 13.74,
+   "end": 14.32
+  },
+  {
+   "word": "et",
+   "start": 14.427,
+   "end": 14.64
+  },
+  {
+   "word": "répétés",
+   "start": 14.693,
+   "end": 15.92
+  },
+  {
+   "word": "cinq",
+   "start": 16.192,
+   "end": 16.24
+  },
+  {
+   "word": "centimes",
+   "start": 16.32,
+   "end": 16.8
+  },
+  {
+   "word": "la",
+   "start": 16.827,
+   "end": 16.88
+  },
+  {
+   "word": "dose",
+   "start": 16.96,
+   "end": 17.76
+  },
+  {
+   "word": "quand",
+   "start": 17.787,
+   "end": 17.92
+  },
+  {
+   "word": "la",
+   "start": 17.947,
+   "end": 18
+  },
+  {
+   "word": "moyenne",
+   "start": 18.06,
+   "end": 18.32
+  },
+  {
+   "word": "est",
+   "start": 18.36,
+   "end": 18.48
+  },
+  {
+   "word": "à",
+   "start": 18.52,
+   "end": 18.56
+  },
+  {
+   "word": "vingt-trois",
+   "start": 18.6,
+   "end": 19.679
+  },
+  {
+   "word": "touche",
+   "start": 19.745,
+   "end": 19.92
+  },
+  {
+   "word": "le",
+   "start": 19.947,
+   "end": 20
+  },
+  {
+   "word": "panier",
+   "start": 20.06,
+   "end": 20.32
+  },
+  {
+   "word": "orange",
+   "start": 20.366,
+   "end": 20.64
+  },
+  {
+   "word": "pour",
+   "start": 20.672,
+   "end": 20.8
+  },
+  {
+   "word": "voir",
+   "start": 20.832,
+   "end": 20.96
+  },
+  {
+   "word": "le",
+   "start": 20.987,
+   "end": 21.04
+  },
+  {
+   "word": "prix",
+   "start": 21.088,
+   "end": 21.28
+  },
+  {
+   "word": "du",
+   "start": 21.307,
+   "end": 21.36
+  },
+  {
+   "word": "moment",
+   "start": 21.406,
+   "end": 21.68
+  }
+ ],
+ "durationSec": 21.786,
+ "model": "eleven_v3"
+}

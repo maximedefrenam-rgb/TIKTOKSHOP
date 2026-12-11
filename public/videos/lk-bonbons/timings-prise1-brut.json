@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Des",
+   "start": 0.223,
+   "end": 0.24
+  },
+  {
+   "word": "bonbons",
+   "start": 0.3,
+   "end": 0.64
+  },
+  {
+   "word": "pour",
+   "start": 0.672,
+   "end": 0.8
+  },
+  {
+   "word": "tes",
+   "start": 0.84,
+   "end": 0.96
+  },
+  {
+   "word": "cheveux",
+   "start": 1,
+   "end": 1.64
+  },
+  {
+   "word": "C'est",
+   "start": 2.06,
+   "end": 2.16
+  },
+  {
+   "word": "le",
+   "start": 2.187,
+   "end": 2.24
+  },
+  {
+   "word": "bon",
+   "start": 2.3,
+   "end": 2.48
+  },
+  {
+   "word": "plan",
+   "start": 2.512,
+   "end": 2.64
+  },
+  {
+   "word": "beauté",
+   "start": 2.68,
+   "end": 2.96
+  },
+  {
+   "word": "que",
+   "start": 3.04,
+   "end": 3.28
+  },
+  {
+   "word": "personne",
+   "start": 3.324,
+   "end": 3.68
+  },
+  {
+   "word": "connaît",
+   "start": 3.72,
+   "end": 4.48
+  },
+  {
+   "word": "Good",
+   "start": 4.688,
+   "end": 4.72
+  },
+  {
+   "word": "Hair",
+   "start": 4.784,
+   "end": 5.04
+  },
+  {
+   "word": "de",
+   "start": 5.093,
+   "end": 5.2
+  },
+  {
+   "word": "Lashilé",
+   "start": 5.24,
+   "end": 6.32
+  },
+  {
+   "word": "soixante",
+   "start": 6.373,
+   "end": 6.8
+  },
+  {
+   "word": "gummies",
+   "start": 6.84,
+   "end": 7.2
+  },
+  {
+   "word": "véganes",
+   "start": 7.24,
+   "end": 8
+  },
+  {
+   "word": "la",
+   "start": 8.142,
+   "end": 8.16
+  },
+  {
+   "word": "prêle",
+   "start": 8.213,
+   "end": 8.48
+  },
+  {
+   "word": "pour",
+   "start": 8.528,
+   "end": 8.72
+  },
+  {
+   "word": "favoriser",
+   "start": 8.773,
+   "end": 9.2
+  },
+  {
+   "word": "la",
+   "start": 9.227,
+   "end": 9.28
+  },
+  {
+   "word": "croissance",
+   "start": 9.34,
+   "end": 9.84
+  },
+  {
+   "word": "des",
+   "start": 9.86,
+   "end": 9.92
+  },
+  {
+   "word": "cheveux",
+   "start": 9.98,
+   "end": 10.32
+  },
+  {
+   "word": "et",
+   "start": 10.347,
+   "end": 10.4
+  },
+  {
+   "word": "leur",
+   "start": 10.432,
+   "end": 10.56
+  },
+  {
+   "word": "renforcement",
+   "start": 10.6,
+   "end": 11.44
+  },
+  {
+   "word": "selon",
+   "start": 11.48,
+   "end": 11.68
+  },
+  {
+   "word": "la",
+   "start": 11.707,
+   "end": 11.76
+  },
+  {
+   "word": "marque",
+   "start": 11.806,
+   "end": 12.64
+  },
+  {
+   "word": "quatre",
+   "start": 12.835,
+   "end": 12.881
+  },
+  {
+   "word": "virgule",
+   "start": 12.941,
+   "end": 13.201
+  },
+  {
+   "word": "six",
+   "start": 13.261,
+   "end": 13.441
+  },
+  {
+   "word": "étoiles",
+   "start": 13.561,
+   "end": 14.001
+  },
+  {
+   "word": "plus",
+   "start": 14.097,
+   "end": 14.481
+  },
+  {
+   "word": "de",
+   "start": 14.561,
+   "end": 14.721
+  },
+  {
+   "word": "deux",
+   "start": 14.737,
+   "end": 14.801
+  },
+  {
+   "word": "mille",
+   "start": 14.881,
+   "end": 15.041
+  },
+  {
+   "word": "six",
+   "start": 15.081,
+   "end": 15.201
+  },
+  {
+   "word": "cents",
+   "start": 15.241,
+   "end": 15.441
+  },
+  {
+   "word": "vendues",
+   "start": 15.489,
+   "end": 15.841
+  },
+  {
+   "word": "touche",
+   "start": 16.466,
+   "end": 16.641
+  },
+  {
+   "word": "le",
+   "start": 16.668,
+   "end": 16.721
+  },
+  {
+   "word": "panier",
+   "start": 16.781,
+   "end": 17.041
+  },
+  {
+   "word": "orange",
+   "start": 17.098,
+   "end": 17.441
+  },
+  {
+   "word": "pour",
+   "start": 17.489,
+   "end": 17.681
+  },
+  {
+   "word": "voir",
+   "start": 17.713,
+   "end": 17.841
+  },
+  {
+   "word": "le",
+   "start": 17.868,
+   "end": 17.921
+  },
+  {
+   "word": "prix",
+   "start": 17.969,
+   "end": 18.161
+  },
+  {
+   "word": "du",
+   "start": 18.214,
+   "end": 18.321
+  },
+  {
+   "word": "moment",
+   "start": 18.355,
+   "end": 18.561
+  }
+ ],
+ "durationSec": 18.756,
+ "model": "eleven_v3"
+}

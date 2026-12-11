@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.21,
+   "end": 0.4
+  },
+  {
+   "word": "ta",
+   "start": 0.453,
+   "end": 0.56
+  },
+  {
+   "word": "séance",
+   "start": 0.613,
+   "end": 0.88
+  },
+  {
+   "word": "de",
+   "start": 0.907,
+   "end": 0.96
+  },
+  {
+   "word": "sept",
+   "start": 1.008,
+   "end": 1.2
+  },
+  {
+   "word": "heures",
+   "start": 1.223,
+   "end": 1.36
+  },
+  {
+   "word": "du",
+   "start": 1.387,
+   "end": 1.44
+  },
+  {
+   "word": "mat",
+   "start": 1.48,
+   "end": 1.68
+  },
+  {
+   "word": "t'as",
+   "start": 1.72,
+   "end": 1.84
+  },
+  {
+   "word": "les",
+   "start": 1.86,
+   "end": 1.92
+  },
+  {
+   "word": "yeux",
+   "start": 1.973,
+   "end": 2.16
+  },
+  {
+   "word": "collés",
+   "start": 2.208,
+   "end": 2.48
+  },
+  {
+   "word": "et",
+   "start": 2.507,
+   "end": 2.56
+  },
+  {
+   "word": "t'es",
+   "start": 2.6,
+   "end": 2.72
+  },
+  {
+   "word": "une",
+   "start": 2.74,
+   "end": 2.8
+  },
+  {
+   "word": "larve",
+   "start": 2.86,
+   "end": 3.2
+  },
+  {
+   "word": "un",
+   "start": 4.062,
+   "end": 4.08
+  },
+  {
+   "word": "ZAP",
+   "start": 4.16,
+   "end": 4.4
+  },
+  {
+   "word": "cerise",
+   "start": 4.46,
+   "end": 4.8
+  },
+  {
+   "word": "noire",
+   "start": 4.853,
+   "end": 5.12
+  },
+  {
+   "word": "sous",
+   "start": 5.152,
+   "end": 5.28
+  },
+  {
+   "word": "la",
+   "start": 5.307,
+   "end": 5.36
+  },
+  {
+   "word": "lèvre",
+   "start": 5.4,
+   "end": 5.76
+  },
+  {
+   "word": "cent",
+   "start": 6.658,
+   "end": 6.686
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.693,
+   "end": 7.04
+  },
+  {
+   "word": "de",
+   "start": 7.067,
+   "end": 7.12
+  },
+  {
+   "word": "caféine",
+   "start": 7.2,
+   "end": 7.92
+  },
+  {
+   "word": "plus",
+   "start": 7.968,
+   "end": 8.16
+  },
+  {
+   "word": "qu'un",
+   "start": 8.187,
+   "end": 8.32
+  },
+  {
+   "word": "expresso",
+   "start": 8.38,
+   "end": 9.32
+  },
+  {
+   "word": "et",
+   "start": 9.44,
+   "end": 9.68
+  },
+  {
+   "word": "t'es",
+   "start": 9.72,
+   "end": 9.84
+  },
+  {
+   "word": "dans",
+   "start": 9.872,
+   "end": 10
+  },
+  {
+   "word": "ta",
+   "start": 10.053,
+   "end": 10.16
+  },
+  {
+   "word": "zone",
+   "start": 10.24,
+   "end": 11.28
+  },
+  {
+   "word": "et",
+   "start": 11.427,
+   "end": 11.44
+  },
+  {
+   "word": "ça",
+   "start": 11.52,
+   "end": 11.68
+  },
+  {
+   "word": "coûte",
+   "start": 11.733,
+   "end": 12
+  },
+  {
+   "word": "vingt-huit",
+   "start": 12.08,
+   "end": 12.56
+  },
+  {
+   "word": "centimes",
+   "start": 12.656,
+   "end": 13.2
+  },
+  {
+   "word": "le",
+   "start": 13.253,
+   "end": 13.36
+  },
+  {
+   "word": "sachet",
+   "start": 13.424,
+   "end": 14.56
+  },
+  {
+   "word": "touche",
+   "start": 14.696,
+   "end": 14.8
+  },
+  {
+   "word": "le",
+   "start": 14.827,
+   "end": 14.88
+  },
+  {
+   "word": "panier",
+   "start": 14.94,
+   "end": 15.2
+  },
+  {
+   "word": "orange",
+   "start": 15.246,
+   "end": 15.52
+  },
+  {
+   "word": "pour",
+   "start": 15.552,
+   "end": 15.68
+  },
+  {
+   "word": "voir",
+   "start": 15.712,
+   "end": 15.84
+  },
+  {
+   "word": "le",
+   "start": 15.867,
+   "end": 15.92
+  },
+  {
+   "word": "prix",
+   "start": 15.968,
+   "end": 16.16
+  },
+  {
+   "word": "du",
+   "start": 16.187,
+   "end": 16.24
+  },
+  {
+   "word": "moment",
+   "start": 16.286,
+   "end": 16.56
+  }
+ ],
+ "durationSec": 16.771,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.177,
+   "end": 0.302
+  },
+  {
+   "word": "frérot",
+   "start": 0.382,
+   "end": 0.982
+  },
+  {
+   "word": "tes",
+   "start": 1.012,
+   "end": 1.102
+  },
+  {
+   "word": "flocons",
+   "start": 1.142,
+   "end": 1.422
+  },
+  {
+   "word": "d'avoine",
+   "start": 1.442,
+   "end": 1.742
+  },
+  {
+   "word": "du",
+   "start": 1.769,
+   "end": 1.822
+  },
+  {
+   "word": "matin",
+   "start": 1.882,
+   "end": 2.542
+  },
+  {
+   "word": "t'as",
+   "start": 2.562,
+   "end": 2.662
+  },
+  {
+   "word": "l'impression",
+   "start": 2.682,
+   "end": 3.022
+  },
+  {
+   "word": "de",
+   "start": 3.049,
+   "end": 3.102
+  },
+  {
+   "word": "mâcher",
+   "start": 3.142,
+   "end": 3.422
+  },
+  {
+   "word": "du",
+   "start": 3.449,
+   "end": 3.502
+  },
+  {
+   "word": "papier",
+   "start": 3.562,
+   "end": 3.822
+  },
+  {
+   "word": "peint",
+   "start": 3.875,
+   "end": 4.062
+  },
+  {
+   "word": "passe",
+   "start": 4.336,
+   "end": 4.363
+  },
+  {
+   "word": "à",
+   "start": 4.403,
+   "end": 4.443
+  },
+  {
+   "word": "la",
+   "start": 4.47,
+   "end": 4.523
+  },
+  {
+   "word": "crème",
+   "start": 4.576,
+   "end": 4.843
+  },
+  {
+   "word": "de",
+   "start": 4.87,
+   "end": 4.923
+  },
+  {
+   "word": "riz",
+   "start": 4.963,
+   "end": 5.083
+  },
+  {
+   "word": "Nutrimea",
+   "start": 5.143,
+   "end": 5.803
+  },
+  {
+   "word": "saveur",
+   "start": 5.867,
+   "end": 6.203
+  },
+  {
+   "word": "biscuit",
+   "start": 6.267,
+   "end": 6.763
+  },
+  {
+   "word": "en",
+   "start": 6.827,
+   "end": 6.925
+  },
+  {
+   "word": "crème",
+   "start": 7.032,
+   "end": 7.325
+  },
+  {
+   "word": "dans",
+   "start": 7.373,
+   "end": 7.565
+  },
+  {
+   "word": "ton",
+   "start": 7.605,
+   "end": 7.725
+  },
+  {
+   "word": "bol",
+   "start": 7.765,
+   "end": 8.365
+  },
+  {
+   "word": "vingt-trois",
+   "start": 8.581,
+   "end": 8.965
+  },
+  {
+   "word": "grammes",
+   "start": 8.985,
+   "end": 9.165
+  },
+  {
+   "word": "de",
+   "start": 9.192,
+   "end": 9.245
+  },
+  {
+   "word": "glucides",
+   "start": 9.309,
+   "end": 9.645
+  },
+  {
+   "word": "par",
+   "start": 9.685,
+   "end": 9.805
+  },
+  {
+   "word": "dose",
+   "start": 9.885,
+   "end": 10.525
+  },
+  {
+   "word": "zéro",
+   "start": 10.645,
+   "end": 11.005
+  },
+  {
+   "word": "gramme",
+   "start": 11.053,
+   "end": 11.325
+  },
+  {
+   "word": "de",
+   "start": 11.378,
+   "end": 11.485
+  },
+  {
+   "word": "sucres",
+   "start": 11.565,
+   "end": 12.285
+  },
+  {
+   "word": "et",
+   "start": 12.472,
+   "end": 12.493
+  },
+  {
+   "word": "le",
+   "start": 12.504,
+   "end": 12.525
+  },
+  {
+   "word": "prix",
+   "start": 12.589,
+   "end": 12.845
+  },
+  {
+   "word": "est",
+   "start": 12.885,
+   "end": 13.005
+  },
+  {
+   "word": "barré",
+   "start": 13.069,
+   "end": 13.885
+  },
+  {
+   "word": "moins",
+   "start": 13.925,
+   "end": 14.125
+  },
+  {
+   "word": "douze",
+   "start": 14.205,
+   "end": 14.525
+  },
+  {
+   "word": "pour",
+   "start": 14.589,
+   "end": 14.845
+  },
+  {
+   "word": "cent",
+   "start": 14.877,
+   "end": 15.485
+  },
+  {
+   "word": "touche",
+   "start": 15.63,
+   "end": 15.805
+  },
+  {
+   "word": "le",
+   "start": 15.832,
+   "end": 15.885
+  },
+  {
+   "word": "panier",
+   "start": 15.925,
+   "end": 16.205
+  },
+  {
+   "word": "orange",
+   "start": 16.262,
+   "end": 16.605
+  },
+  {
+   "word": "pour",
+   "start": 16.621,
+   "end": 16.685
+  },
+  {
+   "word": "voir",
+   "start": 16.733,
+   "end": 16.925
+  },
+  {
+   "word": "le",
+   "start": 16.952,
+   "end": 17.005
+  },
+  {
+   "word": "prix",
+   "start": 17.053,
+   "end": 17.245
+  },
+  {
+   "word": "du",
+   "start": 17.272,
+   "end": 17.325
+  },
+  {
+   "word": "moment",
+   "start": 17.371,
+   "end": 17.645
+  }
+ ],
+ "durationSec": 17.868,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 4
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.275,
+   "end": 0.4
+  },
+  {
+   "word": "frérot",
+   "start": 0.48,
+   "end": 1.08
+  },
+  {
+   "word": "tes",
+   "start": 1.11,
+   "end": 1.2
+  },
+  {
+   "word": "flocons",
+   "start": 1.24,
+   "end": 1.52
+  },
+  {
+   "word": "d'avoine",
+   "start": 1.54,
+   "end": 1.84
+  },
+  {
+   "word": "du",
+   "start": 1.867,
+   "end": 1.92
+  },
+  {
+   "word": "matin",
+   "start": 1.98,
+   "end": 2.64
+  },
+  {
+   "word": "t'as",
+   "start": 2.66,
+   "end": 2.76
+  },
+  {
+   "word": "l'impression",
+   "start": 2.78,
+   "end": 3.12
+  },
+  {
+   "word": "de",
+   "start": 3.147,
+   "end": 3.2
+  },
+  {
+   "word": "mâcher",
+   "start": 3.24,
+   "end": 3.52
+  },
+  {
+   "word": "du",
+   "start": 3.547,
+   "end": 3.6
+  },
+  {
+   "word": "papier",
+   "start": 3.66,
+   "end": 3.92
+  },
+  {
+   "word": "peint",
+   "start": 3.973,
+   "end": 4.16
+  },
+  {
+   "word": "passe",
+   "start": 4.854,
+   "end": 4.881
+  },
+  {
+   "word": "à",
+   "start": 4.921,
+   "end": 4.961
+  },
+  {
+   "word": "la",
+   "start": 4.988,
+   "end": 5.041
+  },
+  {
+   "word": "crème",
+   "start": 5.094,
+   "end": 5.361
+  },
+  {
+   "word": "de",
+   "start": 5.388,
+   "end": 5.441
+  },
+  {
+   "word": "riz",
+   "start": 5.481,
+   "end": 5.601
+  },
+  {
+   "word": "Nutrimea",
+   "start": 5.661,
+   "end": 6.321
+  },
+  {
+   "word": "saveur",
+   "start": 6.385,
+   "end": 6.721
+  },
+  {
+   "word": "biscuit",
+   "start": 6.785,
+   "end": 7.281
+  },
+  {
+   "word": "en",
+   "start": 7.414,
+   "end": 7.681
+  },
+  {
+   "word": "crème",
+   "start": 7.788,
+   "end": 8.081
+  },
+  {
+   "word": "dans",
+   "start": 8.129,
+   "end": 8.321
+  },
+  {
+   "word": "ton",
+   "start": 8.361,
+   "end": 8.481
+  },
+  {
+   "word": "bol",
+   "start": 8.521,
+   "end": 9.121
+  },
+  {
+   "word": "vingt-trois",
+   "start": 9.337,
+   "end": 9.721
+  },
+  {
+   "word": "grammes",
+   "start": 9.741,
+   "end": 9.921
+  },
+  {
+   "word": "de",
+   "start": 9.948,
+   "end": 10.001
+  },
+  {
+   "word": "glucides",
+   "start": 10.065,
+   "end": 10.401
+  },
+  {
+   "word": "par",
+   "start": 10.441,
+   "end": 10.561
+  },
+  {
+   "word": "dose",
+   "start": 10.641,
+   "end": 11.281
+  },
+  {
+   "word": "zéro",
+   "start": 11.401,
+   "end": 11.761
+  },
+  {
+   "word": "gramme",
+   "start": 11.809,
+   "end": 12.081
+  },
+  {
+   "word": "de",
+   "start": 12.134,
+   "end": 12.241
+  },
+  {
+   "word": "sucres",
+   "start": 12.321,
+   "end": 13.041
+  },
+  {
+   "word": "et",
+   "start": 13.228,
+   "end": 13.249
+  },
+  {
+   "word": "le",
+   "start": 13.26,
+   "end": 13.281
+  },
+  {
+   "word": "prix",
+   "start": 13.345,
+   "end": 13.601
+  },
+  {
+   "word": "est",
+   "start": 13.641,
+   "end": 13.761
+  },
+  {
+   "word": "barré",
+   "start": 13.825,
+   "end": 14.641
+  },
+  {
+   "word": "moins",
+   "start": 14.681,
+   "end": 14.881
+  },
+  {
+   "word": "douze",
+   "start": 14.961,
+   "end": 15.281
+  },
+  {
+   "word": "pour",
+   "start": 15.345,
+   "end": 15.601
+  },
+  {
+   "word": "cent",
+   "start": 15.633,
+   "end": 16.241
+  },
+  {
+   "word": "touche",
+   "start": 16.386,
+   "end": 16.561
+  },
+  {
+   "word": "le",
+   "start": 16.588,
+   "end": 16.641
+  },
+  {
+   "word": "panier",
+   "start": 16.681,
+   "end": 16.961
+  },
+  {
+   "word": "orange",
+   "start": 17.018,
+   "end": 17.361
+  },
+  {
+   "word": "pour",
+   "start": 17.377,
+   "end": 17.441
+  },
+  {
+   "word": "voir",
+   "start": 17.489,
+   "end": 17.681
+  },
+  {
+   "word": "le",
+   "start": 17.708,
+   "end": 17.761
+  },
+  {
+   "word": "prix",
+   "start": 17.809,
+   "end": 18.001
+  },
+  {
+   "word": "du",
+   "start": 18.028,
+   "end": 18.081
+  },
+  {
+   "word": "moment",
+   "start": 18.127,
+   "end": 18.401
+  }
+ ],
+ "durationSec": 18.756,
+ "model": "eleven_v3"
+}

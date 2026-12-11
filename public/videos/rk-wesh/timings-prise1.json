@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.15,
+   "end": 0.64
+  },
+  {
+   "word": "quarante-sept",
+   "start": 0.672,
+   "end": 1.4
+  },
+  {
+   "word": "centimes",
+   "start": 1.44,
+   "end": 1.68
+  },
+  {
+   "word": "la",
+   "start": 1.733,
+   "end": 1.84
+  },
+  {
+   "word": "dose",
+   "start": 1.888,
+   "end": 2.08
+  },
+  {
+   "word": "de",
+   "start": 2.133,
+   "end": 2.24
+  },
+  {
+   "word": "crème",
+   "start": 2.267,
+   "end": 2.4
+  },
+  {
+   "word": "de",
+   "start": 2.453,
+   "end": 2.56
+  },
+  {
+   "word": "riz",
+   "start": 2.6,
+   "end": 2.72
+  },
+  {
+   "word": "cinquante",
+   "start": 3.128,
+   "end": 3.383
+  },
+  {
+   "word": "grammes",
+   "start": 3.423,
+   "end": 3.703
+  },
+  {
+   "word": "de",
+   "start": 3.73,
+   "end": 3.783
+  },
+  {
+   "word": "crème",
+   "start": 3.836,
+   "end": 4.023
+  },
+  {
+   "word": "de",
+   "start": 4.05,
+   "end": 4.103
+  },
+  {
+   "word": "riz",
+   "start": 4.143,
+   "end": 4.663
+  },
+  {
+   "word": "trente",
+   "start": 4.703,
+   "end": 4.983
+  },
+  {
+   "word": "de",
+   "start": 5.036,
+   "end": 5.143
+  },
+  {
+   "word": "whey",
+   "start": 5.203,
+   "end": 5.943
+  },
+  {
+   "word": "deux",
+   "start": 5.959,
+   "end": 6.023
+  },
+  {
+   "word": "cents",
+   "start": 6.05,
+   "end": 6.183
+  },
+  {
+   "word": "millilitres",
+   "start": 6.231,
+   "end": 6.663
+  },
+  {
+   "word": "de",
+   "start": 6.69,
+   "end": 6.743
+  },
+  {
+   "word": "lait",
+   "start": 6.796,
+   "end": 7.382
+  },
+  {
+   "word": "quatre",
+   "start": 7.419,
+   "end": 7.556
+  },
+  {
+   "word": "virgule",
+   "start": 7.616,
+   "end": 7.876
+  },
+  {
+   "word": "cinq",
+   "start": 7.956,
+   "end": 8.116
+  },
+  {
+   "word": "étoiles",
+   "start": 8.196,
+   "end": 8.836
+  },
+  {
+   "word": "près",
+   "start": 8.884,
+   "end": 9.076
+  },
+  {
+   "word": "de",
+   "start": 9.156,
+   "end": 9.316
+  },
+  {
+   "word": "neuf",
+   "start": 9.343,
+   "end": 9.556
+  },
+  {
+   "word": "mille",
+   "start": 9.636,
+   "end": 9.796
+  },
+  {
+   "word": "vendus",
+   "start": 9.86,
+   "end": 10.756
+  },
+  {
+   "word": "deux",
+   "start": 10.9,
+   "end": 10.916
+  },
+  {
+   "word": "kilos",
+   "start": 11.016,
+   "end": 11.796
+  },
+  {
+   "word": "et",
+   "start": 11.823,
+   "end": 11.876
+  },
+  {
+   "word": "le",
+   "start": 11.903,
+   "end": 11.956
+  },
+  {
+   "word": "prix",
+   "start": 12.02,
+   "end": 12.276
+  },
+  {
+   "word": "est",
+   "start": 12.316,
+   "end": 12.436
+  },
+  {
+   "word": "barré",
+   "start": 12.5,
+   "end": 13.476
+  },
+  {
+   "word": "n'attends",
+   "start": 13.606,
+   "end": 13.876
+  },
+  {
+   "word": "pas",
+   "start": 13.896,
+   "end": 13.956
+  },
+  {
+   "word": "la",
+   "start": 14.009,
+   "end": 14.116
+  },
+  {
+   "word": "dernière",
+   "start": 14.143,
+   "end": 14.356
+  },
+  {
+   "word": "minute",
+   "start": 14.413,
+   "end": 15.076
+  },
+  {
+   "word": "touche",
+   "start": 15.096,
+   "end": 15.316
+  },
+  {
+   "word": "le",
+   "start": 15.343,
+   "end": 15.396
+  },
+  {
+   "word": "panier",
+   "start": 15.456,
+   "end": 15.716
+  },
+  {
+   "word": "orange",
+   "start": 15.773,
+   "end": 16.116
+  },
+  {
+   "word": "pour",
+   "start": 16.148,
+   "end": 16.276
+  },
+  {
+   "word": "voir",
+   "start": 16.324,
+   "end": 16.516
+  },
+  {
+   "word": "le",
+   "start": 16.543,
+   "end": 16.596
+  },
+  {
+   "word": "prix",
+   "start": 16.644,
+   "end": 16.836
+  },
+  {
+   "word": "du",
+   "start": 16.889,
+   "end": 16.996
+  },
+  {
+   "word": "moment",
+   "start": 17.03,
+   "end": 17.236
+  }
+ ],
+ "durationSec": 17.424,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 1
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "J'ai",
+   "start": 0.096,
+   "end": 0.183
+  },
+  {
+   "word": "trouvé",
+   "start": 0.229,
+   "end": 0.503
+  },
+  {
+   "word": "le",
+   "start": 0.53,
+   "end": 0.583
+  },
+  {
+   "word": "secret",
+   "start": 0.64,
+   "end": 0.983
+  },
+  {
+   "word": "de",
+   "start": 1.01,
+   "end": 1.063
+  },
+  {
+   "word": "Noël",
+   "start": 1.143,
+   "end": 1.543
+  },
+  {
+   "word": "le",
+   "start": 1.65,
+   "end": 1.863
+  },
+  {
+   "word": "mieux",
+   "start": 1.903,
+   "end": 2.103
+  },
+  {
+   "word": "gardé",
+   "start": 2.151,
+   "end": 2.423
+  },
+  {
+   "word": "de",
+   "start": 2.45,
+   "end": 2.503
+  },
+  {
+   "word": "TikTok",
+   "start": 2.583,
+   "end": 2.903
+  },
+  {
+   "word": "Shop",
+   "start": 2.983,
+   "end": 3.703
+  },
+  {
+   "word": "et",
+   "start": 3.73,
+   "end": 3.783
+  },
+  {
+   "word": "il",
+   "start": 3.81,
+   "end": 3.863
+  },
+  {
+   "word": "tient",
+   "start": 3.943,
+   "end": 4.263
+  },
+  {
+   "word": "sous",
+   "start": 4.295,
+   "end": 4.423
+  },
+  {
+   "word": "la",
+   "start": 4.45,
+   "end": 4.503
+  },
+  {
+   "word": "lèvre",
+   "start": 4.583,
+   "end": 5.223
+  },
+  {
+   "word": "ZAP",
+   "start": 5.453,
+   "end": 5.703
+  },
+  {
+   "word": "cerise",
+   "start": 5.823,
+   "end": 6.263
+  },
+  {
+   "word": "noire",
+   "start": 6.316,
+   "end": 6.743
+  },
+  {
+   "word": "caféine",
+   "start": 6.871,
+   "end": 7.863
+  },
+  {
+   "word": "elle-théanine",
+   "start": 7.895,
+   "end": 8.823
+  },
+  {
+   "word": "vitamines",
+   "start": 8.883,
+   "end": 9.303
+  },
+  {
+   "word": "B",
+   "start": 9.383,
+   "end": 9.863
+  },
+  {
+   "word": "trente-six",
+   "start": 10.008,
+   "end": 10.423
+  },
+  {
+   "word": "sachets",
+   "start": 10.487,
+   "end": 11.143
+  },
+  {
+   "word": "tu",
+   "start": 11.17,
+   "end": 11.223
+  },
+  {
+   "word": "divises",
+   "start": 11.283,
+   "end": 11.623
+  },
+  {
+   "word": "le",
+   "start": 11.65,
+   "end": 11.703
+  },
+  {
+   "word": "prix",
+   "start": 11.751,
+   "end": 12.343
+  },
+  {
+   "word": "et",
+   "start": 12.37,
+   "end": 12.423
+  },
+  {
+   "word": "voilà",
+   "start": 12.476,
+   "end": 13.223
+  },
+  {
+   "word": "avant",
+   "start": 13.441,
+   "end": 13.463
+  },
+  {
+   "word": "la",
+   "start": 13.49,
+   "end": 13.543
+  },
+  {
+   "word": "séance",
+   "start": 13.596,
+   "end": 14.263
+  },
+  {
+   "word": "avant",
+   "start": 14.303,
+   "end": 14.503
+  },
+  {
+   "word": "le",
+   "start": 14.53,
+   "end": 14.583
+  },
+  {
+   "word": "taf",
+   "start": 14.623,
+   "end": 15.063
+  },
+  {
+   "word": "et",
+   "start": 15.196,
+   "end": 15.463
+  },
+  {
+   "word": "t'es",
+   "start": 15.503,
+   "end": 15.703
+  },
+  {
+   "word": "dans",
+   "start": 15.719,
+   "end": 15.783
+  },
+  {
+   "word": "ta",
+   "start": 15.863,
+   "end": 16.023
+  },
+  {
+   "word": "zone",
+   "start": 16.087,
+   "end": 16.423
+  },
+  {
+   "word": "touche",
+   "start": 16.664,
+   "end": 16.884
+  },
+  {
+   "word": "le",
+   "start": 16.911,
+   "end": 16.964
+  },
+  {
+   "word": "panier",
+   "start": 17.004,
+   "end": 17.204
+  },
+  {
+   "word": "orange",
+   "start": 17.284,
+   "end": 17.764
+  },
+  {
+   "word": "pour",
+   "start": 17.796,
+   "end": 17.924
+  },
+  {
+   "word": "voir",
+   "start": 17.972,
+   "end": 18.164
+  },
+  {
+   "word": "le",
+   "start": 18.191,
+   "end": 18.244
+  },
+  {
+   "word": "prix",
+   "start": 18.276,
+   "end": 18.404
+  },
+  {
+   "word": "du",
+   "start": 18.457,
+   "end": 18.564
+  },
+  {
+   "word": "moment",
+   "start": 18.598,
+   "end": 18.804
+  }
+ ],
+ "durationSec": 18.991,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

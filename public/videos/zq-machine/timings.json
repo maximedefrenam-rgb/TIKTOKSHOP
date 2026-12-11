@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.149,
+   "end": 0.16
+  },
+  {
+   "word": "café",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "word": "de",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "la",
+   "start": 0.667,
+   "end": 0.72
+  },
+  {
+   "word": "machine",
+   "start": 0.77,
+   "end": 1.12
+  },
+  {
+   "word": "du",
+   "start": 1.147,
+   "end": 1.2
+  },
+  {
+   "word": "taf",
+   "start": 1.28,
+   "end": 1.84
+  },
+  {
+   "word": "deux",
+   "start": 1.872,
+   "end": 2.0
+  },
+  {
+   "word": "balles",
+   "start": 2.04,
+   "end": 2.48
+  },
+  {
+   "word": "et",
+   "start": 2.507,
+   "end": 2.56
+  },
+  {
+   "word": "il",
+   "start": 2.587,
+   "end": 2.64
+  },
+  {
+   "word": "a",
+   "start": 2.68,
+   "end": 2.72
+  },
+  {
+   "word": "un",
+   "start": 2.773,
+   "end": 2.88
+  },
+  {
+   "word": "goût",
+   "start": 2.907,
+   "end": 2.961
+  },
+  {
+   "word": "de",
+   "start": 2.987,
+   "end": 3.04
+  },
+  {
+   "word": "chaussette",
+   "start": 3.067,
+   "end": 3.52
+  },
+  {
+   "word": "passe",
+   "start": 3.759,
+   "end": 3.826
+  },
+  {
+   "word": "au",
+   "start": 3.853,
+   "end": 3.906
+  },
+  {
+   "word": "ZAP",
+   "start": 3.986,
+   "end": 4.226
+  },
+  {
+   "word": "cerise",
+   "start": 4.266,
+   "end": 4.546
+  },
+  {
+   "word": "noire",
+   "start": 4.573,
+   "end": 5.026
+  },
+  {
+   "word": "vingt-huit",
+   "start": 5.066,
+   "end": 5.346
+  },
+  {
+   "word": "centimes",
+   "start": 5.41,
+   "end": 5.826
+  },
+  {
+   "word": "le",
+   "start": 5.853,
+   "end": 5.906
+  },
+  {
+   "word": "sachet",
+   "start": 5.954,
+   "end": 6.786
+  },
+  {
+   "word": "cent",
+   "start": 6.968,
+   "end": 7.032
+  },
+  {
+   "word": "milligrammes",
+   "start": 7.08,
+   "end": 7.592
+  },
+  {
+   "word": "de",
+   "start": 7.619,
+   "end": 7.672
+  },
+  {
+   "word": "caféine",
+   "start": 7.752,
+   "end": 8.312
+  },
+  {
+   "word": "contre",
+   "start": 8.381,
+   "end": 8.792
+  },
+  {
+   "word": "quatre-vingts",
+   "start": 8.838,
+   "end": 9.352
+  },
+  {
+   "word": "pour",
+   "start": 9.368,
+   "end": 9.432
+  },
+  {
+   "word": "un",
+   "start": 9.459,
+   "end": 9.512
+  },
+  {
+   "word": "expresso",
+   "start": 9.572,
+   "end": 10.232
+  },
+  {
+   "word": "avec",
+   "start": 10.385,
+   "end": 10.513
+  },
+  {
+   "word": "de",
+   "start": 10.566,
+   "end": 10.673
+  },
+  {
+   "word": "la",
+   "start": 10.7,
+   "end": 10.753
+  },
+  {
+   "word": "elle-théanine",
+   "start": 10.801,
+   "end": 11.713
+  },
+  {
+   "word": "des",
+   "start": 11.733,
+   "end": 11.793
+  },
+  {
+   "word": "vitamines",
+   "start": 11.853,
+   "end": 12.273
+  },
+  {
+   "word": "B",
+   "start": 12.353,
+   "end": 12.513
+  },
+  {
+   "word": "fabriqué",
+   "start": 12.613,
+   "end": 13.153
+  },
+  {
+   "word": "en",
+   "start": 13.206,
+   "end": 13.313
+  },
+  {
+   "word": "Suède",
+   "start": 13.366,
+   "end": 14.033
+  },
+  {
+   "word": "touche",
+   "start": 14.169,
+   "end": 14.359
+  },
+  {
+   "word": "le",
+   "start": 14.386,
+   "end": 14.439
+  },
+  {
+   "word": "panier",
+   "start": 14.479,
+   "end": 14.759
+  },
+  {
+   "word": "orange",
+   "start": 14.816,
+   "end": 15.159
+  },
+  {
+   "word": "pour",
+   "start": 15.191,
+   "end": 15.319
+  },
+  {
+   "word": "voir",
+   "start": 15.351,
+   "end": 15.479
+  },
+  {
+   "word": "le",
+   "start": 15.506,
+   "end": 15.559
+  },
+  {
+   "word": "prix",
+   "start": 15.591,
+   "end": 15.719
+  },
+  {
+   "word": "du",
+   "start": 15.772,
+   "end": 15.879
+  },
+  {
+   "word": "moment",
+   "start": 15.913,
+   "end": 16.119
+  }
+ ],
+ "durationSec": 16.274,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.102,
+   "end": 0.838
+  },
+  {
+   "word": "dix-huit",
+   "start": 0.878,
+   "end": 1.318
+  },
+  {
+   "word": "centimes",
+   "start": 1.35,
+   "end": 1.638
+  },
+  {
+   "word": "par",
+   "start": 1.678,
+   "end": 1.798
+  },
+  {
+   "word": "jour",
+   "start": 1.83,
+   "end": 1.958
+  },
+  {
+   "word": "la",
+   "start": 2.011,
+   "end": 2.118
+  },
+  {
+   "word": "biotine",
+   "start": 2.171,
+   "end": 2.678
+  },
+  {
+   "word": "cent",
+   "start": 3.041,
+   "end": 3.054
+  },
+  {
+   "word": "vingt",
+   "start": 3.134,
+   "end": 3.294
+  },
+  {
+   "word": "gummies",
+   "start": 3.374,
+   "end": 3.774
+  },
+  {
+   "word": "Aldous",
+   "start": 3.834,
+   "end": 4.334
+  },
+  {
+   "word": "tu",
+   "start": 4.414,
+   "end": 4.49
+  },
+  {
+   "word": "divises",
+   "start": 4.55,
+   "end": 5.05
+  },
+  {
+   "word": "et",
+   "start": 5.14,
+   "end": 5.178
+  },
+  {
+   "word": "voilà",
+   "start": 5.231,
+   "end": 5.578
+  },
+  {
+   "word": "quatre",
+   "start": 5.692,
+   "end": 6.378
+  },
+  {
+   "word": "mois",
+   "start": 6.426,
+   "end": 7.258
+  },
+  {
+   "word": "quatre",
+   "start": 7.457,
+   "end": 7.498
+  },
+  {
+   "word": "virgule",
+   "start": 7.578,
+   "end": 7.898
+  },
+  {
+   "word": "sept",
+   "start": 7.946,
+   "end": 8.138
+  },
+  {
+   "word": "étoiles",
+   "start": 8.218,
+   "end": 8.938
+  },
+  {
+   "word": "plus",
+   "start": 8.97,
+   "end": 9.098
+  },
+  {
+   "word": "de",
+   "start": 9.151,
+   "end": 9.258
+  },
+  {
+   "word": "vingt",
+   "start": 9.298,
+   "end": 9.418
+  },
+  {
+   "word": "mille",
+   "start": 9.498,
+   "end": 9.658
+  },
+  {
+   "word": "vendus",
+   "start": 9.722,
+   "end": 11.018
+  },
+  {
+   "word": "la",
+   "start": 11.156,
+   "end": 11.183
+  },
+  {
+   "word": "biotine",
+   "start": 11.236,
+   "end": 11.663
+  },
+  {
+   "word": "et",
+   "start": 11.69,
+   "end": 11.743
+  },
+  {
+   "word": "le",
+   "start": 11.77,
+   "end": 11.823
+  },
+  {
+   "word": "zinc",
+   "start": 11.903,
+   "end": 12.223
+  },
+  {
+   "word": "contribuent",
+   "start": 12.283,
+   "end": 12.783
+  },
+  {
+   "word": "au",
+   "start": 12.81,
+   "end": 12.863
+  },
+  {
+   "word": "maintien",
+   "start": 12.903,
+   "end": 13.263
+  },
+  {
+   "word": "de",
+   "start": 13.29,
+   "end": 13.343
+  },
+  {
+   "word": "cheveux",
+   "start": 13.403,
+   "end": 13.743
+  },
+  {
+   "word": "normaux",
+   "start": 13.807,
+   "end": 14.783
+  },
+  {
+   "word": "touche",
+   "start": 14.928,
+   "end": 15.103
+  },
+  {
+   "word": "le",
+   "start": 15.13,
+   "end": 15.183
+  },
+  {
+   "word": "panier",
+   "start": 15.223,
+   "end": 15.503
+  },
+  {
+   "word": "orange",
+   "start": 15.549,
+   "end": 15.823
+  },
+  {
+   "word": "pour",
+   "start": 15.855,
+   "end": 15.983
+  },
+  {
+   "word": "voir",
+   "start": 16.015,
+   "end": 16.143
+  },
+  {
+   "word": "le",
+   "start": 16.196,
+   "end": 16.303
+  },
+  {
+   "word": "prix",
+   "start": 16.335,
+   "end": 16.463
+  },
+  {
+   "word": "du",
+   "start": 16.49,
+   "end": 16.543
+  },
+  {
+   "word": "moment",
+   "start": 16.577,
+   "end": 16.783
+  }
+ ],
+ "durationSec": 16.98,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 4
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Ta",
+   "start": 0.139,
+   "end": 0.16
+  },
+  {
+   "word": "meuf",
+   "start": 0.213,
+   "end": 0.4
+  },
+  {
+   "word": "passe",
+   "start": 0.453,
+   "end": 0.72
+  },
+  {
+   "word": "sa",
+   "start": 0.773,
+   "end": 0.88
+  },
+  {
+   "word": "vie",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "word": "à",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "word": "râler",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "word": "sur",
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "word": "ses",
+   "start": 1.88,
+   "end": 2
+  },
+  {
+   "word": "cheveux",
+   "start": 2.04,
+   "end": 2.8
+  },
+  {
+   "word": "lisseur",
+   "start": 2.84,
+   "end": 3.52
+  },
+  {
+   "word": "décoloration",
+   "start": 3.573,
+   "end": 4.4
+  },
+  {
+   "word": "et",
+   "start": 4.56,
+   "end": 4.88
+  },
+  {
+   "word": "sa",
+   "start": 4.933,
+   "end": 5.04
+  },
+  {
+   "word": "brosse",
+   "start": 5.08,
+   "end": 5.28
+  },
+  {
+   "word": "fait",
+   "start": 5.312,
+   "end": 5.44
+  },
+  {
+   "word": "la",
+   "start": 5.467,
+   "end": 5.52
+  },
+  {
+   "word": "gueule",
+   "start": 5.56,
+   "end": 5.76
+  },
+  {
+   "word": "offre-lui",
+   "start": 6.836,
+   "end": 7.04
+  },
+  {
+   "word": "la",
+   "start": 7.067,
+   "end": 7.12
+  },
+  {
+   "word": "biotine",
+   "start": 7.2,
+   "end": 7.68
+  },
+  {
+   "word": "Aldous",
+   "start": 7.72,
+   "end": 8.48
+  },
+  {
+   "word": "cent",
+   "start": 8.544,
+   "end": 8.8
+  },
+  {
+   "word": "vingt",
+   "start": 8.82,
+   "end": 8.88
+  },
+  {
+   "word": "gummies",
+   "start": 8.92,
+   "end": 9.28
+  },
+  {
+   "word": "goût",
+   "start": 9.333,
+   "end": 9.52
+  },
+  {
+   "word": "cerise",
+   "start": 9.58,
+   "end": 10.48
+  },
+  {
+   "word": "la",
+   "start": 10.547,
+   "end": 10.56
+  },
+  {
+   "word": "biotine",
+   "start": 10.64,
+   "end": 11.04
+  },
+  {
+   "word": "et",
+   "start": 11.067,
+   "end": 11.12
+  },
+  {
+   "word": "le",
+   "start": 11.173,
+   "end": 11.28
+  },
+  {
+   "word": "zinc",
+   "start": 11.344,
+   "end": 11.6
+  },
+  {
+   "word": "contribuent",
+   "start": 11.65,
+   "end": 12.08
+  },
+  {
+   "word": "au",
+   "start": 12.107,
+   "end": 12.16
+  },
+  {
+   "word": "maintien",
+   "start": 12.2,
+   "end": 12.56
+  },
+  {
+   "word": "de",
+   "start": 12.587,
+   "end": 12.64
+  },
+  {
+   "word": "cheveux",
+   "start": 12.68,
+   "end": 12.96
+  },
+  {
+   "word": "normaux",
+   "start": 13.024,
+   "end": 13.76
+  },
+  {
+   "word": "quatre",
+   "start": 13.966,
+   "end": 14
+  },
+  {
+   "word": "virgule",
+   "start": 14.04,
+   "end": 14.36
+  },
+  {
+   "word": "sept",
+   "start": 14.384,
+   "end": 14.48
+  },
+  {
+   "word": "étoiles",
+   "start": 14.56,
+   "end": 15.2
+  },
+  {
+   "word": "plus",
+   "start": 15.232,
+   "end": 15.36
+  },
+  {
+   "word": "de",
+   "start": 15.413,
+   "end": 15.52
+  },
+  {
+   "word": "vingt",
+   "start": 15.56,
+   "end": 15.68
+  },
+  {
+   "word": "mille",
+   "start": 15.72,
+   "end": 15.84
+  },
+  {
+   "word": "vendus",
+   "start": 15.904,
+   "end": 16.64
+  },
+  {
+   "word": "touche",
+   "start": 16.78,
+   "end": 16.96
+  },
+  {
+   "word": "le",
+   "start": 16.987,
+   "end": 17.04
+  },
+  {
+   "word": "panier",
+   "start": 17.08,
+   "end": 17.36
+  },
+  {
+   "word": "orange",
+   "start": 17.417,
+   "end": 17.84
+  },
+  {
+   "word": "et",
+   "start": 17.947,
+   "end": 18.16
+  },
+  {
+   "word": "garde",
+   "start": 18.22,
+   "end": 18.56
+  },
+  {
+   "word": "cette",
+   "start": 18.587,
+   "end": 18.72
+  },
+  {
+   "word": "vidéo",
+   "start": 18.787,
+   "end": 19.12
+  },
+  {
+   "word": "pour",
+   "start": 19.152,
+   "end": 19.28
+  },
+  {
+   "word": "tes",
+   "start": 19.32,
+   "end": 19.44
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.472,
+   "end": 19.68
+  }
+ ],
+ "durationSec": 20.036,
+ "model": "eleven_v3"
+}

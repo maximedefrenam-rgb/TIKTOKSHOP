@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Un",
+   "start": 0.063,
+   "end": 0.073
+  },
+  {
+   "word": "cadeau",
+   "start": 0.131,
+   "end": 0.436
+  },
+  {
+   "word": "qui",
+   "start": 0.473,
+   "end": 0.582
+  },
+  {
+   "word": "a",
+   "start": 0.618,
+   "end": 0.655
+  },
+  {
+   "word": "l'air",
+   "start": 0.673,
+   "end": 0.8
+  },
+  {
+   "word": "de",
+   "start": 0.848,
+   "end": 0.945
+  },
+  {
+   "word": "luxe",
+   "start": 1.004,
+   "end": 1.6
+  },
+  {
+   "word": "et",
+   "start": 1.625,
+   "end": 1.673
+  },
+  {
+   "word": "qui",
+   "start": 1.709,
+   "end": 1.818
+  },
+  {
+   "word": "coûte",
+   "start": 1.843,
+   "end": 2.036
+  },
+  {
+   "word": "même",
+   "start": 2.095,
+   "end": 2.327
+  },
+  {
+   "word": "pas",
+   "start": 2.345,
+   "end": 2.4
+  },
+  {
+   "word": "vingt-deux",
+   "start": 2.436,
+   "end": 2.692
+  },
+  {
+   "word": "balles",
+   "start": 2.727,
+   "end": 2.909
+  },
+  {
+   "word": "la",
+   "start": 3.189,
+   "end": 3.197
+  },
+  {
+   "word": "boîte",
+   "start": 3.27,
+   "end": 3.561
+  },
+  {
+   "word": "en",
+   "start": 3.585,
+   "end": 3.633
+  },
+  {
+   "word": "métal",
+   "start": 3.688,
+   "end": 3.997
+  },
+  {
+   "word": "de",
+   "start": 4.045,
+   "end": 4.142
+  },
+  {
+   "word": "biotine",
+   "start": 4.215,
+   "end": 4.651
+  },
+  {
+   "word": "Aldous",
+   "start": 4.706,
+   "end": 5.597
+  },
+  {
+   "word": "cent",
+   "start": 5.641,
+   "end": 5.815
+  },
+  {
+   "word": "vingt",
+   "start": 5.888,
+   "end": 6.033
+  },
+  {
+   "word": "gummies",
+   "start": 6.106,
+   "end": 6.47
+  },
+  {
+   "word": "goût",
+   "start": 6.518,
+   "end": 6.688
+  },
+  {
+   "word": "cerise",
+   "start": 6.742,
+   "end": 7.633
+  },
+  {
+   "word": "biotine",
+   "start": 7.764,
+   "end": 8.225
+  },
+  {
+   "word": "zinc",
+   "start": 8.356,
+   "end": 9.098
+  },
+  {
+   "word": "sélénium",
+   "start": 9.134,
+   "end": 9.971
+  },
+  {
+   "word": "douze",
+   "start": 10.007,
+   "end": 10.189
+  },
+  {
+   "word": "vitamines",
+   "start": 10.243,
+   "end": 10.625
+  },
+  {
+   "word": "et",
+   "start": 10.65,
+   "end": 10.698
+  },
+  {
+   "word": "minéraux",
+   "start": 10.734,
+   "end": 11.061
+  },
+  {
+   "word": "en",
+   "start": 11.11,
+   "end": 11.207
+  },
+  {
+   "word": "tout",
+   "start": 11.236,
+   "end": 11.934
+  },
+  {
+   "word": "et",
+   "start": 12.063,
+   "end": 12.08
+  },
+  {
+   "word": "le",
+   "start": 12.128,
+   "end": 12.225
+  },
+  {
+   "word": "zinc",
+   "start": 12.298,
+   "end": 12.589
+  },
+  {
+   "word": "contribue",
+   "start": 12.634,
+   "end": 13.025
+  },
+  {
+   "word": "au",
+   "start": 13.05,
+   "end": 13.098
+  },
+  {
+   "word": "maintien",
+   "start": 13.134,
+   "end": 13.461
+  },
+  {
+   "word": "de",
+   "start": 13.51,
+   "end": 13.607
+  },
+  {
+   "word": "cheveux",
+   "start": 13.661,
+   "end": 14.407
+  },
+  {
+   "word": "d'ongles",
+   "start": 14.425,
+   "end": 14.698
+  },
+  {
+   "word": "et",
+   "start": 14.819,
+   "end": 15.061
+  },
+  {
+   "word": "d'une",
+   "start": 15.098,
+   "end": 15.207
+  },
+  {
+   "word": "peau",
+   "start": 15.255,
+   "end": 15.425
+  },
+  {
+   "word": "normaux",
+   "start": 15.469,
+   "end": 16.516
+  },
+  {
+   "word": "touche",
+   "start": 16.64,
+   "end": 16.812
+  },
+  {
+   "word": "le",
+   "start": 16.837,
+   "end": 16.885
+  },
+  {
+   "word": "panier",
+   "start": 16.921,
+   "end": 17.176
+  },
+  {
+   "word": "orange",
+   "start": 17.228,
+   "end": 17.831
+  },
+  {
+   "word": "et",
+   "start": 17.879,
+   "end": 17.976
+  },
+  {
+   "word": "garde",
+   "start": 18.031,
+   "end": 18.267
+  },
+  {
+   "word": "cette",
+   "start": 18.291,
+   "end": 18.412
+  },
+  {
+   "word": "vidéo",
+   "start": 18.461,
+   "end": 18.703
+  },
+  {
+   "word": "pour",
+   "start": 18.732,
+   "end": 18.849
+  },
+  {
+   "word": "tes",
+   "start": 18.885,
+   "end": 18.994
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.023,
+   "end": 19.212
+  }
+ ],
+ "durationSec": 19.435,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.1,
+  "cuts": 2
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "words": [
+  {
+   "word": "Cinq",
+   "start": 0.216,
+   "end": 0.24
+  },
+  {
+   "word": "balles",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "word": "par",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "word": "jour",
+   "start": 0.752,
+   "end": 0.88
+  },
+  {
+   "word": "à",
+   "start": 0.92,
+   "end": 0.96
+  },
+  {
+   "word": "la",
+   "start": 0.987,
+   "end": 1.04
+  },
+  {
+   "word": "boulangerie",
+   "start": 1.12,
+   "end": 1.6
+  },
+  {
+   "word": "avant",
+   "start": 1.627,
+   "end": 1.76
+  },
+  {
+   "word": "la",
+   "start": 1.813,
+   "end": 1.92
+  },
+  {
+   "word": "salle",
+   "start": 1.973,
+   "end": 2.56
+  },
+  {
+   "word": "et",
+   "start": 2.587,
+   "end": 2.64
+  },
+  {
+   "word": "ton",
+   "start": 2.7,
+   "end": 2.88
+  },
+  {
+   "word": "compte",
+   "start": 2.914,
+   "end": 3.12
+  },
+  {
+   "word": "en",
+   "start": 3.147,
+   "end": 3.2
+  },
+  {
+   "word": "banque",
+   "start": 3.22,
+   "end": 3.44
+  },
+  {
+   "word": "il",
+   "start": 3.467,
+   "end": 3.52
+  },
+  {
+   "word": "pleure",
+   "start": 3.56,
+   "end": 3.84
+  },
+  {
+   "word": "la",
+   "start": 4.948,
+   "end": 4.966
+  },
+  {
+   "word": "crème",
+   "start": 5.046,
+   "end": 5.286
+  },
+  {
+   "word": "de",
+   "start": 5.366,
+   "end": 5.526
+  },
+  {
+   "word": "riz",
+   "start": 5.566,
+   "end": 5.686
+  },
+  {
+   "word": "Nutrimea",
+   "start": 5.766,
+   "end": 6.486
+  },
+  {
+   "word": "quarante-sept",
+   "start": 6.646,
+   "end": 7.686
+  },
+  {
+   "word": "centimes",
+   "start": 7.766,
+   "end": 8.166
+  },
+  {
+   "word": "la",
+   "start": 8.219,
+   "end": 8.326
+  },
+  {
+   "word": "dose",
+   "start": 8.406,
+   "end": 9.126
+  },
+  {
+   "word": "deux",
+   "start": 9.345,
+   "end": 9.366
+  },
+  {
+   "word": "kilos",
+   "start": 9.446,
+   "end": 10.246
+  },
+  {
+   "word": "soixante-six",
+   "start": 10.299,
+   "end": 11.046
+  },
+  {
+   "word": "doses",
+   "start": 11.126,
+   "end": 12.166
+  },
+  {
+   "word": "saveur",
+   "start": 12.454,
+   "end": 12.566
+  },
+  {
+   "word": "biscuit",
+   "start": 12.63,
+   "end": 13.126
+  },
+  {
+   "word": "vegan",
+   "start": 13.273,
+   "end": 14.326
+  },
+  {
+   "word": "sans",
+   "start": 14.358,
+   "end": 14.486
+  },
+  {
+   "word": "gluten",
+   "start": 14.566,
+   "end": 15.126
+  },
+  {
+   "word": "touche",
+   "start": 15.896,
+   "end": 16.086
+  },
+  {
+   "word": "le",
+   "start": 16.113,
+   "end": 16.166
+  },
+  {
+   "word": "panier",
+   "start": 16.206,
+   "end": 16.486
+  },
+  {
+   "word": "orange",
+   "start": 16.532,
+   "end": 16.806
+  },
+  {
+   "word": "pour",
+   "start": 16.838,
+   "end": 16.966
+  },
+  {
+   "word": "voir",
+   "start": 16.998,
+   "end": 17.126
+  },
+  {
+   "word": "le",
+   "start": 17.179,
+   "end": 17.286
+  },
+  {
+   "word": "prix",
+   "start": 17.318,
+   "end": 17.446
+  },
+  {
+   "word": "du",
+   "start": 17.499,
+   "end": 17.606
+  },
+  {
+   "word": "moment",
+   "start": 17.64,
+   "end": 17.846
+  }
+ ],
+ "durationSec": 18.129,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,291 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.152,
+   "end": 0.16
+  },
+  {
+   "word": "bon",
+   "start": 0.22,
+   "end": 0.4
+  },
+  {
+   "word": "plan",
+   "start": 0.464,
+   "end": 0.72
+  },
+  {
+   "word": "de",
+   "start": 0.773,
+   "end": 0.88
+  },
+  {
+   "word": "Noël",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "word": "que",
+   "start": 1.26,
+   "end": 1.44
+  },
+  {
+   "word": "je",
+   "start": 1.467,
+   "end": 1.52
+  },
+  {
+   "word": "m'attendais",
+   "start": 1.56,
+   "end": 2
+  },
+  {
+   "word": "pas",
+   "start": 2.02,
+   "end": 2.08
+  },
+  {
+   "word": "à",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "word": "trouver",
+   "start": 2.28,
+   "end": 3.12
+  },
+  {
+   "word": "de",
+   "start": 3.147,
+   "end": 3.2
+  },
+  {
+   "word": "la",
+   "start": 3.253,
+   "end": 3.36
+  },
+  {
+   "word": "créatine",
+   "start": 3.42,
+   "end": 4.08
+  },
+  {
+   "word": "à",
+   "start": 4.16,
+   "end": 4.24
+  },
+  {
+   "word": "cinq",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "word": "centimes",
+   "start": 4.544,
+   "end": 4.96
+  },
+  {
+   "word": "la",
+   "start": 4.987,
+   "end": 5.04
+  },
+  {
+   "word": "dose",
+   "start": 5.12,
+   "end": 5.92
+  },
+  {
+   "word": "OstroVit",
+   "start": 6.195,
+   "end": 6.8
+  },
+  {
+   "word": "cent",
+   "start": 6.896,
+   "end": 7.28
+  },
+  {
+   "word": "doses",
+   "start": 7.36,
+   "end": 8.08
+  },
+  {
+   "word": "boutique",
+   "start": 8.116,
+   "end": 8.4
+  },
+  {
+   "word": "officielle",
+   "start": 8.467,
+   "end": 9.52
+  },
+  {
+   "word": "trois",
+   "start": 9.634,
+   "end": 9.767
+  },
+  {
+   "word": "grammes",
+   "start": 9.82,
+   "end": 10.167
+  },
+  {
+   "word": "de",
+   "start": 10.194,
+   "end": 10.247
+  },
+  {
+   "word": "créatine",
+   "start": 10.307,
+   "end": 10.727
+  },
+  {
+   "word": "par",
+   "start": 10.767,
+   "end": 10.887
+  },
+  {
+   "word": "jour",
+   "start": 10.967,
+   "end": 11.287
+  },
+  {
+   "word": "augmentent",
+   "start": 11.347,
+   "end": 11.847
+  },
+  {
+   "word": "la",
+   "start": 11.874,
+   "end": 11.927
+  },
+  {
+   "word": "performance",
+   "start": 11.974,
+   "end": 12.487
+  },
+  {
+   "word": "physique",
+   "start": 12.54,
+   "end": 12.967
+  },
+  {
+   "word": "lors",
+   "start": 13.063,
+   "end": 13.447
+  },
+  {
+   "word": "d'exercices",
+   "start": 13.487,
+   "end": 14.087
+  },
+  {
+   "word": "courts",
+   "start": 14.133,
+   "end": 14.647
+  },
+  {
+   "word": "intenses",
+   "start": 14.707,
+   "end": 15.287
+  },
+  {
+   "word": "et",
+   "start": 15.367,
+   "end": 15.527
+  },
+  {
+   "word": "répétés",
+   "start": 15.58,
+   "end": 16.567
+  },
+  {
+   "word": "et",
+   "start": 16.699,
+   "end": 16.712
+  },
+  {
+   "word": "y",
+   "start": 16.722,
+   "end": 16.732
+  },
+  {
+   "word": "a",
+   "start": 16.812,
+   "end": 16.892
+  },
+  {
+   "word": "cinq",
+   "start": 16.932,
+   "end": 17.132
+  },
+  {
+   "word": "goûts",
+   "start": 17.185,
+   "end": 17.372
+  },
+  {
+   "word": "au",
+   "start": 17.399,
+   "end": 17.452
+  },
+  {
+   "word": "choix",
+   "start": 17.492,
+   "end": 18.252
+  },
+  {
+   "word": "touche",
+   "start": 18.397,
+   "end": 18.572
+  },
+  {
+   "word": "le",
+   "start": 18.599,
+   "end": 18.652
+  },
+  {
+   "word": "panier",
+   "start": 18.692,
+   "end": 18.972
+  },
+  {
+   "word": "orange",
+   "start": 19.029,
+   "end": 19.372
+  },
+  {
+   "word": "pour",
+   "start": 19.436,
+   "end": 19.692
+  },
+  {
+   "word": "voir",
+   "start": 19.724,
+   "end": 19.852
+  },
+  {
+   "word": "le",
+   "start": 19.879,
+   "end": 19.932
+  },
+  {
+   "word": "prix",
+   "start": 19.964,
+   "end": 20.092
+  },
+  {
+   "word": "du",
+   "start": 20.119,
+   "end": 20.172
+  },
+  {
+   "word": "moment",
+   "start": 20.218,
+   "end": 20.492
+  }
+ ],
+ "durationSec": 20.689,
+ "model": "eleven_v3"
+}

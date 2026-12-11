@@ -1,0 +1,316 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.139,
+   "end": 0.16
+  },
+  {
+   "word": "cherches",
+   "start": 0.192,
+   "end": 0.48
+  },
+  {
+   "word": "encore",
+   "start": 0.514,
+   "end": 0.72
+  },
+  {
+   "word": "le",
+   "start": 0.773,
+   "end": 0.88
+  },
+  {
+   "word": "cadeau",
+   "start": 0.912,
+   "end": 1.12
+  },
+  {
+   "word": "de",
+   "start": 1.147,
+   "end": 1.2
+  },
+  {
+   "word": "Noël",
+   "start": 1.227,
+   "end": 1.44
+  },
+  {
+   "word": "parfait",
+   "start": 1.49,
+   "end": 1.84
+  },
+  {
+   "word": "pour",
+   "start": 1.872,
+   "end": 2
+  },
+  {
+   "word": "ton",
+   "start": 2.04,
+   "end": 2.16
+  },
+  {
+   "word": "mec",
+   "start": 2.22,
+   "end": 2.4
+  },
+  {
+   "word": "qui",
+   "start": 2.42,
+   "end": 2.48
+  },
+  {
+   "word": "vit",
+   "start": 2.54,
+   "end": 2.72
+  },
+  {
+   "word": "à",
+   "start": 2.76,
+   "end": 2.8
+  },
+  {
+   "word": "la",
+   "start": 2.827,
+   "end": 2.88
+  },
+  {
+   "word": "salle",
+   "start": 2.933,
+   "end": 3.2
+  },
+  {
+   "word": "la",
+   "start": 4.067,
+   "end": 4.08
+  },
+  {
+   "word": "créatine",
+   "start": 4.14,
+   "end": 4.64
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.74,
+   "end": 5.6
+  },
+  {
+   "word": "goût",
+   "start": 5.627,
+   "end": 5.76
+  },
+  {
+   "word": "citron",
+   "start": 5.82,
+   "end": 6.48
+  },
+  {
+   "word": "cent",
+   "start": 6.512,
+   "end": 6.64
+  },
+  {
+   "word": "doses",
+   "start": 6.693,
+   "end": 7.52
+  },
+  {
+   "word": "trois",
+   "start": 7.647,
+   "end": 7.68
+  },
+  {
+   "word": "grammes",
+   "start": 7.733,
+   "end": 8.08
+  },
+  {
+   "word": "de",
+   "start": 8.107,
+   "end": 8.16
+  },
+  {
+   "word": "créatine",
+   "start": 8.22,
+   "end": 8.64
+  },
+  {
+   "word": "par",
+   "start": 8.68,
+   "end": 8.8
+  },
+  {
+   "word": "jour",
+   "start": 8.864,
+   "end": 9.12
+  },
+  {
+   "word": "augmentent",
+   "start": 9.18,
+   "end": 9.68
+  },
+  {
+   "word": "la",
+   "start": 9.707,
+   "end": 9.76
+  },
+  {
+   "word": "performance",
+   "start": 9.807,
+   "end": 10.32
+  },
+  {
+   "word": "physique",
+   "start": 10.364,
+   "end": 10.72
+  },
+  {
+   "word": "lors",
+   "start": 10.816,
+   "end": 11.2
+  },
+  {
+   "word": "d'exercices",
+   "start": 11.26,
+   "end": 11.84
+  },
+  {
+   "word": "courts",
+   "start": 11.886,
+   "end": 12.32
+  },
+  {
+   "word": "intenses",
+   "start": 12.38,
+   "end": 12.8
+  },
+  {
+   "word": "et",
+   "start": 12.827,
+   "end": 12.88
+  },
+  {
+   "word": "répétés",
+   "start": 12.907,
+   "end": 13.92
+  },
+  {
+   "word": "tu",
+   "start": 13.989,
+   "end": 14
+  },
+  {
+   "word": "divises",
+   "start": 14.08,
+   "end": 14.48
+  },
+  {
+   "word": "le",
+   "start": 14.507,
+   "end": 14.56
+  },
+  {
+   "word": "prix",
+   "start": 14.608,
+   "end": 14.8
+  },
+  {
+   "word": "par",
+   "start": 14.84,
+   "end": 14.96
+  },
+  {
+   "word": "cent",
+   "start": 15.008,
+   "end": 15.68
+  },
+  {
+   "word": "et",
+   "start": 15.707,
+   "end": 15.76
+  },
+  {
+   "word": "voilà",
+   "start": 15.813,
+   "end": 16.64
+  },
+  {
+   "word": "n'attends",
+   "start": 16.747,
+   "end": 17.047
+  },
+  {
+   "word": "pas",
+   "start": 17.087,
+   "end": 17.207
+  },
+  {
+   "word": "la",
+   "start": 17.234,
+   "end": 17.287
+  },
+  {
+   "word": "dernière",
+   "start": 17.323,
+   "end": 17.607
+  },
+  {
+   "word": "minute",
+   "start": 17.664,
+   "end": 18.327
+  },
+  {
+   "word": "touche",
+   "start": 18.367,
+   "end": 18.567
+  },
+  {
+   "word": "le",
+   "start": 18.594,
+   "end": 18.647
+  },
+  {
+   "word": "panier",
+   "start": 18.707,
+   "end": 18.967
+  },
+  {
+   "word": "orange",
+   "start": 19.036,
+   "end": 19.447
+  },
+  {
+   "word": "pour",
+   "start": 19.495,
+   "end": 19.687
+  },
+  {
+   "word": "voir",
+   "start": 19.735,
+   "end": 19.927
+  },
+  {
+   "word": "le",
+   "start": 19.954,
+   "end": 20.007
+  },
+  {
+   "word": "prix",
+   "start": 20.055,
+   "end": 20.247
+  },
+  {
+   "word": "du",
+   "start": 20.274,
+   "end": 20.327
+  },
+  {
+   "word": "moment",
+   "start": 20.361,
+   "end": 20.567
+  }
+ ],
+ "durationSec": 20.767,
+ "model": "eleven_v3"
+}

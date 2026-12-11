@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Ta",
+   "start": 0.072,
+   "end": 0.093
+  },
+  {
+   "word": "meuf",
+   "start": 0.146,
+   "end": 0.333
+  },
+  {
+   "word": "passe",
+   "start": 0.386,
+   "end": 0.653
+  },
+  {
+   "word": "sa",
+   "start": 0.706,
+   "end": 0.813
+  },
+  {
+   "word": "vie",
+   "start": 0.893,
+   "end": 1.133
+  },
+  {
+   "word": "à",
+   "start": 1.213,
+   "end": 1.293
+  },
+  {
+   "word": "râler",
+   "start": 1.333,
+   "end": 1.533
+  },
+  {
+   "word": "sur",
+   "start": 1.593,
+   "end": 1.773
+  },
+  {
+   "word": "ses",
+   "start": 1.813,
+   "end": 1.933
+  },
+  {
+   "word": "cheveux",
+   "start": 1.973,
+   "end": 2.733
+  },
+  {
+   "word": "lisseur",
+   "start": 2.773,
+   "end": 3.453
+  },
+  {
+   "word": "décoloration",
+   "start": 3.506,
+   "end": 4.333
+  },
+  {
+   "word": "et",
+   "start": 4.4,
+   "end": 4.468
+  },
+  {
+   "word": "sa",
+   "start": 4.521,
+   "end": 4.628
+  },
+  {
+   "word": "brosse",
+   "start": 4.668,
+   "end": 4.868
+  },
+  {
+   "word": "fait",
+   "start": 4.9,
+   "end": 5.028
+  },
+  {
+   "word": "la",
+   "start": 5.055,
+   "end": 5.108
+  },
+  {
+   "word": "gueule",
+   "start": 5.148,
+   "end": 5.348
+  },
+  {
+   "word": "offre-lui",
+   "start": 5.816,
+   "end": 6.02
+  },
+  {
+   "word": "la",
+   "start": 6.047,
+   "end": 6.1
+  },
+  {
+   "word": "biotine",
+   "start": 6.18,
+   "end": 6.66
+  },
+  {
+   "word": "Aldous",
+   "start": 6.7,
+   "end": 7.46
+  },
+  {
+   "word": "cent",
+   "start": 7.524,
+   "end": 7.78
+  },
+  {
+   "word": "vingt",
+   "start": 7.8,
+   "end": 7.86
+  },
+  {
+   "word": "gummies",
+   "start": 7.9,
+   "end": 8.26
+  },
+  {
+   "word": "goût",
+   "start": 8.313,
+   "end": 8.5
+  },
+  {
+   "word": "cerise",
+   "start": 8.56,
+   "end": 9.46
+  },
+  {
+   "word": "la",
+   "start": 9.527,
+   "end": 9.54
+  },
+  {
+   "word": "biotine",
+   "start": 9.62,
+   "end": 10.02
+  },
+  {
+   "word": "et",
+   "start": 10.047,
+   "end": 10.1
+  },
+  {
+   "word": "le",
+   "start": 10.153,
+   "end": 10.26
+  },
+  {
+   "word": "zinc",
+   "start": 10.324,
+   "end": 10.58
+  },
+  {
+   "word": "contribuent",
+   "start": 10.63,
+   "end": 11.06
+  },
+  {
+   "word": "au",
+   "start": 11.087,
+   "end": 11.14
+  },
+  {
+   "word": "maintien",
+   "start": 11.18,
+   "end": 11.54
+  },
+  {
+   "word": "de",
+   "start": 11.567,
+   "end": 11.62
+  },
+  {
+   "word": "cheveux",
+   "start": 11.66,
+   "end": 11.94
+  },
+  {
+   "word": "normaux",
+   "start": 12.004,
+   "end": 12.74
+  },
+  {
+   "word": "quatre",
+   "start": 12.946,
+   "end": 12.98
+  },
+  {
+   "word": "virgule",
+   "start": 13.02,
+   "end": 13.34
+  },
+  {
+   "word": "sept",
+   "start": 13.364,
+   "end": 13.46
+  },
+  {
+   "word": "étoiles",
+   "start": 13.54,
+   "end": 14.18
+  },
+  {
+   "word": "plus",
+   "start": 14.212,
+   "end": 14.34
+  },
+  {
+   "word": "de",
+   "start": 14.393,
+   "end": 14.5
+  },
+  {
+   "word": "vingt",
+   "start": 14.54,
+   "end": 14.66
+  },
+  {
+   "word": "mille",
+   "start": 14.7,
+   "end": 14.82
+  },
+  {
+   "word": "vendus",
+   "start": 14.884,
+   "end": 15.62
+  },
+  {
+   "word": "touche",
+   "start": 15.76,
+   "end": 15.94
+  },
+  {
+   "word": "le",
+   "start": 15.967,
+   "end": 16.02
+  },
+  {
+   "word": "panier",
+   "start": 16.06,
+   "end": 16.34
+  },
+  {
+   "word": "orange",
+   "start": 16.397,
+   "end": 16.82
+  },
+  {
+   "word": "et",
+   "start": 16.927,
+   "end": 17.004
+  },
+  {
+   "word": "garde",
+   "start": 17.064,
+   "end": 17.404
+  },
+  {
+   "word": "cette",
+   "start": 17.431,
+   "end": 17.564
+  },
+  {
+   "word": "vidéo",
+   "start": 17.631,
+   "end": 17.964
+  },
+  {
+   "word": "pour",
+   "start": 17.996,
+   "end": 18.124
+  },
+  {
+   "word": "tes",
+   "start": 18.164,
+   "end": 18.284
+  },
+  {
+   "word": "cadeaux",
+   "start": 18.316,
+   "end": 18.524
+  }
+ ],
+ "durationSec": 18.782,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 5
+ }
+}

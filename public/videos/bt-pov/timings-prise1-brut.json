@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.35,
+   "end": 0.72
+  },
+  {
+   "word": "t'as",
+   "start": 0.74,
+   "end": 0.96
+  },
+  {
+   "word": "toujours",
+   "start": 1.004,
+   "end": 1.36
+  },
+  {
+   "word": "rien",
+   "start": 1.408,
+   "end": 1.6
+  },
+  {
+   "word": "pour",
+   "start": 1.632,
+   "end": 1.76
+  },
+  {
+   "word": "ta",
+   "start": 1.84,
+   "end": 2
+  },
+  {
+   "word": "pote",
+   "start": 2.06,
+   "end": 2.72
+  },
+  {
+   "word": "et",
+   "start": 2.747,
+   "end": 2.8
+  },
+  {
+   "word": "elle",
+   "start": 2.816,
+   "end": 2.88
+  },
+  {
+   "word": "t'a",
+   "start": 2.92,
+   "end": 3.2
+  },
+  {
+   "word": "déjà",
+   "start": 3.264,
+   "end": 3.52
+  },
+  {
+   "word": "offert",
+   "start": 3.56,
+   "end": 3.76
+  },
+  {
+   "word": "le",
+   "start": 3.787,
+   "end": 3.84
+  },
+  {
+   "word": "sien",
+   "start": 3.92,
+   "end": 4.72
+  },
+  {
+   "word": "la",
+   "start": 4.867,
+   "end": 4.88
+  },
+  {
+   "word": "biotine",
+   "start": 4.96,
+   "end": 5.52
+  },
+  {
+   "word": "Aldous",
+   "start": 5.62,
+   "end": 6.52
+  },
+  {
+   "word": "une",
+   "start": 6.59,
+   "end": 6.8
+  },
+  {
+   "word": "gomme",
+   "start": 6.84,
+   "end": 7.04
+  },
+  {
+   "word": "par",
+   "start": 7.1,
+   "end": 7.28
+  },
+  {
+   "word": "jour",
+   "start": 7.328,
+   "end": 7.6
+  },
+  {
+   "word": "goût",
+   "start": 7.627,
+   "end": 7.76
+  },
+  {
+   "word": "cerise",
+   "start": 7.82,
+   "end": 8.72
+  },
+  {
+   "word": "cent",
+   "start": 8.928,
+   "end": 8.96
+  },
+  {
+   "word": "vingt",
+   "start": 9,
+   "end": 9.12
+  },
+  {
+   "word": "gommes",
+   "start": 9.16,
+   "end": 9.84
+  },
+  {
+   "word": "tu",
+   "start": 9.893,
+   "end": 10
+  },
+  {
+   "word": "divises",
+   "start": 10.04,
+   "end": 10.32
+  },
+  {
+   "word": "par",
+   "start": 10.36,
+   "end": 10.48
+  },
+  {
+   "word": "cent",
+   "start": 10.512,
+   "end": 10.64
+  },
+  {
+   "word": "vingt",
+   "start": 10.68,
+   "end": 10.88
+  },
+  {
+   "word": "jours",
+   "start": 10.933,
+   "end": 11.68
+  },
+  {
+   "word": "et",
+   "start": 11.707,
+   "end": 11.76
+  },
+  {
+   "word": "voilà",
+   "start": 11.787,
+   "end": 12.72
+  },
+  {
+   "word": "la",
+   "start": 12.862,
+   "end": 12.88
+  },
+  {
+   "word": "biotine",
+   "start": 12.96,
+   "end": 13.36
+  },
+  {
+   "word": "et",
+   "start": 13.387,
+   "end": 13.44
+  },
+  {
+   "word": "le",
+   "start": 13.467,
+   "end": 13.52
+  },
+  {
+   "word": "zinc",
+   "start": 13.6,
+   "end": 13.92
+  },
+  {
+   "word": "contribuent",
+   "start": 13.97,
+   "end": 14.4
+  },
+  {
+   "word": "au",
+   "start": 14.427,
+   "end": 14.48
+  },
+  {
+   "word": "maintien",
+   "start": 14.52,
+   "end": 14.88
+  },
+  {
+   "word": "de",
+   "start": 14.907,
+   "end": 14.96
+  },
+  {
+   "word": "cheveux",
+   "start": 15,
+   "end": 15.28
+  },
+  {
+   "word": "normaux",
+   "start": 15.344,
+   "end": 16.32
+  },
+  {
+   "word": "commande",
+   "start": 16.649,
+   "end": 16.72
+  },
+  {
+   "word": "maintenant",
+   "start": 16.764,
+   "end": 17.2
+  },
+  {
+   "word": "pour",
+   "start": 17.232,
+   "end": 17.36
+  },
+  {
+   "word": "l'avoir",
+   "start": 17.4,
+   "end": 17.68
+  },
+  {
+   "word": "avant",
+   "start": 17.707,
+   "end": 17.84
+  },
+  {
+   "word": "Noël",
+   "start": 17.893,
+   "end": 18.56
+  },
+  {
+   "word": "touche",
+   "start": 18.58,
+   "end": 18.8
+  },
+  {
+   "word": "le",
+   "start": 18.827,
+   "end": 18.88
+  },
+  {
+   "word": "panier",
+   "start": 18.92,
+   "end": 19.12
+  },
+  {
+   "word": "orange",
+   "start": 19.177,
+   "end": 19.52
+  }
+ ],
+ "durationSec": 19.722,
+ "model": "eleven_v3"
+}

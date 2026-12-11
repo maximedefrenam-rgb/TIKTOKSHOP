@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "word": "petit-déj",
+   "start": 0.36,
+   "end": 0.8
+  },
+  {
+   "word": "de",
+   "start": 0.827,
+   "end": 0.88
+  },
+  {
+   "word": "la",
+   "start": 0.907,
+   "end": 0.96
+  },
+  {
+   "word": "salle",
+   "start": 1.013,
+   "end": 1.28
+  },
+  {
+   "word": "le",
+   "start": 1.333,
+   "end": 1.44
+  },
+  {
+   "word": "mieux",
+   "start": 1.48,
+   "end": 1.68
+  },
+  {
+   "word": "gardé",
+   "start": 1.728,
+   "end": 2.08
+  },
+  {
+   "word": "de",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "TikTok",
+   "start": 2.24,
+   "end": 2.64
+  },
+  {
+   "word": "Shop",
+   "start": 2.704,
+   "end": 3.44
+  },
+  {
+   "word": "il",
+   "start": 3.467,
+   "end": 3.52
+  },
+  {
+   "word": "a",
+   "start": 3.6,
+   "end": 3.68
+  },
+  {
+   "word": "un",
+   "start": 3.707,
+   "end": 3.76
+  },
+  {
+   "word": "goût",
+   "start": 3.787,
+   "end": 4.0
+  },
+  {
+   "word": "de",
+   "start": 4.027,
+   "end": 4.08
+  },
+  {
+   "word": "biscuit",
+   "start": 4.144,
+   "end": 4.64
+  },
+  {
+   "word": "la",
+   "start": 4.817,
+   "end": 4.83
+  },
+  {
+   "word": "crème",
+   "start": 4.91,
+   "end": 5.15
+  },
+  {
+   "word": "de",
+   "start": 5.203,
+   "end": 5.31
+  },
+  {
+   "word": "riz",
+   "start": 5.35,
+   "end": 5.47
+  },
+  {
+   "word": "Nutrimea",
+   "start": 5.53,
+   "end": 6.51
+  },
+  {
+   "word": "tu",
+   "start": 6.537,
+   "end": 6.59
+  },
+  {
+   "word": "la",
+   "start": 6.643,
+   "end": 6.75
+  },
+  {
+   "word": "fais",
+   "start": 6.782,
+   "end": 6.91
+  },
+  {
+   "word": "en",
+   "start": 6.937,
+   "end": 6.99
+  },
+  {
+   "word": "crème",
+   "start": 7.043,
+   "end": 7.23
+  },
+  {
+   "word": "dans",
+   "start": 7.262,
+   "end": 7.39
+  },
+  {
+   "word": "ton",
+   "start": 7.45,
+   "end": 7.63
+  },
+  {
+   "word": "bol",
+   "start": 7.69,
+   "end": 8.35
+  },
+  {
+   "word": "vingt-trois",
+   "start": 8.493,
+   "end": 8.75
+  },
+  {
+   "word": "grammes",
+   "start": 8.79,
+   "end": 9.07
+  },
+  {
+   "word": "de",
+   "start": 9.097,
+   "end": 9.15
+  },
+  {
+   "word": "glucides",
+   "start": 9.214,
+   "end": 9.63
+  },
+  {
+   "word": "par",
+   "start": 9.65,
+   "end": 9.71
+  },
+  {
+   "word": "dose",
+   "start": 9.79,
+   "end": 10.19
+  },
+  {
+   "word": "zéro",
+   "start": 10.43,
+   "end": 10.83
+  },
+  {
+   "word": "gramme",
+   "start": 10.862,
+   "end": 11.07
+  },
+  {
+   "word": "de",
+   "start": 11.123,
+   "end": 11.23
+  },
+  {
+   "word": "sucres",
+   "start": 11.31,
+   "end": 12.11
+  },
+  {
+   "word": "et",
+   "start": 12.257,
+   "end": 12.27
+  },
+  {
+   "word": "le",
+   "start": 12.297,
+   "end": 12.35
+  },
+  {
+   "word": "prix",
+   "start": 12.414,
+   "end": 12.67
+  },
+  {
+   "word": "est",
+   "start": 12.75,
+   "end": 12.99
+  },
+  {
+   "word": "barré",
+   "start": 13.054,
+   "end": 13.71
+  },
+  {
+   "word": "moins",
+   "start": 13.777,
+   "end": 14.11
+  },
+  {
+   "word": "douze",
+   "start": 14.15,
+   "end": 14.35
+  },
+  {
+   "word": "pour",
+   "start": 14.398,
+   "end": 14.59
+  },
+  {
+   "word": "cent",
+   "start": 14.622,
+   "end": 15.31
+  },
+  {
+   "word": "touche",
+   "start": 15.412,
+   "end": 15.602
+  },
+  {
+   "word": "le",
+   "start": 15.629,
+   "end": 15.682
+  },
+  {
+   "word": "panier",
+   "start": 15.742,
+   "end": 16.002
+  },
+  {
+   "word": "orange",
+   "start": 16.059,
+   "end": 16.402
+  },
+  {
+   "word": "pour",
+   "start": 16.45,
+   "end": 16.642
+  },
+  {
+   "word": "voir",
+   "start": 16.674,
+   "end": 16.802
+  },
+  {
+   "word": "le",
+   "start": 16.829,
+   "end": 16.882
+  },
+  {
+   "word": "prix",
+   "start": 16.93,
+   "end": 17.122
+  },
+  {
+   "word": "du",
+   "start": 17.175,
+   "end": 17.282
+  },
+  {
+   "word": "moment",
+   "start": 17.316,
+   "end": 17.522
+  }
+ ],
+ "durationSec": 17.789,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

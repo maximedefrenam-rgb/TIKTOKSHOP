@@ -1,0 +1,306 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.213,
+   "end": 0.24
+  },
+  {
+   "word": "cadeau",
+   "start": 0.288,
+   "end": 0.56
+  },
+  {
+   "word": "pour",
+   "start": 0.576,
+   "end": 0.64
+  },
+  {
+   "word": "ta",
+   "start": 0.693,
+   "end": 0.8
+  },
+  {
+   "word": "mère",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "word": "qui",
+   "start": 1.08,
+   "end": 1.2
+  },
+  {
+   "word": "passe",
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "word": "sa",
+   "start": 1.52,
+   "end": 1.68
+  },
+  {
+   "word": "vie",
+   "start": 1.74,
+   "end": 1.92
+  },
+  {
+   "word": "chez",
+   "start": 1.952,
+   "end": 2.08
+  },
+  {
+   "word": "le",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "coiffeur",
+   "start": 2.213,
+   "end": 2.64
+  },
+  {
+   "word": "Trouvé",
+   "start": 3.152,
+   "end": 4.08
+  },
+  {
+   "word": "les",
+   "start": 4.225,
+   "end": 4.24
+  },
+  {
+   "word": "gummies",
+   "start": 4.32,
+   "end": 4.72
+  },
+  {
+   "word": "Good",
+   "start": 4.768,
+   "end": 4.96
+  },
+  {
+   "word": "Hair",
+   "start": 5.04,
+   "end": 5.36
+  },
+  {
+   "word": "de",
+   "start": 5.387,
+   "end": 5.44
+  },
+  {
+   "word": "Lashilé",
+   "start": 5.52,
+   "end": 6
+  },
+  {
+   "word": "boutique",
+   "start": 6.062,
+   "end": 6.56
+  },
+  {
+   "word": "officielle",
+   "start": 6.613,
+   "end": 7.52
+  },
+  {
+   "word": "dans",
+   "start": 7.652,
+   "end": 7.684
+  },
+  {
+   "word": "l'étude",
+   "start": 7.724,
+   "end": 8.004
+  },
+  {
+   "word": "de",
+   "start": 8.031,
+   "end": 8.084
+  },
+  {
+   "word": "la",
+   "start": 8.111,
+   "end": 8.164
+  },
+  {
+   "word": "marque",
+   "start": 8.221,
+   "end": 8.884
+  },
+  {
+   "word": "quatre-vingt-dix-sept",
+   "start": 8.941,
+   "end": 9.804
+  },
+  {
+   "word": "pour",
+   "start": 9.828,
+   "end": 9.924
+  },
+  {
+   "word": "cent",
+   "start": 9.956,
+   "end": 10.084
+  },
+  {
+   "word": "pour",
+   "start": 10.116,
+   "end": 10.244
+  },
+  {
+   "word": "la",
+   "start": 10.271,
+   "end": 10.324
+  },
+  {
+   "word": "longueur",
+   "start": 10.372,
+   "end": 11.284
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 11.33,
+   "end": 11.844
+  },
+  {
+   "word": "pour",
+   "start": 11.876,
+   "end": 12.004
+  },
+  {
+   "word": "cent",
+   "start": 12.036,
+   "end": 12.164
+  },
+  {
+   "word": "pour",
+   "start": 12.196,
+   "end": 12.324
+  },
+  {
+   "word": "la",
+   "start": 12.377,
+   "end": 12.484
+  },
+  {
+   "word": "fortification",
+   "start": 12.532,
+   "end": 14.004
+  },
+  {
+   "word": "quatre",
+   "start": 14.137,
+   "end": 14.164
+  },
+  {
+   "word": "virgule",
+   "start": 14.244,
+   "end": 14.564
+  },
+  {
+   "word": "six",
+   "start": 14.624,
+   "end": 14.804
+  },
+  {
+   "word": "étoiles",
+   "start": 14.884,
+   "end": 15.604
+  },
+  {
+   "word": "plus",
+   "start": 15.652,
+   "end": 15.844
+  },
+  {
+   "word": "de",
+   "start": 15.871,
+   "end": 15.924
+  },
+  {
+   "word": "deux",
+   "start": 15.988,
+   "end": 16.244
+  },
+  {
+   "word": "mille",
+   "start": 16.324,
+   "end": 16.484
+  },
+  {
+   "word": "six",
+   "start": 16.544,
+   "end": 16.724
+  },
+  {
+   "word": "cents",
+   "start": 16.751,
+   "end": 16.884
+  },
+  {
+   "word": "vendues",
+   "start": 16.932,
+   "end": 17.844
+  },
+  {
+   "word": "touche",
+   "start": 17.989,
+   "end": 18.164
+  },
+  {
+   "word": "le",
+   "start": 18.191,
+   "end": 18.244
+  },
+  {
+   "word": "panier",
+   "start": 18.284,
+   "end": 18.484
+  },
+  {
+   "word": "orange",
+   "start": 18.541,
+   "end": 18.964
+  },
+  {
+   "word": "et",
+   "start": 19.124,
+   "end": 19.444
+  },
+  {
+   "word": "garde",
+   "start": 19.504,
+   "end": 19.764
+  },
+  {
+   "word": "cette",
+   "start": 19.791,
+   "end": 19.924
+  },
+  {
+   "word": "vidéo",
+   "start": 19.977,
+   "end": 20.244
+  },
+  {
+   "word": "pour",
+   "start": 20.276,
+   "end": 20.404
+  },
+  {
+   "word": "tes",
+   "start": 20.444,
+   "end": 20.564
+  },
+  {
+   "word": "cadeaux",
+   "start": 20.612,
+   "end": 20.964
+  }
+ ],
+ "durationSec": 21.159,
+ "model": "eleven_v3"
+}
