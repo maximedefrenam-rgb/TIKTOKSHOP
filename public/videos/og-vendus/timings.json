@@ -1,0 +1,276 @@
+{
+ "words": [
+  {
+   "word": "Plus",
+   "start": 0.208,
+   "end": 0.24
+  },
+  {
+   "word": "de",
+   "start": 0.267,
+   "end": 0.32
+  },
+  {
+   "word": "quatorze",
+   "start": 0.427,
+   "end": 0.96
+  },
+  {
+   "word": "mille",
+   "start": 1.04,
+   "end": 1.2
+  },
+  {
+   "word": "vendus",
+   "start": 1.264,
+   "end": 1.6
+  },
+  {
+   "word": "sur",
+   "start": 1.64,
+   "end": 1.76
+  },
+  {
+   "word": "TikTok",
+   "start": 1.84,
+   "end": 2.24
+  },
+  {
+   "word": "Shop",
+   "start": 2.304,
+   "end": 2.8
+  },
+  {
+   "word": "attends",
+   "start": 2.84,
+   "end": 3.36
+  },
+  {
+   "word": "regarde",
+   "start": 3.42,
+   "end": 3.84
+  },
+  {
+   "word": "le",
+   "start": 3.867,
+   "end": 3.92
+  },
+  {
+   "word": "prix",
+   "start": 3.968,
+   "end": 4.24
+  },
+  {
+   "word": "l'huile",
+   "start": 4.388,
+   "end": 4.558
+  },
+  {
+   "word": "d'origan",
+   "start": 4.598,
+   "end": 5.038
+  },
+  {
+   "word": "VivoNu",
+   "start": 5.118,
+   "end": 5.918
+  },
+  {
+   "word": "trois",
+   "start": 5.958,
+   "end": 6.158
+  },
+  {
+   "word": "cents",
+   "start": 6.185,
+   "end": 6.318
+  },
+  {
+   "word": "capsules",
+   "start": 6.38,
+   "end": 7.198
+  },
+  {
+   "word": "cent",
+   "start": 7.23,
+   "end": 7.358
+  },
+  {
+   "word": "cinquante",
+   "start": 7.398,
+   "end": 7.758
+  },
+  {
+   "word": "jours",
+   "start": 7.811,
+   "end": 8.478
+  },
+  {
+   "word": "tu",
+   "start": 8.531,
+   "end": 8.638
+  },
+  {
+   "word": "divises",
+   "start": 8.678,
+   "end": 9.198
+  },
+  {
+   "word": "et",
+   "start": 9.291,
+   "end": 9.337
+  },
+  {
+   "word": "voilà",
+   "start": 9.39,
+   "end": 9.737
+  },
+  {
+   "word": "extrait",
+   "start": 10.019,
+   "end": 10.125
+  },
+  {
+   "word": "d'origan",
+   "start": 10.165,
+   "end": 10.605
+  },
+  {
+   "word": "vingt",
+   "start": 10.685,
+   "end": 10.845
+  },
+  {
+   "word": "pour",
+   "start": 10.893,
+   "end": 11.085
+  },
+  {
+   "word": "un",
+   "start": 11.138,
+   "end": 11.565
+  },
+  {
+   "word": "plus",
+   "start": 11.613,
+   "end": 11.805
+  },
+  {
+   "word": "huile",
+   "start": 11.858,
+   "end": 12.045
+  },
+  {
+   "word": "de",
+   "start": 12.072,
+   "end": 12.125
+  },
+  {
+   "word": "nigelle",
+   "start": 12.185,
+   "end": 12.685
+  },
+  {
+   "word": "quatre",
+   "start": 12.854,
+   "end": 12.871
+  },
+  {
+   "word": "virgule",
+   "start": 12.951,
+   "end": 13.271
+  },
+  {
+   "word": "deux",
+   "start": 13.303,
+   "end": 13.431
+  },
+  {
+   "word": "étoiles",
+   "start": 13.551,
+   "end": 14.311
+  },
+  {
+   "word": "quatrième",
+   "start": 14.364,
+   "end": 14.871
+  },
+  {
+   "word": "au",
+   "start": 14.898,
+   "end": 14.951
+  },
+  {
+   "word": "classement",
+   "start": 14.997,
+   "end": 15.351
+  },
+  {
+   "word": "des",
+   "start": 15.371,
+   "end": 15.431
+  },
+  {
+   "word": "ventes",
+   "start": 15.495,
+   "end": 15.911
+  },
+  {
+   "word": "touche",
+   "start": 16.124,
+   "end": 16.304
+  },
+  {
+   "word": "le",
+   "start": 16.331,
+   "end": 16.384
+  },
+  {
+   "word": "panier",
+   "start": 16.464,
+   "end": 16.784
+  },
+  {
+   "word": "orange",
+   "start": 16.841,
+   "end": 17.184
+  },
+  {
+   "word": "pour",
+   "start": 17.216,
+   "end": 17.344
+  },
+  {
+   "word": "voir",
+   "start": 17.392,
+   "end": 17.584
+  },
+  {
+   "word": "le",
+   "start": 17.611,
+   "end": 17.664
+  },
+  {
+   "word": "prix",
+   "start": 17.696,
+   "end": 17.824
+  },
+  {
+   "word": "du",
+   "start": 17.877,
+   "end": 17.984
+  },
+  {
+   "word": "moment",
+   "start": 18.018,
+   "end": 18.224
+  }
+ ],
+ "durationSec": 18.416,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 6
+ }
+}

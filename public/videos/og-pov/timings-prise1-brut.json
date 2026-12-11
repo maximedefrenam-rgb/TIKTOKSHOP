@@ -1,0 +1,251 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.35,
+   "end": 0.56
+  },
+  {
+   "word": "ta",
+   "start": 0.613,
+   "end": 0.72
+  },
+  {
+   "word": "tante",
+   "start": 0.76,
+   "end": 0.96
+  },
+  {
+   "word": "a",
+   "start": 1,
+   "end": 1.04
+  },
+  {
+   "word": "déjà",
+   "start": 1.104,
+   "end": 1.36
+  },
+  {
+   "word": "toutes",
+   "start": 1.417,
+   "end": 1.76
+  },
+  {
+   "word": "les",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "word": "tisanes",
+   "start": 1.96,
+   "end": 2.32
+  },
+  {
+   "word": "du",
+   "start": 2.347,
+   "end": 2.4
+  },
+  {
+   "word": "monde",
+   "start": 2.453,
+   "end": 3.04
+  },
+  {
+   "word": "offre-lui",
+   "start": 3.08,
+   "end": 3.52
+  },
+  {
+   "word": "ça",
+   "start": 3.573,
+   "end": 3.76
+  },
+  {
+   "word": "l'huile",
+   "start": 4.333,
+   "end": 4.48
+  },
+  {
+   "word": "d'origan",
+   "start": 4.52,
+   "end": 5.04
+  },
+  {
+   "word": "VivoNu",
+   "start": 5.12,
+   "end": 5.92
+  },
+  {
+   "word": "extrait",
+   "start": 5.984,
+   "end": 6.32
+  },
+  {
+   "word": "d'origan",
+   "start": 6.36,
+   "end": 6.8
+  },
+  {
+   "word": "et",
+   "start": 6.88,
+   "end": 7.04
+  },
+  {
+   "word": "huile",
+   "start": 7.093,
+   "end": 7.36
+  },
+  {
+   "word": "de",
+   "start": 7.387,
+   "end": 7.44
+  },
+  {
+   "word": "nigelle",
+   "start": 7.5,
+   "end": 8.4
+  },
+  {
+   "word": "sans",
+   "start": 8.542,
+   "end": 8.56
+  },
+  {
+   "word": "gluten",
+   "start": 8.629,
+   "end": 9.2
+  },
+  {
+   "word": "sans",
+   "start": 9.232,
+   "end": 9.36
+  },
+  {
+   "word": "produits",
+   "start": 9.396,
+   "end": 9.68
+  },
+  {
+   "word": "laitiers",
+   "start": 9.707,
+   "end": 10.4
+  },
+  {
+   "word": "sans",
+   "start": 10.448,
+   "end": 10.64
+  },
+  {
+   "word": "OGM",
+   "start": 10.72,
+   "end": 11.2
+  },
+  {
+   "word": "et",
+   "start": 11.747,
+   "end": 11.76
+  },
+  {
+   "word": "ça",
+   "start": 11.813,
+   "end": 11.92
+  },
+  {
+   "word": "fait",
+   "start": 11.968,
+   "end": 12.16
+  },
+  {
+   "word": "neuf",
+   "start": 12.24,
+   "end": 12.48
+  },
+  {
+   "word": "centimes",
+   "start": 12.56,
+   "end": 13.04
+  },
+  {
+   "word": "par",
+   "start": 13.08,
+   "end": 13.2
+  },
+  {
+   "word": "jour",
+   "start": 13.264,
+   "end": 13.6
+  },
+  {
+   "word": "pendant",
+   "start": 13.65,
+   "end": 14
+  },
+  {
+   "word": "cinq",
+   "start": 14.04,
+   "end": 14.16
+  },
+  {
+   "word": "mois",
+   "start": 14.224,
+   "end": 14.88
+  },
+  {
+   "word": "touche",
+   "start": 15.025,
+   "end": 15.2
+  },
+  {
+   "word": "le",
+   "start": 15.227,
+   "end": 15.28
+  },
+  {
+   "word": "panier",
+   "start": 15.32,
+   "end": 15.6
+  },
+  {
+   "word": "orange",
+   "start": 15.657,
+   "end": 16.4
+  },
+  {
+   "word": "et",
+   "start": 16.427,
+   "end": 16.48
+  },
+  {
+   "word": "garde",
+   "start": 16.54,
+   "end": 16.8
+  },
+  {
+   "word": "cette",
+   "start": 16.827,
+   "end": 16.96
+  },
+  {
+   "word": "vidéo",
+   "start": 17.027,
+   "end": 17.36
+  },
+  {
+   "word": "pour",
+   "start": 17.392,
+   "end": 17.52
+  },
+  {
+   "word": "tes",
+   "start": 17.56,
+   "end": 17.68
+  },
+  {
+   "word": "cadeaux",
+   "start": 17.712,
+   "end": 17.92
+  }
+ ],
+ "durationSec": 18.051,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,256 @@
+{
+ "words": [
+  {
+   "word": "Tes",
+   "start": 0.14,
+   "end": 0.16
+  },
+  {
+   "word": "compléments",
+   "start": 0.2,
+   "end": 0.64
+  },
+  {
+   "word": "te",
+   "start": 0.667,
+   "end": 0.72
+  },
+  {
+   "word": "coûtent",
+   "start": 0.773,
+   "end": 0.963
+  },
+  {
+   "word": "un",
+   "start": 1.015,
+   "end": 1.122
+  },
+  {
+   "word": "bras",
+   "start": 1.17,
+   "end": 1.362
+  },
+  {
+   "word": "chaque",
+   "start": 1.396,
+   "end": 1.602
+  },
+  {
+   "word": "mois",
+   "start": 1.65,
+   "end": 1.922
+  },
+  {
+   "word": "et",
+   "start": 1.949,
+   "end": 2.002
+  },
+  {
+   "word": "ton",
+   "start": 2.042,
+   "end": 2.162
+  },
+  {
+   "word": "porte-monnaie",
+   "start": 2.202,
+   "end": 2.642
+  },
+  {
+   "word": "fait",
+   "start": 2.674,
+   "end": 2.802
+  },
+  {
+   "word": "la",
+   "start": 2.829,
+   "end": 2.882
+  },
+  {
+   "word": "gueule",
+   "start": 2.922,
+   "end": 3.122
+  },
+  {
+   "word": "l'huile",
+   "start": 3.389,
+   "end": 3.616
+  },
+  {
+   "word": "d'origan",
+   "start": 3.656,
+   "end": 4.016
+  },
+  {
+   "word": "VivoNu",
+   "start": 4.08,
+   "end": 4.816
+  },
+  {
+   "word": "c'est",
+   "start": 4.856,
+   "end": 5.056
+  },
+  {
+   "word": "neuf",
+   "start": 5.109,
+   "end": 5.296
+  },
+  {
+   "word": "centimes",
+   "start": 5.36,
+   "end": 5.776
+  },
+  {
+   "word": "par",
+   "start": 5.796,
+   "end": 5.856
+  },
+  {
+   "word": "jour",
+   "start": 5.936,
+   "end": 6.656
+  },
+  {
+   "word": "extrait",
+   "start": 6.806,
+   "end": 7.142
+  },
+  {
+   "word": "d'origan",
+   "start": 7.182,
+   "end": 7.622
+  },
+  {
+   "word": "plus",
+   "start": 7.686,
+   "end": 7.942
+  },
+  {
+   "word": "huile",
+   "start": 7.995,
+   "end": 8.182
+  },
+  {
+   "word": "de",
+   "start": 8.209,
+   "end": 8.262
+  },
+  {
+   "word": "nigelle",
+   "start": 8.322,
+   "end": 8.822
+  },
+  {
+   "word": "trois",
+   "start": 8.915,
+   "end": 9.382
+  },
+  {
+   "word": "cents",
+   "start": 9.409,
+   "end": 9.542
+  },
+  {
+   "word": "capsules",
+   "start": 9.595,
+   "end": 10.022
+  },
+  {
+   "word": "molles",
+   "start": 10.062,
+   "end": 10.582
+  },
+  {
+   "word": "sans",
+   "start": 10.886,
+   "end": 10.907
+  },
+  {
+   "word": "gluten",
+   "start": 10.976,
+   "end": 11.707
+  },
+  {
+   "word": "sans",
+   "start": 11.723,
+   "end": 11.787
+  },
+  {
+   "word": "produits",
+   "start": 11.823,
+   "end": 12.107
+  },
+  {
+   "word": "laitiers",
+   "start": 12.134,
+   "end": 12.907
+  },
+  {
+   "word": "sans",
+   "start": 12.939,
+   "end": 13.067
+  },
+  {
+   "word": "OGM",
+   "start": 13.187,
+   "end": 13.707
+  },
+  {
+   "word": "touche",
+   "start": 13.83,
+   "end": 14.005
+  },
+  {
+   "word": "le",
+   "start": 14.032,
+   "end": 14.085
+  },
+  {
+   "word": "panier",
+   "start": 14.145,
+   "end": 14.405
+  },
+  {
+   "word": "orange",
+   "start": 14.462,
+   "end": 14.805
+  },
+  {
+   "word": "pour",
+   "start": 14.821,
+   "end": 14.885
+  },
+  {
+   "word": "voir",
+   "start": 14.917,
+   "end": 15.045
+  },
+  {
+   "word": "le",
+   "start": 15.072,
+   "end": 15.125
+  },
+  {
+   "word": "prix",
+   "start": 15.173,
+   "end": 15.365
+  },
+  {
+   "word": "du",
+   "start": 15.392,
+   "end": 15.445
+  },
+  {
+   "word": "moment",
+   "start": 15.491,
+   "end": 15.765
+  }
+ ],
+ "durationSec": 15.856,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

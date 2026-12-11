@@ -1,0 +1,261 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.089,
+   "end": 1.199
+  },
+  {
+   "word": "neuf",
+   "start": 1.248,
+   "end": 1.419
+  },
+  {
+   "word": "centimes",
+   "start": 1.478,
+   "end": 1.86
+  },
+  {
+   "word": "par",
+   "start": 1.915,
+   "end": 2.08
+  },
+  {
+   "word": "jour",
+   "start": 2.139,
+   "end": 2.447
+  },
+  {
+   "word": "pendant",
+   "start": 2.52,
+   "end": 3.034
+  },
+  {
+   "word": "cinq",
+   "start": 3.107,
+   "end": 3.328
+  },
+  {
+   "word": "mois",
+   "start": 3.386,
+   "end": 3.621
+  },
+  {
+   "word": "l'huile",
+   "start": 3.805,
+   "end": 4.034
+  },
+  {
+   "word": "d'origan",
+   "start": 4.071,
+   "end": 4.475
+  },
+  {
+   "word": "VivoNu",
+   "start": 4.548,
+   "end": 5.062
+  },
+  {
+   "word": "trois",
+   "start": 5.16,
+   "end": 5.649
+  },
+  {
+   "word": "cents",
+   "start": 5.686,
+   "end": 5.869
+  },
+  {
+   "word": "capsules",
+   "start": 5.926,
+   "end": 6.75
+  },
+  {
+   "word": "deux",
+   "start": 6.779,
+   "end": 6.897
+  },
+  {
+   "word": "par",
+   "start": 6.952,
+   "end": 7.117
+  },
+  {
+   "word": "jour",
+   "start": 7.19,
+   "end": 7.924
+  },
+  {
+   "word": "ça",
+   "start": 8.059,
+   "end": 8.071
+  },
+  {
+   "word": "fait",
+   "start": 8.144,
+   "end": 8.438
+  },
+  {
+   "word": "cent",
+   "start": 8.467,
+   "end": 8.585
+  },
+  {
+   "word": "cinquante",
+   "start": 8.64,
+   "end": 9.025
+  },
+  {
+   "word": "jours",
+   "start": 9.087,
+   "end": 9.832
+  },
+  {
+   "word": "tu",
+   "start": 9.881,
+   "end": 9.979
+  },
+  {
+   "word": "divises",
+   "start": 10.034,
+   "end": 10.493
+  },
+  {
+   "word": "et",
+   "start": 10.581,
+   "end": 10.623
+  },
+  {
+   "word": "voilà",
+   "start": 10.672,
+   "end": 10.99
+  },
+  {
+   "word": "quatre",
+   "start": 11.135,
+   "end": 11.177
+  },
+  {
+   "word": "virgule",
+   "start": 11.232,
+   "end": 11.47
+  },
+  {
+   "word": "deux",
+   "start": 11.5,
+   "end": 11.617
+  },
+  {
+   "word": "étoiles",
+   "start": 11.727,
+   "end": 12.425
+  },
+  {
+   "word": "plus",
+   "start": 12.469,
+   "end": 12.645
+  },
+  {
+   "word": "de",
+   "start": 12.718,
+   "end": 12.865
+  },
+  {
+   "word": "quatorze",
+   "start": 12.89,
+   "end": 13.305
+  },
+  {
+   "word": "mille",
+   "start": 13.342,
+   "end": 13.525
+  },
+  {
+   "word": "vendus",
+   "start": 13.569,
+   "end": 14.259
+  },
+  {
+   "word": "quatrième",
+   "start": 14.284,
+   "end": 14.7
+  },
+  {
+   "word": "au",
+   "start": 14.725,
+   "end": 14.773
+  },
+  {
+   "word": "classement",
+   "start": 14.815,
+   "end": 15.14
+  },
+  {
+   "word": "des",
+   "start": 15.177,
+   "end": 15.287
+  },
+  {
+   "word": "ventes",
+   "start": 15.331,
+   "end": 16.021
+  },
+  {
+   "word": "commande",
+   "start": 16.323,
+   "end": 16.388
+  },
+  {
+   "word": "maintenant",
+   "start": 16.421,
+   "end": 16.755
+  },
+  {
+   "word": "pour",
+   "start": 16.784,
+   "end": 16.902
+  },
+  {
+   "word": "l'avoir",
+   "start": 16.938,
+   "end": 17.195
+  },
+  {
+   "word": "avant",
+   "start": 17.232,
+   "end": 17.415
+  },
+  {
+   "word": "Noël",
+   "start": 17.464,
+   "end": 18.076
+  },
+  {
+   "word": "touche",
+   "start": 18.113,
+   "end": 18.369
+  },
+  {
+   "word": "le",
+   "start": 18.394,
+   "end": 18.443
+  },
+  {
+   "word": "panier",
+   "start": 18.498,
+   "end": 18.736
+  },
+  {
+   "word": "orange",
+   "start": 18.81,
+   "end": 19.25
+  }
+ ],
+ "durationSec": 19.513,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.09,
+  "cuts": 5
+ }
+}

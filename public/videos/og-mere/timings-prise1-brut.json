@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Un",
+   "start": 0.147,
+   "end": 0.16
+  },
+  {
+   "word": "cadeau",
+   "start": 0.24,
+   "end": 0.64
+  },
+  {
+   "word": "à",
+   "start": 0.68,
+   "end": 0.72
+  },
+  {
+   "word": "moins",
+   "start": 0.747,
+   "end": 0.88
+  },
+  {
+   "word": "de",
+   "start": 0.933,
+   "end": 1.04
+  },
+  {
+   "word": "quinze",
+   "start": 1.067,
+   "end": 1.2
+  },
+  {
+   "word": "balles",
+   "start": 1.26,
+   "end": 1.52
+  },
+  {
+   "word": "pour",
+   "start": 1.552,
+   "end": 1.68
+  },
+  {
+   "word": "ta",
+   "start": 1.733,
+   "end": 1.84
+  },
+  {
+   "word": "mère",
+   "start": 1.88,
+   "end": 2.08
+  },
+  {
+   "word": "qui",
+   "start": 2.1,
+   "end": 2.16
+  },
+  {
+   "word": "ne",
+   "start": 2.213,
+   "end": 2.32
+  },
+  {
+   "word": "jure",
+   "start": 2.36,
+   "end": 2.64
+  },
+  {
+   "word": "que",
+   "start": 2.7,
+   "end": 2.88
+  },
+  {
+   "word": "par",
+   "start": 2.9,
+   "end": 2.96
+  },
+  {
+   "word": "les",
+   "start": 3,
+   "end": 3.12
+  },
+  {
+   "word": "plantes",
+   "start": 3.173,
+   "end": 3.48
+  },
+  {
+   "word": "l'huile",
+   "start": 4.272,
+   "end": 4.492
+  },
+  {
+   "word": "d'origan",
+   "start": 4.572,
+   "end": 5.052
+  },
+  {
+   "word": "VivoNu",
+   "start": 5.148,
+   "end": 5.772
+  },
+  {
+   "word": "avec",
+   "start": 5.916,
+   "end": 6.492
+  },
+  {
+   "word": "de",
+   "start": 6.519,
+   "end": 6.572
+  },
+  {
+   "word": "l'huile",
+   "start": 6.612,
+   "end": 6.812
+  },
+  {
+   "word": "de",
+   "start": 6.865,
+   "end": 6.972
+  },
+  {
+   "word": "nigelle",
+   "start": 7.032,
+   "end": 7.532
+  },
+  {
+   "word": "trois",
+   "start": 7.572,
+   "end": 7.772
+  },
+  {
+   "word": "cents",
+   "start": 7.799,
+   "end": 7.932
+  },
+  {
+   "word": "capsules",
+   "start": 7.994,
+   "end": 8.972
+  },
+  {
+   "word": "deux",
+   "start": 9.039,
+   "end": 9.052
+  },
+  {
+   "word": "par",
+   "start": 9.112,
+   "end": 9.292
+  },
+  {
+   "word": "jour",
+   "start": 9.372,
+   "end": 9.812
+  },
+  {
+   "word": "tu",
+   "start": 9.852,
+   "end": 9.932
+  },
+  {
+   "word": "divises",
+   "start": 9.992,
+   "end": 10.492
+  },
+  {
+   "word": "et",
+   "start": 10.652,
+   "end": 10.972
+  },
+  {
+   "word": "voilà",
+   "start": 11.025,
+   "end": 11.292
+  },
+  {
+   "word": "quatre",
+   "start": 12.047,
+   "end": 12.184
+  },
+  {
+   "word": "virgule",
+   "start": 12.264,
+   "end": 12.584
+  },
+  {
+   "word": "deux",
+   "start": 12.632,
+   "end": 12.824
+  },
+  {
+   "word": "étoiles",
+   "start": 12.904,
+   "end": 13.704
+  },
+  {
+   "word": "plus",
+   "start": 13.752,
+   "end": 13.944
+  },
+  {
+   "word": "de",
+   "start": 14.024,
+   "end": 14.184
+  },
+  {
+   "word": "quatorze",
+   "start": 14.211,
+   "end": 14.584
+  },
+  {
+   "word": "mille",
+   "start": 14.624,
+   "end": 14.744
+  },
+  {
+   "word": "vendus",
+   "start": 14.808,
+   "end": 15.544
+  },
+  {
+   "word": "quatrième",
+   "start": 15.571,
+   "end": 16.024
+  },
+  {
+   "word": "au",
+   "start": 16.051,
+   "end": 16.104
+  },
+  {
+   "word": "classement",
+   "start": 16.138,
+   "end": 16.504
+  },
+  {
+   "word": "des",
+   "start": 16.524,
+   "end": 16.584
+  },
+  {
+   "word": "ventes",
+   "start": 16.632,
+   "end": 17.304
+  },
+  {
+   "word": "commande",
+   "start": 17.633,
+   "end": 17.704
+  },
+  {
+   "word": "maintenant",
+   "start": 17.748,
+   "end": 18.184
+  },
+  {
+   "word": "pour",
+   "start": 18.216,
+   "end": 18.344
+  },
+  {
+   "word": "l'avoir",
+   "start": 18.384,
+   "end": 18.824
+  },
+  {
+   "word": "avant",
+   "start": 18.877,
+   "end": 19.144
+  },
+  {
+   "word": "Noël",
+   "start": 19.197,
+   "end": 19.864
+  },
+  {
+   "word": "touche",
+   "start": 19.904,
+   "end": 20.184
+  },
+  {
+   "word": "le",
+   "start": 20.211,
+   "end": 20.264
+  },
+  {
+   "word": "panier",
+   "start": 20.304,
+   "end": 20.584
+  },
+  {
+   "word": "orange",
+   "start": 20.641,
+   "end": 20.984
+  }
+ ],
+ "durationSec": 21.159,
+ "model": "eleven_v3"
+}
