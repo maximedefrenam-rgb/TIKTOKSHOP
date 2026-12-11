@@ -430,3 +430,43 @@
 | 2026-12-08 | Philips OneBlade 360 | Lot 17 (studio, brochure Noël) | Le cadeau de Noël de ton frère, il va kiffer 😎 Philips OneBlade 360 vi | v1-studio (rs-frere) |  |  |  |
 | 2026-12-08 | Philips OneBlade 360 | Lot 17 (studio, brochure Noël) | Une tondeuse connectée à ton téléphone ?! 📱 Philips OneBlade 360, appl | v1-studio (rs-appli) |  |  |  |
 | 2026-12-08 | Philips OneBlade 360 | Lot 17 (studio, brochure Noël) | Son vieux rasoir lui arrache la peau ? 🎁 Le cadeau de ton mec : Philip | v1-studio (rs-mec) |  |  |  |
+| 2026-12-11 | Biotine Aldous | Lot 18 (studio, problème d'abord) | Tes cheveux en paille et 30 € par mois en sérums ? 😩 Biotine Aldous go | v1-studio (bt-paille) |  |  |  |
+| 2026-12-11 | Biotine Aldous | Lot 18 (studio, problème d'abord) | Ta meuf râle sur ses cheveux ? 🎁 Offre-lui la biotine Aldous, 120 gumm | v1-studio (bt-meuf) |  |  |  |
+| 2026-12-11 | Biotine Aldous | Lot 18 (studio, brochure Noël) | Un cadeau qui a l'air de luxe à moins de 22 € 💎 Biotine Aldous, boîte  | v1-studio (bt-luxe) |  |  |  |
+| 2026-12-11 | Biotine Aldous | Lot 18 (studio, brochure Noël) | POV : t'as rien pour ta pote 😬 Biotine Aldous, une gomme cerise par jo | v1-studio (bt-pov) |  |  |  |
+| 2026-12-11 | Biotine Aldous | Lot 18 (studio, brochure Noël) | 18 centimes par jour la biotine ?! 😳 Aldous, 120 gummies cerise, plus  | v1-studio (bt-ouatte) |  |  |  |
+| 2026-12-11 | Biotine Aldous | Lot 18 (studio, brochure Noël) | Le bon plan beauté de Noël que j'attendais pas 🤫 Biotine Aldous en gum | v1-studio (bt-bonplan) |  |  |  |
+| 2026-12-11 | Magnésium Biovigo | Lot 18 (studio, problème d'abord) | Coup de barre à 15 h ? 😵 Magnésium Biovigo, 90 gélules, 0,13 € la gélu | v1-studio (mz-barre) |  |  |  |
+| 2026-12-11 | Magnésium Biovigo | Lot 18 (studio, problème d'abord) | Ton 5e café et toujours crevé ? ☕ Magnésium Biovigo, 90 gélules vegan | v1-studio (mz-cafe) |  |  |  |
+| 2026-12-11 | Magnésium Biovigo | Lot 18 (studio, brochure Noël) | 13 centimes la gélule de magnésium ?! 😳 Biovigo 1000 mg, 8 en 1, vegan | v1-studio (mz-ouatte) |  |  |  |
+| 2026-12-11 | Magnésium Biovigo | Lot 18 (studio, brochure Noël) | Le cadeau pour ton pote de salle toujours cramé 🎁 Magnésium Biovigo, v | v1-studio (mz-pote) |  |  |  |
+| 2026-12-11 | Magnésium Biovigo | Lot 18 (studio, brochure Noël) | Un cadeau à moins de 15 € pour ton daron 📺 Magnésium Biovigo, 90 gélul | v1-studio (mz-daron) |  |  |  |
+| 2026-12-11 | Magnésium Biovigo | Lot 18 (studio, brochure Noël) | POV : ta mère est toujours crevée et t'as pas son cadeau 🎁 Magnésium B | v1-studio (mz-pov) |  |  |  |
+| 2026-12-11 | ZAP cerise noire | Lot 18 (studio, problème d'abord) | Séance de 7 h et t'es une larve ? 😴 ZAP cerise noire, 100 mg de caféin | v1-studio (zq-7h) |  |  |  |
+| 2026-12-11 | ZAP cerise noire | Lot 18 (studio, problème d'abord) | Le café du taf à 2 € qui a un goût de chaussette ? ☕ ZAP cerise noire, | v1-studio (zq-machine) |  |  |  |
+| 2026-12-11 | ZAP cerise noire | Lot 18 (studio, brochure Noël) | Le cadeau de ton collègue accro au café 🎁 36 sachets ZAP cerise noire, | v1-studio (zq-collegue) |  |  |  |
+| 2026-12-11 | ZAP cerise noire | Lot 18 (studio, brochure Noël) | Le secret de Noël le mieux gardé de TikTok Shop 🤫 ZAP cerise noire, so | v1-studio (zq-secret) |  |  |  |
+| 2026-12-11 | ZAP cerise noire | Lot 18 (studio, brochure Noël) | POV : ton pote de salle a déjà tout, sauf ça 😏 Duo ZAP cerise noire, 3 | v1-studio (zq-pov) |  |  |  |
+| 2026-12-11 | ZAP cerise noire | Lot 18 (studio, brochure Noël) | Un cadeau à 10,16 € qui a l'air bien plus cher 🎁 Duo ZAP cerise noire, | v1-studio (zq-dix) |  |  |  |
+| 2026-12-11 | Créatine OstroVit citron | Lot 18 (studio, problème d'abord) | Ta dernière série, tu la finis jamais ? 🔥 Créatine OstroVit citron, mê | v1-studio (ck-squat) |  |  |  |
+| 2026-12-11 | Créatine OstroVit citron | Lot 18 (studio, problème d'abord) | Au 3e sprint t'es déjà mort ? 💀 Créatine OstroVit, 100 doses, 5 goûts, | v1-studio (ck-sprint) |  |  |  |
+| 2026-12-11 | Créatine OstroVit citron | Lot 18 (studio, brochure Noël) | POV : t'offres enfin un vrai cadeau à ton frère, à moins de 5 € 🎁 Créa | v1-studio (ck-pov) |  |  |  |
+| 2026-12-11 | Créatine OstroVit citron | Lot 18 (studio, brochure Noël) | Un cadeau qui a l'air d'un truc de pro à moins de 5 € 💪 Créatine Ostro | v1-studio (ck-pro) |  |  |  |
+| 2026-12-11 | Créatine OstroVit citron | Lot 18 (studio, brochure Noël) | Le bon plan de Noël que j'attendais pas 🤫 Créatine OstroVit à 0,05 € l | v1-studio (ck-bonplan) |  |  |  |
+| 2026-12-11 | Créatine OstroVit citron | Lot 18 (studio, brochure Noël) | Le cadeau de Noël de ton mec qui vit à la salle 🎁 Créatine OstroVit ci | v1-studio (ck-mec) |  |  |  |
+| 2026-12-11 | Crème de riz | Lot 18 (studio, problème d'abord) | Tes flocons d'avoine ont un goût de papier peint ? 🤢 Crème de riz Nutr | v1-studio (rk-papier) |  |  |  |
+| 2026-12-11 | Crème de riz | Lot 18 (studio, problème d'abord) | 5 € par jour à la boulangerie ? 🥐 Crème de riz Nutrimea : 0,47 € la do | v1-studio (rk-boulangerie) |  |  |  |
+| 2026-12-11 | Crème de riz | Lot 18 (studio, brochure Noël) | POV : ton coloc en prise de masse 🍚 Offre-lui 2 kg de crème de riz Nut | v1-studio (rk-pov) |  |  |  |
+| 2026-12-11 | Crème de riz | Lot 18 (studio, brochure Noël) | Un cadeau à moins de 31 € et ça fait 2 kilos 😳 Crème de riz Nutrimea,  | v1-studio (rk-kilos) |  |  |  |
+| 2026-12-11 | Crème de riz | Lot 18 (studio, brochure Noël) | Le petit-déj de la salle le mieux gardé 🤫 Crème de riz Nutrimea saveur | v1-studio (rk-secret) |  |  |  |
+| 2026-12-11 | Crème de riz | Lot 18 (studio, brochure Noël) | 47 centimes la dose de crème de riz ?! 😳 Nutrimea saveur biscuit, prix | v1-studio (rk-wesh) |  |  |  |
+| 2026-12-11 | Lashilé | Lot 18 (studio, problème d'abord) | Des nœuds, des fourches, une brosse en guerre ? 😩 Gummies Good Hair de | v1-studio (lk-noeuds) |  |  |  |
+| 2026-12-11 | Lashilé | Lot 18 (studio, problème d'abord) | 40 € de sérums par mois pour rien ? 💸 Essaie par l'intérieur : Good Ha | v1-studio (lk-serums) |  |  |  |
+| 2026-12-11 | Lashilé | Lot 18 (studio, brochure Noël) | Le cadeau de ta mère, trouvé 🎁 Gummies Good Hair de Lashilé, 4,6★, bou | v1-studio (lk-mere) |  |  |  |
+| 2026-12-11 | Lashilé | Lot 18 (studio, brochure Noël) | POV : ta sœur t'envoie que des vidéos de cheveux longs 👀 Good Hair de  | v1-studio (lk-pov) |  |  |  |
+| 2026-12-11 | Lashilé | Lot 18 (studio, brochure Noël) | Des bonbons pour tes cheveux ?! 🍬 Good Hair de Lashilé, 60 gummies vég | v1-studio (lk-bonbons) |  |  |  |
+| 2026-12-11 | Huile d'origan VivoNu | Lot 18 (studio, brochure Noël) | 9 centimes par jour pendant 5 mois ?! 😳 Huile d'origan VivoNu, 300 cap | v1-studio (og-ouatte) |  |  |  |
+| 2026-12-11 | Huile d'origan VivoNu | Lot 18 (studio, problème d'abord) | Tes compléments te coûtent un bras ? 💸 Huile d'origan VivoNu, 0,09 € p | v1-studio (og-bras) |  |  |  |
+| 2026-12-11 | Huile d'origan VivoNu | Lot 18 (studio, brochure Noël) | Un cadeau à moins de 15 € pour ta mère qui adore les plantes 🌿 Huile d | v1-studio (og-mere) |  |  |  |
+| 2026-12-11 | Huile d'origan VivoNu | Lot 18 (studio, brochure Noël) | POV : ta tante a déjà toutes les tisanes du monde 🙄 Huile d'origan Viv | v1-studio (og-pov) |  |  |  |
+| 2026-12-11 | Huile d'origan VivoNu | Lot 18 (studio, brochure Noël) | Plus de 14 000 vendus, regarde le prix 👀 Huile d'origan VivoNu, 300 ca | v1-studio (og-vendus) |  |  |  |
