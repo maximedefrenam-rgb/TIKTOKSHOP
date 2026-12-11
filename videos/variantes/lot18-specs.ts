@@ -174,10 +174,9 @@ const LH_FOURCHES = (w1: string) => cmp('ÉTUDE DE LA MARQUE · 84 JOURS', [['Fo
 /* ------------------------------------------------------------------ huile d'origan VivoNu (AUCUNE allégation : faits seulement) */
 const ORG_CUT = (w1 = 'origan', w2 = 'nigelle', w3?: string) => cut([["EXTRAIT D'ORIGAN", '20:1', w1],
   ['+ HUILE DE NIGELLE', 'graine noire', w2], ...(w3 ? [['300 CAPSULES MOLLES', undefined, w3] as [string, string | undefined, string]] : [])], 'lid');
-/** + rappel « 300 capsules » sur « ventes » : sans lui, 0,27 s quasi figé avant le CTA (og-ouatte, audit LIMITE) */
-const ORG_AVIS = (wR = 'virgule', wS = 'quatorze', wRank = 'quatrième'): SceneFn => (a, t0) => ({
-  ...avis(4.2, 1300, 14300, wR, wS, ['4E AU CLASSEMENT DES VENTES', wRank])(a, t0),
-  keywords: [ST('300 CAPSULES · 5 MOIS 📅', a('ventes'), 900, {size: 80, color: 'accent'})]});
+const ORG_AVIS = (wR = 'virgule', wS = 'quatorze', wRank = 'quatrième') => avis(4.2, 1300, 14300, wR, wS, ['4E AU CLASSEMENT DES VENTES', wRank]);
+/** CTA lancé 0,45 s avant son 1er mot : après « ventes », 0,27 s quasi figé (og-ouatte, audit LIMITE) */
+const early = (sc: SceneFn, d = 0.45): SceneFn => (a, t0) => ({...sc(a, t0), from: t0 - d});
 const ORG_FREE = three([['SANS GLUTEN', 'gluten', 150], ['SANS PRODUITS LAITIERS', 'laitiers', 105], ['SANS OGM', 'OGM', 160]]);
 
 export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block[]}> = {
@@ -480,7 +479,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B("[excited] l'huile d'origan VivoNu, trois cents capsules, deux par jour,", two("HUILE D'ORIGAN", '300 CAPSULES', 'trois', 160, 180)),
     B('[amazed] ça fait cent cinquante jours, tu divises, et voilà,', price(PRIX.org, 'divises', 'voilà')),
     B('[enthusiastic] quatre virgule deux étoiles, plus de quatorze mille vendus, quatrième au classement des ventes,', ORG_AVIS()),
-    B(CTA_NOEL, C_NOEL(WARN_COMP)),
+    B(CTA_NOEL, early(C_NOEL(WARN_COMP))),
   ]},
   'og-bras': {p: 'org', jacket: 2, blocks: [
     B('[sarcastic] Tes compléments te coûtent un bras chaque mois, et ton porte-monnaie fait la gueule ?!',
@@ -496,7 +495,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B("[mischievously] l'huile d'origan VivoNu, avec de l'huile de nigelle, trois cents capsules,", ORG_CUT('origan', 'nigelle', 'capsules')),
     B('[amazed] deux par jour, tu divises, et voilà,', price(PRIX.org, 'divises', 'voilà')),
     B('[enthusiastic] quatre virgule deux étoiles, plus de quatorze mille vendus, quatrième au classement des ventes,', ORG_AVIS()),
-    B(CTA_NOEL, C_NOEL(WARN_COMP)),
+    B(CTA_NOEL, early(C_NOEL(WARN_COMP))),
   ]},
   'og-pov': {p: 'org', jacket: 1, blocks: [
     B('[sarcastic] POV, ta tante a déjà toutes les tisanes du monde, offre-lui ça,',
@@ -512,6 +511,6 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B("[excited] l'huile d'origan VivoNu, trois cents capsules, cent cinquante jours, tu divises, et voilà,", price(PRIX.org, 'divises', 'voilà')),
     B("[enthusiastic] extrait d'origan vingt pour un, plus huile de nigelle,", ORG_CUT('origan', 'nigelle')),
     B('[excited] quatre virgule deux étoiles, quatrième au classement des ventes,', ORG_AVIS('virgule', 'étoiles')),
-    B(CTA_SAY, C_PRIX(WARN_COMP)),
+    B(CTA_SAY, early(C_PRIX(WARN_COMP))),
   ]},
 };
