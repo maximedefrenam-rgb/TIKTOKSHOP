@@ -174,7 +174,10 @@ const LH_FOURCHES = (w1: string) => cmp('ÉTUDE DE LA MARQUE · 84 JOURS', [['Fo
 /* ------------------------------------------------------------------ huile d'origan VivoNu (AUCUNE allégation : faits seulement) */
 const ORG_CUT = (w1 = 'origan', w2 = 'nigelle', w3?: string) => cut([["EXTRAIT D'ORIGAN 20:1", '« équivalent 6 000 mg » selon la marque', w1],
   ['+ HUILE DE NIGELLE', 'graine noire', w2], ...(w3 ? [['300 CAPSULES MOLLES', undefined, w3] as [string, string | undefined, string]] : [])], 'lid');
-const ORG_AVIS = (wR = 'virgule', wS = 'quatorze', wRank = 'quatrième') => avis(4.2, 1300, 14300, wR, wS, ['4E AU CLASSEMENT DES VENTES', wRank]);
+/** + rappel « 300 capsules » sur « ventes » : sans lui, 0,27 s quasi figé avant le CTA (og-ouatte, audit LIMITE) */
+const ORG_AVIS = (wR = 'virgule', wS = 'quatorze', wRank = 'quatrième'): SceneFn => (a, t0) => ({
+  ...avis(4.2, 1300, 14300, wR, wS, ['4E AU CLASSEMENT DES VENTES', wRank])(a, t0),
+  keywords: [ST('300 CAPSULES · 5 MOIS 📅', a('ventes'), 900, {size: 80, color: 'accent'})]});
 const ORG_FREE = three([['SANS GLUTEN', 'gluten', 150], ['SANS PRODUITS LAITIERS', 'laitiers', 105], ['SANS OGM', 'OGM', 160]]);
 
 export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block[]}> = {
@@ -508,7 +511,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
       hook2('14 000 VENDUS ?! 😳', 170, 'REGARDE LE PRIX 👀', 'regarde', 160)),
     B("[excited] l'huile d'origan VivoNu, trois cents capsules, cent cinquante jours, tu divises, et voilà,", price(PRIX.org, 'divises', 'voilà')),
     B("[enthusiastic] extrait d'origan vingt pour un, plus huile de nigelle,", ORG_CUT('origan', 'nigelle')),
-    B('[excited] quatre virgule deux étoiles, quatrième au classement des ventes,', avis(4.2, 1300, 14300, 'virgule', 'étoiles', ['4E AU CLASSEMENT DES VENTES', 'quatrième'])),
+    B('[excited] quatre virgule deux étoiles, quatrième au classement des ventes,', ORG_AVIS('virgule', 'étoiles')),
     B(CTA_SAY, C_PRIX(WARN_COMP)),
   ]},
 };
