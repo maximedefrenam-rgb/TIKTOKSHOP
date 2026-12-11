@@ -475,7 +475,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
   /* ============================== HUILE D'ORIGAN VIVONU ×5 (1 « problème d'abord » : prix, aucun effet annoncé) */
   'og-ouatte': {p: 'org', jacket: 1, blocks: [
     B('[shouting] Ouatte-de-fuck, neuf centimes par jour, pendant cinq mois ?!',
-      hook2('0,09 €\nPAR JOUR ?! 😳', 190, 'PENDANT\n5 MOIS 📅', 'cinq', 190)),
+      hook2('0,09 €\nPAR JOUR ?! 😳', 190, 'PENDANT\n5 MOIS ⏳', 'cinq', 190)),
     B("[excited] l'huile d'origan VivoNu, trois cents capsules, deux par jour,", two("HUILE D'ORIGAN", '300 CAPSULES', 'trois', 160, 180)),
     B('[amazed] ça fait cent cinquante jours, tu divises, et voilà,', price(PRIX.org, 'divises', 'voilà')),
     B('[enthusiastic] quatre virgule deux étoiles, plus de quatorze mille vendus, quatrième au classement des ventes,', ORG_AVIS()),
@@ -502,7 +502,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
       hook2('POV : TA TANTE\nA DÉJÀ TOUT 🙄', 150, 'OFFRE-LUI ÇA 🎁', 'offre-lui', 180)),
     B("[excited] l'huile d'origan VivoNu, extrait d'origan et huile de nigelle,", ORG_CUT('VivoNu', 'nigelle')),
     B('[enthusiastic] sans gluten, sans produits laitiers, sans OGM,', ORG_FREE),
-    B('[amazed] et ça fait neuf centimes par jour, pendant cinq mois,', big('0,09 € PAR JOUR\nPENDANT 5 MOIS 📅', 140)),
+    B('[amazed] et ça fait neuf centimes par jour, pendant cinq mois,', big('0,09 € PAR JOUR\nPENDANT 5 MOIS ⏳', 140)),
     B(CTA_GARDE, C_GARDE(WARN_COMP)),
   ]},
   'og-vendus': {p: 'org', jacket: 2, blocks: [
