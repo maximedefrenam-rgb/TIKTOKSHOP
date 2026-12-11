@@ -172,7 +172,7 @@ const LH_ETUDE = (w1: string, w2: string) => cmp('ÉTUDE DE LA MARQUE · 84 JOUR
 const LH_FOURCHES = (w1: string) => cmp('ÉTUDE DE LA MARQUE · 84 JOURS', [['Fourches (constaté chez 90 % des utilisatrices)', 37, '-37 %', true, w1]]);
 
 /* ------------------------------------------------------------------ huile d'origan VivoNu (AUCUNE allégation : faits seulement) */
-const ORG_CUT = (w1 = 'origan', w2 = 'nigelle', w3?: string) => cut([["EXTRAIT D'ORIGAN 20:1", '« équivalent 6 000 mg » selon la marque', w1],
+const ORG_CUT = (w1 = 'origan', w2 = 'nigelle', w3?: string) => cut([["EXTRAIT D'ORIGAN", '20:1', w1],
   ['+ HUILE DE NIGELLE', 'graine noire', w2], ...(w3 ? [['300 CAPSULES MOLLES', undefined, w3] as [string, string | undefined, string]] : [])], 'lid');
 /** + rappel « 300 capsules » sur « ventes » : sans lui, 0,27 s quasi figé avant le CTA (og-ouatte, audit LIMITE) */
 const ORG_AVIS = (wR = 'virgule', wS = 'quatorze', wRank = 'quatrième'): SceneFn => (a, t0) => ({
