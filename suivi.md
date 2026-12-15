@@ -470,3 +470,28 @@
 | 2026-12-11 | Huile d'origan VivoNu | Lot 18 (studio, brochure Noël) | Un cadeau à moins de 15 € pour ta mère qui adore les plantes 🌿 Huile d | v1-studio (og-mere) |  |  |  |
 | 2026-12-11 | Huile d'origan VivoNu | Lot 18 (studio, brochure Noël) | POV : ta tante a déjà toutes les tisanes du monde 🙄 Huile d'origan Viv | v1-studio (og-pov) |  |  |  |
 | 2026-12-11 | Huile d'origan VivoNu | Lot 18 (studio, brochure Noël) | Plus de 14 000 vendus, regarde le prix 👀 Huile d'origan VivoNu, 300 ca | v1-studio (og-vendus) |  |  |  |
+| 2026-12-15 | Biotine Aldous | Lot 19 (TURBO, problème d’abord) | 30 € par mois en sérums et ta salle de bain = pharmacie ? 💸 Biotine Al | v1-turbo (ub-pharma) |  |  |  |
+| 2026-12-15 | Biotine Aldous | Lot 19 (TURBO, brochure Noël) | Quoi offrir à ta sœur ? 🎁 Biotine Aldous, boîte en métal, 120 gummies  | v1-turbo (ub-soeur) |  |  |  |
+| 2026-12-15 | Biotine Aldous | Lot 19 (TURBO, brochure Noël) | 18 centimes par jour la biotine ?! 😳 Aldous, 120 gummies cerise, 4,7★ | v1-turbo (ub-wtf) |  |  |  |
+| 2026-12-15 | Biotine Aldous | Lot 19 (TURBO, brochure Noël) | POV : ta meuf a déjà tout, sauf ça 👀 Biotine Aldous, gummies cerise ve | v1-turbo (ub-pov) |  |  |  |
+| 2026-12-15 | Biotine Aldous | Lot 19 (TURBO, brochure Noël) | Idée cadeau à moins de 22 € qu'elle va vraiment utiliser 🎁 Biotine Ald | v1-turbo (ub-cadeau) |  |  |  |
+| 2026-12-15 | Magnésium Biovigo | Lot 19 (TURBO, problème d’abord) | Coup de barre à 16 h ? 😵 Magnésium Biovigo 1000 mg, 8 en 1, vegan, 0,1 | v1-turbo (um-barre) |  |  |  |
+| 2026-12-15 | Magnésium Biovigo | Lot 19 (TURBO, brochure Noël) | Ton daron toujours crevé après le taf ? 🎁 Magnésium Biovigo en promo,  | v1-turbo (um-daron) |  |  |  |
+| 2026-12-15 | Magnésium Biovigo | Lot 19 (TURBO, brochure Noël) | 13 centimes la gélule de magnésium ?! 😳 Biovigo 1000 mg, 8 en 1, vegan | v1-turbo (um-wtf) |  |  |  |
+| 2026-12-15 | Magnésium Biovigo | Lot 19 (TURBO, brochure Noël) | Le cadeau de ton pote de salle toujours cramé 🥱 Magnésium Biovigo, 90  | v1-turbo (um-pote) |  |  |  |
+| 2026-12-15 | Magnésium Biovigo | Lot 19 (TURBO, problème d’abord) | 4e café avant midi et toujours une larve ? ☕ Magnésium Biovigo, 0,13 € | v1-turbo (um-cafe) |  |  |  |
+| 2026-12-15 | Huile d'origan VivoNu | Lot 19 (TURBO, brochure Noël) | 9 centimes par jour pendant 5 mois ?! 😳 Huile d'origan VivoNu + nigell | v1-turbo (uo-wtf) |  |  |  |
+| 2026-12-15 | Huile d'origan VivoNu | Lot 19 (TURBO, brochure Noël) | Ta mère met de l'origan partout ? 🌿 Le cadeau à moins de 15 € : huile  | v1-turbo (uo-mere) |  |  |  |
+| 2026-12-15 | Huile d'origan VivoNu | Lot 19 (TURBO, brochure Noël) | POV : ton oncle a déjà toutes les tisanes 🙄 Huile d'origan VivoNu, 300 | v1-turbo (uo-pov) |  |  |  |
+| 2026-12-15 | Huile d'origan VivoNu | Lot 19 (TURBO, problème d’abord) | 30 € par mois en compléments ? 💸 Huile d'origan VivoNu, 300 capsules,  | v1-turbo (uo-bras) |  |  |  |
+| 2026-12-15 | Huile d'origan VivoNu | Lot 19 (TURBO, brochure Noël) | Le bon plan de Noël que j'attendais pas 🤫 Huile d'origan VivoNu, 14,16 | v1-turbo (uo-secret) |  |  |  |
+| 2026-12-15 | Créatine OstroVit citron | Lot 19 (TURBO, problème d’abord) | Tu lâches à la 8e rep ? 😩 Créatine OstroVit citron en promo, même pas  | v1-turbo (uc-rep) |  |  |  |
+| 2026-12-15 | Créatine OstroVit citron | Lot 19 (TURBO, brochure Noël) | Le cadeau de ton frère qui vit à la salle, à moins de 5 € 🎁 Créatine O | v1-turbo (uc-frere) |  |  |  |
+| 2026-12-15 | Créatine OstroVit citron | Lot 19 (TURBO, brochure Noël) | 5 centimes la dose de créatine ?! 😳 OstroVit 300 g, 100 doses, 5 goûts | v1-turbo (uc-wtf) |  |  |  |
+| 2026-12-15 | Créatine OstroVit citron | Lot 19 (TURBO, brochure Noël) | POV : ton mec vit à la salle 🏋️ Offre-lui la créatine OstroVit citron, | v1-turbo (uc-pov) |  |  |  |
+| 2026-12-15 | Créatine OstroVit citron | Lot 19 (TURBO, problème d’abord) | 3e sprint et les jambes en coton ? 💀 Créatine OstroVit, 100 doses, 5 g | v1-turbo (uc-sprint) |  |  |  |
+| 2026-12-15 | Crème de riz | Lot 19 (TURBO, problème d’abord) | Ton avoine a un goût de carton ? 🤢 Crème de riz Nutrimea saveur biscui | v1-turbo (ur-avoine) |  |  |  |
+| 2026-12-15 | Crème de riz | Lot 19 (TURBO, brochure Noël) | Ton coloc en prise de masse 🍚 Offre-lui 2 kg de crème de riz Nutrimea  | v1-turbo (ur-coloc) |  |  |  |
+| 2026-12-15 | Crème de riz | Lot 19 (TURBO, brochure Noël) | 2 kilos de crème de riz à moins de 31 € ?! 😳 Nutrimea saveur biscuit,  | v1-turbo (ur-wtf) |  |  |  |
+| 2026-12-15 | Crème de riz | Lot 19 (TURBO, brochure Noël) | POV : marre de ton riz blanc avant la séance 🍚 Crème de riz Nutrimea s | v1-turbo (ur-pov) |  |  |  |
+| 2026-12-15 | Crème de riz | Lot 19 (TURBO, brochure Noël) | Le secret le mieux gardé de la salle 🤫 Crème de riz Nutrimea, 0 g de s | v1-turbo (ur-secret) |  |  |  |
