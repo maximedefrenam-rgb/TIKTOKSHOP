@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.42,
+   "end": 0.64
+  },
+  {
+   "word": "ton",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "word": "oncle",
+   "start": 0.88,
+   "end": 1.12
+  },
+  {
+   "word": "a",
+   "start": 1.16,
+   "end": 1.2
+  },
+  {
+   "word": "déjà",
+   "start": 1.248,
+   "end": 1.44
+  },
+  {
+   "word": "toutes",
+   "start": 1.486,
+   "end": 1.76
+  },
+  {
+   "word": "les",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "word": "tisanes",
+   "start": 1.96,
+   "end": 2.32
+  },
+  {
+   "word": "du",
+   "start": 2.347,
+   "end": 2.4
+  },
+  {
+   "word": "monde",
+   "start": 2.44,
+   "end": 3.04
+  },
+  {
+   "word": "et",
+   "start": 3.067,
+   "end": 3.12
+  },
+  {
+   "word": "tu",
+   "start": 3.173,
+   "end": 3.28
+  },
+  {
+   "word": "sais",
+   "start": 3.312,
+   "end": 3.44
+  },
+  {
+   "word": "plus",
+   "start": 3.488,
+   "end": 3.68
+  },
+  {
+   "word": "quoi",
+   "start": 3.712,
+   "end": 3.84
+  },
+  {
+   "word": "lui",
+   "start": 3.86,
+   "end": 3.92
+  },
+  {
+   "word": "offrir",
+   "start": 3.98,
+   "end": 4.4
+  },
+  {
+   "word": "l'huile",
+   "start": 4.56,
+   "end": 4.744
+  },
+  {
+   "word": "d'origan",
+   "start": 4.784,
+   "end": 5.304
+  },
+  {
+   "word": "VivoNu",
+   "start": 5.384,
+   "end": 5.864
+  },
+  {
+   "word": "extrait",
+   "start": 6.024,
+   "end": 6.744
+  },
+  {
+   "word": "d'origan",
+   "start": 6.784,
+   "end": 7.304
+  },
+  {
+   "word": "huile",
+   "start": 7.437,
+   "end": 7.784
+  },
+  {
+   "word": "de",
+   "start": 7.837,
+   "end": 7.944
+  },
+  {
+   "word": "nigelle",
+   "start": 8.004,
+   "end": 8.664
+  },
+  {
+   "word": "trois",
+   "start": 8.704,
+   "end": 8.904
+  },
+  {
+   "word": "cents",
+   "start": 8.944,
+   "end": 9.144
+  },
+  {
+   "word": "capsules",
+   "start": 9.206,
+   "end": 9.704
+  },
+  {
+   "word": "molles",
+   "start": 9.744,
+   "end": 10.584
+  },
+  {
+   "word": "cent",
+   "start": 10.728,
+   "end": 10.744
+  },
+  {
+   "word": "cinquante",
+   "start": 10.804,
+   "end": 11.224
+  },
+  {
+   "word": "jours",
+   "start": 11.277,
+   "end": 11.784
+  },
+  {
+   "word": "tu",
+   "start": 11.837,
+   "end": 11.944
+  },
+  {
+   "word": "divises",
+   "start": 12.004,
+   "end": 12.504
+  },
+  {
+   "word": "et",
+   "start": 12.611,
+   "end": 12.824
+  },
+  {
+   "word": "voilà",
+   "start": 12.851,
+   "end": 13.464
+  },
+  {
+   "word": "quatre",
+   "start": 13.758,
+   "end": 13.785
+  },
+  {
+   "word": "virgule",
+   "start": 13.865,
+   "end": 14.185
+  },
+  {
+   "word": "deux",
+   "start": 14.233,
+   "end": 14.425
+  },
+  {
+   "word": "étoiles",
+   "start": 14.505,
+   "end": 15.225
+  },
+  {
+   "word": "plus",
+   "start": 15.257,
+   "end": 15.385
+  },
+  {
+   "word": "de",
+   "start": 15.465,
+   "end": 15.625
+  },
+  {
+   "word": "quatorze",
+   "start": 15.652,
+   "end": 16.025
+  },
+  {
+   "word": "mille",
+   "start": 16.065,
+   "end": 16.185
+  },
+  {
+   "word": "vendus",
+   "start": 16.233,
+   "end": 16.585
+  },
+  {
+   "word": "touche",
+   "start": 16.726,
+   "end": 16.901
+  },
+  {
+   "word": "le",
+   "start": 16.954,
+   "end": 17.061
+  },
+  {
+   "word": "panier",
+   "start": 17.101,
+   "end": 17.301
+  },
+  {
+   "word": "orange",
+   "start": 17.358,
+   "end": 17.701
+  },
+  {
+   "word": "pour",
+   "start": 17.733,
+   "end": 17.861
+  },
+  {
+   "word": "voir",
+   "start": 17.909,
+   "end": 18.101
+  },
+  {
+   "word": "le",
+   "start": 18.128,
+   "end": 18.181
+  },
+  {
+   "word": "prix",
+   "start": 18.213,
+   "end": 18.341
+  },
+  {
+   "word": "du",
+   "start": 18.394,
+   "end": 18.501
+  },
+  {
+   "word": "moment",
+   "start": 18.535,
+   "end": 18.741
+  }
+ ],
+ "durationSec": 18.939,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 2
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "words": [
+  {
+   "word": "Tes",
+   "start": 0.14,
+   "end": 0.16
+  },
+  {
+   "word": "compléments",
+   "start": 0.2,
+   "end": 0.64
+  },
+  {
+   "word": "te",
+   "start": 0.667,
+   "end": 0.72
+  },
+  {
+   "word": "coûtent",
+   "start": 0.747,
+   "end": 0.96
+  },
+  {
+   "word": "trente",
+   "start": 1,
+   "end": 1.28
+  },
+  {
+   "word": "balles",
+   "start": 1.3,
+   "end": 1.52
+  },
+  {
+   "word": "par",
+   "start": 1.54,
+   "end": 1.6
+  },
+  {
+   "word": "mois",
+   "start": 1.664,
+   "end": 2
+  },
+  {
+   "word": "et",
+   "start": 2.053,
+   "end": 2.16
+  },
+  {
+   "word": "ton",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "word": "compte",
+   "start": 2.354,
+   "end": 2.56
+  },
+  {
+   "word": "en",
+   "start": 2.587,
+   "end": 2.64
+  },
+  {
+   "word": "banque",
+   "start": 2.66,
+   "end": 2.88
+  },
+  {
+   "word": "pleure",
+   "start": 2.92,
+   "end": 3.2
+  },
+  {
+   "word": "regarde",
+   "start": 4.054,
+   "end": 4.326
+  },
+  {
+   "word": "l'huile",
+   "start": 4.446,
+   "end": 4.79
+  },
+  {
+   "word": "d'origan",
+   "start": 4.854,
+   "end": 5.846
+  },
+  {
+   "word": "VivoNu",
+   "start": 5.876,
+   "end": 6.036
+  },
+  {
+   "word": "trois",
+   "start": 6.286,
+   "end": 6.575
+  },
+  {
+   "word": "cents",
+   "start": 6.637,
+   "end": 7.286
+  },
+  {
+   "word": "capsules",
+   "start": 7.334,
+   "end": 7.726
+  },
+  {
+   "word": "cent",
+   "start": 7.766,
+   "end": 7.846
+  },
+  {
+   "word": "cinquante",
+   "start": 7.913,
+   "end": 8.806
+  },
+  {
+   "word": "jours",
+   "start": 8.846,
+   "end": 9.146
+  },
+  {
+   "word": "tu",
+   "start": 9.206,
+   "end": 9.633
+  },
+  {
+   "word": "divises",
+   "start": 9.659,
+   "end": 10.486
+  },
+  {
+   "word": "et",
+   "start": 10.526,
+   "end": 10.579
+  },
+  {
+   "word": "voilà",
+   "start": 10.593,
+   "end": 10.694
+  },
+  {
+   "word": "extrait",
+   "start": 11.086,
+   "end": 11.526
+  },
+  {
+   "word": "d'origan",
+   "start": 11.553,
+   "end": 11.899
+  },
+  {
+   "word": "et",
+   "start": 11.953,
+   "end": 12.046
+  },
+  {
+   "word": "huile",
+   "start": 12.086,
+   "end": 12.346
+  },
+  {
+   "word": "de",
+   "start": 12.406,
+   "end": 12.886
+  },
+  {
+   "word": "nigelle",
+   "start": 12.887,
+   "end": 12.895
+  },
+  {
+   "word": "plus",
+   "start": 13.534,
+   "end": 13.854
+  },
+  {
+   "word": "de",
+   "start": 13.894,
+   "end": 14.014
+  },
+  {
+   "word": "quatorze",
+   "start": 14.094,
+   "end": 14.43
+  },
+  {
+   "word": "mille",
+   "start": 14.494,
+   "end": 15.213
+  },
+  {
+   "word": "vendus",
+   "start": 15.214,
+   "end": 15.234
+  },
+  {
+   "word": "n'attends",
+   "start": 15.494,
+   "end": 15.774
+  },
+  {
+   "word": "pas",
+   "start": 15.801,
+   "end": 15.881
+  },
+  {
+   "word": "la",
+   "start": 15.907,
+   "end": 15.98
+  },
+  {
+   "word": "dernière",
+   "start": 16.025,
+   "end": 16.734
+  },
+  {
+   "word": "minute",
+   "start": 16.774,
+   "end": 16.974
+  },
+  {
+   "word": "touche",
+   "start": 17.034,
+   "end": 17.294
+  },
+  {
+   "word": "le",
+   "start": 17.351,
+   "end": 17.465
+  },
+  {
+   "word": "panier",
+   "start": 17.523,
+   "end": 17.79
+  },
+  {
+   "word": "orange",
+   "start": 17.822,
+   "end": 18.094
+  },
+  {
+   "word": "pour",
+   "start": 18.121,
+   "end": 18.27
+  },
+  {
+   "word": "voir",
+   "start": 18.318,
+   "end": 18.467
+  },
+  {
+   "word": "le",
+   "start": 18.494,
+   "end": 18.585
+  },
+  {
+   "word": "prix",
+   "start": 18.631,
+   "end": 18.814
+  },
+  {
+   "word": "du",
+   "start": 18.854,
+   "end": 18.894
+  },
+  {
+   "word": "moment",
+   "start": 18.894,
+   "end": 18.894
+  }
+ ],
+ "durationSec": 18.913,
+ "model": "eleven_v3"
+}

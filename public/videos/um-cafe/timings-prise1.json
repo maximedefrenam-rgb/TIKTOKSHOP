@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.145,
+   "end": 0.157
+  },
+  {
+   "word": "quatrième",
+   "start": 0.183,
+   "end": 0.549
+  },
+  {
+   "word": "café",
+   "start": 0.627,
+   "end": 0.941
+  },
+  {
+   "word": "avant",
+   "start": 0.968,
+   "end": 1.098
+  },
+  {
+   "word": "midi",
+   "start": 1.176,
+   "end": 1.569
+  },
+  {
+   "word": "et",
+   "start": 1.667,
+   "end": 1.758
+  },
+  {
+   "word": "t'es",
+   "start": 1.797,
+   "end": 1.915
+  },
+  {
+   "word": "toujours",
+   "start": 1.941,
+   "end": 2.15
+  },
+  {
+   "word": "une",
+   "start": 2.189,
+   "end": 2.307
+  },
+  {
+   "word": "larve",
+   "start": 2.346,
+   "end": 2.621
+  },
+  {
+   "word": "prends",
+   "start": 2.913,
+   "end": 3.018
+  },
+  {
+   "word": "ça",
+   "start": 3.07,
+   "end": 3.253
+  },
+  {
+   "word": "le",
+   "start": 3.36,
+   "end": 3.424
+  },
+  {
+   "word": "magnésium",
+   "start": 3.487,
+   "end": 4.052
+  },
+  {
+   "word": "Biovigo",
+   "start": 4.13,
+   "end": 4.679
+  },
+  {
+   "word": "le",
+   "start": 4.836,
+   "end": 4.854
+  },
+  {
+   "word": "magnésium",
+   "start": 4.901,
+   "end": 5.403
+  },
+  {
+   "word": "contribue",
+   "start": 5.452,
+   "end": 5.873
+  },
+  {
+   "word": "à",
+   "start": 5.912,
+   "end": 5.952
+  },
+  {
+   "word": "réduire",
+   "start": 6.004,
+   "end": 6.265
+  },
+  {
+   "word": "la",
+   "start": 6.292,
+   "end": 6.344
+  },
+  {
+   "word": "fatigue",
+   "start": 6.403,
+   "end": 6.893
+  },
+  {
+   "word": "et",
+   "start": 6.971,
+   "end": 6.99
+  },
+  {
+   "word": "au",
+   "start": 7.042,
+   "end": 7.147
+  },
+  {
+   "word": "fonctionnement",
+   "start": 7.182,
+   "end": 7.696
+  },
+  {
+   "word": "normal",
+   "start": 7.752,
+   "end": 8.088
+  },
+  {
+   "word": "du",
+   "start": 8.14,
+   "end": 8.245
+  },
+  {
+   "word": "système",
+   "start": 8.294,
+   "end": 8.637
+  },
+  {
+   "word": "musculaire",
+   "start": 8.676,
+   "end": 9.813
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 10.073,
+   "end": 10.441
+  },
+  {
+   "word": "gélules",
+   "start": 10.48,
+   "end": 11.225
+  },
+  {
+   "word": "treize",
+   "start": 11.264,
+   "end": 11.46
+  },
+  {
+   "word": "centimes",
+   "start": 11.539,
+   "end": 11.931
+  },
+  {
+   "word": "la",
+   "start": 11.983,
+   "end": 12.088
+  },
+  {
+   "word": "gélule",
+   "start": 12.127,
+   "end": 12.951
+  },
+  {
+   "word": "quatre",
+   "start": 13.073,
+   "end": 13.275
+  },
+  {
+   "word": "virgule",
+   "start": 13.334,
+   "end": 13.589
+  },
+  {
+   "word": "six",
+   "start": 13.648,
+   "end": 13.824
+  },
+  {
+   "word": "étoiles",
+   "start": 13.942,
+   "end": 14.687
+  },
+  {
+   "word": "plus",
+   "start": 14.718,
+   "end": 14.844
+  },
+  {
+   "word": "de",
+   "start": 14.922,
+   "end": 15.079
+  },
+  {
+   "word": "quatre",
+   "start": 15.112,
+   "end": 15.314
+  },
+  {
+   "word": "mille",
+   "start": 15.393,
+   "end": 15.55
+  },
+  {
+   "word": "vendus",
+   "start": 15.597,
+   "end": 16.569
+  },
+  {
+   "word": "touche",
+   "start": 16.711,
+   "end": 16.883
+  },
+  {
+   "word": "le",
+   "start": 16.909,
+   "end": 16.961
+  },
+  {
+   "word": "panier",
+   "start": 17.001,
+   "end": 17.275
+  },
+  {
+   "word": "orange",
+   "start": 17.331,
+   "end": 17.746
+  },
+  {
+   "word": "et",
+   "start": 17.82,
+   "end": 17.932
+  },
+  {
+   "word": "garde",
+   "start": 17.971,
+   "end": 18.167
+  },
+  {
+   "word": "cette",
+   "start": 18.206,
+   "end": 18.402
+  },
+  {
+   "word": "vidéo",
+   "start": 18.454,
+   "end": 18.716
+  },
+  {
+   "word": "pour",
+   "start": 18.747,
+   "end": 18.873
+  },
+  {
+   "word": "tes",
+   "start": 18.912,
+   "end": 19.03
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.077,
+   "end": 19.343
+  }
+ ],
+ "durationSec": 19.435,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.02,
+  "cuts": 6
+ }
+}

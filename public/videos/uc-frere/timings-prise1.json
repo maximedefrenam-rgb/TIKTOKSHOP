@@ -1,0 +1,321 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.095,
+   "end": 0.142
+  },
+  {
+   "word": "cadeau",
+   "start": 0.198,
+   "end": 0.496
+  },
+  {
+   "word": "de",
+   "start": 0.542,
+   "end": 0.637
+  },
+  {
+   "word": "Noël",
+   "start": 0.684,
+   "end": 0.92
+  },
+  {
+   "word": "de",
+   "start": 0.944,
+   "end": 0.991
+  },
+  {
+   "word": "ton",
+   "start": 1.027,
+   "end": 1.133
+  },
+  {
+   "word": "frère",
+   "start": 1.18,
+   "end": 1.416
+  },
+  {
+   "word": "qui",
+   "start": 1.451,
+   "end": 1.558
+  },
+  {
+   "word": "vit",
+   "start": 1.593,
+   "end": 1.699
+  },
+  {
+   "word": "à",
+   "start": 1.735,
+   "end": 1.77
+  },
+  {
+   "word": "la",
+   "start": 1.794,
+   "end": 1.841
+  },
+  {
+   "word": "salle",
+   "start": 1.9,
+   "end": 2.407
+  },
+  {
+   "word": "à",
+   "start": 2.478,
+   "end": 2.549
+  },
+  {
+   "word": "moins",
+   "start": 2.573,
+   "end": 2.69
+  },
+  {
+   "word": "de",
+   "start": 2.761,
+   "end": 2.903
+  },
+  {
+   "word": "cinq",
+   "start": 2.938,
+   "end": 3.044
+  },
+  {
+   "word": "balles",
+   "start": 3.097,
+   "end": 3.398
+  },
+  {
+   "word": "la",
+   "start": 3.558,
+   "end": 3.564
+  },
+  {
+   "word": "créatine",
+   "start": 3.635,
+   "end": 4.13
+  },
+  {
+   "word": "OstroVit",
+   "start": 4.183,
+   "end": 5.051
+  },
+  {
+   "word": "cent",
+   "start": 5.093,
+   "end": 5.263
+  },
+  {
+   "word": "doses",
+   "start": 5.31,
+   "end": 5.829
+  },
+  {
+   "word": "cinq",
+   "start": 5.865,
+   "end": 5.971
+  },
+  {
+   "word": "goûts",
+   "start": 6.018,
+   "end": 6.219
+  },
+  {
+   "word": "au",
+   "start": 6.23,
+   "end": 6.254
+  },
+  {
+   "word": "choix",
+   "start": 6.301,
+   "end": 7.033
+  },
+  {
+   "word": "trois",
+   "start": 7.206,
+   "end": 7.245
+  },
+  {
+   "word": "grammes",
+   "start": 7.292,
+   "end": 7.599
+  },
+  {
+   "word": "de",
+   "start": 7.623,
+   "end": 7.67
+  },
+  {
+   "word": "créatine",
+   "start": 7.723,
+   "end": 8.095
+  },
+  {
+   "word": "par",
+   "start": 8.148,
+   "end": 8.307
+  },
+  {
+   "word": "jour",
+   "start": 8.364,
+   "end": 8.591
+  },
+  {
+   "word": "augmentent",
+   "start": 8.67,
+   "end": 9.298
+  },
+  {
+   "word": "la",
+   "start": 9.322,
+   "end": 9.369
+  },
+  {
+   "word": "performance",
+   "start": 9.411,
+   "end": 9.865
+  },
+  {
+   "word": "physique",
+   "start": 9.904,
+   "end": 10.219
+  },
+  {
+   "word": "lors",
+   "start": 10.247,
+   "end": 10.36
+  },
+  {
+   "word": "d'exercices",
+   "start": 10.396,
+   "end": 10.856
+  },
+  {
+   "word": "courts",
+   "start": 10.897,
+   "end": 11.422
+  },
+  {
+   "word": "intenses",
+   "start": 11.475,
+   "end": 11.918
+  },
+  {
+   "word": "et",
+   "start": 11.989,
+   "end": 12.13
+  },
+  {
+   "word": "répétés",
+   "start": 12.177,
+   "end": 13.192
+  },
+  {
+   "word": "cinq",
+   "start": 13.396,
+   "end": 13.546
+  },
+  {
+   "word": "centimes",
+   "start": 13.603,
+   "end": 13.971
+  },
+  {
+   "word": "la",
+   "start": 13.995,
+   "end": 14.042
+  },
+  {
+   "word": "dose",
+   "start": 14.113,
+   "end": 14.467
+  },
+  {
+   "word": "contre",
+   "start": 14.528,
+   "end": 14.891
+  },
+  {
+   "word": "vingt-trois",
+   "start": 14.962,
+   "end": 15.316
+  },
+  {
+   "word": "centimes",
+   "start": 15.373,
+   "end": 15.67
+  },
+  {
+   "word": "en",
+   "start": 15.694,
+   "end": 15.741
+  },
+  {
+   "word": "moyenne",
+   "start": 15.776,
+   "end": 16.803
+  },
+  {
+   "word": "touche",
+   "start": 16.923,
+   "end": 17.086
+  },
+  {
+   "word": "le",
+   "start": 17.11,
+   "end": 17.157
+  },
+  {
+   "word": "panier",
+   "start": 17.21,
+   "end": 17.44
+  },
+  {
+   "word": "orange",
+   "start": 17.491,
+   "end": 18.077
+  },
+  {
+   "word": "et",
+   "start": 18.124,
+   "end": 18.219
+  },
+  {
+   "word": "garde",
+   "start": 18.254,
+   "end": 18.431
+  },
+  {
+   "word": "cette",
+   "start": 18.455,
+   "end": 18.573
+  },
+  {
+   "word": "vidéo",
+   "start": 18.62,
+   "end": 18.856
+  },
+  {
+   "word": "pour",
+   "start": 18.898,
+   "end": 19.068
+  },
+  {
+   "word": "tes",
+   "start": 19.104,
+   "end": 19.21
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.238,
+   "end": 19.422
+  }
+ ],
+ "durationSec": 19.54,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.13,
+  "cuts": 1
+ }
+}

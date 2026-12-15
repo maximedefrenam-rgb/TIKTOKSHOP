@@ -1,0 +1,251 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.213,
+   "end": 0.24
+  },
+  {
+   "word": "secret",
+   "start": 0.309,
+   "end": 0.72
+  },
+  {
+   "word": "le",
+   "start": 0.773,
+   "end": 0.88
+  },
+  {
+   "word": "mieux",
+   "start": 0.933,
+   "end": 1.2
+  },
+  {
+   "word": "gardé",
+   "start": 1.264,
+   "end": 1.6
+  },
+  {
+   "word": "des",
+   "start": 1.64,
+   "end": 1.76
+  },
+  {
+   "word": "mecs",
+   "start": 1.787,
+   "end": 2
+  },
+  {
+   "word": "de",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "la",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "salle",
+   "start": 2.213,
+   "end": 3.12
+  },
+  {
+   "word": "je",
+   "start": 3.173,
+   "end": 3.28
+  },
+  {
+   "word": "te",
+   "start": 3.333,
+   "end": 3.44
+  },
+  {
+   "word": "le",
+   "start": 3.467,
+   "end": 3.52
+  },
+  {
+   "word": "donne",
+   "start": 3.587,
+   "end": 4.4
+  },
+  {
+   "word": "la",
+   "start": 4.95,
+   "end": 4.961
+  },
+  {
+   "word": "crème",
+   "start": 5.068,
+   "end": 5.361
+  },
+  {
+   "word": "de",
+   "start": 5.441,
+   "end": 5.601
+  },
+  {
+   "word": "riz",
+   "start": 5.641,
+   "end": 5.761
+  },
+  {
+   "word": "Nutrimea",
+   "start": 5.821,
+   "end": 6.481
+  },
+  {
+   "word": "saveur",
+   "start": 6.529,
+   "end": 6.801
+  },
+  {
+   "word": "biscuit",
+   "start": 6.881,
+   "end": 7.441
+  },
+  {
+   "word": "zéro",
+   "start": 8.233,
+   "end": 8.406
+  },
+  {
+   "word": "gramme",
+   "start": 8.454,
+   "end": 8.726
+  },
+  {
+   "word": "de",
+   "start": 8.753,
+   "end": 8.806
+  },
+  {
+   "word": "sucres",
+   "start": 8.886,
+   "end": 9.606
+  },
+  {
+   "word": "vegan",
+   "start": 9.699,
+   "end": 10.246
+  },
+  {
+   "word": "sans",
+   "start": 10.358,
+   "end": 10.806
+  },
+  {
+   "word": "gluten",
+   "start": 10.875,
+   "end": 11.366
+  },
+  {
+   "word": "soixante-six",
+   "start": 11.993,
+   "end": 12.566
+  },
+  {
+   "word": "doses",
+   "start": 12.633,
+   "end": 13.366
+  },
+  {
+   "word": "tu",
+   "start": 13.419,
+   "end": 13.526
+  },
+  {
+   "word": "divises",
+   "start": 13.586,
+   "end": 14.486
+  },
+  {
+   "word": "quarante-sept",
+   "start": 14.518,
+   "end": 15.166
+  },
+  {
+   "word": "centimes",
+   "start": 15.206,
+   "end": 16.166
+  },
+  {
+   "word": "n'attends",
+   "start": 16.302,
+   "end": 16.566
+  },
+  {
+   "word": "pas",
+   "start": 16.586,
+   "end": 16.646
+  },
+  {
+   "word": "la",
+   "start": 16.699,
+   "end": 16.806
+  },
+  {
+   "word": "dernière",
+   "start": 16.842,
+   "end": 17.126
+  },
+  {
+   "word": "minute",
+   "start": 17.172,
+   "end": 17.846
+  },
+  {
+   "word": "touche",
+   "start": 17.886,
+   "end": 18.086
+  },
+  {
+   "word": "le",
+   "start": 18.139,
+   "end": 18.246
+  },
+  {
+   "word": "panier",
+   "start": 18.286,
+   "end": 18.486
+  },
+  {
+   "word": "orange",
+   "start": 18.543,
+   "end": 18.886
+  },
+  {
+   "word": "pour",
+   "start": 18.918,
+   "end": 19.046
+  },
+  {
+   "word": "voir",
+   "start": 19.078,
+   "end": 19.206
+  },
+  {
+   "word": "le",
+   "start": 19.259,
+   "end": 19.366
+  },
+  {
+   "word": "prix",
+   "start": 19.398,
+   "end": 19.526
+  },
+  {
+   "word": "du",
+   "start": 19.579,
+   "end": 19.686
+  },
+  {
+   "word": "moment",
+   "start": 19.72,
+   "end": 19.926
+  }
+ ],
+ "durationSec": 20.114,
+ "model": "eleven_v3"
+}

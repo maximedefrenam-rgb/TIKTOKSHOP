@@ -1,0 +1,35 @@
+/** Lot 19 (11/12) : configs construites depuis lot19-specs.ts (blocs) + timings. */
+import {fromBlocks} from '../../src/lib/blocks';
+import {JACKETS} from '../../src/lib/variant';
+import {SPECS, PRODUCTS} from './lot19-specs';
+import t_ub_pharma from '../../public/videos/ub-pharma/timings.json';
+import t_ub_soeur from '../../public/videos/ub-soeur/timings.json';
+import t_ub_wtf from '../../public/videos/ub-wtf/timings.json';
+import t_ub_pov from '../../public/videos/ub-pov/timings.json';
+import t_ub_cadeau from '../../public/videos/ub-cadeau/timings.json';
+import t_um_barre from '../../public/videos/um-barre/timings.json';
+import t_um_daron from '../../public/videos/um-daron/timings.json';
+import t_um_wtf from '../../public/videos/um-wtf/timings.json';
+import t_um_pote from '../../public/videos/um-pote/timings.json';
+import t_um_cafe from '../../public/videos/um-cafe/timings.json';
+import t_uo_wtf from '../../public/videos/uo-wtf/timings.json';
+import t_uo_mere from '../../public/videos/uo-mere/timings.json';
+import t_uo_pov from '../../public/videos/uo-pov/timings.json';
+import t_uo_bras from '../../public/videos/uo-bras/timings.json';
+import t_uo_secret from '../../public/videos/uo-secret/timings.json';
+import t_uc_rep from '../../public/videos/uc-rep/timings.json';
+import t_uc_frere from '../../public/videos/uc-frere/timings.json';
+import t_uc_wtf from '../../public/videos/uc-wtf/timings.json';
+import t_uc_pov from '../../public/videos/uc-pov/timings.json';
+import t_uc_sprint from '../../public/videos/uc-sprint/timings.json';
+import t_ur_avoine from '../../public/videos/ur-avoine/timings.json';
+import t_ur_coloc from '../../public/videos/ur-coloc/timings.json';
+import t_ur_wtf from '../../public/videos/ur-wtf/timings.json';
+import t_ur_pov from '../../public/videos/ur-pov/timings.json';
+import t_ur_secret from '../../public/videos/ur-secret/timings.json';
+const T = {'ub-pharma': t_ub_pharma, 'ub-soeur': t_ub_soeur, 'ub-wtf': t_ub_wtf, 'ub-pov': t_ub_pov, 'ub-cadeau': t_ub_cadeau, 'um-barre': t_um_barre, 'um-daron': t_um_daron, 'um-wtf': t_um_wtf, 'um-pote': t_um_pote, 'um-cafe': t_um_cafe, 'uo-wtf': t_uo_wtf, 'uo-mere': t_uo_mere, 'uo-pov': t_uo_pov, 'uo-bras': t_uo_bras, 'uo-secret': t_uo_secret, 'uc-rep': t_uc_rep, 'uc-frere': t_uc_frere, 'uc-wtf': t_uc_wtf, 'uc-pov': t_uc_pov, 'uc-sprint': t_uc_sprint, 'ur-avoine': t_ur_avoine, 'ur-coloc': t_ur_coloc, 'ur-wtf': t_ur_wtf, 'ur-pov': t_ur_pov, 'ur-secret': t_ur_secret};
+const mk = (id: keyof typeof T) => {
+  const s = SPECS[id];
+  return fromBlocks({id, timings: T[id], ...PRODUCTS[s.p], jacket: JACKETS[s.jacket % 3], blocks: s.blocks});
+};
+export const L19 = Object.fromEntries((Object.keys(T) as (keyof typeof T)[]).map((id) => [id, mk(id)]));

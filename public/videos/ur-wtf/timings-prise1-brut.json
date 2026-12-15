@@ -1,0 +1,256 @@
+{
+ "words": [
+  {
+   "word": "Ouatte-de-fuck",
+   "start": 0.15,
+   "end": 1.04
+  },
+  {
+   "word": "deux",
+   "start": 1.056,
+   "end": 1.12
+  },
+  {
+   "word": "kilos",
+   "start": 1.2,
+   "end": 1.52
+  },
+  {
+   "word": "de",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "word": "crème",
+   "start": 1.653,
+   "end": 1.84
+  },
+  {
+   "word": "de",
+   "start": 1.893,
+   "end": 2
+  },
+  {
+   "word": "riz",
+   "start": 2.04,
+   "end": 2.16
+  },
+  {
+   "word": "à",
+   "start": 2.2,
+   "end": 2.24
+  },
+  {
+   "word": "moins",
+   "start": 2.267,
+   "end": 2.4
+  },
+  {
+   "word": "de",
+   "start": 2.427,
+   "end": 2.48
+  },
+  {
+   "word": "trente",
+   "start": 2.52,
+   "end": 2.72
+  },
+  {
+   "word": "et",
+   "start": 2.773,
+   "end": 2.88
+  },
+  {
+   "word": "un",
+   "start": 2.92,
+   "end": 3
+  },
+  {
+   "word": "balles",
+   "start": 3.03,
+   "end": 3.28
+  },
+  {
+   "word": "la",
+   "start": 4.307,
+   "end": 4.32
+  },
+  {
+   "word": "crème",
+   "start": 4.373,
+   "end": 4.64
+  },
+  {
+   "word": "de",
+   "start": 4.667,
+   "end": 4.72
+  },
+  {
+   "word": "riz",
+   "start": 4.76,
+   "end": 4.88
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.94,
+   "end": 5.52
+  },
+  {
+   "word": "en",
+   "start": 5.6,
+   "end": 5.76
+  },
+  {
+   "word": "promo",
+   "start": 5.84,
+   "end": 6.72
+  },
+  {
+   "word": "soixante-six",
+   "start": 6.937,
+   "end": 7.524
+  },
+  {
+   "word": "doses",
+   "start": 7.591,
+   "end": 8.164
+  },
+  {
+   "word": "tu",
+   "start": 8.217,
+   "end": 8.324
+  },
+  {
+   "word": "divises",
+   "start": 8.364,
+   "end": 8.884
+  },
+  {
+   "word": "quarante-sept",
+   "start": 8.98,
+   "end": 9.684
+  },
+  {
+   "word": "centimes",
+   "start": 9.748,
+   "end": 10.644
+  },
+  {
+   "word": "saveur",
+   "start": 10.863,
+   "end": 10.964
+  },
+  {
+   "word": "biscuit",
+   "start": 11.028,
+   "end": 11.524
+  },
+  {
+   "word": "vegan",
+   "start": 11.631,
+   "end": 12.324
+  },
+  {
+   "word": "sans",
+   "start": 12.356,
+   "end": 12.484
+  },
+  {
+   "word": "gluten",
+   "start": 12.553,
+   "end": 13.364
+  },
+  {
+   "word": "quatre",
+   "start": 13.507,
+   "end": 13.524
+  },
+  {
+   "word": "virgule",
+   "start": 13.584,
+   "end": 13.844
+  },
+  {
+   "word": "cinq",
+   "start": 13.924,
+   "end": 14.124
+  },
+  {
+   "word": "étoiles",
+   "start": 14.184,
+   "end": 14.564
+  },
+  {
+   "word": "presque",
+   "start": 14.612,
+   "end": 14.964
+  },
+  {
+   "word": "neuf",
+   "start": 15.044,
+   "end": 15.284
+  },
+  {
+   "word": "mille",
+   "start": 15.364,
+   "end": 15.524
+  },
+  {
+   "word": "vendus",
+   "start": 15.588,
+   "end": 16.404
+  },
+  {
+   "word": "touche",
+   "start": 16.472,
+   "end": 16.644
+  },
+  {
+   "word": "le",
+   "start": 16.671,
+   "end": 16.724
+  },
+  {
+   "word": "panier",
+   "start": 16.764,
+   "end": 17.044
+  },
+  {
+   "word": "orange",
+   "start": 17.09,
+   "end": 17.364
+  },
+  {
+   "word": "pour",
+   "start": 17.38,
+   "end": 17.444
+  },
+  {
+   "word": "voir",
+   "start": 17.476,
+   "end": 17.604
+  },
+  {
+   "word": "le",
+   "start": 17.631,
+   "end": 17.684
+  },
+  {
+   "word": "prix",
+   "start": 17.716,
+   "end": 17.844
+  },
+  {
+   "word": "du",
+   "start": 17.897,
+   "end": 18.004
+  },
+  {
+   "word": "moment",
+   "start": 18.038,
+   "end": 18.244
+  }
+ ],
+ "durationSec": 18.442,
+ "model": "eleven_v3"
+}

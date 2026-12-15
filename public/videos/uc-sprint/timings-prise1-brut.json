@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Au",
+   "start": 0.071,
+   "end": 0.08
+  },
+  {
+   "word": "troisième",
+   "start": 0.16,
+   "end": 0.72
+  },
+  {
+   "word": "sprint",
+   "start": 0.789,
+   "end": 1.2
+  },
+  {
+   "word": "du",
+   "start": 1.253,
+   "end": 1.36
+  },
+  {
+   "word": "fractionné",
+   "start": 1.404,
+   "end": 2.16
+  },
+  {
+   "word": "t'as",
+   "start": 2.2,
+   "end": 2.4
+  },
+  {
+   "word": "déjà",
+   "start": 2.464,
+   "end": 2.72
+  },
+  {
+   "word": "les",
+   "start": 2.74,
+   "end": 2.8
+  },
+  {
+   "word": "jambes",
+   "start": 2.84,
+   "end": 3.08
+  },
+  {
+   "word": "en",
+   "start": 3.093,
+   "end": 3.12
+  },
+  {
+   "word": "coton",
+   "start": 3.16,
+   "end": 3.44
+  },
+  {
+   "word": "prends",
+   "start": 4.378,
+   "end": 4.56
+  },
+  {
+   "word": "ça",
+   "start": 4.613,
+   "end": 4.8
+  },
+  {
+   "word": "la",
+   "start": 4.907,
+   "end": 5.12
+  },
+  {
+   "word": "créatine",
+   "start": 5.18,
+   "end": 5.6
+  },
+  {
+   "word": "OstroVit",
+   "start": 5.7,
+   "end": 7.039
+  },
+  {
+   "word": "trois",
+   "start": 7.14,
+   "end": 7.207
+  },
+  {
+   "word": "grammes",
+   "start": 7.26,
+   "end": 7.607
+  },
+  {
+   "word": "de",
+   "start": 7.634,
+   "end": 7.687
+  },
+  {
+   "word": "créatine",
+   "start": 7.727,
+   "end": 8.087
+  },
+  {
+   "word": "par",
+   "start": 8.147,
+   "end": 8.327
+  },
+  {
+   "word": "jour",
+   "start": 8.375,
+   "end": 8.567
+  },
+  {
+   "word": "augmentent",
+   "start": 8.627,
+   "end": 9.049
+  },
+  {
+   "word": "la",
+   "start": 9.075,
+   "end": 9.128
+  },
+  {
+   "word": "performance",
+   "start": 9.175,
+   "end": 9.688
+  },
+  {
+   "word": "physique",
+   "start": 9.732,
+   "end": 10.088
+  },
+  {
+   "word": "lors",
+   "start": 10.184,
+   "end": 10.568
+  },
+  {
+   "word": "d'exercices",
+   "start": 10.608,
+   "end": 11.128
+  },
+  {
+   "word": "courts",
+   "start": 11.185,
+   "end": 11.768
+  },
+  {
+   "word": "intenses",
+   "start": 11.828,
+   "end": 12.328
+  },
+  {
+   "word": "et",
+   "start": 12.435,
+   "end": 12.648
+  },
+  {
+   "word": "répétés",
+   "start": 12.701,
+   "end": 13.848
+  },
+  {
+   "word": "cent",
+   "start": 14.056,
+   "end": 14.088
+  },
+  {
+   "word": "doses",
+   "start": 14.155,
+   "end": 14.888
+  },
+  {
+   "word": "cinq",
+   "start": 14.928,
+   "end": 15.128
+  },
+  {
+   "word": "goûts",
+   "start": 15.181,
+   "end": 15.408
+  },
+  {
+   "word": "au",
+   "start": 15.421,
+   "end": 15.448
+  },
+  {
+   "word": "choix",
+   "start": 15.501,
+   "end": 16.168
+  },
+  {
+   "word": "et",
+   "start": 16.305,
+   "end": 16.332
+  },
+  {
+   "word": "en",
+   "start": 16.359,
+   "end": 16.412
+  },
+  {
+   "word": "promo",
+   "start": 16.492,
+   "end": 16.892
+  },
+  {
+   "word": "en",
+   "start": 16.919,
+   "end": 16.972
+  },
+  {
+   "word": "ce",
+   "start": 16.999,
+   "end": 17.052
+  },
+  {
+   "word": "moment",
+   "start": 17.098,
+   "end": 17.932
+  },
+  {
+   "word": "n'attends",
+   "start": 18.039,
+   "end": 18.339
+  },
+  {
+   "word": "pas",
+   "start": 18.359,
+   "end": 18.419
+  },
+  {
+   "word": "la",
+   "start": 18.472,
+   "end": 18.579
+  },
+  {
+   "word": "dernière",
+   "start": 18.606,
+   "end": 18.819
+  },
+  {
+   "word": "minute",
+   "start": 18.876,
+   "end": 19.539
+  },
+  {
+   "word": "touche",
+   "start": 19.579,
+   "end": 19.859
+  },
+  {
+   "word": "le",
+   "start": 19.886,
+   "end": 19.939
+  },
+  {
+   "word": "panier",
+   "start": 19.979,
+   "end": 20.179
+  },
+  {
+   "word": "orange",
+   "start": 20.236,
+   "end": 20.579
+  },
+  {
+   "word": "pour",
+   "start": 20.611,
+   "end": 20.739
+  },
+  {
+   "word": "voir",
+   "start": 20.787,
+   "end": 20.979
+  },
+  {
+   "word": "le",
+   "start": 21.006,
+   "end": 21.059
+  },
+  {
+   "word": "prix",
+   "start": 21.107,
+   "end": 21.299
+  },
+  {
+   "word": "du",
+   "start": 21.326,
+   "end": 21.379
+  },
+  {
+   "word": "moment",
+   "start": 21.413,
+   "end": 21.619
+  }
+ ],
+ "durationSec": 21.786,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.213,
+   "end": 0.24
+  },
+  {
+   "word": "bon",
+   "start": 0.32,
+   "end": 0.56
+  },
+  {
+   "word": "plan",
+   "start": 0.624,
+   "end": 0.88
+  },
+  {
+   "word": "de",
+   "start": 0.933,
+   "end": 1.04
+  },
+  {
+   "word": "Noël",
+   "start": 1.12,
+   "end": 1.44
+  },
+  {
+   "word": "que",
+   "start": 1.48,
+   "end": 1.6
+  },
+  {
+   "word": "je",
+   "start": 1.627,
+   "end": 1.68
+  },
+  {
+   "word": "m'attendais",
+   "start": 1.72,
+   "end": 2.24
+  },
+  {
+   "word": "pas",
+   "start": 2.26,
+   "end": 2.32
+  },
+  {
+   "word": "à",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "word": "trouver",
+   "start": 2.52,
+   "end": 2.8
+  },
+  {
+   "word": "sur",
+   "start": 2.84,
+   "end": 2.96
+  },
+  {
+   "word": "TikTok",
+   "start": 3.04,
+   "end": 3.44
+  },
+  {
+   "word": "Shop",
+   "start": 3.504,
+   "end": 4.56
+  },
+  {
+   "word": "l'huile",
+   "start": 4.71,
+   "end": 4.96
+  },
+  {
+   "word": "d'origan",
+   "start": 5,
+   "end": 5.52
+  },
+  {
+   "word": "VivoNu",
+   "start": 5.616,
+   "end": 6.24
+  },
+  {
+   "word": "avec",
+   "start": 6.352,
+   "end": 6.8
+  },
+  {
+   "word": "de",
+   "start": 6.827,
+   "end": 6.88
+  },
+  {
+   "word": "l'huile",
+   "start": 6.92,
+   "end": 7.2
+  },
+  {
+   "word": "de",
+   "start": 7.227,
+   "end": 7.28
+  },
+  {
+   "word": "nigelle",
+   "start": 7.34,
+   "end": 7.84
+  },
+  {
+   "word": "quatorze",
+   "start": 8.467,
+   "end": 8.8
+  },
+  {
+   "word": "balles",
+   "start": 8.86,
+   "end": 9.6
+  },
+  {
+   "word": "trois",
+   "start": 9.64,
+   "end": 9.84
+  },
+  {
+   "word": "cents",
+   "start": 9.867,
+   "end": 10
+  },
+  {
+   "word": "capsules",
+   "start": 10.071,
+   "end": 11.04
+  },
+  {
+   "word": "neuf",
+   "start": 11.093,
+   "end": 11.28
+  },
+  {
+   "word": "centimes",
+   "start": 11.344,
+   "end": 11.76
+  },
+  {
+   "word": "par",
+   "start": 11.8,
+   "end": 11.92
+  },
+  {
+   "word": "jour",
+   "start": 11.984,
+   "end": 12.56
+  },
+  {
+   "word": "sans",
+   "start": 12.708,
+   "end": 12.721
+  },
+  {
+   "word": "gluten",
+   "start": 12.79,
+   "end": 13.281
+  },
+  {
+   "word": "sans",
+   "start": 13.313,
+   "end": 13.441
+  },
+  {
+   "word": "produits",
+   "start": 13.477,
+   "end": 13.761
+  },
+  {
+   "word": "laitiers",
+   "start": 13.788,
+   "end": 14.401
+  },
+  {
+   "word": "sans",
+   "start": 14.449,
+   "end": 14.641
+  },
+  {
+   "word": "OGM",
+   "start": 14.761,
+   "end": 15.681
+  },
+  {
+   "word": "quatre",
+   "start": 15.887,
+   "end": 15.921
+  },
+  {
+   "word": "virgule",
+   "start": 16.001,
+   "end": 16.321
+  },
+  {
+   "word": "deux",
+   "start": 16.353,
+   "end": 16.481
+  },
+  {
+   "word": "étoiles",
+   "start": 16.601,
+   "end": 17.361
+  },
+  {
+   "word": "plus",
+   "start": 17.409,
+   "end": 17.601
+  },
+  {
+   "word": "de",
+   "start": 17.681,
+   "end": 17.841
+  },
+  {
+   "word": "quatorze",
+   "start": 17.868,
+   "end": 18.241
+  },
+  {
+   "word": "mille",
+   "start": 18.281,
+   "end": 18.401
+  },
+  {
+   "word": "vendus",
+   "start": 18.465,
+   "end": 19.201
+  },
+  {
+   "word": "touche",
+   "start": 19.346,
+   "end": 19.521
+  },
+  {
+   "word": "le",
+   "start": 19.548,
+   "end": 19.601
+  },
+  {
+   "word": "panier",
+   "start": 19.641,
+   "end": 19.921
+  },
+  {
+   "word": "orange",
+   "start": 19.978,
+   "end": 20.401
+  },
+  {
+   "word": "et",
+   "start": 20.534,
+   "end": 20.801
+  },
+  {
+   "word": "garde",
+   "start": 20.841,
+   "end": 21.121
+  },
+  {
+   "word": "cette",
+   "start": 21.148,
+   "end": 21.281
+  },
+  {
+   "word": "vidéo",
+   "start": 21.334,
+   "end": 21.601
+  },
+  {
+   "word": "pour",
+   "start": 21.633,
+   "end": 21.761
+  },
+  {
+   "word": "tes",
+   "start": 21.801,
+   "end": 21.921
+  },
+  {
+   "word": "cadeaux",
+   "start": 21.969,
+   "end": 22.241
+  }
+ ],
+ "durationSec": 22.439,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.188,
+   "end": 0.212
+  },
+  {
+   "word": "bon",
+   "start": 0.283,
+   "end": 0.496
+  },
+  {
+   "word": "plan",
+   "start": 0.552,
+   "end": 0.779
+  },
+  {
+   "word": "de",
+   "start": 0.826,
+   "end": 0.92
+  },
+  {
+   "word": "Noël",
+   "start": 0.991,
+   "end": 1.274
+  },
+  {
+   "word": "que",
+   "start": 1.31,
+   "end": 1.416
+  },
+  {
+   "word": "je",
+   "start": 1.44,
+   "end": 1.487
+  },
+  {
+   "word": "m'attendais",
+   "start": 1.522,
+   "end": 1.982
+  },
+  {
+   "word": "pas",
+   "start": 2.0,
+   "end": 2.053
+  },
+  {
+   "word": "à",
+   "start": 2.124,
+   "end": 2.195
+  },
+  {
+   "word": "trouver",
+   "start": 2.23,
+   "end": 2.478
+  },
+  {
+   "word": "sur",
+   "start": 2.513,
+   "end": 2.619
+  },
+  {
+   "word": "TikTok",
+   "start": 2.69,
+   "end": 3.044
+  },
+  {
+   "word": "Shop",
+   "start": 3.101,
+   "end": 4.035
+  },
+  {
+   "word": "l'huile",
+   "start": 4.168,
+   "end": 4.389
+  },
+  {
+   "word": "d'origan",
+   "start": 4.425,
+   "end": 4.885
+  },
+  {
+   "word": "VivoNu",
+   "start": 4.97,
+   "end": 5.522
+  },
+  {
+   "word": "avec",
+   "start": 5.621,
+   "end": 6.018
+  },
+  {
+   "word": "de",
+   "start": 6.042,
+   "end": 6.088
+  },
+  {
+   "word": "l'huile",
+   "start": 6.124,
+   "end": 6.372
+  },
+  {
+   "word": "de",
+   "start": 6.396,
+   "end": 6.442
+  },
+  {
+   "word": "nigelle",
+   "start": 6.496,
+   "end": 6.938
+  },
+  {
+   "word": "quatorze",
+   "start": 7.057,
+   "end": 7.351
+  },
+  {
+   "word": "balles",
+   "start": 7.404,
+   "end": 8.059
+  },
+  {
+   "word": "trois",
+   "start": 8.095,
+   "end": 8.272
+  },
+  {
+   "word": "cents",
+   "start": 8.296,
+   "end": 8.413
+  },
+  {
+   "word": "capsules",
+   "start": 8.476,
+   "end": 9.334
+  },
+  {
+   "word": "neuf",
+   "start": 9.381,
+   "end": 9.546
+  },
+  {
+   "word": "centimes",
+   "start": 9.603,
+   "end": 9.971
+  },
+  {
+   "word": "par",
+   "start": 10.006,
+   "end": 10.112
+  },
+  {
+   "word": "jour",
+   "start": 10.169,
+   "end": 10.679
+  },
+  {
+   "word": "sans",
+   "start": 10.81,
+   "end": 10.821
+  },
+  {
+   "word": "gluten",
+   "start": 10.882,
+   "end": 11.317
+  },
+  {
+   "word": "sans",
+   "start": 11.345,
+   "end": 11.458
+  },
+  {
+   "word": "produits",
+   "start": 11.49,
+   "end": 11.742
+  },
+  {
+   "word": "laitiers",
+   "start": 11.766,
+   "end": 12.308
+  },
+  {
+   "word": "sans",
+   "start": 12.351,
+   "end": 12.52
+  },
+  {
+   "word": "OGM",
+   "start": 12.627,
+   "end": 13.441
+  },
+  {
+   "word": "quatre",
+   "start": 13.623,
+   "end": 13.653
+  },
+  {
+   "word": "virgule",
+   "start": 13.724,
+   "end": 14.007
+  },
+  {
+   "word": "deux",
+   "start": 14.035,
+   "end": 14.149
+  },
+  {
+   "word": "étoiles",
+   "start": 14.255,
+   "end": 14.927
+  },
+  {
+   "word": "plus",
+   "start": 14.97,
+   "end": 15.14
+  },
+  {
+   "word": "de",
+   "start": 15.211,
+   "end": 15.352
+  },
+  {
+   "word": "quatorze",
+   "start": 15.376,
+   "end": 15.706
+  },
+  {
+   "word": "mille",
+   "start": 15.742,
+   "end": 15.848
+  },
+  {
+   "word": "vendus",
+   "start": 15.904,
+   "end": 16.556
+  },
+  {
+   "word": "touche",
+   "start": 16.684,
+   "end": 16.839
+  },
+  {
+   "word": "le",
+   "start": 16.863,
+   "end": 16.91
+  },
+  {
+   "word": "panier",
+   "start": 16.945,
+   "end": 17.193
+  },
+  {
+   "word": "orange",
+   "start": 17.243,
+   "end": 17.618
+  },
+  {
+   "word": "et",
+   "start": 17.735,
+   "end": 17.972
+  },
+  {
+   "word": "garde",
+   "start": 18.007,
+   "end": 18.255
+  },
+  {
+   "word": "cette",
+   "start": 18.279,
+   "end": 18.397
+  },
+  {
+   "word": "vidéo",
+   "start": 18.443,
+   "end": 18.68
+  },
+  {
+   "word": "pour",
+   "start": 18.708,
+   "end": 18.821
+  },
+  {
+   "word": "tes",
+   "start": 18.857,
+   "end": 18.963
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.005,
+   "end": 19.246
+  }
+ ],
+ "durationSec": 19.435,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.13,
+  "cuts": 1
+ }
+}

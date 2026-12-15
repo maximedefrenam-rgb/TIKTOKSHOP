@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.376,
+   "end": 0.836
+  },
+  {
+   "word": "t'en",
+   "start": 0.876,
+   "end": 0.996
+  },
+  {
+   "word": "as",
+   "start": 1.049,
+   "end": 1.156
+  },
+  {
+   "word": "marre",
+   "start": 1.196,
+   "end": 1.396
+  },
+  {
+   "word": "de",
+   "start": 1.423,
+   "end": 1.476
+  },
+  {
+   "word": "ton",
+   "start": 1.536,
+   "end": 1.716
+  },
+  {
+   "word": "bol",
+   "start": 1.776,
+   "end": 1.956
+  },
+  {
+   "word": "de",
+   "start": 1.983,
+   "end": 2.036
+  },
+  {
+   "word": "riz",
+   "start": 2.076,
+   "end": 2.196
+  },
+  {
+   "word": "blanc",
+   "start": 2.236,
+   "end": 2.436
+  },
+  {
+   "word": "avant",
+   "start": 2.463,
+   "end": 2.596
+  },
+  {
+   "word": "la",
+   "start": 2.649,
+   "end": 2.756
+  },
+  {
+   "word": "séance",
+   "start": 2.809,
+   "end": 3.316
+  },
+  {
+   "word": "passe",
+   "start": 3.575,
+   "end": 3.615
+  },
+  {
+   "word": "à",
+   "start": 3.655,
+   "end": 3.695
+  },
+  {
+   "word": "la",
+   "start": 3.722,
+   "end": 3.775
+  },
+  {
+   "word": "crème",
+   "start": 3.828,
+   "end": 4.095
+  },
+  {
+   "word": "de",
+   "start": 4.122,
+   "end": 4.175
+  },
+  {
+   "word": "riz",
+   "start": 4.215,
+   "end": 4.335
+  },
+  {
+   "word": "Nutrimea",
+   "start": 4.395,
+   "end": 5.135
+  },
+  {
+   "word": "saveur",
+   "start": 5.183,
+   "end": 5.455
+  },
+  {
+   "word": "biscuit",
+   "start": 5.503,
+   "end": 5.935
+  },
+  {
+   "word": "vingt-trois",
+   "start": 6.112,
+   "end": 6.382
+  },
+  {
+   "word": "grammes",
+   "start": 6.422,
+   "end": 6.702
+  },
+  {
+   "word": "de",
+   "start": 6.729,
+   "end": 6.782
+  },
+  {
+   "word": "glucides",
+   "start": 6.83,
+   "end": 7.182
+  },
+  {
+   "word": "par",
+   "start": 7.202,
+   "end": 7.262
+  },
+  {
+   "word": "dose",
+   "start": 7.342,
+   "end": 7.982
+  },
+  {
+   "word": "zéro",
+   "start": 8.062,
+   "end": 8.222
+  },
+  {
+   "word": "gramme",
+   "start": 8.27,
+   "end": 8.542
+  },
+  {
+   "word": "de",
+   "start": 8.569,
+   "end": 8.622
+  },
+  {
+   "word": "sucres",
+   "start": 8.702,
+   "end": 9.422
+  },
+  {
+   "word": "deux",
+   "start": 9.554,
+   "end": 9.586
+  },
+  {
+   "word": "kilos",
+   "start": 9.646,
+   "end": 10.306
+  },
+  {
+   "word": "soixante-six",
+   "start": 10.359,
+   "end": 10.946
+  },
+  {
+   "word": "doses",
+   "start": 10.999,
+   "end": 11.665
+  },
+  {
+   "word": "quatre",
+   "start": 11.726,
+   "end": 11.749
+  },
+  {
+   "word": "virgule",
+   "start": 11.809,
+   "end": 12.069
+  },
+  {
+   "word": "cinq",
+   "start": 12.149,
+   "end": 12.309
+  },
+  {
+   "word": "étoiles",
+   "start": 12.429,
+   "end": 13.149
+  },
+  {
+   "word": "presque",
+   "start": 13.173,
+   "end": 13.429
+  },
+  {
+   "word": "neuf",
+   "start": 13.482,
+   "end": 13.669
+  },
+  {
+   "word": "mille",
+   "start": 13.749,
+   "end": 13.909
+  },
+  {
+   "word": "vendus",
+   "start": 13.973,
+   "end": 14.389
+  },
+  {
+   "word": "touche",
+   "start": 14.649,
+   "end": 14.824
+  },
+  {
+   "word": "le",
+   "start": 14.851,
+   "end": 14.904
+  },
+  {
+   "word": "panier",
+   "start": 14.964,
+   "end": 15.224
+  },
+  {
+   "word": "orange",
+   "start": 15.293,
+   "end": 15.944
+  },
+  {
+   "word": "et",
+   "start": 15.971,
+   "end": 16.024
+  },
+  {
+   "word": "garde",
+   "start": 16.084,
+   "end": 16.344
+  },
+  {
+   "word": "cette",
+   "start": 16.371,
+   "end": 16.504
+  },
+  {
+   "word": "vidéo",
+   "start": 16.557,
+   "end": 16.824
+  },
+  {
+   "word": "pour",
+   "start": 16.856,
+   "end": 16.984
+  },
+  {
+   "word": "tes",
+   "start": 17.044,
+   "end": 17.224
+  },
+  {
+   "word": "cadeaux",
+   "start": 17.256,
+   "end": 17.464
+  }
+ ],
+ "durationSec": 17.554,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 4
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.352,
+   "end": 0.8
+  },
+  {
+   "word": "ton",
+   "start": 0.84,
+   "end": 0.96
+  },
+  {
+   "word": "mec",
+   "start": 1.02,
+   "end": 1.2
+  },
+  {
+   "word": "passe",
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "word": "plus",
+   "start": 1.472,
+   "end": 1.6
+  },
+  {
+   "word": "de",
+   "start": 1.653,
+   "end": 1.76
+  },
+  {
+   "word": "temps",
+   "start": 1.787,
+   "end": 1.92
+  },
+  {
+   "word": "à",
+   "start": 1.96,
+   "end": 2
+  },
+  {
+   "word": "la",
+   "start": 2.027,
+   "end": 2.08
+  },
+  {
+   "word": "salle",
+   "start": 2.12,
+   "end": 2.32
+  },
+  {
+   "word": "qu'avec",
+   "start": 2.347,
+   "end": 2.64
+  },
+  {
+   "word": "toi",
+   "start": 2.68,
+   "end": 3.2
+  },
+  {
+   "word": "offre-lui",
+   "start": 3.24,
+   "end": 3.68
+  },
+  {
+   "word": "ça",
+   "start": 3.733,
+   "end": 3.92
+  },
+  {
+   "word": "la",
+   "start": 4.551,
+   "end": 4.56
+  },
+  {
+   "word": "créatine",
+   "start": 4.62,
+   "end": 5.12
+  },
+  {
+   "word": "OstroVit",
+   "start": 5.2,
+   "end": 5.92
+  },
+  {
+   "word": "goût",
+   "start": 6,
+   "end": 6.24
+  },
+  {
+   "word": "citron",
+   "start": 6.3,
+   "end": 7.04
+  },
+  {
+   "word": "cent",
+   "start": 7.088,
+   "end": 7.28
+  },
+  {
+   "word": "doses",
+   "start": 7.32,
+   "end": 7.6
+  },
+  {
+   "word": "trois",
+   "start": 8.356,
+   "end": 8.4
+  },
+  {
+   "word": "grammes",
+   "start": 8.44,
+   "end": 8.72
+  },
+  {
+   "word": "de",
+   "start": 8.747,
+   "end": 8.8
+  },
+  {
+   "word": "créatine",
+   "start": 8.84,
+   "end": 9.2
+  },
+  {
+   "word": "par",
+   "start": 9.26,
+   "end": 9.44
+  },
+  {
+   "word": "jour",
+   "start": 9.488,
+   "end": 9.68
+  },
+  {
+   "word": "augmentent",
+   "start": 9.73,
+   "end": 10.16
+  },
+  {
+   "word": "la",
+   "start": 10.187,
+   "end": 10.24
+  },
+  {
+   "word": "performance",
+   "start": 10.287,
+   "end": 10.8
+  },
+  {
+   "word": "physique",
+   "start": 10.836,
+   "end": 11.12
+  },
+  {
+   "word": "lors",
+   "start": 11.152,
+   "end": 11.28
+  },
+  {
+   "word": "d'exercices",
+   "start": 11.32,
+   "end": 11.84
+  },
+  {
+   "word": "courts",
+   "start": 11.886,
+   "end": 12.48
+  },
+  {
+   "word": "intenses",
+   "start": 12.54,
+   "end": 13.2
+  },
+  {
+   "word": "et",
+   "start": 13.227,
+   "end": 13.28
+  },
+  {
+   "word": "répétés",
+   "start": 13.333,
+   "end": 13.84
+  },
+  {
+   "word": "tu",
+   "start": 14.387,
+   "end": 14.4
+  },
+  {
+   "word": "divises",
+   "start": 14.44,
+   "end": 14.88
+  },
+  {
+   "word": "même",
+   "start": 14.992,
+   "end": 15.44
+  },
+  {
+   "word": "pas",
+   "start": 15.48,
+   "end": 15.6
+  },
+  {
+   "word": "cinq",
+   "start": 15.68,
+   "end": 15.84
+  },
+  {
+   "word": "centimes",
+   "start": 15.904,
+   "end": 16.24
+  },
+  {
+   "word": "la",
+   "start": 16.267,
+   "end": 16.32
+  },
+  {
+   "word": "dose",
+   "start": 16.384,
+   "end": 17.12
+  },
+  {
+   "word": "touche",
+   "start": 17.265,
+   "end": 17.36
+  },
+  {
+   "word": "le",
+   "start": 17.387,
+   "end": 17.44
+  },
+  {
+   "word": "panier",
+   "start": 17.5,
+   "end": 17.76
+  },
+  {
+   "word": "orange",
+   "start": 17.817,
+   "end": 18.24
+  },
+  {
+   "word": "et",
+   "start": 18.427,
+   "end": 18.8
+  },
+  {
+   "word": "garde",
+   "start": 18.86,
+   "end": 19.12
+  },
+  {
+   "word": "cette",
+   "start": 19.147,
+   "end": 19.28
+  },
+  {
+   "word": "vidéo",
+   "start": 19.333,
+   "end": 19.6
+  },
+  {
+   "word": "pour",
+   "start": 19.632,
+   "end": 19.76
+  },
+  {
+   "word": "tes",
+   "start": 19.8,
+   "end": 19.92
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.952,
+   "end": 20.16
+  }
+ ],
+ "durationSec": 20.506,
+ "model": "eleven_v3"
+}

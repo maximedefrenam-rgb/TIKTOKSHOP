@@ -468,6 +468,32 @@ import {config as l18_og_mere} from './og-mere/config';
 import {config as l18_og_pov} from './og-pov/config';
 import {config as l18_og_vendus} from './og-vendus/config';
 
+import {config as l19_ub_pharma} from './ub-pharma/config';
+import {config as l19_ub_soeur} from './ub-soeur/config';
+import {config as l19_ub_wtf} from './ub-wtf/config';
+import {config as l19_ub_pov} from './ub-pov/config';
+import {config as l19_ub_cadeau} from './ub-cadeau/config';
+import {config as l19_um_barre} from './um-barre/config';
+import {config as l19_um_daron} from './um-daron/config';
+import {config as l19_um_wtf} from './um-wtf/config';
+import {config as l19_um_pote} from './um-pote/config';
+import {config as l19_um_cafe} from './um-cafe/config';
+import {config as l19_uo_wtf} from './uo-wtf/config';
+import {config as l19_uo_mere} from './uo-mere/config';
+import {config as l19_uo_pov} from './uo-pov/config';
+import {config as l19_uo_bras} from './uo-bras/config';
+import {config as l19_uo_secret} from './uo-secret/config';
+import {config as l19_uc_rep} from './uc-rep/config';
+import {config as l19_uc_frere} from './uc-frere/config';
+import {config as l19_uc_wtf} from './uc-wtf/config';
+import {config as l19_uc_pov} from './uc-pov/config';
+import {config as l19_uc_sprint} from './uc-sprint/config';
+import {config as l19_ur_avoine} from './ur-avoine/config';
+import {config as l19_ur_coloc} from './ur-coloc/config';
+import {config as l19_ur_wtf} from './ur-wtf/config';
+import {config as l19_ur_pov} from './ur-pov/config';
+import {config as l19_ur_secret} from './ur-secret/config';
+
 export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAutobronzant, creatineBraquage, zapSnus, vitaveaPromo, novomaDonne, novomaSquat, zapCreve, lashileFleurs, lashileBaddies, medicubePointsNoirs, medicubePromo, karacareCasquette, karacareFilles, nucleverFace, nucleverSommeil,
   v_creatine_coach, v_creatine_kebab, v_creatine_serie, v_zap_poubelle, v_zap_cardio, v_zap_poche, v_vitavea_fantome, v_vitavea_dubai, v_vitavea_uv, v_novoma_genoux, v_novoma_28000, v_novoma_3en1, v_lashile_casse, v_lashile_meuf, v_lashile_bonbons, v_medicube_ton_nez, v_medicube_coreenne, v_medicube_miroir, v_karacare_salaire, v_karacare_paille, v_karacare_elu, v_nuclever_oreiller, v_nuclever_stress, v_nuclever_55000,
   v_windboss_resine, v_windboss_centimes, v_topdon_voyant, v_topdon_coupons, v_granions_shaker, v_granions_athletes, v_granions_shampoing, v_granions_80cts, v_meelito_prix, v_meelito_rein,
@@ -492,4 +518,5 @@ export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAu
   l16_zn_mec, l16_zn_budget, l16_zn_expresso, l16_cr_carton, l16_cr_winter, l16_cr_ouatte, l16_cr_froid, l16_cr_mec, l16_gh_brosse, l16_gh_pote, l16_gh_n1, l16_gh_premium, l16_gh_secret, l16_ab_cul, l16_ab_uv, l16_ab_budget, l16_ab_ouatte, l16_ab_photos, l16_tn_irrite, l16_tn_naufrage, l16_tn_rasoir, l16_tn_daron, l16_tn_mec,
   l17_cj_rep, l17_cj_cher, l17_cj_ouatte, l17_cj_cadeau, l17_cj_gouts, l17_cj_moyenne, l17_cj_frere, l17_sj_resine, l17_sj_sac, l17_sj_ouatte, l17_sj_pote, l17_sj_frere, l17_sj_secret, l17_fm_mou, l17_fm_paquets, l17_fm_defi,
   l17_fm_pote, l17_fm_ouatte, l17_fm_mec, l17_rc_ciment, l17_rc_viennoiserie, l17_rc_ouatte, l17_rc_recette, l17_rc_frere, l17_rc_secret, l17_ls_fourches, l17_ls_shampoing, l17_ls_meuf, l17_ls_soeur, l17_ls_etude, l17_bz_fantome, l17_bz_cabine, l17_bz_soeur, l17_bz_ouatte, l17_bz_nouvelan, l17_rs_feu, l17_rs_caverne, l17_rs_frere, l17_rs_appli, l17_rs_mec,
-  l18_bt_paille, l18_bt_meuf, l18_bt_luxe, l18_bt_pov, l18_bt_ouatte, l18_bt_bonplan, l18_mz_barre, l18_mz_cafe, l18_mz_ouatte, l18_mz_pote, l18_mz_daron, l18_mz_pov, l18_zq_7h, l18_zq_machine, l18_zq_collegue, l18_zq_secret, l18_zq_pov, l18_zq_dix, l18_ck_squat, l18_ck_sprint, l18_ck_pov, l18_ck_pro, l18_ck_bonplan, l18_ck_mec, l18_rk_papier, l18_rk_boulangerie, l18_rk_pov, l18_rk_kilos, l18_rk_secret, l18_rk_wesh, l18_lk_noeuds, l18_lk_serums, l18_lk_mere, l18_lk_pov, l18_lk_bonbons, l18_og_ouatte, l18_og_bras, l18_og_mere, l18_og_pov, l18_og_vendus];
+  l18_bt_paille, l18_bt_meuf, l18_bt_luxe, l18_bt_pov, l18_bt_ouatte, l18_bt_bonplan, l18_mz_barre, l18_mz_cafe, l18_mz_ouatte, l18_mz_pote, l18_mz_daron, l18_mz_pov, l18_zq_7h, l18_zq_machine, l18_zq_collegue, l18_zq_secret, l18_zq_pov, l18_zq_dix, l18_ck_squat, l18_ck_sprint, l18_ck_pov, l18_ck_pro, l18_ck_bonplan, l18_ck_mec, l18_rk_papier, l18_rk_boulangerie, l18_rk_pov, l18_rk_kilos, l18_rk_secret, l18_rk_wesh, l18_lk_noeuds, l18_lk_serums, l18_lk_mere, l18_lk_pov, l18_lk_bonbons, l18_og_ouatte, l18_og_bras, l18_og_mere, l18_og_pov, l18_og_vendus,
+  l19_ub_pharma, l19_ub_soeur, l19_ub_wtf, l19_ub_pov, l19_ub_cadeau, l19_um_barre, l19_um_daron, l19_um_wtf, l19_um_pote, l19_um_cafe, l19_uo_wtf, l19_uo_mere, l19_uo_pov, l19_uo_bras, l19_uo_secret, l19_uc_rep, l19_uc_frere, l19_uc_wtf, l19_uc_pov, l19_uc_sprint, l19_ur_avoine, l19_ur_coloc, l19_ur_wtf, l19_ur_pov, l19_ur_secret];
