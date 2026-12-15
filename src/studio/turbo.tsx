@@ -277,9 +277,9 @@ export const ProductRain: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
       const y = -260 + d * vy;
       if (y > H + 300) continue;
       // deux couloirs sur les bords : jamais devant les titres ni le produit
-      const x = (j % 2 ? W - 95 : 95) + (rand(j + 9) - 0.5) * 90 + 30 * noise2D('pr' + j + w, d * 0.03, 0);
-      const s = 0.16 + rand(j + 13 + w) * 0.14;
-      const blur = s < 0.22 ? 3 : 0;
+      const x = (j % 2 ? W - 70 : 70) + (rand(j + 9) - 0.5) * 50 + 30 * noise2D('pr' + j + w, d * 0.03, 0);
+      const s = 0.11 + rand(j + 13 + w) * 0.08;
+      const blur = s < 0.15 ? 3 : 0;
       out.push(
         <div key={`${w}-${j}`} style={{position: 'absolute', left: x, top: y, transform: `translate(-50%, -50%) rotate(${(rand(j + 3) - 0.5) * 60 + d * (j % 2 ? 4 : -4)}deg) scale(${s})`,
           filter: blur ? `blur(${blur}px)` : undefined, opacity: 0.85}}>
