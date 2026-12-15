@@ -26,7 +26,7 @@ export const TURBO = {
   /** écart mini / maxi entre deux coupes de la grille (images) */
   cutMin: 12, cutMax: 24,
   /** cadrages des jump cuts : [zoom, x, y, roulis] (zoom ≤ 1,06 : titres et pastille restent dans la zone sûre) */
-  jumps: [[1, 0, 0, 0], [1.055, -16, -10, -1.1], [1.025, 18, 6, 0.9], [1.06, 10, -14, 1.3], [0.985, -12, 8, -0.6], [1.04, -20, -4, 0.5]] as const,
+  jumps: [[1, 0, 0, 0], [1.05, -10, -10, -1.1], [1.025, 14, 6, 0.9], [1.05, 8, -14, 1.3], [0.985, -8, 8, -0.6], [1.04, -12, -4, 0.5]] as const,
   snap: 3,
   /** pulsation sur chaque mot de la voix */
   pulse: 0.011,

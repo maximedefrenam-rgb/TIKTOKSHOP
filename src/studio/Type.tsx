@@ -1,4 +1,5 @@
 import React from 'react';
+import {TurboCtx} from './turbo';
 import {spring, useCurrentFrame} from 'remotion';
 import {noise2D} from '@remotion/noise';
 import {BRAND, SAFE_CX, SAFE_W} from '../brand';
@@ -47,6 +48,8 @@ type TextProps = {
  */
 export const StudioText: React.FC<TextProps> = ({text, size, color, y, progress, small, rotate = 0, live, exit = 0, highlight}) => {
   const {align} = React.useContext(SceneStyleCtx);
+  // turbo : les jump cuts zooment / décalent l'image → titres en drapeau rentrés de 40 px (jamais collés au bord)
+  const turbo = React.useContext(TurboCtx);
   const accent = React.useContext(AccentCtx);
   const kit = useKit();
   const T = STUDIO.type;
@@ -79,7 +82,7 @@ export const StudioText: React.FC<TextProps> = ({text, size, color, y, progress,
   return (
     <div style={{
       position: 'absolute', top: y, width: SAFE_W,
-      left: left ? BRAND.safe.left + 6 : SAFE_CX,
+      left: left ? BRAND.safe.left + (turbo ? 46 : 6) : SAFE_CX,
       transform: `translate(${left ? '0' : '-50%'}, -50%) translateY(${ly}px) scale(${ls}) rotate(${rotate}deg)`,
       transformOrigin: left ? '0% 50%' : '50% 50%',
       textAlign: left ? 'left' : 'center',
