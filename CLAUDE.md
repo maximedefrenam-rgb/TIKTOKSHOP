@@ -273,6 +273,20 @@ et les bruitages ; il réutilise le même fichier voix que la version d'origine.
 - **Son** (`sfx.ts`, `scripts/gen_sfx_studio.py`) : un son par type de transition (whoosh, swoosh, shimmer, shutter,
   sub), « blip » doux sur les mots, basse sous l'accroche ; volumes dans la fourchette du mixage.
 
+## Style « turbo » (15/12, retour utilisateur : « TikTok trouve que ça fait encore un peu trop diaporama »)
+**Style par défaut des prochaines productions** (à confirmer par l'utilisateur après le lot 19) : surcouche du moteur studio,
+mêmes configs, même voix Simon. Rendu : `node scripts/render.mjs <id> --turbo` → `out/<id>-v<n>-turbo.mp4`
+(composition `<id>-turbo`). Code : `src/studio/turbo.tsx` (réglages `TURBO`), branché dans `StudioVideo` (`turbo` prop) et `Hero`.
+- **Fond plein écran qui défile sans arrêt** (`TurboStage`) : bandeaux de texte en biais (mot du plan), rayures, tunnel,
+  damier en perspective, rayons, trame de points ; nouveau motif sur chaque début de scène ET chaque temps fort ; voile sombre
+  en haut pour garder les titres lisibles.
+- **Jump cuts** (`TurboCam`) : la caméra saute d'un cadrage à l'autre (zoom ≤ 1,06, décalage, roulis) sur une grille calée
+  sur la voix (une coupe toutes les 12 à 24 images) + pulsation sur chaque mot prononcé.
+- **Produit en vrai pivot 3D** (perspective, ±38°, coup de pivot sur chaque temps fort) et flottement ×1,7.
+- **Premier plan** (`TurboFront`) : éclair + lignes de vitesse sur chaque coupe forte, étincelles qui traversent.
+- **Pluie de produits** sur l'accroche (copies exactes de l'emballage, deux couloirs sur les bords, jamais devant un titre).
+- Repère audit : bt-ouatte studio = 9,3 % de pixels en mouvement / turbo = 20,7 % (×2,2), 0 % quasi figé.
+
 ## Sons et musique
 - Effets : `public/sfx/` (whoosh, impact, pop, tick, ding, riser) générés par `scripts/gen_sfx.py`, réutilisés partout.
 - Musique : nouvelle par vidéo, électro 120–130 BPM, tonalité / rythme variés (seed), durée = vidéo, fondu final.

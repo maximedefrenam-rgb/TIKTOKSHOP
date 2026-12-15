@@ -37,6 +37,19 @@ export const RemotionRoot: React.FC = () => (
         defaultProps={{config: cfg}}
       />
     ))}
+    {/* style « turbo » (15/12) : moteur studio + fond plein écran animé, jump cuts, produit en 3D (composition « <id>-turbo ») */}
+    {VIDEOS.map((cfg) => (
+      <Composition
+        key={cfg.id + '-turbo'}
+        id={cfg.id + '-turbo'}
+        component={StudioVideo}
+        durationInFrames={durationFrames(cfg)}
+        fps={BRAND.video.fps}
+        width={BRAND.video.width}
+        height={BRAND.video.height}
+        defaultProps={{config: cfg, turbo: true}}
+      />
+    ))}
     {VIDEOS3D.map((cfg) => (
       <Composition key={cfg.id} id={cfg.id} component={Video3D} durationInFrames={durationFrames3D(cfg)} fps={30}
         width={1080} height={1920} defaultProps={{config: cfg}} />

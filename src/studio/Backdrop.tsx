@@ -38,7 +38,7 @@ export const backdropsOf = (scenes: Scene[], allowed: readonly BackdropKind[] = 
 };
 
 /** Mot géant du plan : premier titre du plan (sans emoji ni ponctuation), sinon un mot selon le type de scène. */
-const wordOf = (s: Scene): string => {
+export const wordOf = (s: Scene): string => {
   const k = (s.keywords ?? []).find((x) => !x.small);
   let t = k?.text ?? (s.kind === 'deal' ? s.badge : s.kind === 'cutaway' ? s.items[0]?.label : s.kind === 'reviews' ? `${s.sold}`
     : s.kind === 'compare' ? s.title : s.kind === 'price' ? s.unitLabel : '');

@@ -12,6 +12,7 @@ import {framingsOf} from './framing';
 import {CartBack, CartFront, bounce} from './Fx';
 import {useKit, type Kit} from './brandkit';
 import {STUDIO} from './theme';
+import {TURBO, TurboCtx} from './turbo';
 
 /**
  * Produit « héros » : UN seul produit pour toute la vidéo, posé au-dessus des plans.
@@ -163,6 +164,7 @@ const mixPose = (a: Pose, b: Pose, q: number): Pose => ({
 export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
   const f = useCurrentFrame();
   const lift = React.useContext(ProductLift);
+  const turbo = React.useContext(TurboCtx);
   const kit = useKit();
   const useCart = kit.cta.style === 'cart';
   const sc = cfg.scenes;
@@ -194,11 +196,21 @@ export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
   // fin de vidéo (après le dernier mot) : le mouvement monte au lieu de retomber (jamais d'image figée à la fin)
   const lastEnd = s2f(cfg.timings.words[cfg.timings.words.length - 1]?.end ?? cfg.timings.durationSec);
   const outro = Math.min(1, Math.max(0, (f - lastEnd + 6) / 10));
-  const amp = 1 + 1.6 * outro, spd = I.speed * (1 + 1.4 * outro);
+  const amp = (1 + 1.6 * outro) * (turbo ? TURBO.heroAmp : 1), spd = I.speed * (1 + 1.4 * outro) * (turbo ? 1.35 : 1);
   tf.x += I.sway * amp * noise2D('isx', tt * spd, 0);
   tf.y += I.bob * amp * noise2D('isy', tt * spd * 1.2, 3);
   tf.k *= 1 + I.breathe * amp * noise2D('isk', tt * spd * 0.8, 6) + 0.05 * outro * EASE.inOut(Math.min(1, (f - lastEnd) / 20));
   const idleRot = I.tilt * amp * noise2D('isr', tt * spd * 0.9, 9);
+  // turbo : vrai pivot 3D (perspective) + coup de pivot sur chaque temps fort (alterné, amorti)
+  let yaw = 0;
+  if (turbo) {
+    yaw = TURBO.heroYaw * noise2D('yaw', tt * 0.55, 1);
+    sc.forEach((s) => beatsOf(s).forEach((b, j) => {
+      const d = f - s2f(b);
+      if (d >= 0 && d < 40) yaw += (j % 2 ? -1 : 1) * 26 * Math.sin(Math.min(1, d / 5) * Math.PI / 2) * Math.exp(-d / 10);
+    }));
+    yaw = Math.max(-38, Math.min(38, yaw));
+  }
   // panier TikTok Shop (appel à l'action) : il monte, le produit tombe dedans, il rebondit
   const ci = sc.findIndex((s) => s.kind === 'cta');
   const cartNode = (layer: 'back' | 'front') => {
@@ -214,7 +226,7 @@ export const Hero: React.FC<{cfg: VideoConfig}> = ({cfg}) => {
     <>
       {cartNode('back')}
       <AbsoluteFill style={{opacity: vis,
-        transform: `translate(${tf.x}px, ${tf.y}px) rotate(${pose.r + idleRot + tf.x * 0.012}deg) scale(${(0.9 + 0.1 * vis) * tf.k})`,
+        transform: `${turbo ? `perspective(1800px) rotateY(${yaw.toFixed(2)}deg) ` : ''}translate(${tf.x}px, ${tf.y}px) rotate(${pose.r + idleRot + tf.x * 0.012}deg) scale(${(0.9 + 0.1 * vis) * tf.k})`,
         transformOrigin: `${pose.cx}px ${pose.cy - lift}px`, filter: tf.blur > 0.5 ? `blur(${tf.blur.toFixed(1)}px)` : undefined}}>
         <Product hero src={cfg.productImage} height={H0} scale={pose.s} cx={pose.cx} cy={pose.cy} enterAt={0} enter="none" open={pose.open} seed="hero" sweeps={sweeps} />
       </AbsoluteFill>

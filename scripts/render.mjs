@@ -11,12 +11,14 @@ import {ROOT, audioDuration} from './lib/common.mjs';
 const video = process.argv[2];
 if (!video) throw new Error('usage : node scripts/render.mjs <nom> [--studio]');
 // --studio : moteur studio (composition « <nom>-studio »), rendu à côté de la version d'origine
-const studio = process.argv.includes('--studio');
-const comp = studio ? `${video}-studio` : video;
+// --turbo : style turbo (composition « <nom>-turbo », 15/12) → out/<nom>-v<n>-turbo.mp4
+const turbo = process.argv.includes('--turbo');
+const studio = !turbo && process.argv.includes('--studio');
+const comp = turbo ? `${video}-turbo` : studio ? `${video}-studio` : video;
 const cfgPath = path.join(ROOT, 'videos', video, 'config.ts');
 const cfg = existsSync(cfgPath) ? readFileSync(cfgPath, 'utf8') : 'version: 1';
 const version = (cfg.match(/version:\s*(\d+)/) || [])[1] || '1';
-const out = path.join(ROOT, 'out', studio ? `${video}-v${version}-studio.mp4` : `${video}-v${version}.mp4`);
+const out = path.join(ROOT, 'out', turbo ? `${video}-v${version}-turbo.mp4` : studio ? `${video}-v${version}-studio.mp4` : `${video}-v${version}.mp4`);
 execFileSync('npx', ['remotion', 'render', 'src/index.ts', comp, out, '--codec=h264', '--crf=18'], {cwd: ROOT, stdio: 'inherit'});
 
 // limiteur audio : évite la saturation quand un impact tombe sur la voix (image copiée telle quelle)

@@ -23,6 +23,7 @@ import {StageBack, StageFront, Depth} from './Stage';
 import {EASE, SPRINGS, STUDIO, mix, onAccent, rgba, type StudioTransition} from './theme';
 import {beatsOf, camAt, enterFX, exitFX, globalCam, kickCurve, transitionsOf, W, H} from './rig';
 import {buildStudioSfx} from './sfx';
+import {ProductRain, TurboCam, TurboCtx, TurboFront, TurboStage} from './turbo';
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 
@@ -63,7 +64,7 @@ const focusOf = (cfg: VideoConfig, s: Scene): [number, number] => [productCx(cfg
  * Modèle « studio » : mêmes configs que ShopVideo, réalisation plus travaillée
  * (caméra virtuelle, décor en profondeur, transitions variées, typographie animée, sound design).
  */
-export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: raw}) => {
+export const StudioVideo: React.FC<{config: VideoConfig; turbo?: boolean}> = ({config: raw, turbo = false}) => {
   // kit de marque : couleur principale, mascotte, etc. (sans kit = rendu par défaut)
   const kit = React.useMemo(() => resolveKit(raw.brandKit, raw.accent), [raw]);
   const cfg = React.useMemo<VideoConfig>(() => ({...raw, accent: kit.primary, character: kit.mascot ? raw.character : undefined}), [raw, kit]);
@@ -81,6 +82,7 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: raw}) => {
   const sfx = React.useMemo(() => buildStudioSfx(cfg, trans), [cfg, trans]);
 
   return (
+    <TurboCtx.Provider value={turbo}>
     <KitCtx.Provider value={kit}>
     <StudioEngine.Provider value>
     <AccentCtx.Provider value={cfg.accent}>
@@ -89,8 +91,10 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: raw}) => {
     <ProductLift.Provider value={cfg.priceTag ? 75 : 0}>
     <CameraCtx.Provider value={cam}>
     <AbsoluteFill style={{backgroundColor: kit.colors.background, overflow: 'hidden'}}>
-      <StageBack accent={cfg.accent} focusX={focusX} />
+      {turbo ? <TurboStage cfg={cfg} focusX={focusX} /> : <StageBack accent={cfg.accent} focusX={focusX} />}
+      <TurboWrap on={turbo} cfg={cfg}>
       <Shake cfg={cfg}>
+        {turbo && <ProductRain cfg={cfg} />}
         {cfg.scenes.map((scene, i) => {
           const last = i === cfg.scenes.length - 1;
           const enter = trans[i];
@@ -114,6 +118,8 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: raw}) => {
         {cfg.priceTag && <Depth factor={1}><StudioPriceTag cfg={cfg} /></Depth>}
         {cfg.character && <Depth factor={1.12}><StudioHost cfg={cfg} /></Depth>}
       </Shake>
+      </TurboWrap>
+      {turbo && <TurboFront cfg={cfg} focus={focusOf(cfg, cfg.scenes[cur])} />}
       <StageFront accent={cfg.accent} />
       <AudioLayer cfg={cfg} durationInFrames={durationInFrames} cues={sfx} />
     </AbsoluteFill>
@@ -124,6 +130,7 @@ export const StudioVideo: React.FC<{config: VideoConfig}> = ({config: raw}) => {
     </AccentCtx.Provider>
     </StudioEngine.Provider>
     </KitCtx.Provider>
+    </TurboCtx.Provider>
   );
 };
 
@@ -163,6 +170,9 @@ const Shot: React.FC<{cfg: VideoConfig; i: number; start: number; dur: number; e
     </AbsoluteFill>
   );
 };
+
+const TurboWrap: React.FC<{on: boolean; cfg: VideoConfig; children: React.ReactNode}> = ({on, cfg, children}) =>
+  on ? <TurboCam cfg={cfg}>{children}</TurboCam> : <>{children}</>;
 
 /** Secousse sur les impacts : amortie, avec rotation (pas de tremblement mécanique). */
 const Shake: React.FC<{cfg: VideoConfig; children: React.ReactNode}> = ({cfg, children}) => {
