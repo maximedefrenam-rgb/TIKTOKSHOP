@@ -1,0 +1,376 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.076,
+   "end": 0.092
+  },
+  {
+   "word": "claques",
+   "start": 0.139,
+   "end": 0.467
+  },
+  {
+   "word": "trente",
+   "start": 0.514,
+   "end": 0.717
+  },
+  {
+   "word": "balles",
+   "start": 0.764,
+   "end": 0.967
+  },
+  {
+   "word": "par",
+   "start": 0.999,
+   "end": 1.092
+  },
+  {
+   "word": "mois",
+   "start": 1.13,
+   "end": 1.28
+  },
+  {
+   "word": "en",
+   "start": 1.342,
+   "end": 1.467
+  },
+  {
+   "word": "sérums",
+   "start": 1.499,
+   "end": 2.092
+  },
+  {
+   "word": "masques",
+   "start": 2.155,
+   "end": 2.592
+  },
+  {
+   "word": "huiles",
+   "start": 2.655,
+   "end": 2.967
+  },
+  {
+   "word": "et",
+   "start": 3.057,
+   "end": 3.115
+  },
+  {
+   "word": "ta",
+   "start": 3.156,
+   "end": 3.24
+  },
+  {
+   "word": "salle",
+   "start": 3.261,
+   "end": 3.365
+  },
+  {
+   "word": "de",
+   "start": 3.386,
+   "end": 3.427
+  },
+  {
+   "word": "bain",
+   "start": 3.459,
+   "end": 3.552
+  },
+  {
+   "word": "ressemble",
+   "start": 3.599,
+   "end": 3.865
+  },
+  {
+   "word": "à",
+   "start": 3.896,
+   "end": 3.927
+  },
+  {
+   "word": "une",
+   "start": 3.943,
+   "end": 3.99
+  },
+  {
+   "word": "pharmacie",
+   "start": 4.029,
+   "end": 4.365
+  },
+  {
+   "word": "prends",
+   "start": 4.604,
+   "end": 4.744
+  },
+  {
+   "word": "ça",
+   "start": 4.807,
+   "end": 5.057
+  },
+  {
+   "word": "la",
+   "start": 5.098,
+   "end": 5.182
+  },
+  {
+   "word": "biotine",
+   "start": 5.244,
+   "end": 5.682
+  },
+  {
+   "word": "Aldous",
+   "start": 5.728,
+   "end": 6.369
+  },
+  {
+   "word": "en",
+   "start": 6.41,
+   "end": 6.494
+  },
+  {
+   "word": "gummies",
+   "start": 6.525,
+   "end": 6.869
+  },
+  {
+   "word": "goût",
+   "start": 6.89,
+   "end": 6.994
+  },
+  {
+   "word": "cerise",
+   "start": 7.041,
+   "end": 7.682
+  },
+  {
+   "word": "cent",
+   "start": 7.844,
+   "end": 7.869
+  },
+  {
+   "word": "vingt",
+   "start": 7.9,
+   "end": 7.994
+  },
+  {
+   "word": "gummies",
+   "start": 8.057,
+   "end": 8.682
+  },
+  {
+   "word": "une",
+   "start": 8.713,
+   "end": 8.807
+  },
+  {
+   "word": "par",
+   "start": 8.853,
+   "end": 8.994
+  },
+  {
+   "word": "jour",
+   "start": 9.057,
+   "end": 9.494
+  },
+  {
+   "word": "tu",
+   "start": 9.515,
+   "end": 9.557
+  },
+  {
+   "word": "divises",
+   "start": 9.603,
+   "end": 10.307
+  },
+  {
+   "word": "et",
+   "start": 10.328,
+   "end": 10.369
+  },
+  {
+   "word": "voilà",
+   "start": 10.39,
+   "end": 11.057
+  },
+  {
+   "word": "la",
+   "start": 11.167,
+   "end": 11.182
+  },
+  {
+   "word": "biotine",
+   "start": 11.244,
+   "end": 11.557
+  },
+  {
+   "word": "et",
+   "start": 11.578,
+   "end": 11.619
+  },
+  {
+   "word": "le",
+   "start": 11.64,
+   "end": 11.682
+  },
+  {
+   "word": "zinc",
+   "start": 11.757,
+   "end": 12.057
+  },
+  {
+   "word": "contribuent",
+   "start": 12.088,
+   "end": 12.432
+  },
+  {
+   "word": "au",
+   "start": 12.453,
+   "end": 12.494
+  },
+  {
+   "word": "maintien",
+   "start": 12.525,
+   "end": 12.807
+  },
+  {
+   "word": "de",
+   "start": 12.828,
+   "end": 12.869
+  },
+  {
+   "word": "cheveux",
+   "start": 12.9,
+   "end": 13.119
+  },
+  {
+   "word": "normaux",
+   "start": 13.169,
+   "end": 13.932
+  },
+  {
+   "word": "quatre",
+   "start": 14.039,
+   "end": 14.057
+  },
+  {
+   "word": "virgule",
+   "start": 14.104,
+   "end": 14.307
+  },
+  {
+   "word": "sept",
+   "start": 14.332,
+   "end": 14.432
+  },
+  {
+   "word": "étoiles",
+   "start": 14.495,
+   "end": 15.057
+  },
+  {
+   "word": "plus",
+   "start": 15.095,
+   "end": 15.245
+  },
+  {
+   "word": "de",
+   "start": 15.307,
+   "end": 15.432
+  },
+  {
+   "word": "vingt",
+   "start": 15.464,
+   "end": 15.557
+  },
+  {
+   "word": "mille",
+   "start": 15.589,
+   "end": 15.682
+  },
+  {
+   "word": "vendus",
+   "start": 15.72,
+   "end": 16.057
+  },
+  {
+   "word": "n'attends",
+   "start": 16.158,
+   "end": 16.439
+  },
+  {
+   "word": "pas",
+   "start": 16.455,
+   "end": 16.502
+  },
+  {
+   "word": "la",
+   "start": 16.543,
+   "end": 16.627
+  },
+  {
+   "word": "dernière",
+   "start": 16.655,
+   "end": 16.877
+  },
+  {
+   "word": "minute",
+   "start": 16.921,
+   "end": 17.502
+  },
+  {
+   "word": "touche",
+   "start": 17.533,
+   "end": 17.752
+  },
+  {
+   "word": "le",
+   "start": 17.773,
+   "end": 17.814
+  },
+  {
+   "word": "panier",
+   "start": 17.845,
+   "end": 18.064
+  },
+  {
+   "word": "orange",
+   "start": 18.109,
+   "end": 18.377
+  },
+  {
+   "word": "pour",
+   "start": 18.402,
+   "end": 18.502
+  },
+  {
+   "word": "voir",
+   "start": 18.552,
+   "end": 18.752
+  },
+  {
+   "word": "le",
+   "start": 18.773,
+   "end": 18.814
+  },
+  {
+   "word": "prix",
+   "start": 18.864,
+   "end": 19.064
+  },
+  {
+   "word": "du",
+   "start": 19.085,
+   "end": 19.127
+  },
+  {
+   "word": "moment",
+   "start": 19.163,
+   "end": 19.377
+  }
+ ],
+ "durationSec": 19.54,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.28,
+  "cuts": 5
+ }
+}

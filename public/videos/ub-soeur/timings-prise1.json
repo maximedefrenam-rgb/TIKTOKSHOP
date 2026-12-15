@@ -1,0 +1,376 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.11,
+   "end": 0.127
+  },
+  {
+   "word": "sais",
+   "start": 0.152,
+   "end": 0.254
+  },
+  {
+   "word": "pas",
+   "start": 0.27,
+   "end": 0.317
+  },
+  {
+   "word": "quoi",
+   "start": 0.343,
+   "end": 0.444
+  },
+  {
+   "word": "offrir",
+   "start": 0.476,
+   "end": 0.698
+  },
+  {
+   "word": "à",
+   "start": 0.746,
+   "end": 0.794
+  },
+  {
+   "word": "ta",
+   "start": 0.825,
+   "end": 0.889
+  },
+  {
+   "word": "sœur",
+   "start": 0.921,
+   "end": 1.079
+  },
+  {
+   "word": "Moi",
+   "start": 1.19,
+   "end": 1.338
+  },
+  {
+   "word": "je",
+   "start": 1.36,
+   "end": 1.402
+  },
+  {
+   "word": "sais",
+   "start": 1.44,
+   "end": 1.656
+  },
+  {
+   "word": "et",
+   "start": 1.698,
+   "end": 1.783
+  },
+  {
+   "word": "ça",
+   "start": 1.804,
+   "end": 1.846
+  },
+  {
+   "word": "coûte",
+   "start": 1.888,
+   "end": 2.1
+  },
+  {
+   "word": "moins",
+   "start": 2.132,
+   "end": 2.291
+  },
+  {
+   "word": "de",
+   "start": 2.333,
+   "end": 2.418
+  },
+  {
+   "word": "vingt-deux",
+   "start": 2.45,
+   "end": 2.735
+  },
+  {
+   "word": "balles",
+   "start": 2.751,
+   "end": 3.307
+  },
+  {
+   "word": "la",
+   "start": 3.426,
+   "end": 3.435
+  },
+  {
+   "word": "boîte",
+   "start": 3.498,
+   "end": 3.688
+  },
+  {
+   "word": "en",
+   "start": 3.71,
+   "end": 3.752
+  },
+  {
+   "word": "métal",
+   "start": 3.8,
+   "end": 4.069
+  },
+  {
+   "word": "de",
+   "start": 4.111,
+   "end": 4.196
+  },
+  {
+   "word": "biotine",
+   "start": 4.26,
+   "end": 4.641
+  },
+  {
+   "word": "Aldous",
+   "start": 4.688,
+   "end": 5.403
+  },
+  {
+   "word": "cent",
+   "start": 5.441,
+   "end": 5.593
+  },
+  {
+   "word": "vingt",
+   "start": 5.657,
+   "end": 5.784
+  },
+  {
+   "word": "gummies",
+   "start": 5.815,
+   "end": 6.165
+  },
+  {
+   "word": "goût",
+   "start": 6.186,
+   "end": 6.292
+  },
+  {
+   "word": "cerise",
+   "start": 6.355,
+   "end": 6.8
+  },
+  {
+   "word": "biotine",
+   "start": 7.029,
+   "end": 7.551
+  },
+  {
+   "word": "zinc",
+   "start": 7.627,
+   "end": 8.122
+  },
+  {
+   "word": "sélénium",
+   "start": 8.154,
+   "end": 8.853
+  },
+  {
+   "word": "douze",
+   "start": 8.908,
+   "end": 9.138
+  },
+  {
+   "word": "vitamines",
+   "start": 9.186,
+   "end": 9.582
+  },
+  {
+   "word": "et",
+   "start": 9.583,
+   "end": 9.584
+  },
+  {
+   "word": "minéraux",
+   "start": 9.631,
+   "end": 9.964
+  },
+  {
+   "word": "en",
+   "start": 10.007,
+   "end": 10.091
+  },
+  {
+   "word": "tout",
+   "start": 10.117,
+   "end": 10.726
+  },
+  {
+   "word": "et",
+   "start": 10.78,
+   "end": 10.79
+  },
+  {
+   "word": "le",
+   "start": 10.811,
+   "end": 10.853
+  },
+  {
+   "word": "zinc",
+   "start": 10.917,
+   "end": 11.171
+  },
+  {
+   "word": "contribue",
+   "start": 11.203,
+   "end": 11.552
+  },
+  {
+   "word": "au",
+   "start": 11.573,
+   "end": 11.615
+  },
+  {
+   "word": "maintien",
+   "start": 11.647,
+   "end": 11.933
+  },
+  {
+   "word": "de",
+   "start": 11.975,
+   "end": 12.06
+  },
+  {
+   "word": "cheveux",
+   "start": 12.091,
+   "end": 12.631
+  },
+  {
+   "word": "d'ongles",
+   "start": 12.663,
+   "end": 13.012
+  },
+  {
+   "word": "et",
+   "start": 13.097,
+   "end": 13.159
+  },
+  {
+   "word": "d'une",
+   "start": 13.19,
+   "end": 13.286
+  },
+  {
+   "word": "peau",
+   "start": 13.328,
+   "end": 13.476
+  },
+  {
+   "word": "normaux",
+   "start": 13.514,
+   "end": 14.175
+  },
+  {
+   "word": "et",
+   "start": 14.312,
+   "end": 14.333
+  },
+  {
+   "word": "ça",
+   "start": 14.344,
+   "end": 14.365
+  },
+  {
+   "word": "fait",
+   "start": 14.403,
+   "end": 14.556
+  },
+  {
+   "word": "dix-huit",
+   "start": 14.587,
+   "end": 14.968
+  },
+  {
+   "word": "centimes",
+   "start": 15.0,
+   "end": 15.254
+  },
+  {
+   "word": "par",
+   "start": 15.286,
+   "end": 15.381
+  },
+  {
+   "word": "jour",
+   "start": 15.444,
+   "end": 15.889
+  },
+  {
+   "word": "pendant",
+   "start": 15.913,
+   "end": 16.079
+  },
+  {
+   "word": "quatre",
+   "start": 16.116,
+   "end": 16.333
+  },
+  {
+   "word": "mois",
+   "start": 16.384,
+   "end": 17.095
+  },
+  {
+   "word": "touche",
+   "start": 17.21,
+   "end": 17.349
+  },
+  {
+   "word": "le",
+   "start": 17.371,
+   "end": 17.413
+  },
+  {
+   "word": "panier",
+   "start": 17.444,
+   "end": 17.603
+  },
+  {
+   "word": "orange",
+   "start": 17.648,
+   "end": 18.111
+  },
+  {
+   "word": "et",
+   "start": 18.153,
+   "end": 18.238
+  },
+  {
+   "word": "garde",
+   "start": 18.27,
+   "end": 18.492
+  },
+  {
+   "word": "cette",
+   "start": 18.513,
+   "end": 18.619
+  },
+  {
+   "word": "vidéo",
+   "start": 18.661,
+   "end": 18.873
+  },
+  {
+   "word": "pour",
+   "start": 18.898,
+   "end": 19.0
+  },
+  {
+   "word": "tes",
+   "start": 19.048,
+   "end": 19.19
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.216,
+   "end": 19.381
+  }
+ ],
+ "durationSec": 19.54,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.26,
+  "cuts": 3
+ }
+}

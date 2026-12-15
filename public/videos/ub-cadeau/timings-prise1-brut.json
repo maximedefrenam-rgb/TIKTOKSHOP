@@ -1,0 +1,316 @@
+{
+ "words": [
+  {
+   "word": "Idée",
+   "start": 0.208,
+   "end": 0.4
+  },
+  {
+   "word": "cadeau",
+   "start": 0.432,
+   "end": 0.64
+  },
+  {
+   "word": "de",
+   "start": 0.667,
+   "end": 0.72
+  },
+  {
+   "word": "Noël",
+   "start": 0.773,
+   "end": 1.12
+  },
+  {
+   "word": "à",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "word": "moins",
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "word": "de",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "word": "vingt-deux",
+   "start": 1.68,
+   "end": 2.08
+  },
+  {
+   "word": "balles",
+   "start": 2.1,
+   "end": 2.72
+  },
+  {
+   "word": "et",
+   "start": 2.747,
+   "end": 2.8
+  },
+  {
+   "word": "elle",
+   "start": 2.832,
+   "end": 2.96
+  },
+  {
+   "word": "va",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "word": "vraiment",
+   "start": 3.253,
+   "end": 3.68
+  },
+  {
+   "word": "s'en",
+   "start": 3.72,
+   "end": 3.84
+  },
+  {
+   "word": "servir",
+   "start": 3.888,
+   "end": 4.72
+  },
+  {
+   "word": "la",
+   "start": 4.92,
+   "end": 4.973
+  },
+  {
+   "word": "biotine",
+   "start": 5.08,
+   "end": 5.693
+  },
+  {
+   "word": "Aldous",
+   "start": 5.753,
+   "end": 6.733
+  },
+  {
+   "word": "en",
+   "start": 6.786,
+   "end": 6.893
+  },
+  {
+   "word": "gummies",
+   "start": 6.973,
+   "end": 7.453
+  },
+  {
+   "word": "goût",
+   "start": 7.533,
+   "end": 7.773
+  },
+  {
+   "word": "cerise",
+   "start": 7.853,
+   "end": 8.813
+  },
+  {
+   "word": "biotine",
+   "start": 8.964,
+   "end": 9.693
+  },
+  {
+   "word": "zinc",
+   "start": 9.773,
+   "end": 10.333
+  },
+  {
+   "word": "sélénium",
+   "start": 10.373,
+   "end": 11.293
+  },
+  {
+   "word": "douze",
+   "start": 11.333,
+   "end": 11.533
+  },
+  {
+   "word": "vitamines",
+   "start": 11.573,
+   "end": 12.013
+  },
+  {
+   "word": "et",
+   "start": 12.053,
+   "end": 12.133
+  },
+  {
+   "word": "minéraux",
+   "start": 12.163,
+   "end": 13.293
+  },
+  {
+   "word": "la",
+   "start": 13.435,
+   "end": 13.453
+  },
+  {
+   "word": "biotine",
+   "start": 13.506,
+   "end": 13.933
+  },
+  {
+   "word": "et",
+   "start": 13.96,
+   "end": 14.013
+  },
+  {
+   "word": "le",
+   "start": 14.04,
+   "end": 14.093
+  },
+  {
+   "word": "zinc",
+   "start": 14.173,
+   "end": 14.493
+  },
+  {
+   "word": "contribuent",
+   "start": 14.543,
+   "end": 14.973
+  },
+  {
+   "word": "au",
+   "start": 15,
+   "end": 15.053
+  },
+  {
+   "word": "maintien",
+   "start": 15.093,
+   "end": 15.453
+  },
+  {
+   "word": "de",
+   "start": 15.48,
+   "end": 15.533
+  },
+  {
+   "word": "cheveux",
+   "start": 15.593,
+   "end": 15.933
+  },
+  {
+   "word": "normaux",
+   "start": 15.981,
+   "end": 16.973
+  },
+  {
+   "word": "cent",
+   "start": 17.181,
+   "end": 17.213
+  },
+  {
+   "word": "vingt",
+   "start": 17.293,
+   "end": 17.453
+  },
+  {
+   "word": "gummies",
+   "start": 17.493,
+   "end": 18.253
+  },
+  {
+   "word": "tu",
+   "start": 18.306,
+   "end": 18.413
+  },
+  {
+   "word": "divises",
+   "start": 18.453,
+   "end": 18.893
+  },
+  {
+   "word": "et",
+   "start": 19.026,
+   "end": 19.293
+  },
+  {
+   "word": "voilà",
+   "start": 19.32,
+   "end": 19.613
+  },
+  {
+   "word": "n'attends",
+   "start": 20.323,
+   "end": 20.653
+  },
+  {
+   "word": "pas",
+   "start": 20.673,
+   "end": 20.733
+  },
+  {
+   "word": "la",
+   "start": 20.76,
+   "end": 20.813
+  },
+  {
+   "word": "dernière",
+   "start": 20.849,
+   "end": 21.133
+  },
+  {
+   "word": "minute",
+   "start": 21.19,
+   "end": 21.853
+  },
+  {
+   "word": "touche",
+   "start": 21.893,
+   "end": 22.173
+  },
+  {
+   "word": "le",
+   "start": 22.2,
+   "end": 22.253
+  },
+  {
+   "word": "panier",
+   "start": 22.293,
+   "end": 22.573
+  },
+  {
+   "word": "orange",
+   "start": 22.619,
+   "end": 22.893
+  },
+  {
+   "word": "pour",
+   "start": 22.925,
+   "end": 23.053
+  },
+  {
+   "word": "voir",
+   "start": 23.085,
+   "end": 23.213
+  },
+  {
+   "word": "le",
+   "start": 23.24,
+   "end": 23.293
+  },
+  {
+   "word": "prix",
+   "start": 23.325,
+   "end": 23.453
+  },
+  {
+   "word": "du",
+   "start": 23.48,
+   "end": 23.533
+  },
+  {
+   "word": "moment",
+   "start": 23.579,
+   "end": 23.853
+  }
+ ],
+ "durationSec": 23.954,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,316 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.063,
+   "end": 0.072
+  },
+  {
+   "word": "pote",
+   "start": 0.108,
+   "end": 0.288
+  },
+  {
+   "word": "de",
+   "start": 0.313,
+   "end": 0.36
+  },
+  {
+   "word": "salle",
+   "start": 0.408,
+   "end": 0.649
+  },
+  {
+   "word": "arrive",
+   "start": 0.69,
+   "end": 0.937
+  },
+  {
+   "word": "déjà",
+   "start": 0.98,
+   "end": 1.153
+  },
+  {
+   "word": "cramé",
+   "start": 1.211,
+   "end": 1.514
+  },
+  {
+   "word": "à",
+   "start": 1.55,
+   "end": 1.586
+  },
+  {
+   "word": "chaque",
+   "start": 1.616,
+   "end": 1.802
+  },
+  {
+   "word": "séance",
+   "start": 1.85,
+   "end": 2.234
+  },
+  {
+   "word": "Le",
+   "start": 2.345,
+   "end": 2.438
+  },
+  {
+   "word": "cadeau",
+   "start": 2.481,
+   "end": 2.726
+  },
+  {
+   "word": "parfait",
+   "start": 2.78,
+   "end": 3.447
+  },
+  {
+   "word": "c'est",
+   "start": 3.483,
+   "end": 3.663
+  },
+  {
+   "word": "ça",
+   "start": 3.735,
+   "end": 3.951
+  },
+  {
+   "word": "le",
+   "start": 4.269,
+   "end": 4.296
+  },
+  {
+   "word": "magnésium",
+   "start": 4.305,
+   "end": 4.698
+  },
+  {
+   "word": "Biovigo",
+   "start": 4.788,
+   "end": 5.635
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 5.666,
+   "end": 6.14
+  },
+  {
+   "word": "gélules",
+   "start": 6.176,
+   "end": 7.005
+  },
+  {
+   "word": "le",
+   "start": 7.133,
+   "end": 7.149
+  },
+  {
+   "word": "magnésium",
+   "start": 7.192,
+   "end": 7.653
+  },
+  {
+   "word": "contribue",
+   "start": 7.698,
+   "end": 8.086
+  },
+  {
+   "word": "à",
+   "start": 8.122,
+   "end": 8.158
+  },
+  {
+   "word": "réduire",
+   "start": 8.205,
+   "end": 8.446
+  },
+  {
+   "word": "la",
+   "start": 8.494,
+   "end": 8.59
+  },
+  {
+   "word": "fatigue",
+   "start": 8.635,
+   "end": 9.023
+  },
+  {
+   "word": "et",
+   "start": 9.119,
+   "end": 9.311
+  },
+  {
+   "word": "au",
+   "start": 9.335,
+   "end": 9.383
+  },
+  {
+   "word": "fonctionnement",
+   "start": 9.415,
+   "end": 9.887
+  },
+  {
+   "word": "normal",
+   "start": 9.939,
+   "end": 10.248
+  },
+  {
+   "word": "du",
+   "start": 10.272,
+   "end": 10.32
+  },
+  {
+   "word": "système",
+   "start": 10.365,
+   "end": 10.68
+  },
+  {
+   "word": "musculaire",
+   "start": 10.716,
+   "end": 11.617
+  },
+  {
+   "word": "mille",
+   "start": 11.734,
+   "end": 11.77
+  },
+  {
+   "word": "milligrammes",
+   "start": 11.814,
+   "end": 12.635
+  },
+  {
+   "word": "huit",
+   "start": 12.671,
+   "end": 12.779
+  },
+  {
+   "word": "en",
+   "start": 12.851,
+   "end": 12.996
+  },
+  {
+   "word": "un",
+   "start": 13.043,
+   "end": 13.428
+  },
+  {
+   "word": "vegan",
+   "start": 13.5,
+   "end": 14.293
+  },
+  {
+   "word": "et",
+   "start": 14.461,
+   "end": 14.48
+  },
+  {
+   "word": "en",
+   "start": 14.49,
+   "end": 14.509
+  },
+  {
+   "word": "promo",
+   "start": 14.569,
+   "end": 14.869
+  },
+  {
+   "word": "en",
+   "start": 14.894,
+   "end": 14.942
+  },
+  {
+   "word": "ce",
+   "start": 14.989,
+   "end": 15.086
+  },
+  {
+   "word": "moment",
+   "start": 15.116,
+   "end": 15.734
+  },
+  {
+   "word": "n'attends",
+   "start": 15.857,
+   "end": 16.095
+  },
+  {
+   "word": "pas",
+   "start": 16.113,
+   "end": 16.167
+  },
+  {
+   "word": "la",
+   "start": 16.215,
+   "end": 16.311
+  },
+  {
+   "word": "dernière",
+   "start": 16.335,
+   "end": 16.527
+  },
+  {
+   "word": "minute",
+   "start": 16.578,
+   "end": 17.248
+  },
+  {
+   "word": "touche",
+   "start": 17.266,
+   "end": 17.464
+  },
+  {
+   "word": "le",
+   "start": 17.488,
+   "end": 17.536
+  },
+  {
+   "word": "panier",
+   "start": 17.59,
+   "end": 17.824
+  },
+  {
+   "word": "orange",
+   "start": 17.876,
+   "end": 18.185
+  },
+  {
+   "word": "pour",
+   "start": 18.214,
+   "end": 18.329
+  },
+  {
+   "word": "voir",
+   "start": 18.372,
+   "end": 18.545
+  },
+  {
+   "word": "le",
+   "start": 18.569,
+   "end": 18.617
+  },
+  {
+   "word": "prix",
+   "start": 18.675,
+   "end": 18.905
+  },
+  {
+   "word": "du",
+   "start": 18.93,
+   "end": 18.978
+  },
+  {
+   "word": "moment",
+   "start": 19.019,
+   "end": 19.266
+  }
+ ],
+ "durationSec": 19.487,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.11,
+  "cuts": 3
+ }
+}

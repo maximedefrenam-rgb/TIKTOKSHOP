@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.35,
+   "end": 0.64
+  },
+  {
+   "word": "ta",
+   "start": 0.667,
+   "end": 0.72
+  },
+  {
+   "word": "meuf",
+   "start": 0.773,
+   "end": 0.96
+  },
+  {
+   "word": "a",
+   "start": 1,
+   "end": 1.04
+  },
+  {
+   "word": "déjà",
+   "start": 1.088,
+   "end": 1.28
+  },
+  {
+   "word": "tout",
+   "start": 1.344,
+   "end": 1.84
+  },
+  {
+   "word": "sauf",
+   "start": 1.893,
+   "end": 2.08
+  },
+  {
+   "word": "un",
+   "start": 2.133,
+   "end": 2.24
+  },
+  {
+   "word": "cadeau",
+   "start": 2.272,
+   "end": 2.48
+  },
+  {
+   "word": "qui",
+   "start": 2.52,
+   "end": 2.64
+  },
+  {
+   "word": "lui",
+   "start": 2.68,
+   "end": 2.8
+  },
+  {
+   "word": "sert",
+   "start": 2.848,
+   "end": 3.04
+  },
+  {
+   "word": "vraiment",
+   "start": 3.076,
+   "end": 3.84
+  },
+  {
+   "word": "la",
+   "start": 3.991,
+   "end": 4
+  },
+  {
+   "word": "biotine",
+   "start": 4.053,
+   "end": 4.56
+  },
+  {
+   "word": "Aldous",
+   "start": 4.64,
+   "end": 5.12
+  },
+  {
+   "word": "en",
+   "start": 5.147,
+   "end": 5.2
+  },
+  {
+   "word": "gummies",
+   "start": 5.28,
+   "end": 5.84
+  },
+  {
+   "word": "goût",
+   "start": 5.947,
+   "end": 6.24
+  },
+  {
+   "word": "cerise",
+   "start": 6.3,
+   "end": 7.24
+  },
+  {
+   "word": "vegan",
+   "start": 7.313,
+   "end": 8.24
+  },
+  {
+   "word": "la",
+   "start": 8.378,
+   "end": 8.405
+  },
+  {
+   "word": "biotine",
+   "start": 8.485,
+   "end": 8.965
+  },
+  {
+   "word": "et",
+   "start": 8.992,
+   "end": 9.045
+  },
+  {
+   "word": "le",
+   "start": 9.072,
+   "end": 9.125
+  },
+  {
+   "word": "zinc",
+   "start": 9.205,
+   "end": 9.525
+  },
+  {
+   "word": "contribuent",
+   "start": 9.565,
+   "end": 10.005
+  },
+  {
+   "word": "au",
+   "start": 10.032,
+   "end": 10.085
+  },
+  {
+   "word": "maintien",
+   "start": 10.125,
+   "end": 10.485
+  },
+  {
+   "word": "de",
+   "start": 10.512,
+   "end": 10.565
+  },
+  {
+   "word": "cheveux",
+   "start": 10.605,
+   "end": 10.885
+  },
+  {
+   "word": "normaux",
+   "start": 10.949,
+   "end": 11.845
+  },
+  {
+   "word": "cent",
+   "start": 12.053,
+   "end": 12.085
+  },
+  {
+   "word": "vingt",
+   "start": 12.165,
+   "end": 12.325
+  },
+  {
+   "word": "gummies",
+   "start": 12.365,
+   "end": 13.125
+  },
+  {
+   "word": "ça",
+   "start": 13.152,
+   "end": 13.205
+  },
+  {
+   "word": "fait",
+   "start": 13.253,
+   "end": 13.445
+  },
+  {
+   "word": "quatre",
+   "start": 13.479,
+   "end": 13.685
+  },
+  {
+   "word": "mois",
+   "start": 13.733,
+   "end": 14.485
+  },
+  {
+   "word": "et",
+   "start": 14.551,
+   "end": 14.569
+  },
+  {
+   "word": "plus",
+   "start": 14.633,
+   "end": 14.889
+  },
+  {
+   "word": "de",
+   "start": 14.969,
+   "end": 15.129
+  },
+  {
+   "word": "vingt",
+   "start": 15.149,
+   "end": 15.209
+  },
+  {
+   "word": "mille",
+   "start": 15.289,
+   "end": 15.449
+  },
+  {
+   "word": "vendus",
+   "start": 15.513,
+   "end": 15.849
+  },
+  {
+   "word": "sur",
+   "start": 15.889,
+   "end": 16.009
+  },
+  {
+   "word": "TikTok",
+   "start": 16.069,
+   "end": 16.409
+  },
+  {
+   "word": "Shop",
+   "start": 16.457,
+   "end": 17.209
+  },
+  {
+   "word": "touche",
+   "start": 17.354,
+   "end": 17.529
+  },
+  {
+   "word": "le",
+   "start": 17.556,
+   "end": 17.609
+  },
+  {
+   "word": "panier",
+   "start": 17.649,
+   "end": 17.929
+  },
+  {
+   "word": "orange",
+   "start": 17.975,
+   "end": 18.569
+  },
+  {
+   "word": "et",
+   "start": 18.622,
+   "end": 18.729
+  },
+  {
+   "word": "garde",
+   "start": 18.789,
+   "end": 19.049
+  },
+  {
+   "word": "cette",
+   "start": 19.076,
+   "end": 19.209
+  },
+  {
+   "word": "vidéo",
+   "start": 19.262,
+   "end": 19.529
+  },
+  {
+   "word": "pour",
+   "start": 19.561,
+   "end": 19.689
+  },
+  {
+   "word": "tes",
+   "start": 19.729,
+   "end": 19.849
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.897,
+   "end": 20.091
+  }
+ ],
+ "durationSec": 20.428,
+ "model": "eleven_v3"
+}

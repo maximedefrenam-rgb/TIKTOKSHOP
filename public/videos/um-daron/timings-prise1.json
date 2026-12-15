@@ -1,0 +1,341 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.129,
+   "end": 0.143
+  },
+  {
+   "word": "daron",
+   "start": 0.179,
+   "end": 0.429
+  },
+  {
+   "word": "est",
+   "start": 0.464,
+   "end": 0.571
+  },
+  {
+   "word": "toujours",
+   "start": 0.604,
+   "end": 0.857
+  },
+  {
+   "word": "crevé",
+   "start": 0.893,
+   "end": 1.143
+  },
+  {
+   "word": "après",
+   "start": 1.179,
+   "end": 1.357
+  },
+  {
+   "word": "le",
+   "start": 1.381,
+   "end": 1.429
+  },
+  {
+   "word": "taf",
+   "start": 1.464,
+   "end": 1.714
+  },
+  {
+   "word": "Le",
+   "start": 1.865,
+   "end": 1.913
+  },
+  {
+   "word": "cadeau",
+   "start": 1.97,
+   "end": 2.234
+  },
+  {
+   "word": "à",
+   "start": 2.252,
+   "end": 2.27
+  },
+  {
+   "word": "moins",
+   "start": 2.294,
+   "end": 2.413
+  },
+  {
+   "word": "de",
+   "start": 2.437,
+   "end": 2.484
+  },
+  {
+   "word": "quinze",
+   "start": 2.508,
+   "end": 2.698
+  },
+  {
+   "word": "balles",
+   "start": 2.734,
+   "end": 3.198
+  },
+  {
+   "word": "c'est",
+   "start": 3.234,
+   "end": 3.413
+  },
+  {
+   "word": "ça",
+   "start": 3.484,
+   "end": 3.984
+  },
+  {
+   "word": "le",
+   "start": 4.116,
+   "end": 4.132
+  },
+  {
+   "word": "magnésium",
+   "start": 4.19,
+   "end": 4.704
+  },
+  {
+   "word": "Biovigo",
+   "start": 4.793,
+   "end": 5.918
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 5.948,
+   "end": 6.418
+  },
+  {
+   "word": "gélules",
+   "start": 6.454,
+   "end": 6.704
+  },
+  {
+   "word": "vegan",
+   "start": 6.764,
+   "end": 7.49
+  },
+  {
+   "word": "le",
+   "start": 7.59,
+   "end": 7.638
+  },
+  {
+   "word": "magnésium",
+   "start": 7.681,
+   "end": 8.138
+  },
+  {
+   "word": "contribue",
+   "start": 8.182,
+   "end": 8.566
+  },
+  {
+   "word": "à",
+   "start": 8.638,
+   "end": 8.709
+  },
+  {
+   "word": "réduire",
+   "start": 8.733,
+   "end": 8.995
+  },
+  {
+   "word": "la",
+   "start": 9.019,
+   "end": 9.066
+  },
+  {
+   "word": "fatigue",
+   "start": 9.12,
+   "end": 9.781
+  },
+  {
+   "word": "et",
+   "start": 9.805,
+   "end": 9.852
+  },
+  {
+   "word": "au",
+   "start": 9.876,
+   "end": 9.923
+  },
+  {
+   "word": "fonctionnement",
+   "start": 9.956,
+   "end": 10.423
+  },
+  {
+   "word": "normal",
+   "start": 10.474,
+   "end": 10.781
+  },
+  {
+   "word": "du",
+   "start": 10.828,
+   "end": 10.923
+  },
+  {
+   "word": "système",
+   "start": 10.968,
+   "end": 11.281
+  },
+  {
+   "word": "musculaire",
+   "start": 11.334,
+   "end": 12.209
+  },
+  {
+   "word": "et",
+   "start": 12.376,
+   "end": 12.395
+  },
+  {
+   "word": "en",
+   "start": 12.405,
+   "end": 12.423
+  },
+  {
+   "word": "ce",
+   "start": 12.448,
+   "end": 12.495
+  },
+  {
+   "word": "moment",
+   "start": 12.525,
+   "end": 12.709
+  },
+  {
+   "word": "il",
+   "start": 12.805,
+   "end": 12.888
+  },
+  {
+   "word": "est",
+   "start": 12.924,
+   "end": 13.031
+  },
+  {
+   "word": "en",
+   "start": 13.055,
+   "end": 13.103
+  },
+  {
+   "word": "promo",
+   "start": 13.15,
+   "end": 13.531
+  },
+  {
+   "word": "regarde",
+   "start": 13.585,
+   "end": 14.031
+  },
+  {
+   "word": "quatre",
+   "start": 14.231,
+   "end": 14.251
+  },
+  {
+   "word": "virgule",
+   "start": 14.305,
+   "end": 14.537
+  },
+  {
+   "word": "six",
+   "start": 14.59,
+   "end": 14.751
+  },
+  {
+   "word": "étoiles",
+   "start": 14.823,
+   "end": 15.465
+  },
+  {
+   "word": "plus",
+   "start": 15.508,
+   "end": 15.68
+  },
+  {
+   "word": "de",
+   "start": 15.727,
+   "end": 15.823
+  },
+  {
+   "word": "quatre",
+   "start": 15.853,
+   "end": 16.037
+  },
+  {
+   "word": "mille",
+   "start": 16.108,
+   "end": 16.251
+  },
+  {
+   "word": "vendus",
+   "start": 16.294,
+   "end": 16.68
+  },
+  {
+   "word": "touche",
+   "start": 16.809,
+   "end": 16.966
+  },
+  {
+   "word": "le",
+   "start": 16.99,
+   "end": 17.037
+  },
+  {
+   "word": "panier",
+   "start": 17.073,
+   "end": 17.323
+  },
+  {
+   "word": "orange",
+   "start": 17.374,
+   "end": 18.037
+  },
+  {
+   "word": "et",
+   "start": 18.061,
+   "end": 18.108
+  },
+  {
+   "word": "garde",
+   "start": 18.162,
+   "end": 18.394
+  },
+  {
+   "word": "cette",
+   "start": 18.418,
+   "end": 18.537
+  },
+  {
+   "word": "vidéo",
+   "start": 18.584,
+   "end": 18.823
+  },
+  {
+   "word": "pour",
+   "start": 18.851,
+   "end": 18.966
+  },
+  {
+   "word": "tes",
+   "start": 19.001,
+   "end": 19.108
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.151,
+   "end": 19.394
+  }
+ ],
+ "durationSec": 19.487,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.12,
+  "cuts": 4
+ }
+}
