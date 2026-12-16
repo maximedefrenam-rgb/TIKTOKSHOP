@@ -31,7 +31,10 @@ export const HookScene: React.FC<P<'hook'>> = ({scene, cfg, offset}) => {
 /* ---------------------------------------------------------------- PRIX CHOC */
 export const PriceScene: React.FC<P<'price'>> = ({scene, cfg, offset}) => {
   const f = useAbs(offset);
-  const pA = s2f(scene.priceAt), dA = s2f(scene.dividerAt), rA = s2f(scene.resultAt);
+  const pA = s2f(scene.priceAt), dA = s2f(scene.dividerAt);
+  // le compteur (12 images) doit avoir fini bien avant la sortie du plan : sinon un prix faux (ex. « 0,77 € » au lieu de
+  // « 0,22 € ») reste à l'écran pendant la transition (xc-wtf, 16/12). Résultat posé au plus tard 24 images avant la fin.
+  const rA = Math.max(dA + 4, Math.min(s2f(scene.resultAt), scene.to !== undefined ? s2f(scene.to) - 24 : Infinity));
   const count = easeOut(f, pA, pA + 14, 0, scene.price);
   const perDose = scene.price / scene.doses;
   const resCount = easeOut(f, rA, rA + 12, scene.price, perDose);
