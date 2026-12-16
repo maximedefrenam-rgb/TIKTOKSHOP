@@ -286,6 +286,9 @@ mêmes configs, même voix Simon. Rendu : `node scripts/render.mjs <id> --turbo`
 - **Premier plan** (`TurboFront`) : éclair + lignes de vitesse sur chaque coupe forte, étincelles qui traversent.
 - **Pluie de produits** sur l'accroche (copies exactes de l'emballage, deux couloirs sur les bords, jamais devant un titre).
 - Repère audit : bt-ouatte studio = 9,3 % de pixels en mouvement / turbo = 20,7 % (×2,2), 0 % quasi figé.
+- **Compteurs de prix (16/12)** : le résultat du calcul (`price`) et le nouveau prix (`deal`) finissent de compter au moins
+  0,8 / 1 s avant la sortie du plan (sinon un prix faux reste à l'écran pendant la transition : « 0,77 € » au lieu de « 0,22 € »).
+  Pas de `early()` sur un CTA qui suit un plan `price` / `deal` court. Contrôle : image juste avant le mot suivant.
 
 ## Sons et musique
 - Effets : `public/sfx/` (whoosh, impact, pop, tick, ding, riser) générés par `scripts/gen_sfx.py`, réutilisés partout.
