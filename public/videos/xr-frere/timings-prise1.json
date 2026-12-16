@@ -1,0 +1,311 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.096,
+   "end": 0.144
+  },
+  {
+   "word": "cadeau",
+   "start": 0.216,
+   "end": 0.577
+  },
+  {
+   "word": "de",
+   "start": 0.601,
+   "end": 0.649
+  },
+  {
+   "word": "Noël",
+   "start": 0.696,
+   "end": 0.937
+  },
+  {
+   "word": "de",
+   "start": 0.961,
+   "end": 1.009
+  },
+  {
+   "word": "ton",
+   "start": 1.063,
+   "end": 1.225
+  },
+  {
+   "word": "frère",
+   "start": 1.273,
+   "end": 1.441
+  },
+  {
+   "word": "en",
+   "start": 1.489,
+   "end": 1.586
+  },
+  {
+   "word": "prise",
+   "start": 1.622,
+   "end": 1.802
+  },
+  {
+   "word": "de",
+   "start": 1.826,
+   "end": 1.874
+  },
+  {
+   "word": "masse",
+   "start": 1.922,
+   "end": 2.523
+  },
+  {
+   "word": "à",
+   "start": 2.595,
+   "end": 2.667
+  },
+  {
+   "word": "moins",
+   "start": 2.703,
+   "end": 2.883
+  },
+  {
+   "word": "de",
+   "start": 2.931,
+   "end": 3.027
+  },
+  {
+   "word": "trente",
+   "start": 3.063,
+   "end": 3.315
+  },
+  {
+   "word": "et",
+   "start": 3.34,
+   "end": 3.387
+  },
+  {
+   "word": "un",
+   "start": 3.412,
+   "end": 3.459
+  },
+  {
+   "word": "balles",
+   "start": 3.495,
+   "end": 4.108
+  },
+  {
+   "word": "je",
+   "start": 4.132,
+   "end": 4.18
+  },
+  {
+   "word": "l'ai",
+   "start": 4.216,
+   "end": 4.324
+  },
+  {
+   "word": "trouvé",
+   "start": 4.386,
+   "end": 4.973
+  },
+  {
+   "word": "deux",
+   "start": 5.25,
+   "end": 5.262
+  },
+  {
+   "word": "kilos",
+   "start": 5.334,
+   "end": 5.695
+  },
+  {
+   "word": "de",
+   "start": 5.719,
+   "end": 5.767
+  },
+  {
+   "word": "crème",
+   "start": 5.863,
+   "end": 6.127
+  },
+  {
+   "word": "de",
+   "start": 6.175,
+   "end": 6.271
+  },
+  {
+   "word": "riz",
+   "start": 6.307,
+   "end": 6.415
+  },
+  {
+   "word": "Nutrimea",
+   "start": 6.451,
+   "end": 6.992
+  },
+  {
+   "word": "saveur",
+   "start": 7.05,
+   "end": 7.352
+  },
+  {
+   "word": "biscuit",
+   "start": 7.424,
+   "end": 7.929
+  },
+  {
+   "word": "la",
+   "start": 8.263,
+   "end": 8.29
+  },
+  {
+   "word": "recette",
+   "start": 8.301,
+   "end": 8.548
+  },
+  {
+   "word": "cinquante",
+   "start": 8.674,
+   "end": 9.196
+  },
+  {
+   "word": "grammes",
+   "start": 9.232,
+   "end": 10.061
+  },
+  {
+   "word": "trente",
+   "start": 10.079,
+   "end": 10.277
+  },
+  {
+   "word": "grammes",
+   "start": 10.302,
+   "end": 10.566
+  },
+  {
+   "word": "de",
+   "start": 10.59,
+   "end": 10.638
+  },
+  {
+   "word": "whey",
+   "start": 10.674,
+   "end": 11.358
+  },
+  {
+   "word": "deux",
+   "start": 11.373,
+   "end": 11.43
+  },
+  {
+   "word": "cents",
+   "start": 11.466,
+   "end": 11.647
+  },
+  {
+   "word": "millilitres",
+   "start": 11.675,
+   "end": 12.151
+  },
+  {
+   "word": "de",
+   "start": 12.199,
+   "end": 12.295
+  },
+  {
+   "word": "lait",
+   "start": 12.32,
+   "end": 12.944
+  },
+  {
+   "word": "soixante-six",
+   "start": 13.068,
+   "end": 13.741
+  },
+  {
+   "word": "doses",
+   "start": 13.802,
+   "end": 14.534
+  },
+  {
+   "word": "quarante-sept",
+   "start": 14.577,
+   "end": 15.111
+  },
+  {
+   "word": "centimes",
+   "start": 15.168,
+   "end": 15.471
+  },
+  {
+   "word": "la",
+   "start": 15.495,
+   "end": 15.543
+  },
+  {
+   "word": "dose",
+   "start": 15.615,
+   "end": 16.336
+  },
+  {
+   "word": "touche",
+   "start": 16.434,
+   "end": 16.592
+  },
+  {
+   "word": "le",
+   "start": 16.616,
+   "end": 16.664
+  },
+  {
+   "word": "panier",
+   "start": 16.718,
+   "end": 16.952
+  },
+  {
+   "word": "orange",
+   "start": 17.004,
+   "end": 17.673
+  },
+  {
+   "word": "et",
+   "start": 17.697,
+   "end": 17.745
+  },
+  {
+   "word": "garde",
+   "start": 17.817,
+   "end": 18.105
+  },
+  {
+   "word": "cette",
+   "start": 18.117,
+   "end": 18.178
+  },
+  {
+   "word": "vidéo",
+   "start": 18.238,
+   "end": 18.538
+  },
+  {
+   "word": "pour",
+   "start": 18.581,
+   "end": 18.754
+  },
+  {
+   "word": "tes",
+   "start": 18.808,
+   "end": 18.97
+  },
+  {
+   "word": "cadeaux",
+   "start": 18.999,
+   "end": 19.187
+  }
+ ],
+ "durationSec": 19.435,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.11,
+  "cuts": 3
+ }
+}

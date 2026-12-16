@@ -1,0 +1,286 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.321,
+   "end": 0.701
+  },
+  {
+   "word": "ton",
+   "start": 0.721,
+   "end": 0.781
+  },
+  {
+   "word": "mec",
+   "start": 0.841,
+   "end": 1.021
+  },
+  {
+   "word": "mange",
+   "start": 1.088,
+   "end": 1.421
+  },
+  {
+   "word": "son",
+   "start": 1.461,
+   "end": 1.581
+  },
+  {
+   "word": "riz",
+   "start": 1.621,
+   "end": 1.741
+  },
+  {
+   "word": "blanc",
+   "start": 1.781,
+   "end": 1.981
+  },
+  {
+   "word": "froid",
+   "start": 2.021,
+   "end": 2.221
+  },
+  {
+   "word": "dans",
+   "start": 2.253,
+   "end": 2.381
+  },
+  {
+   "word": "un",
+   "start": 2.408,
+   "end": 2.461
+  },
+  {
+   "word": "Tupperware",
+   "start": 2.541,
+   "end": 3.181
+  },
+  {
+   "word": "à",
+   "start": 3.261,
+   "end": 3.341
+  },
+  {
+   "word": "six",
+   "start": 3.361,
+   "end": 3.421
+  },
+  {
+   "word": "heures",
+   "start": 3.455,
+   "end": 3.661
+  },
+  {
+   "word": "du",
+   "start": 3.688,
+   "end": 3.741
+  },
+  {
+   "word": "mat",
+   "start": 3.801,
+   "end": 4.061
+  },
+  {
+   "word": "offre-lui",
+   "start": 4.377,
+   "end": 4.57
+  },
+  {
+   "word": "la",
+   "start": 4.623,
+   "end": 4.73
+  },
+  {
+   "word": "crème",
+   "start": 4.783,
+   "end": 4.97
+  },
+  {
+   "word": "de",
+   "start": 5.023,
+   "end": 5.13
+  },
+  {
+   "word": "riz",
+   "start": 5.17,
+   "end": 5.29
+  },
+  {
+   "word": "Nutrimea",
+   "start": 5.33,
+   "end": 6.17
+  },
+  {
+   "word": "saveur",
+   "start": 6.218,
+   "end": 6.49
+  },
+  {
+   "word": "biscuit",
+   "start": 6.538,
+   "end": 7.038
+  },
+  {
+   "word": "vingt-trois",
+   "start": 7.216,
+   "end": 7.53
+  },
+  {
+   "word": "grammes",
+   "start": 7.55,
+   "end": 7.73
+  },
+  {
+   "word": "de",
+   "start": 7.757,
+   "end": 7.81
+  },
+  {
+   "word": "glucides",
+   "start": 7.874,
+   "end": 8.29
+  },
+  {
+   "word": "par",
+   "start": 8.33,
+   "end": 8.45
+  },
+  {
+   "word": "dose",
+   "start": 8.514,
+   "end": 8.85
+  },
+  {
+   "word": "zéro",
+   "start": 9.05,
+   "end": 9.41
+  },
+  {
+   "word": "gramme",
+   "start": 9.458,
+   "end": 9.73
+  },
+  {
+   "word": "de",
+   "start": 9.757,
+   "end": 9.81
+  },
+  {
+   "word": "sucres",
+   "start": 9.89,
+   "end": 10.85
+  },
+  {
+   "word": "deux",
+   "start": 10.994,
+   "end": 11.01
+  },
+  {
+   "word": "kilos",
+   "start": 11.09,
+   "end": 11.81
+  },
+  {
+   "word": "soixante-six",
+   "start": 11.837,
+   "end": 12.37
+  },
+  {
+   "word": "doses",
+   "start": 12.437,
+   "end": 13.41
+  },
+  {
+   "word": "et",
+   "start": 13.548,
+   "end": 13.575
+  },
+  {
+   "word": "en",
+   "start": 13.628,
+   "end": 13.735
+  },
+  {
+   "word": "promo",
+   "start": 13.788,
+   "end": 14.055
+  },
+  {
+   "word": "en",
+   "start": 14.082,
+   "end": 14.135
+  },
+  {
+   "word": "ce",
+   "start": 14.162,
+   "end": 14.215
+  },
+  {
+   "word": "moment",
+   "start": 14.261,
+   "end": 14.615
+  },
+  {
+   "word": "touche",
+   "start": 14.688,
+   "end": 14.908
+  },
+  {
+   "word": "le",
+   "start": 14.935,
+   "end": 14.988
+  },
+  {
+   "word": "panier",
+   "start": 15.048,
+   "end": 15.308
+  },
+  {
+   "word": "orange",
+   "start": 15.377,
+   "end": 16.068
+  },
+  {
+   "word": "et",
+   "start": 16.161,
+   "end": 16.348
+  },
+  {
+   "word": "garde",
+   "start": 16.388,
+   "end": 16.588
+  },
+  {
+   "word": "cette",
+   "start": 16.601,
+   "end": 16.668
+  },
+  {
+   "word": "vidéo",
+   "start": 16.735,
+   "end": 17.068
+  },
+  {
+   "word": "pour",
+   "start": 17.1,
+   "end": 17.228
+  },
+  {
+   "word": "tes",
+   "start": 17.268,
+   "end": 17.388
+  },
+  {
+   "word": "cadeaux",
+   "start": 17.436,
+   "end": 17.708
+  }
+ ],
+ "durationSec": 17.816,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 4
+ }
+}

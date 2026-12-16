@@ -1,0 +1,276 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.071,
+   "end": 0.08
+  },
+  {
+   "word": "claques",
+   "start": 0.14,
+   "end": 0.48
+  },
+  {
+   "word": "deux",
+   "start": 0.512,
+   "end": 0.64
+  },
+  {
+   "word": "balles",
+   "start": 0.66,
+   "end": 0.88
+  },
+  {
+   "word": "par",
+   "start": 0.9,
+   "end": 0.96
+  },
+  {
+   "word": "barre",
+   "start": 1.0,
+   "end": 1.2
+  },
+  {
+   "word": "de",
+   "start": 1.227,
+   "end": 1.28
+  },
+  {
+   "word": "céréales",
+   "start": 1.36,
+   "end": 2.08
+  },
+  {
+   "word": "et",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "ton",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "word": "compte",
+   "start": 2.354,
+   "end": 2.56
+  },
+  {
+   "word": "en",
+   "start": 2.587,
+   "end": 2.64
+  },
+  {
+   "word": "banque",
+   "start": 2.66,
+   "end": 2.88
+  },
+  {
+   "word": "fait",
+   "start": 2.896,
+   "end": 2.96
+  },
+  {
+   "word": "la",
+   "start": 2.987,
+   "end": 3.04
+  },
+  {
+   "word": "gueule",
+   "start": 3.12,
+   "end": 3.36
+  },
+  {
+   "word": "regarde",
+   "start": 3.666,
+   "end": 3.846
+  },
+  {
+   "word": "plutôt",
+   "start": 3.892,
+   "end": 4.166
+  },
+  {
+   "word": "ça",
+   "start": 4.219,
+   "end": 4.406
+  },
+  {
+   "word": "deux",
+   "start": 4.582,
+   "end": 5.286
+  },
+  {
+   "word": "kilos",
+   "start": 5.366,
+   "end": 5.766
+  },
+  {
+   "word": "de",
+   "start": 5.793,
+   "end": 5.846
+  },
+  {
+   "word": "crème",
+   "start": 5.926,
+   "end": 6.166
+  },
+  {
+   "word": "de",
+   "start": 6.219,
+   "end": 6.326
+  },
+  {
+   "word": "riz",
+   "start": 6.366,
+   "end": 6.486
+  },
+  {
+   "word": "Nutrimea",
+   "start": 6.546,
+   "end": 7.606
+  },
+  {
+   "word": "soixante-six",
+   "start": 7.797,
+   "end": 8.41
+  },
+  {
+   "word": "doses",
+   "start": 8.477,
+   "end": 9.13
+  },
+  {
+   "word": "quarante-sept",
+   "start": 9.178,
+   "end": 9.77
+  },
+  {
+   "word": "centimes",
+   "start": 9.818,
+   "end": 10.17
+  },
+  {
+   "word": "la",
+   "start": 10.223,
+   "end": 10.33
+  },
+  {
+   "word": "dose",
+   "start": 10.394,
+   "end": 10.97
+  },
+  {
+   "word": "et",
+   "start": 11.039,
+   "end": 11.05
+  },
+  {
+   "word": "en",
+   "start": 11.103,
+   "end": 11.21
+  },
+  {
+   "word": "promo",
+   "start": 11.277,
+   "end": 11.61
+  },
+  {
+   "word": "en",
+   "start": 11.637,
+   "end": 11.69
+  },
+  {
+   "word": "ce",
+   "start": 11.717,
+   "end": 11.77
+  },
+  {
+   "word": "moment",
+   "start": 11.816,
+   "end": 12.49
+  },
+  {
+   "word": "saveur",
+   "start": 12.709,
+   "end": 12.89
+  },
+  {
+   "word": "biscuit",
+   "start": 12.97,
+   "end": 13.69
+  },
+  {
+   "word": "vegan",
+   "start": 13.77,
+   "end": 14.33
+  },
+  {
+   "word": "sans",
+   "start": 14.362,
+   "end": 14.49
+  },
+  {
+   "word": "gluten",
+   "start": 14.559,
+   "end": 15.45
+  },
+  {
+   "word": "touche",
+   "start": 15.518,
+   "end": 15.69
+  },
+  {
+   "word": "le",
+   "start": 15.717,
+   "end": 15.77
+  },
+  {
+   "word": "panier",
+   "start": 15.83,
+   "end": 16.09
+  },
+  {
+   "word": "orange",
+   "start": 16.136,
+   "end": 16.41
+  },
+  {
+   "word": "pour",
+   "start": 16.442,
+   "end": 16.57
+  },
+  {
+   "word": "voir",
+   "start": 16.602,
+   "end": 16.73
+  },
+  {
+   "word": "le",
+   "start": 16.757,
+   "end": 16.81
+  },
+  {
+   "word": "prix",
+   "start": 16.842,
+   "end": 16.97
+  },
+  {
+   "word": "du",
+   "start": 17.023,
+   "end": 17.13
+  },
+  {
+   "word": "moment",
+   "start": 17.164,
+   "end": 17.37
+  }
+ ],
+ "durationSec": 17.554,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 1
+ }
+}

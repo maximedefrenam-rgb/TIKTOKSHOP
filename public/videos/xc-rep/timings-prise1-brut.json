@@ -1,0 +1,366 @@
+{
+ "words": [
+  {
+   "word": "Putain",
+   "start": 0.275,
+   "end": 0.4
+  },
+  {
+   "word": "frérot",
+   "start": 0.48,
+   "end": 0.92
+  },
+  {
+   "word": "à",
+   "start": 0.94,
+   "end": 0.96
+  },
+  {
+   "word": "la",
+   "start": 0.987,
+   "end": 1.04
+  },
+  {
+   "word": "dixième",
+   "start": 1.12,
+   "end": 1.6
+  },
+  {
+   "word": "rep",
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "word": "tu",
+   "start": 1.893,
+   "end": 2
+  },
+  {
+   "word": "craques",
+   "start": 2.06,
+   "end": 2.72
+  },
+  {
+   "word": "et",
+   "start": 2.747,
+   "end": 2.8
+  },
+  {
+   "word": "ton",
+   "start": 2.84,
+   "end": 2.96
+  },
+  {
+   "word": "partenaire",
+   "start": 2.992,
+   "end": 3.36
+  },
+  {
+   "word": "finit",
+   "start": 3.4,
+   "end": 3.6
+  },
+  {
+   "word": "la",
+   "start": 3.627,
+   "end": 3.68
+  },
+  {
+   "word": "série",
+   "start": 3.733,
+   "end": 4
+  },
+  {
+   "word": "à",
+   "start": 4.06,
+   "end": 4.12
+  },
+  {
+   "word": "ta",
+   "start": 4.16,
+   "end": 4.24
+  },
+  {
+   "word": "place",
+   "start": 4.293,
+   "end": 4.56
+  },
+  {
+   "word": "prends",
+   "start": 5.498,
+   "end": 5.64
+  },
+  {
+   "word": "ça",
+   "start": 5.68,
+   "end": 6.08
+  },
+  {
+   "word": "la",
+   "start": 6.133,
+   "end": 6.24
+  },
+  {
+   "word": "créatine",
+   "start": 6.3,
+   "end": 6.8
+  },
+  {
+   "word": "Nutrimea",
+   "start": 6.86,
+   "end": 7.76
+  },
+  {
+   "word": "Creapure",
+   "start": 7.82,
+   "end": 8.4
+  },
+  {
+   "word": "cent",
+   "start": 8.448,
+   "end": 8.64
+  },
+  {
+   "word": "pour",
+   "start": 8.688,
+   "end": 8.88
+  },
+  {
+   "word": "cent",
+   "start": 8.912,
+   "end": 9.04
+  },
+  {
+   "word": "pure",
+   "start": 9.104,
+   "end": 9.84
+  },
+  {
+   "word": "trois",
+   "start": 10.03,
+   "end": 10.08
+  },
+  {
+   "word": "grammes",
+   "start": 10.133,
+   "end": 10.401
+  },
+  {
+   "word": "de",
+   "start": 10.427,
+   "end": 10.48
+  },
+  {
+   "word": "créatine",
+   "start": 10.54,
+   "end": 10.96
+  },
+  {
+   "word": "par",
+   "start": 11,
+   "end": 11.12
+  },
+  {
+   "word": "jour",
+   "start": 11.184,
+   "end": 11.44
+  },
+  {
+   "word": "augmentent",
+   "start": 11.52,
+   "end": 12.16
+  },
+  {
+   "word": "la",
+   "start": 12.187,
+   "end": 12.24
+  },
+  {
+   "word": "performance",
+   "start": 12.28,
+   "end": 12.72
+  },
+  {
+   "word": "physique",
+   "start": 12.756,
+   "end": 13.04
+  },
+  {
+   "word": "lors",
+   "start": 13.072,
+   "end": 13.2
+  },
+  {
+   "word": "d'exercices",
+   "start": 13.24,
+   "end": 13.76
+  },
+  {
+   "word": "courts",
+   "start": 13.806,
+   "end": 14.4
+  },
+  {
+   "word": "intenses",
+   "start": 14.46,
+   "end": 14.96
+  },
+  {
+   "word": "et",
+   "start": 15.067,
+   "end": 15.28
+  },
+  {
+   "word": "répétés",
+   "start": 15.36,
+   "end": 16.48
+  },
+  {
+   "word": "cinq",
+   "start": 16.63,
+   "end": 16.72
+  },
+  {
+   "word": "cents",
+   "start": 16.733,
+   "end": 16.8
+  },
+  {
+   "word": "grammes",
+   "start": 16.853,
+   "end": 17.52
+  },
+  {
+   "word": "tu",
+   "start": 17.573,
+   "end": 17.68
+  },
+  {
+   "word": "divises",
+   "start": 17.74,
+   "end": 18.48
+  },
+  {
+   "word": "vingt-deux",
+   "start": 18.56,
+   "end": 18.96
+  },
+  {
+   "word": "centimes",
+   "start": 19.024,
+   "end": 19.36
+  },
+  {
+   "word": "la",
+   "start": 19.387,
+   "end": 19.44
+  },
+  {
+   "word": "dose",
+   "start": 19.504,
+   "end": 20.16
+  },
+  {
+   "word": "prix",
+   "start": 20.368,
+   "end": 20.4
+  },
+  {
+   "word": "barré",
+   "start": 20.448,
+   "end": 20.8
+  },
+  {
+   "word": "et",
+   "start": 20.907,
+   "end": 21.12
+  },
+  {
+   "word": "livraison",
+   "start": 21.18,
+   "end": 21.6
+  },
+  {
+   "word": "gratuite",
+   "start": 21.662,
+   "end": 22.8
+  },
+  {
+   "word": "n'attends",
+   "start": 22.907,
+   "end": 23.127
+  },
+  {
+   "word": "pas",
+   "start": 23.167,
+   "end": 23.287
+  },
+  {
+   "word": "la",
+   "start": 23.314,
+   "end": 23.367
+  },
+  {
+   "word": "dernière",
+   "start": 23.403,
+   "end": 23.687
+  },
+  {
+   "word": "minute",
+   "start": 23.733,
+   "end": 24.327
+  },
+  {
+   "word": "touche",
+   "start": 24.367,
+   "end": 24.647
+  },
+  {
+   "word": "le",
+   "start": 24.674,
+   "end": 24.727
+  },
+  {
+   "word": "panier",
+   "start": 24.767,
+   "end": 25.047
+  },
+  {
+   "word": "orange",
+   "start": 25.093,
+   "end": 25.367
+  },
+  {
+   "word": "pour",
+   "start": 25.399,
+   "end": 25.527
+  },
+  {
+   "word": "voir",
+   "start": 25.575,
+   "end": 25.767
+  },
+  {
+   "word": "le",
+   "start": 25.794,
+   "end": 25.847
+  },
+  {
+   "word": "prix",
+   "start": 25.895,
+   "end": 26.087
+  },
+  {
+   "word": "du",
+   "start": 26.14,
+   "end": 26.247
+  },
+  {
+   "word": "moment",
+   "start": 26.293,
+   "end": 26.567
+  }
+ ],
+ "durationSec": 26.828,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "Ton",
+   "start": 0.136,
+   "end": 0.16
+  },
+  {
+   "word": "winter",
+   "start": 0.217,
+   "end": 0.56
+  },
+  {
+   "word": "arc",
+   "start": 0.66,
+   "end": 1
+  },
+  {
+   "word": "il",
+   "start": 1.013,
+   "end": 1.04
+  },
+  {
+   "word": "commence",
+   "start": 1.102,
+   "end": 1.6
+  },
+  {
+   "word": "maintenant",
+   "start": 1.658,
+   "end": 2.48
+  },
+  {
+   "word": "pas",
+   "start": 2.52,
+   "end": 2.64
+  },
+  {
+   "word": "en",
+   "start": 2.693,
+   "end": 2.8
+  },
+  {
+   "word": "janvier",
+   "start": 2.87,
+   "end": 3.36
+  },
+  {
+   "word": "et",
+   "start": 4.072,
+   "end": 4.08
+  },
+  {
+   "word": "au",
+   "start": 4.107,
+   "end": 4.16
+  },
+  {
+   "word": "petit-déj",
+   "start": 4.2,
+   "end": 4.8
+  },
+  {
+   "word": "la",
+   "start": 4.933,
+   "end": 5.2
+  },
+  {
+   "word": "crème",
+   "start": 5.253,
+   "end": 5.44
+  },
+  {
+   "word": "de",
+   "start": 5.493,
+   "end": 5.6
+  },
+  {
+   "word": "riz",
+   "start": 5.64,
+   "end": 5.76
+  },
+  {
+   "word": "Nutrimea",
+   "start": 5.8,
+   "end": 6.4
+  },
+  {
+   "word": "saveur",
+   "start": 6.448,
+   "end": 6.72
+  },
+  {
+   "word": "biscuit",
+   "start": 6.768,
+   "end": 7.52
+  },
+  {
+   "word": "vingt-trois",
+   "start": 7.74,
+   "end": 8.004
+  },
+  {
+   "word": "grammes",
+   "start": 8.044,
+   "end": 8.324
+  },
+  {
+   "word": "de",
+   "start": 8.351,
+   "end": 8.404
+  },
+  {
+   "word": "glucides",
+   "start": 8.468,
+   "end": 8.884
+  },
+  {
+   "word": "par",
+   "start": 8.904,
+   "end": 8.964
+  },
+  {
+   "word": "dose",
+   "start": 9.044,
+   "end": 9.684
+  },
+  {
+   "word": "zéro",
+   "start": 9.764,
+   "end": 10.004
+  },
+  {
+   "word": "gramme",
+   "start": 10.052,
+   "end": 10.324
+  },
+  {
+   "word": "de",
+   "start": 10.351,
+   "end": 10.404
+  },
+  {
+   "word": "sucres",
+   "start": 10.484,
+   "end": 11.204
+  },
+  {
+   "word": "soixante-six",
+   "start": 11.351,
+   "end": 11.764
+  },
+  {
+   "word": "doses",
+   "start": 11.817,
+   "end": 12.324
+  },
+  {
+   "word": "tu",
+   "start": 12.377,
+   "end": 12.484
+  },
+  {
+   "word": "divises",
+   "start": 12.524,
+   "end": 12.964
+  },
+  {
+   "word": "quarante-sept",
+   "start": 13.044,
+   "end": 13.684
+  },
+  {
+   "word": "centimes",
+   "start": 13.732,
+   "end": 14.484
+  },
+  {
+   "word": "et",
+   "start": 14.747,
+   "end": 14.836
+  },
+  {
+   "word": "presque",
+   "start": 14.862,
+   "end": 15.209
+  },
+  {
+   "word": "neuf",
+   "start": 15.289,
+   "end": 15.609
+  },
+  {
+   "word": "mille",
+   "start": 15.689,
+   "end": 15.849
+  },
+  {
+   "word": "vendus",
+   "start": 15.929,
+   "end": 16.809
+  },
+  {
+   "word": "n'attends",
+   "start": 16.945,
+   "end": 17.209
+  },
+  {
+   "word": "pas",
+   "start": 17.229,
+   "end": 17.289
+  },
+  {
+   "word": "la",
+   "start": 17.342,
+   "end": 17.449
+  },
+  {
+   "word": "dernière",
+   "start": 17.485,
+   "end": 17.769
+  },
+  {
+   "word": "minute",
+   "start": 17.826,
+   "end": 18.569
+  },
+  {
+   "word": "touche",
+   "start": 18.609,
+   "end": 18.809
+  },
+  {
+   "word": "le",
+   "start": 18.836,
+   "end": 18.889
+  },
+  {
+   "word": "panier",
+   "start": 18.949,
+   "end": 19.209
+  },
+  {
+   "word": "orange",
+   "start": 19.266,
+   "end": 19.609
+  },
+  {
+   "word": "pour",
+   "start": 19.657,
+   "end": 19.849
+  },
+  {
+   "word": "voir",
+   "start": 19.913,
+   "end": 20.169
+  },
+  {
+   "word": "le",
+   "start": 20.196,
+   "end": 20.249
+  },
+  {
+   "word": "prix",
+   "start": 20.297,
+   "end": 20.489
+  },
+  {
+   "word": "du",
+   "start": 20.516,
+   "end": 20.569
+  },
+  {
+   "word": "moment",
+   "start": 20.615,
+   "end": 20.889
+  }
+ ],
+ "durationSec": 21.238,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,346 @@
+{
+ "words": [
+  {
+   "word": "Frérot",
+   "start": 0.147,
+   "end": 0.56
+  },
+  {
+   "word": "ton",
+   "start": 0.62,
+   "end": 0.8
+  },
+  {
+   "word": "porridge",
+   "start": 0.84,
+   "end": 1.2
+  },
+  {
+   "word": "du",
+   "start": 1.227,
+   "end": 1.28
+  },
+  {
+   "word": "matin",
+   "start": 1.34,
+   "end": 1.6
+  },
+  {
+   "word": "il",
+   "start": 1.653,
+   "end": 1.76
+  },
+  {
+   "word": "a",
+   "start": 1.8,
+   "end": 1.84
+  },
+  {
+   "word": "la",
+   "start": 1.867,
+   "end": 1.92
+  },
+  {
+   "word": "texture",
+   "start": 1.98,
+   "end": 2.4
+  },
+  {
+   "word": "du",
+   "start": 2.427,
+   "end": 2.48
+  },
+  {
+   "word": "ciment",
+   "start": 2.6,
+   "end": 3.36
+  },
+  {
+   "word": "et",
+   "start": 3.387,
+   "end": 3.44
+  },
+  {
+   "word": "tu",
+   "start": 3.467,
+   "end": 3.52
+  },
+  {
+   "word": "le",
+   "start": 3.573,
+   "end": 3.68
+  },
+  {
+   "word": "finis",
+   "start": 3.72,
+   "end": 3.92
+  },
+  {
+   "word": "en",
+   "start": 3.947,
+   "end": 4
+  },
+  {
+   "word": "te",
+   "start": 4.027,
+   "end": 4.08
+  },
+  {
+   "word": "bouchant",
+   "start": 4.12,
+   "end": 4.32
+  },
+  {
+   "word": "le",
+   "start": 4.347,
+   "end": 4.4
+  },
+  {
+   "word": "nez",
+   "start": 4.44,
+   "end": 4.56
+  },
+  {
+   "word": "prends",
+   "start": 5.335,
+   "end": 5.448
+  },
+  {
+   "word": "ça",
+   "start": 5.528,
+   "end": 5.768
+  },
+  {
+   "word": "la",
+   "start": 5.955,
+   "end": 6.328
+  },
+  {
+   "word": "crème",
+   "start": 6.381,
+   "end": 6.648
+  },
+  {
+   "word": "de",
+   "start": 6.675,
+   "end": 6.728
+  },
+  {
+   "word": "riz",
+   "start": 6.768,
+   "end": 6.888
+  },
+  {
+   "word": "Nutrimea",
+   "start": 6.948,
+   "end": 7.608
+  },
+  {
+   "word": "saveur",
+   "start": 7.656,
+   "end": 8.008
+  },
+  {
+   "word": "biscuit",
+   "start": 8.056,
+   "end": 8.808
+  },
+  {
+   "word": "vingt-trois",
+   "start": 8.948,
+   "end": 9.212
+  },
+  {
+   "word": "grammes",
+   "start": 9.252,
+   "end": 9.532
+  },
+  {
+   "word": "de",
+   "start": 9.559,
+   "end": 9.612
+  },
+  {
+   "word": "glucides",
+   "start": 9.676,
+   "end": 10.012
+  },
+  {
+   "word": "par",
+   "start": 10.052,
+   "end": 10.172
+  },
+  {
+   "word": "dose",
+   "start": 10.252,
+   "end": 10.892
+  },
+  {
+   "word": "zéro",
+   "start": 10.972,
+   "end": 11.212
+  },
+  {
+   "word": "gramme",
+   "start": 11.26,
+   "end": 11.532
+  },
+  {
+   "word": "de",
+   "start": 11.559,
+   "end": 11.612
+  },
+  {
+   "word": "sucres",
+   "start": 11.692,
+   "end": 12.412
+  },
+  {
+   "word": "soixante-six",
+   "start": 12.554,
+   "end": 13.052
+  },
+  {
+   "word": "doses",
+   "start": 13.105,
+   "end": 13.452
+  },
+  {
+   "word": "tu",
+   "start": 13.585,
+   "end": 13.852
+  },
+  {
+   "word": "divises",
+   "start": 13.892,
+   "end": 14.732
+  },
+  {
+   "word": "quarante-sept",
+   "start": 14.78,
+   "end": 15.492
+  },
+  {
+   "word": "centimes",
+   "start": 15.532,
+   "end": 16.412
+  },
+  {
+   "word": "quatre",
+   "start": 16.555,
+   "end": 16.572
+  },
+  {
+   "word": "virgule",
+   "start": 16.632,
+   "end": 16.892
+  },
+  {
+   "word": "cinq",
+   "start": 16.972,
+   "end": 17.132
+  },
+  {
+   "word": "étoiles",
+   "start": 17.212,
+   "end": 17.892
+  },
+  {
+   "word": "presque",
+   "start": 17.948,
+   "end": 18.412
+  },
+  {
+   "word": "neuf",
+   "start": 18.439,
+   "end": 18.572
+  },
+  {
+   "word": "mille",
+   "start": 18.652,
+   "end": 18.812
+  },
+  {
+   "word": "vendus",
+   "start": 18.876,
+   "end": 19.612
+  },
+  {
+   "word": "n'attends",
+   "start": 19.988,
+   "end": 20.252
+  },
+  {
+   "word": "pas",
+   "start": 20.292,
+   "end": 20.412
+  },
+  {
+   "word": "la",
+   "start": 20.439,
+   "end": 20.492
+  },
+  {
+   "word": "dernière",
+   "start": 20.528,
+   "end": 20.812
+  },
+  {
+   "word": "minute",
+   "start": 20.869,
+   "end": 21.532
+  },
+  {
+   "word": "touche",
+   "start": 21.572,
+   "end": 21.852
+  },
+  {
+   "word": "le",
+   "start": 21.879,
+   "end": 21.932
+  },
+  {
+   "word": "panier",
+   "start": 21.972,
+   "end": 22.252
+  },
+  {
+   "word": "orange",
+   "start": 22.321,
+   "end": 22.732
+  },
+  {
+   "word": "pour",
+   "start": 22.764,
+   "end": 22.892
+  },
+  {
+   "word": "voir",
+   "start": 22.924,
+   "end": 23.052
+  },
+  {
+   "word": "le",
+   "start": 23.079,
+   "end": 23.132
+  },
+  {
+   "word": "prix",
+   "start": 23.18,
+   "end": 23.372
+  },
+  {
+   "word": "du",
+   "start": 23.425,
+   "end": 23.532
+  },
+  {
+   "word": "moment",
+   "start": 23.566,
+   "end": 23.772
+  }
+ ],
+ "durationSec": 23.876,
+ "model": "eleven_v3"
+}
