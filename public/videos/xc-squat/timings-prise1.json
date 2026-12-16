@@ -1,0 +1,341 @@
+{
+ "words": [
+  {
+   "word": "Ta",
+   "start": 0.164,
+   "end": 0.185
+  },
+  {
+   "word": "dernière",
+   "start": 0.218,
+   "end": 0.492
+  },
+  {
+   "word": "série",
+   "start": 0.523,
+   "end": 0.677
+  },
+  {
+   "word": "de",
+   "start": 0.698,
+   "end": 0.738
+  },
+  {
+   "word": "squat",
+   "start": 0.8,
+   "end": 1.354
+  },
+  {
+   "word": "les",
+   "start": 1.385,
+   "end": 1.477
+  },
+  {
+   "word": "jambes",
+   "start": 1.508,
+   "end": 1.723
+  },
+  {
+   "word": "tremblent",
+   "start": 1.772,
+   "end": 2.277
+  },
+  {
+   "word": "et",
+   "start": 2.298,
+   "end": 2.338
+  },
+  {
+   "word": "tu",
+   "start": 2.4,
+   "end": 2.523
+  },
+  {
+   "word": "reposes",
+   "start": 2.564,
+   "end": 2.831
+  },
+  {
+   "word": "la",
+   "start": 2.852,
+   "end": 2.892
+  },
+  {
+   "word": "barre",
+   "start": 2.923,
+   "end": 3.077
+  },
+  {
+   "word": "à",
+   "start": 3.108,
+   "end": 3.138
+  },
+  {
+   "word": "mi-chemin",
+   "start": 3.159,
+   "end": 3.385
+  },
+  {
+   "word": "prends",
+   "start": 3.637,
+   "end": 3.715
+  },
+  {
+   "word": "ça",
+   "start": 3.777,
+   "end": 3.961
+  },
+  {
+   "word": "trois",
+   "start": 4.044,
+   "end": 4.454
+  },
+  {
+   "word": "grammes",
+   "start": 4.484,
+   "end": 4.7
+  },
+  {
+   "word": "de",
+   "start": 4.721,
+   "end": 4.761
+  },
+  {
+   "word": "Creapure",
+   "start": 4.823,
+   "end": 5.5
+  },
+  {
+   "word": "direct",
+   "start": 5.553,
+   "end": 5.869
+  },
+  {
+   "word": "dans",
+   "start": 5.894,
+   "end": 5.992
+  },
+  {
+   "word": "ton",
+   "start": 6.023,
+   "end": 6.115
+  },
+  {
+   "word": "shaker",
+   "start": 6.136,
+   "end": 6.915
+  },
+  {
+   "word": "trois",
+   "start": 7.066,
+   "end": 7.1
+  },
+  {
+   "word": "grammes",
+   "start": 7.131,
+   "end": 7.346
+  },
+  {
+   "word": "de",
+   "start": 7.367,
+   "end": 7.407
+  },
+  {
+   "word": "créatine",
+   "start": 7.469,
+   "end": 7.838
+  },
+  {
+   "word": "par",
+   "start": 7.884,
+   "end": 8.023
+  },
+  {
+   "word": "jour",
+   "start": 8.072,
+   "end": 8.269
+  },
+  {
+   "word": "augmentent",
+   "start": 8.338,
+   "end": 8.884
+  },
+  {
+   "word": "la",
+   "start": 8.925,
+   "end": 9.007
+  },
+  {
+   "word": "performance",
+   "start": 9.038,
+   "end": 9.377
+  },
+  {
+   "word": "physique",
+   "start": 9.411,
+   "end": 9.684
+  },
+  {
+   "word": "lors",
+   "start": 9.709,
+   "end": 9.807
+  },
+  {
+   "word": "d'exercices",
+   "start": 9.838,
+   "end": 10.238
+  },
+  {
+   "word": "courts",
+   "start": 10.274,
+   "end": 10.731
+  },
+  {
+   "word": "intenses",
+   "start": 10.777,
+   "end": 11.346
+  },
+  {
+   "word": "et",
+   "start": 11.367,
+   "end": 11.407
+  },
+  {
+   "word": "répétés",
+   "start": 11.469,
+   "end": 12.392
+  },
+  {
+   "word": "cinq",
+   "start": 12.569,
+   "end": 12.638
+  },
+  {
+   "word": "cents",
+   "start": 12.669,
+   "end": 12.823
+  },
+  {
+   "word": "grammes",
+   "start": 12.854,
+   "end": 13.5
+  },
+  {
+   "word": "cent",
+   "start": 13.524,
+   "end": 13.623
+  },
+  {
+   "word": "soixante-six",
+   "start": 13.684,
+   "end": 14.177
+  },
+  {
+   "word": "doses",
+   "start": 14.228,
+   "end": 14.792
+  },
+  {
+   "word": "prix",
+   "start": 15.001,
+   "end": 15.038
+  },
+  {
+   "word": "barré",
+   "start": 15.087,
+   "end": 15.592
+  },
+  {
+   "word": "livraison",
+   "start": 15.638,
+   "end": 15.961
+  },
+  {
+   "word": "gratuite",
+   "start": 16.009,
+   "end": 16.761
+  },
+  {
+   "word": "n'attends",
+   "start": 16.844,
+   "end": 17.074
+  },
+  {
+   "word": "pas",
+   "start": 17.09,
+   "end": 17.136
+  },
+  {
+   "word": "la",
+   "start": 17.177,
+   "end": 17.259
+  },
+  {
+   "word": "dernière",
+   "start": 17.28,
+   "end": 17.444
+  },
+  {
+   "word": "minute",
+   "start": 17.487,
+   "end": 18.059
+  },
+  {
+   "word": "touche",
+   "start": 18.09,
+   "end": 18.305
+  },
+  {
+   "word": "le",
+   "start": 18.326,
+   "end": 18.367
+  },
+  {
+   "word": "panier",
+   "start": 18.397,
+   "end": 18.613
+  },
+  {
+   "word": "orange",
+   "start": 18.657,
+   "end": 18.921
+  },
+  {
+   "word": "pour",
+   "start": 18.945,
+   "end": 19.044
+  },
+  {
+   "word": "voir",
+   "start": 19.081,
+   "end": 19.228
+  },
+  {
+   "word": "le",
+   "start": 19.249,
+   "end": 19.29
+  },
+  {
+   "word": "prix",
+   "start": 19.327,
+   "end": 19.474
+  },
+  {
+   "word": "du",
+   "start": 19.495,
+   "end": 19.536
+  },
+  {
+   "word": "moment",
+   "start": 19.571,
+   "end": 19.782
+  }
+ ],
+ "durationSec": 19.879,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.3,
+  "cuts": 1
+ }
+}
