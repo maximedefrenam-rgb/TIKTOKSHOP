@@ -196,7 +196,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B('[enthusiastic] vingt-trois grammes de glucides par dose, zéro gramme de sucres,', RGLU()),
     B('[amazed] deux kilos, soixante-six doses,', two('2 KG', '66 DOSES', 'soixante-six', 200, 170)),
     B('[excited] et en promo en ce moment,', deal(PRIX.riz)),
-    B(CTA_GARDE, early(C_GARDE())),
+    B(CTA_GARDE, C_GARDE()),
   ]},
   'xr-budget': {p: 'riz', jacket: 2, blocks: [
     B("[excited] Idée cadeau pour un mec de la salle, à moins de trente et un balles, et il va vraiment s'en servir,",
@@ -458,7 +458,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B('[mischievously] prends ça, le magnésium Biovigo, mille milligrammes, huit en un, vegan,', MG_CUT()),
     B(MG_CLAIM_SAY, MG_CLAIM),
     B('[excited] et en promo en ce moment,', deal(PRIX.mg)),
-    B(CTA_SAY, early(C_PRIX(WARN_COMP))),
+    B(CTA_SAY, C_PRIX(WARN_COMP)),
   ]},
   'xm-cafe': {p: 'mg', jacket: 1, blocks: [
     B("[shouting] Trois cafés avant dix heures, et t'as toujours la tête dans le cul ?!",

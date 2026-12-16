@@ -233,7 +233,11 @@ export const SAFE_WIDTH = SAFE_W;
 /* ------------------------------------------------ PROMO (prix barré → nouveau prix) */
 export const DealScene: React.FC<P<'deal'>> = ({scene, cfg, offset}) => {
   const f = useAbs(offset);
-  const B = s2f(scene.badgeAt), X = s2f(scene.strikeAt), Nw = s2f(scene.newAt);
+  // le compteur du nouveau prix doit avoir fini avant la sortie du plan (sinon un prix intermédiaire, ex. « 31,52 € »,
+  // reste à l'écran pendant la transition : xr-pov, xm-seance, 16/12) : posé au plus tard 30 images avant la fin.
+  const end = scene.to !== undefined ? s2f(scene.to) : Infinity;
+  const B = s2f(scene.badgeAt), Nw = Math.max(B + 6, Math.min(s2f(scene.newAt), end - 30)), X = Math.min(s2f(scene.strikeAt), Nw - 4);
+  const dur = Math.max(4, Math.min(16, end - Nw - 12));
   const pB = f >= B ? sp(f, B) : 0;
   const strike = f >= X ? sp(f, X, SNAP) : 0;
   const stamp = f >= X + 3 ? sp(f, X + 3) : 0;
@@ -257,9 +261,9 @@ export const DealScene: React.FC<P<'deal'>> = ({scene, cfg, offset}) => {
         border: `8px solid ${BRAND.colors.alert}`, color: BRAND.colors.alert, background: '#0B0B0Fcc', borderRadius: 16, padding: '0 20px',
         fontFamily: titleFont, fontSize: 76, lineHeight: 1.15}}>{scene.discount}</div>
       {/* studio : le prix descend en compteur depuis l'ancien prix, éclats + éclair quand il tombe */}
-      <BigText text={euro(studio && f >= Nw ? easeOut(f, Nw, Nw + 16, scene.oldPrice, scene.newPrice) : scene.newPrice)} size={250} color={cfg.accent} y={640} progress={pN} />
-      {studio && <Sparks f={f} at={Nw + 14} x={SAFE_CX} y={640} color={cfg.accent} />}
-      {studio && <Flash f={f} at={Nw + 14} color={cfg.accent} power={0.25} />}
+      <BigText text={euro(studio && f >= Nw ? easeOut(f, Nw, Nw + dur, scene.oldPrice, scene.newPrice) : scene.newPrice)} size={250} color={cfg.accent} y={640} progress={pN} />
+      {studio && <Sparks f={f} at={Nw + dur - 2} x={SAFE_CX} y={640} color={cfg.accent} />}
+      {studio && <Flash f={f} at={Nw + dur - 2} color={cfg.accent} power={0.25} />}
       <Keywords keywords={scene.keywords ?? []} sceneTo={scene.to} offset={offset} accent={cfg.accent} defaultY={840} />
     </AbsoluteFill>
   );
