@@ -421,7 +421,7 @@ export const SPECS: Record<string, {p: ProductKey; jacket: number; blocks: Block
     B('[excited] la boîte en métal de biotine Aldous, biotine, zinc, sélénium, douze vitamines et minéraux,', BIO_CUT('biotine', 'zinc', 'douze')),
     B(BIO_ONGLES_SAY, BIO_ONGLES),
     B('[amazed] cent vingt gummies, tu divises, et voilà,', price(PRIX.bio, 'divises', 'voilà')),
-    B(CTA_VITE, early(C_VITE(WARN_COMP))),
+    B(CTA_VITE, C_VITE(WARN_COMP)),
   ]},
   'xb-pote': {p: 'bio', jacket: 0, blocks: [
     B("[excited] Idée cadeau de Noël à moins de vingt-deux balles, pour ta pote qui prend soin d'elle,",
