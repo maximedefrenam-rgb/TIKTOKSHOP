@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.335,
+   "end": 0.674
+  },
+  {
+   "word": "ton",
+   "start": 0.727,
+   "end": 0.888
+  },
+  {
+   "word": "coloc",
+   "start": 0.935,
+   "end": 1.174
+  },
+  {
+   "word": "s'écroule",
+   "start": 1.245,
+   "end": 1.602
+  },
+  {
+   "word": "sur",
+   "start": 1.638,
+   "end": 1.745
+  },
+  {
+   "word": "le",
+   "start": 1.793,
+   "end": 1.888
+  },
+  {
+   "word": "canapé",
+   "start": 1.924,
+   "end": 2.317
+  },
+  {
+   "word": "dès",
+   "start": 2.352,
+   "end": 2.46
+  },
+  {
+   "word": "qu'il",
+   "start": 2.484,
+   "end": 2.674
+  },
+  {
+   "word": "rentre",
+   "start": 2.702,
+   "end": 2.888
+  },
+  {
+   "word": "du",
+   "start": 2.912,
+   "end": 2.96
+  },
+  {
+   "word": "taf",
+   "start": 3.031,
+   "end": 3.817
+  },
+  {
+   "word": "offre-lui",
+   "start": 3.852,
+   "end": 4.245
+  },
+  {
+   "word": "ça",
+   "start": 4.293,
+   "end": 4.46
+  },
+  {
+   "word": "le",
+   "start": 4.622,
+   "end": 4.633
+  },
+  {
+   "word": "magnésium",
+   "start": 4.69,
+   "end": 5.276
+  },
+  {
+   "word": "Biovigo",
+   "start": 5.365,
+   "end": 6.347
+  },
+  {
+   "word": "mille",
+   "start": 6.419,
+   "end": 6.562
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.59,
+   "end": 7.419
+  },
+  {
+   "word": "huit",
+   "start": 7.455,
+   "end": 7.562
+  },
+  {
+   "word": "en",
+   "start": 7.657,
+   "end": 7.847
+  },
+  {
+   "word": "un",
+   "start": 7.872,
+   "end": 7.99
+  },
+  {
+   "word": "vegan",
+   "start": 8.122,
+   "end": 9.49
+  },
+  {
+   "word": "le",
+   "start": 9.55,
+   "end": 9.562
+  },
+  {
+   "word": "magnésium",
+   "start": 9.605,
+   "end": 10.062
+  },
+  {
+   "word": "contribue",
+   "start": 10.106,
+   "end": 10.562
+  },
+  {
+   "word": "à",
+   "start": 10.597,
+   "end": 10.633
+  },
+  {
+   "word": "réduire",
+   "start": 10.657,
+   "end": 10.919
+  },
+  {
+   "word": "la",
+   "start": 10.943,
+   "end": 10.99
+  },
+  {
+   "word": "fatigue",
+   "start": 11.035,
+   "end": 11.419
+  },
+  {
+   "word": "et",
+   "start": 11.514,
+   "end": 11.58
+  },
+  {
+   "word": "au",
+   "start": 11.604,
+   "end": 11.651
+  },
+  {
+   "word": "fonctionnement",
+   "start": 11.69,
+   "end": 12.222
+  },
+  {
+   "word": "normal",
+   "start": 12.273,
+   "end": 12.58
+  },
+  {
+   "word": "du",
+   "start": 12.627,
+   "end": 12.722
+  },
+  {
+   "word": "système",
+   "start": 12.758,
+   "end": 13.008
+  },
+  {
+   "word": "musculaire",
+   "start": 13.062,
+   "end": 14.008
+  },
+  {
+   "word": "et",
+   "start": 14.139,
+   "end": 14.151
+  },
+  {
+   "word": "treize",
+   "start": 14.222,
+   "end": 14.508
+  },
+  {
+   "word": "centimes",
+   "start": 14.58,
+   "end": 14.937
+  },
+  {
+   "word": "la",
+   "start": 14.961,
+   "end": 15.008
+  },
+  {
+   "word": "gélule",
+   "start": 15.08,
+   "end": 15.937
+  },
+  {
+   "word": "n'attends",
+   "start": 16.058,
+   "end": 16.294
+  },
+  {
+   "word": "pas",
+   "start": 16.312,
+   "end": 16.365
+  },
+  {
+   "word": "la",
+   "start": 16.413,
+   "end": 16.508
+  },
+  {
+   "word": "dernière",
+   "start": 16.54,
+   "end": 16.794
+  },
+  {
+   "word": "minute",
+   "start": 16.845,
+   "end": 17.508
+  },
+  {
+   "word": "touche",
+   "start": 17.526,
+   "end": 17.722
+  },
+  {
+   "word": "le",
+   "start": 17.747,
+   "end": 17.794
+  },
+  {
+   "word": "panier",
+   "start": 17.847,
+   "end": 18.08
+  },
+  {
+   "word": "orange",
+   "start": 18.121,
+   "end": 18.365
+  },
+  {
+   "word": "pour",
+   "start": 18.408,
+   "end": 18.58
+  },
+  {
+   "word": "voir",
+   "start": 18.608,
+   "end": 18.722
+  },
+  {
+   "word": "le",
+   "start": 18.77,
+   "end": 18.865
+  },
+  {
+   "word": "prix",
+   "start": 18.894,
+   "end": 19.008
+  },
+  {
+   "word": "du",
+   "start": 19.055,
+   "end": 19.151
+  },
+  {
+   "word": "moment",
+   "start": 19.181,
+   "end": 19.365
+  }
+ ],
+ "durationSec": 19.487,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.12,
+  "cuts": 3
+ }
+}

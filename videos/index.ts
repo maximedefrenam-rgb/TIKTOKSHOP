@@ -494,6 +494,47 @@ import {config as l19_ur_wtf} from './ur-wtf/config';
 import {config as l19_ur_pov} from './ur-pov/config';
 import {config as l19_ur_secret} from './ur-secret/config';
 
+import {config as l20_xr_ciment} from './xr-ciment/config';
+import {config as l20_xr_barres} from './xr-barres/config';
+import {config as l20_xr_frere} from './xr-frere/config';
+import {config as l20_xr_wtf} from './xr-wtf/config';
+import {config as l20_xr_pov} from './xr-pov/config';
+import {config as l20_xr_budget} from './xr-budget/config';
+import {config as l20_xr_secret} from './xr-secret/config';
+import {config as l20_xr_winter} from './xr-winter/config';
+import {config as l20_xc_rep} from './xc-rep/config';
+import {config as l20_xc_sprint} from './xc-sprint/config';
+import {config as l20_xc_squat} from './xc-squat/config';
+import {config as l20_xc_wtf} from './xc-wtf/config';
+import {config as l20_xc_pote} from './xc-pote/config';
+import {config as l20_xc_pov} from './xc-pov/config';
+import {config as l20_xc_premium} from './xc-premium/config';
+import {config as l20_xc_frere} from './xc-frere/config';
+import {config as l20_xo_buisson} from './xo-buisson/config';
+import {config as l20_xo_style} from './xo-style/config';
+import {config as l20_xo_contour} from './xo-contour/config';
+import {config as l20_xo_frere} from './xo-frere/config';
+import {config as l20_xo_pov} from './xo-pov/config';
+import {config as l20_xo_connecte} from './xo-connecte/config';
+import {config as l20_xo_daron} from './xo-daron/config';
+import {config as l20_xo_arrete} from './xo-arrete/config';
+import {config as l20_xb_shampoing} from './xb-shampoing/config';
+import {config as l20_xb_meuf} from './xb-meuf/config';
+import {config as l20_xb_wesh} from './xb-wesh/config';
+import {config as l20_xb_mere} from './xb-mere/config';
+import {config as l20_xb_pov} from './xb-pov/config';
+import {config as l20_xb_premium} from './xb-premium/config';
+import {config as l20_xb_pote} from './xb-pote/config';
+import {config as l20_xb_coiffeur} from './xb-coiffeur/config';
+import {config as l20_xm_reunion} from './xm-reunion/config';
+import {config as l20_xm_seance} from './xm-seance/config';
+import {config as l20_xm_cafe} from './xm-cafe/config';
+import {config as l20_xm_wtf} from './xm-wtf/config';
+import {config as l20_xm_mere} from './xm-mere/config';
+import {config as l20_xm_pov} from './xm-pov/config';
+import {config as l20_xm_plan} from './xm-plan/config';
+import {config as l20_xm_fontaine} from './xm-fontaine/config';
+
 export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAutobronzant, creatineBraquage, zapSnus, vitaveaPromo, novomaDonne, novomaSquat, zapCreve, lashileFleurs, lashileBaddies, medicubePointsNoirs, medicubePromo, karacareCasquette, karacareFilles, nucleverFace, nucleverSommeil,
   v_creatine_coach, v_creatine_kebab, v_creatine_serie, v_zap_poubelle, v_zap_cardio, v_zap_poche, v_vitavea_fantome, v_vitavea_dubai, v_vitavea_uv, v_novoma_genoux, v_novoma_28000, v_novoma_3en1, v_lashile_casse, v_lashile_meuf, v_lashile_bonbons, v_medicube_ton_nez, v_medicube_coreenne, v_medicube_miroir, v_karacare_salaire, v_karacare_paille, v_karacare_elu, v_nuclever_oreiller, v_nuclever_stress, v_nuclever_55000,
   v_windboss_resine, v_windboss_centimes, v_topdon_voyant, v_topdon_coupons, v_granions_shaker, v_granions_athletes, v_granions_shampoing, v_granions_80cts, v_meelito_prix, v_meelito_rein,
@@ -519,4 +560,5 @@ export const VIDEOS: VideoConfig[] = [demo, creatineCitron, zapCerise, vitaveaAu
   l17_cj_rep, l17_cj_cher, l17_cj_ouatte, l17_cj_cadeau, l17_cj_gouts, l17_cj_moyenne, l17_cj_frere, l17_sj_resine, l17_sj_sac, l17_sj_ouatte, l17_sj_pote, l17_sj_frere, l17_sj_secret, l17_fm_mou, l17_fm_paquets, l17_fm_defi,
   l17_fm_pote, l17_fm_ouatte, l17_fm_mec, l17_rc_ciment, l17_rc_viennoiserie, l17_rc_ouatte, l17_rc_recette, l17_rc_frere, l17_rc_secret, l17_ls_fourches, l17_ls_shampoing, l17_ls_meuf, l17_ls_soeur, l17_ls_etude, l17_bz_fantome, l17_bz_cabine, l17_bz_soeur, l17_bz_ouatte, l17_bz_nouvelan, l17_rs_feu, l17_rs_caverne, l17_rs_frere, l17_rs_appli, l17_rs_mec,
   l18_bt_paille, l18_bt_meuf, l18_bt_luxe, l18_bt_pov, l18_bt_ouatte, l18_bt_bonplan, l18_mz_barre, l18_mz_cafe, l18_mz_ouatte, l18_mz_pote, l18_mz_daron, l18_mz_pov, l18_zq_7h, l18_zq_machine, l18_zq_collegue, l18_zq_secret, l18_zq_pov, l18_zq_dix, l18_ck_squat, l18_ck_sprint, l18_ck_pov, l18_ck_pro, l18_ck_bonplan, l18_ck_mec, l18_rk_papier, l18_rk_boulangerie, l18_rk_pov, l18_rk_kilos, l18_rk_secret, l18_rk_wesh, l18_lk_noeuds, l18_lk_serums, l18_lk_mere, l18_lk_pov, l18_lk_bonbons, l18_og_ouatte, l18_og_bras, l18_og_mere, l18_og_pov, l18_og_vendus,
-  l19_ub_pharma, l19_ub_soeur, l19_ub_wtf, l19_ub_pov, l19_ub_cadeau, l19_um_barre, l19_um_daron, l19_um_wtf, l19_um_pote, l19_um_cafe, l19_uo_wtf, l19_uo_mere, l19_uo_pov, l19_uo_bras, l19_uo_secret, l19_uc_rep, l19_uc_frere, l19_uc_wtf, l19_uc_pov, l19_uc_sprint, l19_ur_avoine, l19_ur_coloc, l19_ur_wtf, l19_ur_pov, l19_ur_secret];
+  l19_ub_pharma, l19_ub_soeur, l19_ub_wtf, l19_ub_pov, l19_ub_cadeau, l19_um_barre, l19_um_daron, l19_um_wtf, l19_um_pote, l19_um_cafe, l19_uo_wtf, l19_uo_mere, l19_uo_pov, l19_uo_bras, l19_uo_secret, l19_uc_rep, l19_uc_frere, l19_uc_wtf, l19_uc_pov, l19_uc_sprint, l19_ur_avoine, l19_ur_coloc, l19_ur_wtf, l19_ur_pov, l19_ur_secret,
+  l20_xr_ciment, l20_xr_barres, l20_xr_frere, l20_xr_wtf, l20_xr_pov, l20_xr_budget, l20_xr_secret, l20_xr_winter, l20_xc_rep, l20_xc_sprint, l20_xc_squat, l20_xc_wtf, l20_xc_pote, l20_xc_pov, l20_xc_premium, l20_xc_frere, l20_xo_buisson, l20_xo_style, l20_xo_contour, l20_xo_frere, l20_xo_pov, l20_xo_connecte, l20_xo_daron, l20_xo_arrete, l20_xb_shampoing, l20_xb_meuf, l20_xb_wesh, l20_xb_mere, l20_xb_pov, l20_xb_premium, l20_xb_pote, l20_xb_coiffeur, l20_xm_reunion, l20_xm_seance, l20_xm_cafe, l20_xm_wtf, l20_xm_mere, l20_xm_pov, l20_xm_plan, l20_xm_fontaine];

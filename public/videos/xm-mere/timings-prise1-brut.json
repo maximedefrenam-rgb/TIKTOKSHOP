@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Ta",
+   "start": 0.147,
+   "end": 0.16
+  },
+  {
+   "word": "mère",
+   "start": 0.2,
+   "end": 0.4
+  },
+  {
+   "word": "court",
+   "start": 0.453,
+   "end": 0.72
+  },
+  {
+   "word": "partout",
+   "start": 0.784,
+   "end": 1.12
+  },
+  {
+   "word": "et",
+   "start": 1.173,
+   "end": 1.28
+  },
+  {
+   "word": "elle",
+   "start": 1.296,
+   "end": 1.36
+  },
+  {
+   "word": "est",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "word": "crevée",
+   "start": 1.56,
+   "end": 1.92
+  },
+  {
+   "word": "tout",
+   "start": 1.952,
+   "end": 2.08
+  },
+  {
+   "word": "le",
+   "start": 2.107,
+   "end": 2.16
+  },
+  {
+   "word": "temps",
+   "start": 2.187,
+   "end": 2.32
+  },
+  {
+   "word": "Le",
+   "start": 3.067,
+   "end": 3.12
+  },
+  {
+   "word": "cadeau",
+   "start": 3.184,
+   "end": 3.52
+  },
+  {
+   "word": "à",
+   "start": 3.56,
+   "end": 3.6
+  },
+  {
+   "word": "moins",
+   "start": 3.627,
+   "end": 3.76
+  },
+  {
+   "word": "de",
+   "start": 3.787,
+   "end": 3.84
+  },
+  {
+   "word": "quinze",
+   "start": 3.867,
+   "end": 4
+  },
+  {
+   "word": "balles",
+   "start": 4.06,
+   "end": 4.4
+  },
+  {
+   "word": "c'est",
+   "start": 4.44,
+   "end": 4.64
+  },
+  {
+   "word": "ça",
+   "start": 4.693,
+   "end": 5.36
+  },
+  {
+   "word": "le",
+   "start": 5.511,
+   "end": 5.52
+  },
+  {
+   "word": "magnésium",
+   "start": 5.6,
+   "end": 6.4
+  },
+  {
+   "word": "Biovigo",
+   "start": 6.5,
+   "end": 7.68
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 7.714,
+   "end": 8.24
+  },
+  {
+   "word": "gélules",
+   "start": 8.28,
+   "end": 8.56
+  },
+  {
+   "word": "vegan",
+   "start": 8.64,
+   "end": 9.52
+  },
+  {
+   "word": "le",
+   "start": 9.662,
+   "end": 9.68
+  },
+  {
+   "word": "magnésium",
+   "start": 9.728,
+   "end": 10.32
+  },
+  {
+   "word": "contribue",
+   "start": 10.37,
+   "end": 10.8
+  },
+  {
+   "word": "à",
+   "start": 10.88,
+   "end": 10.96
+  },
+  {
+   "word": "réduire",
+   "start": 10.987,
+   "end": 11.28
+  },
+  {
+   "word": "la",
+   "start": 11.307,
+   "end": 11.36
+  },
+  {
+   "word": "fatigue",
+   "start": 11.42,
+   "end": 11.92
+  },
+  {
+   "word": "et",
+   "start": 12.027,
+   "end": 12.24
+  },
+  {
+   "word": "au",
+   "start": 12.293,
+   "end": 12.4
+  },
+  {
+   "word": "fonctionnement",
+   "start": 12.436,
+   "end": 12.88
+  },
+  {
+   "word": "normal",
+   "start": 12.949,
+   "end": 13.36
+  },
+  {
+   "word": "du",
+   "start": 13.413,
+   "end": 13.52
+  },
+  {
+   "word": "système",
+   "start": 13.57,
+   "end": 13.92
+  },
+  {
+   "word": "musculaire",
+   "start": 13.98,
+   "end": 15.12
+  },
+  {
+   "word": "et",
+   "start": 15.189,
+   "end": 15.2
+  },
+  {
+   "word": "retours",
+   "start": 15.28,
+   "end": 15.68
+  },
+  {
+   "word": "prolongés",
+   "start": 15.72,
+   "end": 16.16
+  },
+  {
+   "word": "jusqu'au",
+   "start": 16.187,
+   "end": 16.52
+  },
+  {
+   "word": "trente",
+   "start": 16.55,
+   "end": 16.72
+  },
+  {
+   "word": "et",
+   "start": 16.747,
+   "end": 16.8
+  },
+  {
+   "word": "un",
+   "start": 16.88,
+   "end": 17.04
+  },
+  {
+   "word": "janvier",
+   "start": 17.07,
+   "end": 17.759
+  },
+  {
+   "word": "touche",
+   "start": 17.789,
+   "end": 18.009
+  },
+  {
+   "word": "le",
+   "start": 18.036,
+   "end": 18.089
+  },
+  {
+   "word": "panier",
+   "start": 18.129,
+   "end": 18.409
+  },
+  {
+   "word": "orange",
+   "start": 18.478,
+   "end": 19.129
+  },
+  {
+   "word": "et",
+   "start": 19.156,
+   "end": 19.209
+  },
+  {
+   "word": "garde",
+   "start": 19.269,
+   "end": 19.529
+  },
+  {
+   "word": "cette",
+   "start": 19.556,
+   "end": 19.689
+  },
+  {
+   "word": "vidéo",
+   "start": 19.742,
+   "end": 20.009
+  },
+  {
+   "word": "pour",
+   "start": 20.041,
+   "end": 20.169
+  },
+  {
+   "word": "tes",
+   "start": 20.209,
+   "end": 20.329
+  },
+  {
+   "word": "cadeaux",
+   "start": 20.361,
+   "end": 20.569
+  }
+ ],
+ "durationSec": 20.767,
+ "model": "eleven_v3"
+}

@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "T'arrives",
+   "start": 0.073,
+   "end": 0.32
+  },
+  {
+   "word": "à",
+   "start": 0.36,
+   "end": 0.4
+  },
+  {
+   "word": "la",
+   "start": 0.427,
+   "end": 0.48
+  },
+  {
+   "word": "salle",
+   "start": 0.533,
+   "end": 0.8
+  },
+  {
+   "word": "déjà",
+   "start": 0.864,
+   "end": 1.12
+  },
+  {
+   "word": "vidé",
+   "start": 1.184,
+   "end": 1.52
+  },
+  {
+   "word": "et",
+   "start": 1.597,
+   "end": 1.668
+  },
+  {
+   "word": "tu",
+   "start": 1.695,
+   "end": 1.748
+  },
+  {
+   "word": "fais",
+   "start": 1.78,
+   "end": 1.908
+  },
+  {
+   "word": "semblant",
+   "start": 1.948,
+   "end": 2.228
+  },
+  {
+   "word": "sur",
+   "start": 2.268,
+   "end": 2.388
+  },
+  {
+   "word": "ton",
+   "start": 2.428,
+   "end": 2.548
+  },
+  {
+   "word": "téléphone",
+   "start": 2.58,
+   "end": 2.868
+  },
+  {
+   "word": "entre",
+   "start": 2.908,
+   "end": 3.108
+  },
+  {
+   "word": "les",
+   "start": 3.148,
+   "end": 3.268
+  },
+  {
+   "word": "séries",
+   "start": 3.321,
+   "end": 3.508
+  },
+  {
+   "word": "prends",
+   "start": 3.926,
+   "end": 4.05
+  },
+  {
+   "word": "ça",
+   "start": 4.13,
+   "end": 4.37
+  },
+  {
+   "word": "le",
+   "start": 4.446,
+   "end": 4.619
+  },
+  {
+   "word": "magnésium",
+   "start": 4.667,
+   "end": 5.179
+  },
+  {
+   "word": "Biovigo",
+   "start": 5.279,
+   "end": 6.219
+  },
+  {
+   "word": "mille",
+   "start": 6.299,
+   "end": 6.459
+  },
+  {
+   "word": "milligrammes",
+   "start": 6.491,
+   "end": 7.339
+  },
+  {
+   "word": "huit",
+   "start": 7.379,
+   "end": 7.499
+  },
+  {
+   "word": "en",
+   "start": 7.579,
+   "end": 7.739
+  },
+  {
+   "word": "un",
+   "start": 7.766,
+   "end": 7.899
+  },
+  {
+   "word": "vegan",
+   "start": 8.019,
+   "end": 9.099
+  },
+  {
+   "word": "le",
+   "start": 9.241,
+   "end": 9.259
+  },
+  {
+   "word": "magnésium",
+   "start": 9.307,
+   "end": 9.819
+  },
+  {
+   "word": "contribue",
+   "start": 9.869,
+   "end": 10.379
+  },
+  {
+   "word": "à",
+   "start": 10.419,
+   "end": 10.459
+  },
+  {
+   "word": "réduire",
+   "start": 10.486,
+   "end": 10.779
+  },
+  {
+   "word": "la",
+   "start": 10.806,
+   "end": 10.859
+  },
+  {
+   "word": "fatigue",
+   "start": 10.909,
+   "end": 11.339
+  },
+  {
+   "word": "et",
+   "start": 11.472,
+   "end": 11.739
+  },
+  {
+   "word": "au",
+   "start": 11.766,
+   "end": 11.819
+  },
+  {
+   "word": "fonctionnement",
+   "start": 11.855,
+   "end": 12.379
+  },
+  {
+   "word": "normal",
+   "start": 12.436,
+   "end": 12.779
+  },
+  {
+   "word": "du",
+   "start": 12.832,
+   "end": 12.939
+  },
+  {
+   "word": "système",
+   "start": 12.989,
+   "end": 13.339
+  },
+  {
+   "word": "musculaire",
+   "start": 13.379,
+   "end": 14.459
+  },
+  {
+   "word": "et",
+   "start": 14.646,
+   "end": 14.667
+  },
+  {
+   "word": "en",
+   "start": 14.678,
+   "end": 14.699
+  },
+  {
+   "word": "promo",
+   "start": 14.752,
+   "end": 15.019
+  },
+  {
+   "word": "en",
+   "start": 15.046,
+   "end": 15.099
+  },
+  {
+   "word": "ce",
+   "start": 15.126,
+   "end": 15.179
+  },
+  {
+   "word": "moment",
+   "start": 15.213,
+   "end": 15.499
+  },
+  {
+   "word": "touche",
+   "start": 15.63,
+   "end": 15.805
+  },
+  {
+   "word": "le",
+   "start": 15.832,
+   "end": 15.885
+  },
+  {
+   "word": "panier",
+   "start": 15.925,
+   "end": 16.125
+  },
+  {
+   "word": "orange",
+   "start": 16.182,
+   "end": 16.525
+  },
+  {
+   "word": "pour",
+   "start": 16.557,
+   "end": 16.685
+  },
+  {
+   "word": "voir",
+   "start": 16.717,
+   "end": 16.845
+  },
+  {
+   "word": "le",
+   "start": 16.872,
+   "end": 16.925
+  },
+  {
+   "word": "prix",
+   "start": 16.973,
+   "end": 17.165
+  },
+  {
+   "word": "du",
+   "start": 17.192,
+   "end": 17.245
+  },
+  {
+   "word": "moment",
+   "start": 17.291,
+   "end": 17.565
+  }
+ ],
+ "durationSec": 17.685,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 4
+ }
+}

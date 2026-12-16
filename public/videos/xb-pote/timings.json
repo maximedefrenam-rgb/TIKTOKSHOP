@@ -1,0 +1,326 @@
+{
+ "words": [
+  {
+   "word": "Idée",
+   "start": 0.069,
+   "end": 0.16
+  },
+  {
+   "word": "cadeau",
+   "start": 0.224,
+   "end": 0.56
+  },
+  {
+   "word": "de",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "word": "Noël",
+   "start": 0.693,
+   "end": 0.96
+  },
+  {
+   "word": "à",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "word": "moins",
+   "start": 1.16,
+   "end": 1.36
+  },
+  {
+   "word": "de",
+   "start": 1.413,
+   "end": 1.52
+  },
+  {
+   "word": "vingt-deux",
+   "start": 1.56,
+   "end": 1.92
+  },
+  {
+   "word": "balles",
+   "start": 1.94,
+   "end": 2.4
+  },
+  {
+   "word": "pour",
+   "start": 2.432,
+   "end": 2.56
+  },
+  {
+   "word": "ta",
+   "start": 2.64,
+   "end": 2.799
+  },
+  {
+   "word": "pote",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "word": "qui",
+   "start": 2.98,
+   "end": 3.04
+  },
+  {
+   "word": "prend",
+   "start": 3.08,
+   "end": 3.28
+  },
+  {
+   "word": "soin",
+   "start": 3.307,
+   "end": 3.44
+  },
+  {
+   "word": "d'elle",
+   "start": 3.48,
+   "end": 3.76
+  },
+  {
+   "word": "la",
+   "start": 4.015,
+   "end": 4.033
+  },
+  {
+   "word": "biotine",
+   "start": 4.113,
+   "end": 4.593
+  },
+  {
+   "word": "Aldous",
+   "start": 4.673,
+   "end": 5.353
+  },
+  {
+   "word": "goût",
+   "start": 5.393,
+   "end": 5.553
+  },
+  {
+   "word": "cerise",
+   "start": 5.613,
+   "end": 6.113
+  },
+  {
+   "word": "la",
+   "start": 6.295,
+   "end": 6.313
+  },
+  {
+   "word": "biotine",
+   "start": 6.393,
+   "end": 7.113
+  },
+  {
+   "word": "la",
+   "start": 7.14,
+   "end": 7.193
+  },
+  {
+   "word": "vitamine",
+   "start": 7.233,
+   "end": 7.593
+  },
+  {
+   "word": "A",
+   "start": 7.753,
+   "end": 7.913
+  },
+  {
+   "word": "et",
+   "start": 7.966,
+   "end": 8.073
+  },
+  {
+   "word": "le",
+   "start": 8.126,
+   "end": 8.233
+  },
+  {
+   "word": "zinc",
+   "start": 8.313,
+   "end": 8.633
+  },
+  {
+   "word": "contribuent",
+   "start": 8.713,
+   "end": 9.353
+  },
+  {
+   "word": "au",
+   "start": 9.38,
+   "end": 9.433
+  },
+  {
+   "word": "maintien",
+   "start": 9.473,
+   "end": 9.753
+  },
+  {
+   "word": "d'une",
+   "start": 9.793,
+   "end": 9.913
+  },
+  {
+   "word": "peau",
+   "start": 9.94,
+   "end": 10.073
+  },
+  {
+   "word": "normale",
+   "start": 10.137,
+   "end": 10.633
+  },
+  {
+   "word": "quatre",
+   "start": 10.909,
+   "end": 10.943
+  },
+  {
+   "word": "virgule",
+   "start": 11.003,
+   "end": 11.263
+  },
+  {
+   "word": "sept",
+   "start": 11.295,
+   "end": 11.423
+  },
+  {
+   "word": "étoiles",
+   "start": 11.503,
+   "end": 12.143
+  },
+  {
+   "word": "plus",
+   "start": 12.159,
+   "end": 12.223
+  },
+  {
+   "word": "de",
+   "start": 12.276,
+   "end": 12.383
+  },
+  {
+   "word": "vingt",
+   "start": 12.423,
+   "end": 12.543
+  },
+  {
+   "word": "mille",
+   "start": 12.583,
+   "end": 12.703
+  },
+  {
+   "word": "vendus",
+   "start": 12.751,
+   "end": 13.583
+  },
+  {
+   "word": "et",
+   "start": 13.876,
+   "end": 13.919
+  },
+  {
+   "word": "retours",
+   "start": 13.935,
+   "end": 14.143
+  },
+  {
+   "word": "prolongés",
+   "start": 14.193,
+   "end": 14.623
+  },
+  {
+   "word": "jusqu'au",
+   "start": 14.663,
+   "end": 14.943
+  },
+  {
+   "word": "trente",
+   "start": 15.003,
+   "end": 15.263
+  },
+  {
+   "word": "et",
+   "start": 15.29,
+   "end": 15.343
+  },
+  {
+   "word": "un",
+   "start": 15.41,
+   "end": 15.543
+  },
+  {
+   "word": "janvier",
+   "start": 15.568,
+   "end": 16.303
+  },
+  {
+   "word": "touche",
+   "start": 16.448,
+   "end": 16.623
+  },
+  {
+   "word": "le",
+   "start": 16.65,
+   "end": 16.703
+  },
+  {
+   "word": "panier",
+   "start": 16.743,
+   "end": 16.943
+  },
+  {
+   "word": "orange",
+   "start": 17.012,
+   "end": 17.503
+  },
+  {
+   "word": "et",
+   "start": 17.556,
+   "end": 17.663
+  },
+  {
+   "word": "garde",
+   "start": 17.723,
+   "end": 17.983
+  },
+  {
+   "word": "cette",
+   "start": 17.996,
+   "end": 18.063
+  },
+  {
+   "word": "vidéo",
+   "start": 18.13,
+   "end": 18.463
+  },
+  {
+   "word": "pour",
+   "start": 18.511,
+   "end": 18.703
+  },
+  {
+   "word": "tes",
+   "start": 18.743,
+   "end": 18.863
+  },
+  {
+   "word": "cadeaux",
+   "start": 18.911,
+   "end": 19.183
+  }
+ ],
+ "durationSec": 19.278,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.0,
+  "cuts": 3
+ }
+}

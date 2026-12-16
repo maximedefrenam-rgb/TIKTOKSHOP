@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.107,
+   "end": 0.16
+  },
+  {
+   "word": "cadeau",
+   "start": 0.224,
+   "end": 0.56
+  },
+  {
+   "word": "qui",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "word": "a",
+   "start": 0.76,
+   "end": 0.8
+  },
+  {
+   "word": "l'air",
+   "start": 0.84,
+   "end": 1.12
+  },
+  {
+   "word": "premium",
+   "start": 1.18,
+   "end": 1.6
+  },
+  {
+   "word": "sans",
+   "start": 1.648,
+   "end": 1.84
+  },
+  {
+   "word": "coûter",
+   "start": 1.867,
+   "end": 2.16
+  },
+  {
+   "word": "une",
+   "start": 2.18,
+   "end": 2.24
+  },
+  {
+   "word": "blinde",
+   "start": 2.293,
+   "end": 3.12
+  },
+  {
+   "word": "regarde",
+   "start": 3.2,
+   "end": 3.68
+  },
+  {
+   "word": "cette",
+   "start": 3.707,
+   "end": 3.84
+  },
+  {
+   "word": "boîte",
+   "start": 3.893,
+   "end": 4.88
+  },
+  {
+   "word": "la",
+   "start": 5.027,
+   "end": 5.04
+  },
+  {
+   "word": "boîte",
+   "start": 5.12,
+   "end": 5.44
+  },
+  {
+   "word": "en",
+   "start": 5.493,
+   "end": 5.6
+  },
+  {
+   "word": "métal",
+   "start": 5.64,
+   "end": 5.92
+  },
+  {
+   "word": "de",
+   "start": 5.973,
+   "end": 6.08
+  },
+  {
+   "word": "biotine",
+   "start": 6.16,
+   "end": 6.64
+  },
+  {
+   "word": "Aldous",
+   "start": 6.72,
+   "end": 7.36
+  },
+  {
+   "word": "biotine",
+   "start": 7.573,
+   "end": 8.64
+  },
+  {
+   "word": "zinc",
+   "start": 8.72,
+   "end": 9.28
+  },
+  {
+   "word": "sélénium",
+   "start": 9.32,
+   "end": 10.16
+  },
+  {
+   "word": "douze",
+   "start": 10.2,
+   "end": 10.4
+  },
+  {
+   "word": "vitamines",
+   "start": 10.46,
+   "end": 10.88
+  },
+  {
+   "word": "et",
+   "start": 10.907,
+   "end": 10.96
+  },
+  {
+   "word": "minéraux",
+   "start": 11,
+   "end": 12.24
+  },
+  {
+   "word": "le",
+   "start": 12.382,
+   "end": 12.4
+  },
+  {
+   "word": "zinc",
+   "start": 12.448,
+   "end": 12.64
+  },
+  {
+   "word": "et",
+   "start": 12.667,
+   "end": 12.72
+  },
+  {
+   "word": "le",
+   "start": 12.747,
+   "end": 12.8
+  },
+  {
+   "word": "sélénium",
+   "start": 12.88,
+   "end": 13.36
+  },
+  {
+   "word": "contribuent",
+   "start": 13.43,
+   "end": 14
+  },
+  {
+   "word": "au",
+   "start": 14.027,
+   "end": 14.08
+  },
+  {
+   "word": "maintien",
+   "start": 14.12,
+   "end": 14.48
+  },
+  {
+   "word": "d'ongles",
+   "start": 14.52,
+   "end": 14.88
+  },
+  {
+   "word": "normaux",
+   "start": 14.928,
+   "end": 16.24
+  },
+  {
+   "word": "cent",
+   "start": 16.464,
+   "end": 16.48
+  },
+  {
+   "word": "vingt",
+   "start": 16.56,
+   "end": 16.72
+  },
+  {
+   "word": "gummies",
+   "start": 16.76,
+   "end": 17.28
+  },
+  {
+   "word": "tu",
+   "start": 17.387,
+   "end": 17.6
+  },
+  {
+   "word": "divises",
+   "start": 17.66,
+   "end": 18.16
+  },
+  {
+   "word": "et",
+   "start": 18.32,
+   "end": 18.64
+  },
+  {
+   "word": "voilà",
+   "start": 18.667,
+   "end": 19.04
+  },
+  {
+   "word": "n'attends",
+   "start": 19.73,
+   "end": 20
+  },
+  {
+   "word": "pas",
+   "start": 20.02,
+   "end": 20.08
+  },
+  {
+   "word": "la",
+   "start": 20.133,
+   "end": 20.24
+  },
+  {
+   "word": "dernière",
+   "start": 20.276,
+   "end": 20.56
+  },
+  {
+   "word": "minute",
+   "start": 20.606,
+   "end": 21.28
+  },
+  {
+   "word": "touche",
+   "start": 21.32,
+   "end": 21.52
+  },
+  {
+   "word": "le",
+   "start": 21.547,
+   "end": 21.6
+  },
+  {
+   "word": "panier",
+   "start": 21.66,
+   "end": 21.92
+  },
+  {
+   "word": "orange",
+   "start": 21.977,
+   "end": 22.32
+  },
+  {
+   "word": "pour",
+   "start": 22.368,
+   "end": 22.56
+  },
+  {
+   "word": "voir",
+   "start": 22.608,
+   "end": 22.8
+  },
+  {
+   "word": "le",
+   "start": 22.827,
+   "end": 22.88
+  },
+  {
+   "word": "prix",
+   "start": 22.928,
+   "end": 23.12
+  },
+  {
+   "word": "du",
+   "start": 23.147,
+   "end": 23.2
+  },
+  {
+   "word": "moment",
+   "start": 23.234,
+   "end": 23.44
+  }
+ ],
+ "durationSec": 23.641,
+ "model": "eleven_v3"
+}

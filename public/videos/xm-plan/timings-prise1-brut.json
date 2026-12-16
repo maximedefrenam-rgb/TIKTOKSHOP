@@ -1,0 +1,311 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.069,
+   "end": 0.08
+  },
+  {
+   "word": "bon",
+   "start": 0.14,
+   "end": 0.32
+  },
+  {
+   "word": "plan",
+   "start": 0.368,
+   "end": 0.56
+  },
+  {
+   "word": "à",
+   "start": 0.6,
+   "end": 0.64
+  },
+  {
+   "word": "moins",
+   "start": 0.667,
+   "end": 0.8
+  },
+  {
+   "word": "de",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "word": "quinze",
+   "start": 1.067,
+   "end": 1.28
+  },
+  {
+   "word": "balles",
+   "start": 1.32,
+   "end": 1.6
+  },
+  {
+   "word": "que",
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "word": "personne",
+   "start": 1.884,
+   "end": 2.24
+  },
+  {
+   "word": "te",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "word": "montre",
+   "start": 2.512,
+   "end": 2.72
+  },
+  {
+   "word": "sur",
+   "start": 2.76,
+   "end": 2.88
+  },
+  {
+   "word": "TikTok",
+   "start": 2.94,
+   "end": 3.28
+  },
+  {
+   "word": "Shop",
+   "start": 3.344,
+   "end": 4.16
+  },
+  {
+   "word": "le",
+   "start": 4.307,
+   "end": 4.32
+  },
+  {
+   "word": "magnésium",
+   "start": 4.384,
+   "end": 5.04
+  },
+  {
+   "word": "Biovigo",
+   "start": 5.14,
+   "end": 5.84
+  },
+  {
+   "word": "en",
+   "start": 5.893,
+   "end": 6
+  },
+  {
+   "word": "promo",
+   "start": 6.067,
+   "end": 7.04
+  },
+  {
+   "word": "le",
+   "start": 7.182,
+   "end": 7.2
+  },
+  {
+   "word": "magnésium",
+   "start": 7.248,
+   "end": 7.76
+  },
+  {
+   "word": "contribue",
+   "start": 7.8,
+   "end": 8.24
+  },
+  {
+   "word": "à",
+   "start": 8.28,
+   "end": 8.32
+  },
+  {
+   "word": "réduire",
+   "start": 8.347,
+   "end": 8.64
+  },
+  {
+   "word": "la",
+   "start": 8.667,
+   "end": 8.72
+  },
+  {
+   "word": "fatigue",
+   "start": 8.78,
+   "end": 9.44
+  },
+  {
+   "word": "et",
+   "start": 9.467,
+   "end": 9.52
+  },
+  {
+   "word": "au",
+   "start": 9.547,
+   "end": 9.6
+  },
+  {
+   "word": "fonctionnement",
+   "start": 9.636,
+   "end": 10.08
+  },
+  {
+   "word": "normal",
+   "start": 10.149,
+   "end": 10.56
+  },
+  {
+   "word": "du",
+   "start": 10.613,
+   "end": 10.72
+  },
+  {
+   "word": "système",
+   "start": 10.77,
+   "end": 11.12
+  },
+  {
+   "word": "musculaire",
+   "start": 11.18,
+   "end": 12.24
+  },
+  {
+   "word": "et",
+   "start": 12.307,
+   "end": 12.32
+  },
+  {
+   "word": "il",
+   "start": 12.347,
+   "end": 12.4
+  },
+  {
+   "word": "contribue",
+   "start": 12.45,
+   "end": 12.88
+  },
+  {
+   "word": "au",
+   "start": 12.907,
+   "end": 12.96
+  },
+  {
+   "word": "maintien",
+   "start": 13,
+   "end": 13.36
+  },
+  {
+   "word": "d'une",
+   "start": 13.4,
+   "end": 13.52
+  },
+  {
+   "word": "ossature",
+   "start": 13.56,
+   "end": 13.92
+  },
+  {
+   "word": "normale",
+   "start": 13.984,
+   "end": 15.04
+  },
+  {
+   "word": "quatre",
+   "start": 15.239,
+   "end": 15.285
+  },
+  {
+   "word": "virgule",
+   "start": 15.345,
+   "end": 15.605
+  },
+  {
+   "word": "six",
+   "start": 15.665,
+   "end": 15.845
+  },
+  {
+   "word": "étoiles",
+   "start": 15.925,
+   "end": 16.325
+  },
+  {
+   "word": "plus",
+   "start": 16.405,
+   "end": 16.725
+  },
+  {
+   "word": "de",
+   "start": 16.778,
+   "end": 16.885
+  },
+  {
+   "word": "quatre",
+   "start": 16.908,
+   "end": 17.045
+  },
+  {
+   "word": "mille",
+   "start": 17.125,
+   "end": 17.285
+  },
+  {
+   "word": "vendus",
+   "start": 17.333,
+   "end": 18.084
+  },
+  {
+   "word": "touche",
+   "start": 18.193,
+   "end": 18.333
+  },
+  {
+   "word": "le",
+   "start": 18.386,
+   "end": 18.493
+  },
+  {
+   "word": "panier",
+   "start": 18.533,
+   "end": 18.733
+  },
+  {
+   "word": "orange",
+   "start": 18.79,
+   "end": 19.133
+  },
+  {
+   "word": "pour",
+   "start": 19.197,
+   "end": 19.453
+  },
+  {
+   "word": "voir",
+   "start": 19.501,
+   "end": 19.693
+  },
+  {
+   "word": "le",
+   "start": 19.72,
+   "end": 19.773
+  },
+  {
+   "word": "prix",
+   "start": 19.821,
+   "end": 20.013
+  },
+  {
+   "word": "du",
+   "start": 20.04,
+   "end": 20.093
+  },
+  {
+   "word": "moment",
+   "start": 20.139,
+   "end": 20.413
+  }
+ ],
+ "durationSec": 20.611,
+ "model": "eleven_v3"
+}

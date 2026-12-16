@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "Wesh",
+   "start": 0.141,
+   "end": 0.392
+  },
+  {
+   "word": "treize",
+   "start": 0.51,
+   "end": 0.941
+  },
+  {
+   "word": "centimes",
+   "start": 1.004,
+   "end": 1.412
+  },
+  {
+   "word": "la",
+   "start": 1.438,
+   "end": 1.49
+  },
+  {
+   "word": "gélule",
+   "start": 1.569,
+   "end": 1.804
+  },
+  {
+   "word": "de",
+   "start": 1.856,
+   "end": 1.961
+  },
+  {
+   "word": "magnésium",
+   "start": 1.992,
+   "end": 2.51
+  },
+  {
+   "word": "Qui",
+   "start": 2.666,
+   "end": 2.787
+  },
+  {
+   "word": "a",
+   "start": 2.826,
+   "end": 2.865
+  },
+  {
+   "word": "validé",
+   "start": 2.904,
+   "end": 3.257
+  },
+  {
+   "word": "ce",
+   "start": 3.284,
+   "end": 3.336
+  },
+  {
+   "word": "prix",
+   "start": 3.383,
+   "end": 3.571
+  },
+  {
+   "word": "le",
+   "start": 3.816,
+   "end": 3.829
+  },
+  {
+   "word": "magnésium",
+   "start": 3.891,
+   "end": 4.456
+  },
+  {
+   "word": "Biovigo",
+   "start": 4.535,
+   "end": 5.24
+  },
+  {
+   "word": "quatre-vingt-dix",
+   "start": 5.274,
+   "end": 5.789
+  },
+  {
+   "word": "gélules",
+   "start": 5.829,
+   "end": 6.338
+  },
+  {
+   "word": "tu",
+   "start": 6.39,
+   "end": 6.495
+  },
+  {
+   "word": "divises",
+   "start": 6.554,
+   "end": 7.201
+  },
+  {
+   "word": "et",
+   "start": 7.228,
+   "end": 7.28
+  },
+  {
+   "word": "voilà",
+   "start": 7.306,
+   "end": 8.064
+  },
+  {
+   "word": "le",
+   "start": 8.203,
+   "end": 8.221
+  },
+  {
+   "word": "magnésium",
+   "start": 8.268,
+   "end": 8.691
+  },
+  {
+   "word": "contribue",
+   "start": 8.74,
+   "end": 9.162
+  },
+  {
+   "word": "à",
+   "start": 9.201,
+   "end": 9.24
+  },
+  {
+   "word": "réduire",
+   "start": 9.292,
+   "end": 9.554
+  },
+  {
+   "word": "la",
+   "start": 9.581,
+   "end": 9.633
+  },
+  {
+   "word": "fatigue",
+   "start": 9.682,
+   "end": 10.103
+  },
+  {
+   "word": "et",
+   "start": 10.208,
+   "end": 10.297
+  },
+  {
+   "word": "au",
+   "start": 10.323,
+   "end": 10.375
+  },
+  {
+   "word": "fonctionnement",
+   "start": 10.418,
+   "end": 10.924
+  },
+  {
+   "word": "normal",
+   "start": 10.98,
+   "end": 11.316
+  },
+  {
+   "word": "du",
+   "start": 11.368,
+   "end": 11.473
+  },
+  {
+   "word": "système",
+   "start": 11.522,
+   "end": 11.865
+  },
+  {
+   "word": "musculaire",
+   "start": 11.904,
+   "end": 12.885
+  },
+  {
+   "word": "mille",
+   "start": 13.025,
+   "end": 13.042
+  },
+  {
+   "word": "milligrammes",
+   "start": 13.089,
+   "end": 13.904
+  },
+  {
+   "word": "huit",
+   "start": 13.944,
+   "end": 14.061
+  },
+  {
+   "word": "en",
+   "start": 14.14,
+   "end": 14.297
+  },
+  {
+   "word": "un",
+   "start": 14.348,
+   "end": 14.532
+  },
+  {
+   "word": "vegan",
+   "start": 14.649,
+   "end": 15.63
+  },
+  {
+   "word": "et",
+   "start": 15.799,
+   "end": 15.826
+  },
+  {
+   "word": "en",
+   "start": 15.839,
+   "end": 15.865
+  },
+  {
+   "word": "promo",
+   "start": 15.931,
+   "end": 16.257
+  },
+  {
+   "word": "en",
+   "start": 16.284,
+   "end": 16.336
+  },
+  {
+   "word": "ce",
+   "start": 16.388,
+   "end": 16.493
+  },
+  {
+   "word": "moment",
+   "start": 16.526,
+   "end": 17.198
+  },
+  {
+   "word": "touche",
+   "start": 17.332,
+   "end": 17.44
+  },
+  {
+   "word": "le",
+   "start": 17.492,
+   "end": 17.597
+  },
+  {
+   "word": "panier",
+   "start": 17.636,
+   "end": 17.832
+  },
+  {
+   "word": "orange",
+   "start": 17.888,
+   "end": 18.224
+  },
+  {
+   "word": "pour",
+   "start": 18.271,
+   "end": 18.459
+  },
+  {
+   "word": "voir",
+   "start": 18.491,
+   "end": 18.616
+  },
+  {
+   "word": "le",
+   "start": 18.643,
+   "end": 18.695
+  },
+  {
+   "word": "prix",
+   "start": 18.742,
+   "end": 18.93
+  },
+  {
+   "word": "du",
+   "start": 18.956,
+   "end": 19.008
+  },
+  {
+   "word": "moment",
+   "start": 19.042,
+   "end": 19.244
+  }
+ ],
+ "durationSec": 19.435,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.02,
+  "cuts": 3
+ }
+}
