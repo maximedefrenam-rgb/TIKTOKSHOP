@@ -495,3 +495,43 @@
 | 2026-12-15 | Crème de riz | Lot 19 (TURBO, brochure Noël) | 2 kilos de crème de riz à moins de 31 € ?! 😳 Nutrimea saveur biscuit,  | v1-turbo (ur-wtf) |  |  |  |
 | 2026-12-15 | Crème de riz | Lot 19 (TURBO, brochure Noël) | POV : marre de ton riz blanc avant la séance 🍚 Crème de riz Nutrimea s | v1-turbo (ur-pov) |  |  |  |
 | 2026-12-15 | Crème de riz | Lot 19 (TURBO, brochure Noël) | Le secret le mieux gardé de la salle 🤫 Crème de riz Nutrimea, 0 g de s | v1-turbo (ur-secret) |  |  |  |
+| 2026-12-16 | Crème de riz | Lot 20 (TURBO, problème d’abord) | Ton porridge a la texture du ciment ? 🧱 Crème de riz Nutrimea saveur b | v1-turbo (xr-ciment) |  |  |  |
+| 2026-12-16 | Crème de riz | Lot 20 (TURBO, problème d’abord) | 2 € la barre de céréales ?! 💸 2 kg de crème de riz Nutrimea, 0,47 € la | v1-turbo (xr-barres) |  |  |  |
+| 2026-12-16 | Crème de riz | Lot 20 (TURBO, brochure Noël) | Le cadeau de ton frère en prise de masse 🎁 2 kg de crème de riz Nutrim | v1-turbo (xr-frere) |  |  |  |
+| 2026-12-16 | Crème de riz | Lot 20 (TURBO, brochure Noël) | 0,47 € la dose de crème de riz ?! 😳 Nutrimea 2 kg saveur biscuit, prix | v1-turbo (xr-wtf) |  |  |  |
+| 2026-12-16 | Crème de riz | Lot 20 (TURBO, brochure Noël) | POV : ton mec et son riz froid à 6 h du mat 🍚 Offre-lui la crème de ri | v1-turbo (xr-pov) |  |  |  |
+| 2026-12-16 | Crème de riz | Lot 20 (TURBO, brochure Noël) | Idée cadeau à moins de 31 € pour un mec de la salle 🎁 Crème de riz Nut | v1-turbo (xr-budget) |  |  |  |
+| 2026-12-16 | Crème de riz | Lot 20 (TURBO, brochure Noël) | Le bon plan de Noël que j'attendais pas 🤫 Crème de riz Nutrimea 2 kg + | v1-turbo (xr-secret) |  |  |  |
+| 2026-12-16 | Crème de riz | Lot 20 (TURBO, brochure Noël) | Ton winter arc c'est maintenant, pas en janvier ❄️ Crème de riz Nutrim | v1-turbo (xr-winter) |  |  |  |
+| 2026-12-16 | Créatine Creapure Nutrimea | Lot 20 (TURBO, problème d’abord) | À la 10e rep tu craques ? 😩 Créatine Creapure Nutrimea 500 g, 0,22 € l | v1-turbo (xc-rep) |  |  |  |
+| 2026-12-16 | Créatine Creapure Nutrimea | Lot 20 (TURBO, problème d’abord) | 5e sprint et déjà plié ? 🥵 Créatine Creapure Nutrimea, vegan, sans glu | v1-turbo (xc-sprint) |  |  |  |
+| 2026-12-16 | Créatine Creapure Nutrimea | Lot 20 (TURBO, problème d’abord) | Dernière série de squat et tu reposes la barre ? 🦵 3 g de Creapure Nut | v1-turbo (xc-squat) |  |  |  |
+| 2026-12-16 | Créatine Creapure Nutrimea | Lot 20 (TURBO, brochure Noël) | De la Creapure à 0,22 € la dose ?! 😳 Créatine Nutrimea 500 g, prix bar | v1-turbo (xc-wtf) |  |  |  |
+| 2026-12-16 | Créatine Creapure Nutrimea | Lot 20 (TURBO, brochure Noël) | Le cadeau de ton pote de salle à moins de 36 € 🎁 Créatine Creapure Nut | v1-turbo (xc-pote) |  |  |  |
+| 2026-12-16 | Créatine Creapure Nutrimea | Lot 20 (TURBO, brochure Noël) | POV : ton mec ne parle que de muscu 🙄 Offre-lui la créatine Creapure N | v1-turbo (xc-pov) |  |  |  |
+| 2026-12-16 | Créatine Creapure Nutrimea | Lot 20 (TURBO, brochure Noël) | Le cadeau qui a l'air cher sans l'être 💎 Créatine Creapure Nutrimea, 0 | v1-turbo (xc-premium) |  |  |  |
+| 2026-12-16 | Créatine Creapure Nutrimea | Lot 20 (TURBO, brochure Noël) | Le cadeau de ton frère qui fait de la muscu 🎄 Creapure Nutrimea, 166 d | v1-turbo (xc-frere) |  |  |  |
+| 2026-12-16 | Philips OneBlade 360 | Lot 20 (TURBO, problème d’abord) | Ta barbe pousse dans tous les sens ? 🌳 Philips OneBlade 360 visage et  | v1-turbo (xo-buisson) |  |  |  |
+| 2026-12-16 | Philips OneBlade 360 | Lot 20 (TURBO, problème d’abord) | Tu sais jamais quel style de barbe te va ? 🤔 Philips OneBlade 360 + St | v1-turbo (xo-style) |  |  |  |
+| 2026-12-16 | Philips OneBlade 360 | Lot 20 (TURBO, problème d’abord) | Ton contour de barbe, un côté plus court ? 😬 Philips OneBlade 360, app | v1-turbo (xo-contour) |  |  |  |
+| 2026-12-16 | Philips OneBlade 360 | Lot 20 (TURBO, brochure Noël) | Quoi offrir à ton frère ? 🎁 Philips OneBlade 360, lame de rechange, pe | v1-turbo (xo-frere) |  |  |  |
+| 2026-12-16 | Philips OneBlade 360 | Lot 20 (TURBO, brochure Noël) | POV : ton mec se rase avec le rasoir de sa sœur 💀 Offre-lui le Philips | v1-turbo (xo-pov) |  |  |  |
+| 2026-12-16 | Philips OneBlade 360 | Lot 20 (TURBO, brochure Noël) | Une tondeuse connectée à ton téléphone ?! 📱 Philips OneBlade 360, 22 7 | v1-turbo (xo-connecte) |  |  |  |
+| 2026-12-16 | Philips OneBlade 360 | Lot 20 (TURBO, brochure Noël) | Ton daron a la même tondeuse depuis 20 ans ? 🦖 Son cadeau : Philips On | v1-turbo (xo-daron) |  |  |  |
+| 2026-12-16 | Philips OneBlade 360 | Lot 20 (TURBO, brochure Noël) | Tu cherches encore le cadeau de ton mec ? Arrête 🛑 Philips OneBlade 36 | v1-turbo (xo-arrete) |  |  |  |
+| 2026-12-16 | Biotine Aldous | Lot 20 (TURBO, problème d’abord) | 40 € en shampoings ce mois-ci ? 💸 Biotine Aldous en gummies cerise, 0, | v1-turbo (xb-shampoing) |  |  |  |
+| 2026-12-16 | Biotine Aldous | Lot 20 (TURBO, brochure Noël) | Le cadeau de ta meuf à moins de 22 € 🎁 Biotine Aldous, 120 gummies cer | v1-turbo (xb-meuf) |  |  |  |
+| 2026-12-16 | Biotine Aldous | Lot 20 (TURBO, brochure Noël) | 0,18 € par jour ?! 😳 Biotine Aldous, 120 gummies goût cerise, 4,7★ et  | v1-turbo (xb-wesh) |  |  |  |
+| 2026-12-16 | Biotine Aldous | Lot 20 (TURBO, brochure Noël) | Un cadeau pour ta mère qui dure 4 mois 🎁 Biotine Aldous, gummies ceris | v1-turbo (xb-mere) |  |  |  |
+| 2026-12-16 | Biotine Aldous | Lot 20 (TURBO, brochure Noël) | POV : ta sœur oublie ses gélules, pas les bonbons 🍬 Biotine Aldous en  | v1-turbo (xb-pov) |  |  |  |
+| 2026-12-16 | Biotine Aldous | Lot 20 (TURBO, brochure Noël) | Le cadeau qui a l'air premium sans la blinde 💎 Biotine Aldous, boîte e | v1-turbo (xb-premium) |  |  |  |
+| 2026-12-16 | Biotine Aldous | Lot 20 (TURBO, brochure Noël) | Idée cadeau à moins de 22 € pour ta pote 💅 Biotine Aldous cerise, reto | v1-turbo (xb-pote) |  |  |  |
+| 2026-12-16 | Biotine Aldous | Lot 20 (TURBO, problème d’abord) | 60 € chez le coiffeur et après, rien ? 💸 Biotine Aldous en gummies cer | v1-turbo (xb-coiffeur) |  |  |  |
+| 2026-12-16 | Magnésium Biovigo | Lot 20 (TURBO, problème d’abord) | 15 h, réunion, et tu piques du nez ? 😴 Magnésium Biovigo, 90 gélules,  | v1-turbo (xm-reunion) |  |  |  |
+| 2026-12-16 | Magnésium Biovigo | Lot 20 (TURBO, problème d’abord) | Déjà vidé avant la séance ? 🥱 Magnésium Biovigo 1000 mg, vegan, en pro | v1-turbo (xm-seance) |  |  |  |
+| 2026-12-16 | Magnésium Biovigo | Lot 20 (TURBO, problème d’abord) | 3 cafés avant 10 h ? ☕ Magnésium Biovigo, 90 gélules vegan, en promo e | v1-turbo (xm-cafe) |  |  |  |
+| 2026-12-16 | Magnésium Biovigo | Lot 20 (TURBO, brochure Noël) | 0,13 € la gélule de magnésium ?! 😳 Biovigo 1000 mg, 8 en 1, vegan, en  | v1-turbo (xm-wtf) |  |  |  |
+| 2026-12-16 | Magnésium Biovigo | Lot 20 (TURBO, brochure Noël) | Ta mère toujours crevée ? 🎁 Le cadeau à moins de 15 € : magnésium Biov | v1-turbo (xm-mere) |  |  |  |
+| 2026-12-16 | Magnésium Biovigo | Lot 20 (TURBO, brochure Noël) | POV : ton coloc KO sur le canapé 😴 Offre-lui le magnésium Biovigo, 0,1 | v1-turbo (xm-pov) |  |  |  |
+| 2026-12-16 | Magnésium Biovigo | Lot 20 (TURBO, brochure Noël) | Le bon plan à moins de 15 € que personne te montre 🤫 Magnésium Biovigo | v1-turbo (xm-plan) |  |  |  |
+| 2026-12-16 | Magnésium Biovigo | Lot 20 (TURBO, brochure Noël) | Ton pote transpire comme une fontaine ? 💦 Magnésium Biovigo, 90 gélule | v1-turbo (xm-fontaine) |  |  |  |
