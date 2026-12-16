@@ -1,0 +1,316 @@
+{
+ "words": [
+  {
+   "word": "Le",
+   "start": 0.107,
+   "end": 0.16
+  },
+  {
+   "word": "cadeau",
+   "start": 0.224,
+   "end": 0.56
+  },
+  {
+   "word": "pour",
+   "start": 0.608,
+   "end": 0.8
+  },
+  {
+   "word": "ta",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "word": "meuf",
+   "start": 1.067,
+   "end": 1.28
+  },
+  {
+   "word": "qui",
+   "start": 1.3,
+   "end": 1.36
+  },
+  {
+   "word": "a",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "word": "déjà",
+   "start": 1.584,
+   "end": 1.84
+  },
+  {
+   "word": "tout",
+   "start": 1.872,
+   "end": 2.24
+  },
+  {
+   "word": "à",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "word": "moins",
+   "start": 2.44,
+   "end": 2.64
+  },
+  {
+   "word": "de",
+   "start": 2.693,
+   "end": 2.8
+  },
+  {
+   "word": "vingt-deux",
+   "start": 2.88,
+   "end": 3.28
+  },
+  {
+   "word": "balles",
+   "start": 3.3,
+   "end": 4.08
+  },
+  {
+   "word": "la",
+   "start": 4.231,
+   "end": 4.24
+  },
+  {
+   "word": "biotine",
+   "start": 4.347,
+   "end": 4.88
+  },
+  {
+   "word": "Aldous",
+   "start": 4.94,
+   "end": 5.84
+  },
+  {
+   "word": "dans",
+   "start": 5.872,
+   "end": 6
+  },
+  {
+   "word": "sa",
+   "start": 6.053,
+   "end": 6.16
+  },
+  {
+   "word": "boîte",
+   "start": 6.187,
+   "end": 6.32
+  },
+  {
+   "word": "en",
+   "start": 6.347,
+   "end": 6.4
+  },
+  {
+   "word": "métal",
+   "start": 6.46,
+   "end": 6.88
+  },
+  {
+   "word": "cent",
+   "start": 6.976,
+   "end": 7.36
+  },
+  {
+   "word": "vingt",
+   "start": 7.44,
+   "end": 7.6
+  },
+  {
+   "word": "gummies",
+   "start": 7.64,
+   "end": 8
+  },
+  {
+   "word": "goût",
+   "start": 8.027,
+   "end": 8.16
+  },
+  {
+   "word": "cerise",
+   "start": 8.24,
+   "end": 9.2
+  },
+  {
+   "word": "la",
+   "start": 9.313,
+   "end": 9.366
+  },
+  {
+   "word": "biotine",
+   "start": 9.419,
+   "end": 9.846
+  },
+  {
+   "word": "et",
+   "start": 9.873,
+   "end": 9.926
+  },
+  {
+   "word": "le",
+   "start": 9.953,
+   "end": 10.006
+  },
+  {
+   "word": "zinc",
+   "start": 10.07,
+   "end": 10.326
+  },
+  {
+   "word": "contribuent",
+   "start": 10.376,
+   "end": 10.886
+  },
+  {
+   "word": "au",
+   "start": 10.913,
+   "end": 10.966
+  },
+  {
+   "word": "maintien",
+   "start": 11.006,
+   "end": 11.286
+  },
+  {
+   "word": "de",
+   "start": 11.313,
+   "end": 11.366
+  },
+  {
+   "word": "cheveux",
+   "start": 11.426,
+   "end": 11.766
+  },
+  {
+   "word": "normaux",
+   "start": 11.814,
+   "end": 12.166
+  },
+  {
+   "word": "et",
+   "start": 12.793,
+   "end": 12.806
+  },
+  {
+   "word": "si",
+   "start": 12.859,
+   "end": 12.966
+  },
+  {
+   "word": "ça",
+   "start": 13.019,
+   "end": 13.126
+  },
+  {
+   "word": "lui",
+   "start": 13.166,
+   "end": 13.286
+  },
+  {
+   "word": "plaît",
+   "start": 13.306,
+   "end": 13.446
+  },
+  {
+   "word": "pas",
+   "start": 13.486,
+   "end": 13.686
+  },
+  {
+   "word": "retours",
+   "start": 13.846,
+   "end": 14.486
+  },
+  {
+   "word": "prolongés",
+   "start": 14.536,
+   "end": 14.966
+  },
+  {
+   "word": "jusqu'au",
+   "start": 15.006,
+   "end": 15.406
+  },
+  {
+   "word": "trente",
+   "start": 15.436,
+   "end": 15.606
+  },
+  {
+   "word": "et",
+   "start": 15.659,
+   "end": 15.766
+  },
+  {
+   "word": "un",
+   "start": 15.833,
+   "end": 15.966
+  },
+  {
+   "word": "janvier",
+   "start": 15.991,
+   "end": 16.246
+  },
+  {
+   "word": "touche",
+   "start": 17.031,
+   "end": 17.206
+  },
+  {
+   "word": "le",
+   "start": 17.233,
+   "end": 17.286
+  },
+  {
+   "word": "panier",
+   "start": 17.326,
+   "end": 17.526
+  },
+  {
+   "word": "orange",
+   "start": 17.583,
+   "end": 18.006
+  },
+  {
+   "word": "et",
+   "start": 18.139,
+   "end": 18.406
+  },
+  {
+   "word": "garde",
+   "start": 18.466,
+   "end": 18.726
+  },
+  {
+   "word": "cette",
+   "start": 18.753,
+   "end": 18.886
+  },
+  {
+   "word": "vidéo",
+   "start": 18.953,
+   "end": 19.286
+  },
+  {
+   "word": "pour",
+   "start": 19.318,
+   "end": 19.446
+  },
+  {
+   "word": "tes",
+   "start": 19.486,
+   "end": 19.606
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.654,
+   "end": 19.926
+  }
+ ],
+ "durationSec": 20.036,
+ "model": "eleven_v3"
+}

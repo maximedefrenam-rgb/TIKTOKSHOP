@@ -1,0 +1,341 @@
+{
+ "words": [
+  {
+   "word": "T'as",
+   "start": 0.06,
+   "end": 0.16
+  },
+  {
+   "word": "claqué",
+   "start": 0.18,
+   "end": 0.56
+  },
+  {
+   "word": "quarante",
+   "start": 0.592,
+   "end": 0.88
+  },
+  {
+   "word": "balles",
+   "start": 0.94,
+   "end": 1.2
+  },
+  {
+   "word": "en",
+   "start": 1.227,
+   "end": 1.28
+  },
+  {
+   "word": "shampoings",
+   "start": 1.307,
+   "end": 1.6
+  },
+  {
+   "word": "miracles",
+   "start": 1.644,
+   "end": 2
+  },
+  {
+   "word": "ce",
+   "start": 2.053,
+   "end": 2.16
+  },
+  {
+   "word": "mois-ci",
+   "start": 2.192,
+   "end": 2.8
+  },
+  {
+   "word": "et",
+   "start": 2.827,
+   "end": 2.88
+  },
+  {
+   "word": "ton",
+   "start": 2.94,
+   "end": 3.12
+  },
+  {
+   "word": "portefeuille",
+   "start": 3.152,
+   "end": 3.6
+  },
+  {
+   "word": "pleure",
+   "start": 3.64,
+   "end": 3.84
+  },
+  {
+   "word": "prends",
+   "start": 4.682,
+   "end": 4.806
+  },
+  {
+   "word": "ça",
+   "start": 4.859,
+   "end": 5.046
+  },
+  {
+   "word": "la",
+   "start": 5.073,
+   "end": 5.126
+  },
+  {
+   "word": "biotine",
+   "start": 5.179,
+   "end": 5.606
+  },
+  {
+   "word": "Aldous",
+   "start": 5.666,
+   "end": 6.086
+  },
+  {
+   "word": "en",
+   "start": 6.246,
+   "end": 6.566
+  },
+  {
+   "word": "gummies",
+   "start": 6.606,
+   "end": 7.046
+  },
+  {
+   "word": "goût",
+   "start": 7.126,
+   "end": 7.366
+  },
+  {
+   "word": "cerise",
+   "start": 7.426,
+   "end": 7.926
+  },
+  {
+   "word": "cent",
+   "start": 8.667,
+   "end": 8.731
+  },
+  {
+   "word": "vingt",
+   "start": 8.811,
+   "end": 8.971
+  },
+  {
+   "word": "gummies",
+   "start": 9.051,
+   "end": 9.851
+  },
+  {
+   "word": "une",
+   "start": 9.871,
+   "end": 9.931
+  },
+  {
+   "word": "par",
+   "start": 10.011,
+   "end": 10.251
+  },
+  {
+   "word": "jour",
+   "start": 10.315,
+   "end": 10.651
+  },
+  {
+   "word": "tu",
+   "start": 10.758,
+   "end": 10.971
+  },
+  {
+   "word": "divises",
+   "start": 11.031,
+   "end": 11.931
+  },
+  {
+   "word": "et",
+   "start": 11.958,
+   "end": 12.011
+  },
+  {
+   "word": "voilà",
+   "start": 12.038,
+   "end": 12.331
+  },
+  {
+   "word": "la",
+   "start": 13.193,
+   "end": 13.211
+  },
+  {
+   "word": "biotine",
+   "start": 13.264,
+   "end": 13.691
+  },
+  {
+   "word": "et",
+   "start": 13.718,
+   "end": 13.771
+  },
+  {
+   "word": "le",
+   "start": 13.798,
+   "end": 13.851
+  },
+  {
+   "word": "zinc",
+   "start": 13.931,
+   "end": 14.251
+  },
+  {
+   "word": "contribuent",
+   "start": 14.301,
+   "end": 14.731
+  },
+  {
+   "word": "au",
+   "start": 14.758,
+   "end": 14.811
+  },
+  {
+   "word": "maintien",
+   "start": 14.851,
+   "end": 15.211
+  },
+  {
+   "word": "de",
+   "start": 15.238,
+   "end": 15.291
+  },
+  {
+   "word": "cheveux",
+   "start": 15.331,
+   "end": 15.691
+  },
+  {
+   "word": "normaux",
+   "start": 15.739,
+   "end": 16.091
+  },
+  {
+   "word": "quatre",
+   "start": 16.954,
+   "end": 16.971
+  },
+  {
+   "word": "virgule",
+   "start": 17.031,
+   "end": 17.291
+  },
+  {
+   "word": "sept",
+   "start": 17.323,
+   "end": 17.451
+  },
+  {
+   "word": "étoiles",
+   "start": 17.531,
+   "end": 18.171
+  },
+  {
+   "word": "plus",
+   "start": 18.203,
+   "end": 18.331
+  },
+  {
+   "word": "de",
+   "start": 18.411,
+   "end": 18.571
+  },
+  {
+   "word": "vingt",
+   "start": 18.611,
+   "end": 18.731
+  },
+  {
+   "word": "mille",
+   "start": 18.771,
+   "end": 18.891
+  },
+  {
+   "word": "vendus",
+   "start": 18.955,
+   "end": 19.371
+  },
+  {
+   "word": "n'attends",
+   "start": 20.081,
+   "end": 20.411
+  },
+  {
+   "word": "pas",
+   "start": 20.431,
+   "end": 20.491
+  },
+  {
+   "word": "la",
+   "start": 20.544,
+   "end": 20.651
+  },
+  {
+   "word": "dernière",
+   "start": 20.687,
+   "end": 20.971
+  },
+  {
+   "word": "minute",
+   "start": 21.017,
+   "end": 21.611
+  },
+  {
+   "word": "touche",
+   "start": 21.631,
+   "end": 21.851
+  },
+  {
+   "word": "le",
+   "start": 21.878,
+   "end": 21.931
+  },
+  {
+   "word": "panier",
+   "start": 21.971,
+   "end": 22.251
+  },
+  {
+   "word": "orange",
+   "start": 22.297,
+   "end": 22.571
+  },
+  {
+   "word": "pour",
+   "start": 22.619,
+   "end": 22.811
+  },
+  {
+   "word": "voir",
+   "start": 22.859,
+   "end": 23.051
+  },
+  {
+   "word": "le",
+   "start": 23.078,
+   "end": 23.131
+  },
+  {
+   "word": "prix",
+   "start": 23.179,
+   "end": 23.371
+  },
+  {
+   "word": "du",
+   "start": 23.398,
+   "end": 23.451
+  },
+  {
+   "word": "moment",
+   "start": 23.497,
+   "end": 23.771
+  }
+ ],
+ "durationSec": 23.954,
+ "model": "eleven_v3"
+}

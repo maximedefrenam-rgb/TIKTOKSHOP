@@ -1,0 +1,321 @@
+{
+ "words": [
+  {
+   "word": "J'ai",
+   "start": 0.12,
+   "end": 0.24
+  },
+  {
+   "word": "trouvé",
+   "start": 0.286,
+   "end": 0.56
+  },
+  {
+   "word": "une",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "word": "tondeuse",
+   "start": 0.76,
+   "end": 1.2
+  },
+  {
+   "word": "qui",
+   "start": 1.26,
+   "end": 1.44
+  },
+  {
+   "word": "parle",
+   "start": 1.48,
+   "end": 1.68
+  },
+  {
+   "word": "à",
+   "start": 1.72,
+   "end": 1.76
+  },
+  {
+   "word": "ton",
+   "start": 1.78,
+   "end": 1.84
+  },
+  {
+   "word": "téléphone",
+   "start": 1.888,
+   "end": 2.48
+  },
+  {
+   "word": "attends",
+   "start": 2.52,
+   "end": 2.92
+  },
+  {
+   "word": "regarde",
+   "start": 2.95,
+   "end": 3.6
+  },
+  {
+   "word": "le",
+   "start": 3.747,
+   "end": 3.76
+  },
+  {
+   "word": "OneBlade",
+   "start": 3.86,
+   "end": 4.4
+  },
+  {
+   "word": "trois",
+   "start": 4.44,
+   "end": 4.64
+  },
+  {
+   "word": "cent",
+   "start": 4.672,
+   "end": 4.8
+  },
+  {
+   "word": "soixante",
+   "start": 4.853,
+   "end": 5.2
+  },
+  {
+   "word": "de",
+   "start": 5.253,
+   "end": 5.36
+  },
+  {
+   "word": "Philips",
+   "start": 5.41,
+   "end": 6.16
+  },
+  {
+   "word": "il",
+   "start": 6.213,
+   "end": 6.32
+  },
+  {
+   "word": "te",
+   "start": 6.373,
+   "end": 6.48
+  },
+  {
+   "word": "dit",
+   "start": 6.52,
+   "end": 6.64
+  },
+  {
+   "word": "combien",
+   "start": 6.72,
+   "end": 7.12
+  },
+  {
+   "word": "de",
+   "start": 7.173,
+   "end": 7.28
+  },
+  {
+   "word": "minutes",
+   "start": 7.31,
+   "end": 7.52
+  },
+  {
+   "word": "de",
+   "start": 7.547,
+   "end": 7.6
+  },
+  {
+   "word": "batterie",
+   "start": 7.646,
+   "end": 8
+  },
+  {
+   "word": "il",
+   "start": 8.027,
+   "end": 8.08
+  },
+  {
+   "word": "reste",
+   "start": 8.133,
+   "end": 8.56
+  },
+  {
+   "word": "selon",
+   "start": 8.6,
+   "end": 8.8
+  },
+  {
+   "word": "la",
+   "start": 8.853,
+   "end": 8.96
+  },
+  {
+   "word": "marque",
+   "start": 9.006,
+   "end": 9.84
+  },
+  {
+   "word": "et",
+   "start": 9.987,
+   "end": 10
+  },
+  {
+   "word": "quand",
+   "start": 10.027,
+   "end": 10.16
+  },
+  {
+   "word": "la",
+   "start": 10.213,
+   "end": 10.32
+  },
+  {
+   "word": "lame",
+   "start": 10.368,
+   "end": 10.56
+  },
+  {
+   "word": "perd",
+   "start": 10.608,
+   "end": 10.8
+  },
+  {
+   "word": "en",
+   "start": 10.827,
+   "end": 10.88
+  },
+  {
+   "word": "efficacité",
+   "start": 10.933,
+   "end": 12
+  },
+  {
+   "word": "l'appli",
+   "start": 12.08,
+   "end": 12.48
+  },
+  {
+   "word": "te",
+   "start": 12.507,
+   "end": 12.56
+  },
+  {
+   "word": "prévient",
+   "start": 12.62,
+   "end": 13.28
+  },
+  {
+   "word": "selon",
+   "start": 13.333,
+   "end": 13.6
+  },
+  {
+   "word": "la",
+   "start": 13.627,
+   "end": 13.68
+  },
+  {
+   "word": "marque",
+   "start": 13.737,
+   "end": 14.639
+  },
+  {
+   "word": "quatre",
+   "start": 14.743,
+   "end": 14.812
+  },
+  {
+   "word": "virgule",
+   "start": 14.872,
+   "end": 15.132
+  },
+  {
+   "word": "cinq",
+   "start": 15.212,
+   "end": 15.412
+  },
+  {
+   "word": "étoiles",
+   "start": 15.472,
+   "end": 16.092
+  },
+  {
+   "word": "deuxième",
+   "start": 16.156,
+   "end": 16.572
+  },
+  {
+   "word": "au",
+   "start": 16.599,
+   "end": 16.652
+  },
+  {
+   "word": "classement",
+   "start": 16.686,
+   "end": 17.052
+  },
+  {
+   "word": "des",
+   "start": 17.072,
+   "end": 17.132
+  },
+  {
+   "word": "ventes",
+   "start": 17.18,
+   "end": 18.011
+  },
+  {
+   "word": "touche",
+   "start": 18.134,
+   "end": 18.254
+  },
+  {
+   "word": "le",
+   "start": 18.281,
+   "end": 18.334
+  },
+  {
+   "word": "panier",
+   "start": 18.394,
+   "end": 18.654
+  },
+  {
+   "word": "orange",
+   "start": 18.7,
+   "end": 18.974
+  },
+  {
+   "word": "pour",
+   "start": 19.006,
+   "end": 19.134
+  },
+  {
+   "word": "voir",
+   "start": 19.182,
+   "end": 19.374
+  },
+  {
+   "word": "le",
+   "start": 19.401,
+   "end": 19.454
+  },
+  {
+   "word": "prix",
+   "start": 19.486,
+   "end": 19.614
+  },
+  {
+   "word": "du",
+   "start": 19.641,
+   "end": 19.694
+  },
+  {
+   "word": "moment",
+   "start": 19.74,
+   "end": 20.014
+  }
+ ],
+ "durationSec": 20.114,
+ "model": "eleven_v3"
+}

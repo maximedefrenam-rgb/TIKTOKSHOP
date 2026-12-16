@@ -1,0 +1,296 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.488,
+   "end": 0.64
+  },
+  {
+   "word": "ton",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "word": "mec",
+   "start": 0.86,
+   "end": 1.04
+  },
+  {
+   "word": "se",
+   "start": 1.093,
+   "end": 1.199
+  },
+  {
+   "word": "rase",
+   "start": 1.2,
+   "end": 1.44
+  },
+  {
+   "word": "encore",
+   "start": 1.52,
+   "end": 2
+  },
+  {
+   "word": "avec",
+   "start": 2.048,
+   "end": 2.24
+  },
+  {
+   "word": "le",
+   "start": 2.267,
+   "end": 2.32
+  },
+  {
+   "word": "rasoir",
+   "start": 2.38,
+   "end": 2.72
+  },
+  {
+   "word": "rose",
+   "start": 2.784,
+   "end": 3.04
+  },
+  {
+   "word": "de",
+   "start": 3.093,
+   "end": 3.2
+  },
+  {
+   "word": "sa",
+   "start": 3.227,
+   "end": 3.28
+  },
+  {
+   "word": "sœur",
+   "start": 3.36,
+   "end": 4.08
+  },
+  {
+   "word": "offre-lui",
+   "start": 4.133,
+   "end": 4.56
+  },
+  {
+   "word": "ça",
+   "start": 4.64,
+   "end": 5.28
+  },
+  {
+   "word": "le",
+   "start": 5.427,
+   "end": 5.44
+  },
+  {
+   "word": "Philips",
+   "start": 5.5,
+   "end": 5.92
+  },
+  {
+   "word": "OneBlade",
+   "start": 5.98,
+   "end": 6.4
+  },
+  {
+   "word": "trois",
+   "start": 6.453,
+   "end": 6.72
+  },
+  {
+   "word": "cent",
+   "start": 6.752,
+   "end": 6.88
+  },
+  {
+   "word": "soixante",
+   "start": 6.933,
+   "end": 7.84
+  },
+  {
+   "word": "en",
+   "start": 7.893,
+   "end": 8
+  },
+  {
+   "word": "Bluetooth",
+   "start": 8.04,
+   "end": 8.4
+  },
+  {
+   "word": "avec",
+   "start": 8.448,
+   "end": 8.64
+  },
+  {
+   "word": "son",
+   "start": 8.68,
+   "end": 8.8
+  },
+  {
+   "word": "appli",
+   "start": 8.848,
+   "end": 9.2
+  },
+  {
+   "word": "protection",
+   "start": 9.917,
+   "end": 10.172
+  },
+  {
+   "word": "de",
+   "start": 10.199,
+   "end": 10.252
+  },
+  {
+   "word": "la",
+   "start": 10.279,
+   "end": 10.332
+  },
+  {
+   "word": "peau",
+   "start": 10.385,
+   "end": 10.572
+  },
+  {
+   "word": "pour",
+   "start": 10.604,
+   "end": 10.732
+  },
+  {
+   "word": "les",
+   "start": 10.752,
+   "end": 10.812
+  },
+  {
+   "word": "zones",
+   "start": 10.852,
+   "end": 11.052
+  },
+  {
+   "word": "sensibles",
+   "start": 11.1,
+   "end": 11.772
+  },
+  {
+   "word": "selon",
+   "start": 11.799,
+   "end": 11.932
+  },
+  {
+   "word": "la",
+   "start": 11.985,
+   "end": 12.092
+  },
+  {
+   "word": "marque",
+   "start": 12.138,
+   "end": 12.891
+  },
+  {
+   "word": "et",
+   "start": 12.932,
+   "end": 12.985
+  },
+  {
+   "word": "dans",
+   "start": 13.017,
+   "end": 13.145
+  },
+  {
+   "word": "la",
+   "start": 13.172,
+   "end": 13.225
+  },
+  {
+   "word": "boîte",
+   "start": 13.278,
+   "end": 13.705
+  },
+  {
+   "word": "lame",
+   "start": 13.817,
+   "end": 14.265
+  },
+  {
+   "word": "de",
+   "start": 14.292,
+   "end": 14.345
+  },
+  {
+   "word": "rechange",
+   "start": 14.425,
+   "end": 14.985
+  },
+  {
+   "word": "peigne",
+   "start": 15.065,
+   "end": 15.385
+  },
+  {
+   "word": "corps",
+   "start": 15.452,
+   "end": 15.945
+  },
+  {
+   "word": "sabot",
+   "start": 16.012,
+   "end": 16.745
+  },
+  {
+   "word": "touche",
+   "start": 17.092,
+   "end": 17.312
+  },
+  {
+   "word": "le",
+   "start": 17.365,
+   "end": 17.472
+  },
+  {
+   "word": "panier",
+   "start": 17.512,
+   "end": 17.712
+  },
+  {
+   "word": "orange",
+   "start": 17.769,
+   "end": 18.432
+  },
+  {
+   "word": "et",
+   "start": 18.485,
+   "end": 18.592
+  },
+  {
+   "word": "garde",
+   "start": 18.652,
+   "end": 18.912
+  },
+  {
+   "word": "cette",
+   "start": 18.939,
+   "end": 19.072
+  },
+  {
+   "word": "vidéo",
+   "start": 19.125,
+   "end": 19.392
+  },
+  {
+   "word": "pour",
+   "start": 19.424,
+   "end": 19.552
+  },
+  {
+   "word": "tes",
+   "start": 19.592,
+   "end": 19.712
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.76,
+   "end": 20.032
+  }
+ ],
+ "durationSec": 20.114,
+ "model": "eleven_v3"
+}

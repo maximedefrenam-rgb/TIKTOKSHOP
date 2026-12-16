@@ -1,0 +1,301 @@
+{
+ "words": [
+  {
+   "word": "POV",
+   "start": 0.378,
+   "end": 0.529
+  },
+  {
+   "word": "ton",
+   "start": 0.568,
+   "end": 0.687
+  },
+  {
+   "word": "mec",
+   "start": 0.746,
+   "end": 0.925
+  },
+  {
+   "word": "se",
+   "start": 0.977,
+   "end": 1.082
+  },
+  {
+   "word": "rase",
+   "start": 1.083,
+   "end": 1.321
+  },
+  {
+   "word": "encore",
+   "start": 1.4,
+   "end": 1.875
+  },
+  {
+   "word": "avec",
+   "start": 1.923,
+   "end": 2.113
+  },
+  {
+   "word": "le",
+   "start": 2.139,
+   "end": 2.192
+  },
+  {
+   "word": "rasoir",
+   "start": 2.251,
+   "end": 2.588
+  },
+  {
+   "word": "rose",
+   "start": 2.651,
+   "end": 2.905
+  },
+  {
+   "word": "de",
+   "start": 2.957,
+   "end": 3.063
+  },
+  {
+   "word": "sa",
+   "start": 3.09,
+   "end": 3.142
+  },
+  {
+   "word": "sœur",
+   "start": 3.222,
+   "end": 3.934
+  },
+  {
+   "word": "offre-lui",
+   "start": 3.987,
+   "end": 4.41
+  },
+  {
+   "word": "ça",
+   "start": 4.489,
+   "end": 5.123
+  },
+  {
+   "word": "le",
+   "start": 5.268,
+   "end": 5.281
+  },
+  {
+   "word": "Philips",
+   "start": 5.34,
+   "end": 5.756
+  },
+  {
+   "word": "OneBlade",
+   "start": 5.816,
+   "end": 6.231
+  },
+  {
+   "word": "trois",
+   "start": 6.284,
+   "end": 6.548
+  },
+  {
+   "word": "cent",
+   "start": 6.58,
+   "end": 6.707
+  },
+  {
+   "word": "soixante",
+   "start": 6.759,
+   "end": 7.657
+  },
+  {
+   "word": "en",
+   "start": 7.71,
+   "end": 7.816
+  },
+  {
+   "word": "Bluetooth",
+   "start": 7.855,
+   "end": 8.212
+  },
+  {
+   "word": "avec",
+   "start": 8.259,
+   "end": 8.449
+  },
+  {
+   "word": "son",
+   "start": 8.489,
+   "end": 8.608
+  },
+  {
+   "word": "appli",
+   "start": 8.655,
+   "end": 9.004
+  },
+  {
+   "word": "protection",
+   "start": 9.334,
+   "end": 9.586
+  },
+  {
+   "word": "de",
+   "start": 9.613,
+   "end": 9.665
+  },
+  {
+   "word": "la",
+   "start": 9.692,
+   "end": 9.745
+  },
+  {
+   "word": "peau",
+   "start": 9.797,
+   "end": 9.982
+  },
+  {
+   "word": "pour",
+   "start": 10.014,
+   "end": 10.141
+  },
+  {
+   "word": "les",
+   "start": 10.16,
+   "end": 10.22
+  },
+  {
+   "word": "zones",
+   "start": 10.259,
+   "end": 10.457
+  },
+  {
+   "word": "sensibles",
+   "start": 10.505,
+   "end": 11.17
+  },
+  {
+   "word": "selon",
+   "start": 11.197,
+   "end": 11.329
+  },
+  {
+   "word": "la",
+   "start": 11.381,
+   "end": 11.487
+  },
+  {
+   "word": "marque",
+   "start": 11.533,
+   "end": 12.278
+  },
+  {
+   "word": "et",
+   "start": 12.319,
+   "end": 12.371
+  },
+  {
+   "word": "dans",
+   "start": 12.403,
+   "end": 12.53
+  },
+  {
+   "word": "la",
+   "start": 12.556,
+   "end": 12.609
+  },
+  {
+   "word": "boîte",
+   "start": 12.661,
+   "end": 13.084
+  },
+  {
+   "word": "lame",
+   "start": 13.195,
+   "end": 13.639
+  },
+  {
+   "word": "de",
+   "start": 13.665,
+   "end": 13.718
+  },
+  {
+   "word": "rechange",
+   "start": 13.797,
+   "end": 14.352
+  },
+  {
+   "word": "peigne",
+   "start": 14.431,
+   "end": 14.748
+  },
+  {
+   "word": "corps",
+   "start": 14.814,
+   "end": 15.302
+  },
+  {
+   "word": "sabot",
+   "start": 15.368,
+   "end": 16.094
+  },
+  {
+   "word": "touche",
+   "start": 16.438,
+   "end": 16.655
+  },
+  {
+   "word": "le",
+   "start": 16.708,
+   "end": 16.814
+  },
+  {
+   "word": "panier",
+   "start": 16.854,
+   "end": 17.052
+  },
+  {
+   "word": "orange",
+   "start": 17.108,
+   "end": 17.764
+  },
+  {
+   "word": "et",
+   "start": 17.817,
+   "end": 17.923
+  },
+  {
+   "word": "garde",
+   "start": 17.982,
+   "end": 18.24
+  },
+  {
+   "word": "cette",
+   "start": 18.266,
+   "end": 18.398
+  },
+  {
+   "word": "vidéo",
+   "start": 18.451,
+   "end": 18.715
+  },
+  {
+   "word": "pour",
+   "start": 18.747,
+   "end": 18.873
+  },
+  {
+   "word": "tes",
+   "start": 18.913,
+   "end": 19.032
+  },
+  {
+   "word": "cadeaux",
+   "start": 19.079,
+   "end": 19.349
+  }
+ ],
+ "durationSec": 19.435,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.01,
+  "cuts": 2
+ }
+}

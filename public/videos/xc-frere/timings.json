@@ -1,0 +1,311 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.063,
+   "end": 0.073
+  },
+  {
+   "word": "cherches",
+   "start": 0.103,
+   "end": 0.367
+  },
+  {
+   "word": "encore",
+   "start": 0.409,
+   "end": 0.661
+  },
+  {
+   "word": "le",
+   "start": 0.685,
+   "end": 0.734
+  },
+  {
+   "word": "cadeau",
+   "start": 0.778,
+   "end": 0.955
+  },
+  {
+   "word": "de",
+   "start": 0.979,
+   "end": 1.028
+  },
+  {
+   "word": "Noël",
+   "start": 1.076,
+   "end": 1.248
+  },
+  {
+   "word": "de",
+   "start": 1.272,
+   "end": 1.321
+  },
+  {
+   "word": "ton",
+   "start": 1.358,
+   "end": 1.468
+  },
+  {
+   "word": "frère",
+   "start": 1.517,
+   "end": 1.688
+  },
+  {
+   "word": "qui",
+   "start": 1.725,
+   "end": 1.835
+  },
+  {
+   "word": "fait",
+   "start": 1.864,
+   "end": 1.982
+  },
+  {
+   "word": "de",
+   "start": 1.994,
+   "end": 2.018
+  },
+  {
+   "word": "la",
+   "start": 2.03,
+   "end": 2.055
+  },
+  {
+   "word": "muscu",
+   "start": 2.092,
+   "end": 2.422
+  },
+  {
+   "word": "la",
+   "start": 2.615,
+   "end": 2.624
+  },
+  {
+   "word": "Creapure",
+   "start": 2.697,
+   "end": 3.284
+  },
+  {
+   "word": "Nutrimea",
+   "start": 3.321,
+   "end": 4.165
+  },
+  {
+   "word": "cent",
+   "start": 4.194,
+   "end": 4.312
+  },
+  {
+   "word": "soixante-six",
+   "start": 4.36,
+   "end": 4.826
+  },
+  {
+   "word": "doses",
+   "start": 4.874,
+   "end": 5.119
+  },
+  {
+   "word": "dans",
+   "start": 5.148,
+   "end": 5.266
+  },
+  {
+   "word": "un",
+   "start": 5.291,
+   "end": 5.339
+  },
+  {
+   "word": "seul",
+   "start": 5.369,
+   "end": 5.486
+  },
+  {
+   "word": "sachet",
+   "start": 5.545,
+   "end": 6.293
+  },
+  {
+   "word": "trois",
+   "start": 6.457,
+   "end": 6.518
+  },
+  {
+   "word": "grammes",
+   "start": 6.555,
+   "end": 6.812
+  },
+  {
+   "word": "de",
+   "start": 6.837,
+   "end": 6.885
+  },
+  {
+   "word": "créatine",
+   "start": 6.94,
+   "end": 7.326
+  },
+  {
+   "word": "par",
+   "start": 7.381,
+   "end": 7.546
+  },
+  {
+   "word": "jour",
+   "start": 7.604,
+   "end": 7.839
+  },
+  {
+   "word": "augmentent",
+   "start": 7.922,
+   "end": 8.573
+  },
+  {
+   "word": "la",
+   "start": 8.598,
+   "end": 8.647
+  },
+  {
+   "word": "performance",
+   "start": 8.69,
+   "end": 9.16
+  },
+  {
+   "word": "physique",
+   "start": 9.201,
+   "end": 9.527
+  },
+  {
+   "word": "lors",
+   "start": 9.557,
+   "end": 9.674
+  },
+  {
+   "word": "d'exercices",
+   "start": 9.729,
+   "end": 10.188
+  },
+  {
+   "word": "courts",
+   "start": 10.24,
+   "end": 10.848
+  },
+  {
+   "word": "intenses",
+   "start": 10.904,
+   "end": 11.509
+  },
+  {
+   "word": "et",
+   "start": 11.537,
+   "end": 11.592
+  },
+  {
+   "word": "répétés",
+   "start": 11.641,
+   "end": 12.546
+  },
+  {
+   "word": "vegan",
+   "start": 12.915,
+   "end": 13.065
+  },
+  {
+   "word": "sans",
+   "start": 13.153,
+   "end": 13.505
+  },
+  {
+   "word": "gluten",
+   "start": 13.568,
+   "end": 14.239
+  },
+  {
+   "word": "sans",
+   "start": 14.268,
+   "end": 14.386
+  },
+  {
+   "word": "lactose",
+   "start": 14.445,
+   "end": 15.193
+  },
+  {
+   "word": "prix",
+   "start": 15.384,
+   "end": 15.413
+  },
+  {
+   "word": "barré",
+   "start": 15.487,
+   "end": 16.221
+  },
+  {
+   "word": "livraison",
+   "start": 16.276,
+   "end": 16.734
+  },
+  {
+   "word": "gratuite",
+   "start": 16.791,
+   "end": 17.615
+  },
+  {
+   "word": "touche",
+   "start": 17.748,
+   "end": 17.835
+  },
+  {
+   "word": "le",
+   "start": 17.884,
+   "end": 17.982
+  },
+  {
+   "word": "panier",
+   "start": 18.019,
+   "end": 18.202
+  },
+  {
+   "word": "orange",
+   "start": 18.255,
+   "end": 18.569
+  },
+  {
+   "word": "pour",
+   "start": 18.599,
+   "end": 18.716
+  },
+  {
+   "word": "voir",
+   "start": 18.745,
+   "end": 18.863
+  },
+  {
+   "word": "le",
+   "start": 18.888,
+   "end": 18.936
+  },
+  {
+   "word": "prix",
+   "start": 18.966,
+   "end": 19.083
+  },
+  {
+   "word": "du",
+   "start": 19.132,
+   "end": 19.23
+  },
+  {
+   "word": "moment",
+   "start": 19.261,
+   "end": 19.45
+  }
+ ],
+ "durationSec": 19.566,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.09,
+  "cuts": 2
+ }
+}

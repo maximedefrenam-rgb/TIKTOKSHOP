@@ -1,0 +1,356 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.066,
+   "end": 0.075
+  },
+  {
+   "word": "sais",
+   "start": 0.12,
+   "end": 0.299
+  },
+  {
+   "word": "jamais",
+   "start": 0.342,
+   "end": 0.598
+  },
+  {
+   "word": "quel",
+   "start": 0.643,
+   "end": 0.822
+  },
+  {
+   "word": "style",
+   "start": 0.86,
+   "end": 1.047
+  },
+  {
+   "word": "de",
+   "start": 1.096,
+   "end": 1.196
+  },
+  {
+   "word": "barbe",
+   "start": 1.215,
+   "end": 1.421
+  },
+  {
+   "word": "te",
+   "start": 1.47,
+   "end": 1.57
+  },
+  {
+   "word": "va",
+   "start": 1.62,
+   "end": 1.944
+  },
+  {
+   "word": "alors",
+   "start": 1.981,
+   "end": 2.168
+  },
+  {
+   "word": "tu",
+   "start": 2.218,
+   "end": 2.318
+  },
+  {
+   "word": "gardes",
+   "start": 2.348,
+   "end": 2.542
+  },
+  {
+   "word": "la",
+   "start": 2.567,
+   "end": 2.617
+  },
+  {
+   "word": "même",
+   "start": 2.647,
+   "end": 2.766
+  },
+  {
+   "word": "depuis",
+   "start": 2.809,
+   "end": 3.065
+  },
+  {
+   "word": "trois",
+   "start": 3.103,
+   "end": 3.29
+  },
+  {
+   "word": "ans",
+   "start": 3.327,
+   "end": 3.439
+  },
+  {
+   "word": "prends",
+   "start": 3.629,
+   "end": 3.828
+  },
+  {
+   "word": "ça",
+   "start": 3.877,
+   "end": 4.052
+  },
+  {
+   "word": "le",
+   "start": 4.127,
+   "end": 4.227
+  },
+  {
+   "word": "OneBlade",
+   "start": 4.302,
+   "end": 4.825
+  },
+  {
+   "word": "trois",
+   "start": 4.863,
+   "end": 5.05
+  },
+  {
+   "word": "cent",
+   "start": 5.065,
+   "end": 5.124
+  },
+  {
+   "word": "soixante",
+   "start": 5.199,
+   "end": 5.573
+  },
+  {
+   "word": "de",
+   "start": 5.622,
+   "end": 5.722
+  },
+  {
+   "word": "Philips",
+   "start": 5.797,
+   "end": 6.582
+  },
+  {
+   "word": "avec",
+   "start": 6.635,
+   "end": 6.844
+  },
+  {
+   "word": "son",
+   "start": 6.881,
+   "end": 6.993
+  },
+  {
+   "word": "appli",
+   "start": 7.038,
+   "end": 7.367
+  },
+  {
+   "word": "Style",
+   "start": 7.679,
+   "end": 7.741
+  },
+  {
+   "word": "Mirror",
+   "start": 7.794,
+   "end": 8.489
+  },
+  {
+   "word": "tu",
+   "start": 8.538,
+   "end": 8.638
+  },
+  {
+   "word": "prévisualises",
+   "start": 8.694,
+   "end": 9.311
+  },
+  {
+   "word": "différents",
+   "start": 9.352,
+   "end": 9.76
+  },
+  {
+   "word": "styles",
+   "start": 9.792,
+   "end": 9.984
+  },
+  {
+   "word": "de",
+   "start": 10.034,
+   "end": 10.134
+  },
+  {
+   "word": "barbe",
+   "start": 10.171,
+   "end": 10.358
+  },
+  {
+   "word": "en",
+   "start": 10.383,
+   "end": 10.433
+  },
+  {
+   "word": "temps",
+   "start": 10.47,
+   "end": 10.657
+  },
+  {
+   "word": "réel",
+   "start": 10.707,
+   "end": 11.255
+  },
+  {
+   "word": "selon",
+   "start": 11.293,
+   "end": 11.479
+  },
+  {
+   "word": "la",
+   "start": 11.529,
+   "end": 11.629
+  },
+  {
+   "word": "marque",
+   "start": 11.682,
+   "end": 12.451
+  },
+  {
+   "word": "et",
+   "start": 12.516,
+   "end": 12.526
+  },
+  {
+   "word": "un",
+   "start": 12.551,
+   "end": 12.601
+  },
+  {
+   "word": "sabot",
+   "start": 12.676,
+   "end": 13.05
+  },
+  {
+   "word": "réglable",
+   "start": 13.099,
+   "end": 13.498
+  },
+  {
+   "word": "pour",
+   "start": 13.528,
+   "end": 13.648
+  },
+  {
+   "word": "la",
+   "start": 13.673,
+   "end": 13.722
+  },
+  {
+   "word": "longueur",
+   "start": 13.767,
+   "end": 14.47
+  },
+  {
+   "word": "quatre",
+   "start": 14.597,
+   "end": 14.629
+  },
+  {
+   "word": "virgule",
+   "start": 14.685,
+   "end": 14.928
+  },
+  {
+   "word": "cinq",
+   "start": 15.003,
+   "end": 15.19
+  },
+  {
+   "word": "étoiles",
+   "start": 15.246,
+   "end": 15.825
+  },
+  {
+   "word": "deuxième",
+   "start": 15.87,
+   "end": 16.199
+  },
+  {
+   "word": "au",
+   "start": 16.224,
+   "end": 16.274
+  },
+  {
+   "word": "classement",
+   "start": 16.306,
+   "end": 16.648
+  },
+  {
+   "word": "des",
+   "start": 16.666,
+   "end": 16.722
+  },
+  {
+   "word": "ventes",
+   "start": 16.767,
+   "end": 17.395
+  },
+  {
+   "word": "touche",
+   "start": 17.526,
+   "end": 17.694
+  },
+  {
+   "word": "le",
+   "start": 17.72,
+   "end": 17.769
+  },
+  {
+   "word": "panier",
+   "start": 17.807,
+   "end": 18.068
+  },
+  {
+   "word": "orange",
+   "start": 18.111,
+   "end": 18.367
+  },
+  {
+   "word": "pour",
+   "start": 18.397,
+   "end": 18.517
+  },
+  {
+   "word": "voir",
+   "start": 18.547,
+   "end": 18.666
+  },
+  {
+   "word": "le",
+   "start": 18.692,
+   "end": 18.741
+  },
+  {
+   "word": "prix",
+   "start": 18.786,
+   "end": 18.965
+  },
+  {
+   "word": "du",
+   "start": 18.991,
+   "end": 19.04
+  },
+  {
+   "word": "moment",
+   "start": 19.083,
+   "end": 19.339
+  }
+ ],
+ "durationSec": 19.487,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.07,
+  "cuts": 2
+ }
+}

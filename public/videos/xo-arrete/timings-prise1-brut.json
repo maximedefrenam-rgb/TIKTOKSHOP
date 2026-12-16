@@ -1,0 +1,311 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.213,
+   "end": 0.24
+  },
+  {
+   "word": "cherches",
+   "start": 0.272,
+   "end": 0.48
+  },
+  {
+   "word": "encore",
+   "start": 0.526,
+   "end": 0.8
+  },
+  {
+   "word": "le",
+   "start": 0.827,
+   "end": 0.88
+  },
+  {
+   "word": "cadeau",
+   "start": 0.928,
+   "end": 1.121
+  },
+  {
+   "word": "de",
+   "start": 1.147,
+   "end": 1.2
+  },
+  {
+   "word": "Noël",
+   "start": 1.253,
+   "end": 1.52
+  },
+  {
+   "word": "de",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "word": "ton",
+   "start": 1.64,
+   "end": 1.76
+  },
+  {
+   "word": "mec",
+   "start": 1.82,
+   "end": 2
+  },
+  {
+   "word": "Arrête",
+   "start": 2.54,
+   "end": 2.8
+  },
+  {
+   "word": "de",
+   "start": 2.853,
+   "end": 2.96
+  },
+  {
+   "word": "chercher",
+   "start": 2.992,
+   "end": 3.84
+  },
+  {
+   "word": "le",
+   "start": 3.987,
+   "end": 4
+  },
+  {
+   "word": "Philips",
+   "start": 4.07,
+   "end": 4.56
+  },
+  {
+   "word": "OneBlade",
+   "start": 4.64,
+   "end": 5.2
+  },
+  {
+   "word": "trois",
+   "start": 5.24,
+   "end": 5.44
+  },
+  {
+   "word": "cent",
+   "start": 5.472,
+   "end": 5.6
+  },
+  {
+   "word": "soixante",
+   "start": 5.653,
+   "end": 6.44
+  },
+  {
+   "word": "lame",
+   "start": 6.496,
+   "end": 6.72
+  },
+  {
+   "word": "de",
+   "start": 6.773,
+   "end": 6.88
+  },
+  {
+   "word": "rechange",
+   "start": 6.96,
+   "end": 7.521
+  },
+  {
+   "word": "peigne",
+   "start": 7.653,
+   "end": 8.08
+  },
+  {
+   "word": "corps",
+   "start": 8.147,
+   "end": 8.72
+  },
+  {
+   "word": "sabot",
+   "start": 8.773,
+   "end": 9.04
+  },
+  {
+   "word": "réglable",
+   "start": 9.093,
+   "end": 9.839
+  },
+  {
+   "word": "protection",
+   "start": 10.236,
+   "end": 10.323
+  },
+  {
+   "word": "de",
+   "start": 10.376,
+   "end": 10.483
+  },
+  {
+   "word": "la",
+   "start": 10.51,
+   "end": 10.563
+  },
+  {
+   "word": "peau",
+   "start": 10.616,
+   "end": 10.803
+  },
+  {
+   "word": "pour",
+   "start": 10.835,
+   "end": 10.963
+  },
+  {
+   "word": "les",
+   "start": 11.003,
+   "end": 11.123
+  },
+  {
+   "word": "zones",
+   "start": 11.163,
+   "end": 11.363
+  },
+  {
+   "word": "sensibles",
+   "start": 11.427,
+   "end": 11.923
+  },
+  {
+   "word": "selon",
+   "start": 12.003,
+   "end": 12.403
+  },
+  {
+   "word": "la",
+   "start": 12.43,
+   "end": 12.483
+  },
+  {
+   "word": "marque",
+   "start": 12.529,
+   "end": 13.203
+  },
+  {
+   "word": "quatre",
+   "start": 13.504,
+   "end": 13.607
+  },
+  {
+   "word": "virgule",
+   "start": 13.667,
+   "end": 13.927
+  },
+  {
+   "word": "cinq",
+   "start": 14.047,
+   "end": 14.287
+  },
+  {
+   "word": "étoiles",
+   "start": 14.347,
+   "end": 15.047
+  },
+  {
+   "word": "vingt-deux",
+   "start": 15.127,
+   "end": 15.607
+  },
+  {
+   "word": "mille",
+   "start": 15.647,
+   "end": 15.767
+  },
+  {
+   "word": "sept",
+   "start": 15.831,
+   "end": 16.087
+  },
+  {
+   "word": "cents",
+   "start": 16.127,
+   "end": 16.327
+  },
+  {
+   "word": "vendus",
+   "start": 16.375,
+   "end": 16.727
+  },
+  {
+   "word": "n'attends",
+   "start": 16.957,
+   "end": 17.287
+  },
+  {
+   "word": "pas",
+   "start": 17.327,
+   "end": 17.447
+  },
+  {
+   "word": "la",
+   "start": 17.474,
+   "end": 17.527
+  },
+  {
+   "word": "dernière",
+   "start": 17.563,
+   "end": 17.847
+  },
+  {
+   "word": "minute",
+   "start": 17.904,
+   "end": 18.567
+  },
+  {
+   "word": "touche",
+   "start": 18.607,
+   "end": 18.807
+  },
+  {
+   "word": "le",
+   "start": 18.834,
+   "end": 18.887
+  },
+  {
+   "word": "panier",
+   "start": 18.947,
+   "end": 19.207
+  },
+  {
+   "word": "orange",
+   "start": 19.276,
+   "end": 19.687
+  },
+  {
+   "word": "pour",
+   "start": 19.735,
+   "end": 19.927
+  },
+  {
+   "word": "voir",
+   "start": 19.975,
+   "end": 20.167
+  },
+  {
+   "word": "le",
+   "start": 20.194,
+   "end": 20.247
+  },
+  {
+   "word": "prix",
+   "start": 20.295,
+   "end": 20.487
+  },
+  {
+   "word": "du",
+   "start": 20.514,
+   "end": 20.567
+  },
+  {
+   "word": "moment",
+   "start": 20.601,
+   "end": 20.807
+  }
+ ],
+ "durationSec": 21.316,
+ "model": "eleven_v3"
+}

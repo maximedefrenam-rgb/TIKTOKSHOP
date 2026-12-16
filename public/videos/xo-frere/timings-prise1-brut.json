@@ -1,0 +1,336 @@
+{
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.139,
+   "end": 0.16
+  },
+  {
+   "word": "sais",
+   "start": 0.208,
+   "end": 0.4
+  },
+  {
+   "word": "pas",
+   "start": 0.42,
+   "end": 0.48
+  },
+  {
+   "word": "quoi",
+   "start": 0.528,
+   "end": 0.72
+  },
+  {
+   "word": "offrir",
+   "start": 0.74,
+   "end": 1.04
+  },
+  {
+   "word": "à",
+   "start": 1.1,
+   "end": 1.16
+  },
+  {
+   "word": "ton",
+   "start": 1.19,
+   "end": 1.28
+  },
+  {
+   "word": "frère",
+   "start": 1.307,
+   "end": 1.52
+  },
+  {
+   "word": "pour",
+   "start": 1.552,
+   "end": 1.68
+  },
+  {
+   "word": "Noël",
+   "start": 1.733,
+   "end": 2
+  },
+  {
+   "word": "Moi",
+   "start": 2.32,
+   "end": 2.88
+  },
+  {
+   "word": "je",
+   "start": 2.933,
+   "end": 3.04
+  },
+  {
+   "word": "sais",
+   "start": 3.072,
+   "end": 3.28
+  },
+  {
+   "word": "le",
+   "start": 4.24,
+   "end": 4.304
+  },
+  {
+   "word": "Philips",
+   "start": 4.316,
+   "end": 4.4
+  },
+  {
+   "word": "OneBlade",
+   "start": 4.46,
+   "end": 4.88
+  },
+  {
+   "word": "trois",
+   "start": 4.92,
+   "end": 5.12
+  },
+  {
+   "word": "cent",
+   "start": 5.152,
+   "end": 5.28
+  },
+  {
+   "word": "soixante",
+   "start": 5.333,
+   "end": 6.16
+  },
+  {
+   "word": "visage",
+   "start": 6.22,
+   "end": 6.56
+  },
+  {
+   "word": "et",
+   "start": 6.587,
+   "end": 6.64
+  },
+  {
+   "word": "corps",
+   "start": 6.693,
+   "end": 7.04
+  },
+  {
+   "word": "lame",
+   "start": 7.546,
+   "end": 7.61
+  },
+  {
+   "word": "de",
+   "start": 7.663,
+   "end": 7.77
+  },
+  {
+   "word": "rechange",
+   "start": 7.823,
+   "end": 8.57
+  },
+  {
+   "word": "peigne",
+   "start": 8.623,
+   "end": 8.89
+  },
+  {
+   "word": "corps",
+   "start": 8.957,
+   "end": 9.53
+  },
+  {
+   "word": "sabot",
+   "start": 9.583,
+   "end": 9.85
+  },
+  {
+   "word": "réglable",
+   "start": 9.903,
+   "end": 10.65
+  },
+  {
+   "word": "tout",
+   "start": 10.698,
+   "end": 10.89
+  },
+  {
+   "word": "est",
+   "start": 10.93,
+   "end": 11.05
+  },
+  {
+   "word": "dans",
+   "start": 11.066,
+   "end": 11.13
+  },
+  {
+   "word": "la",
+   "start": 11.157,
+   "end": 11.21
+  },
+  {
+   "word": "boîte",
+   "start": 11.263,
+   "end": 12.01
+  },
+  {
+   "word": "et",
+   "start": 12.161,
+   "end": 12.17
+  },
+  {
+   "word": "même",
+   "start": 12.234,
+   "end": 12.49
+  },
+  {
+   "word": "un",
+   "start": 12.517,
+   "end": 12.57
+  },
+  {
+   "word": "étui",
+   "start": 12.65,
+   "end": 13.05
+  },
+  {
+   "word": "pour",
+   "start": 13.13,
+   "end": 13.45
+  },
+  {
+   "word": "le",
+   "start": 13.477,
+   "end": 13.53
+  },
+  {
+   "word": "ranger",
+   "start": 13.576,
+   "end": 13.85
+  },
+  {
+   "word": "dans",
+   "start": 13.866,
+   "end": 13.93
+  },
+  {
+   "word": "son",
+   "start": 13.97,
+   "end": 14.09
+  },
+  {
+   "word": "sac",
+   "start": 14.13,
+   "end": 14.25
+  },
+  {
+   "word": "de",
+   "start": 14.277,
+   "end": 14.33
+  },
+  {
+   "word": "sport",
+   "start": 14.397,
+   "end": 15.45
+  },
+  {
+   "word": "quatre",
+   "start": 15.558,
+   "end": 15.695
+  },
+  {
+   "word": "virgule",
+   "start": 15.755,
+   "end": 16.015
+  },
+  {
+   "word": "cinq",
+   "start": 16.095,
+   "end": 16.255
+  },
+  {
+   "word": "étoiles",
+   "start": 16.335,
+   "end": 17.135
+  },
+  {
+   "word": "plus",
+   "start": 17.151,
+   "end": 17.215
+  },
+  {
+   "word": "de",
+   "start": 17.322,
+   "end": 17.535
+  },
+  {
+   "word": "vingt-deux",
+   "start": 17.575,
+   "end": 17.975
+  },
+  {
+   "word": "mille",
+   "start": 17.995,
+   "end": 18.095
+  },
+  {
+   "word": "vendus",
+   "start": 18.159,
+   "end": 19.055
+  },
+  {
+   "word": "touche",
+   "start": 19.191,
+   "end": 19.381
+  },
+  {
+   "word": "le",
+   "start": 19.408,
+   "end": 19.461
+  },
+  {
+   "word": "panier",
+   "start": 19.501,
+   "end": 19.781
+  },
+  {
+   "word": "orange",
+   "start": 19.838,
+   "end": 20.501
+  },
+  {
+   "word": "et",
+   "start": 20.554,
+   "end": 20.661
+  },
+  {
+   "word": "garde",
+   "start": 20.721,
+   "end": 20.981
+  },
+  {
+   "word": "cette",
+   "start": 21.008,
+   "end": 21.141
+  },
+  {
+   "word": "vidéo",
+   "start": 21.194,
+   "end": 21.461
+  },
+  {
+   "word": "pour",
+   "start": 21.509,
+   "end": 21.701
+  },
+  {
+   "word": "tes",
+   "start": 21.741,
+   "end": 21.861
+  },
+  {
+   "word": "cadeaux",
+   "start": 21.893,
+   "end": 22.101
+  }
+ ],
+ "durationSec": 22.439,
+ "model": "eleven_v3"
+}

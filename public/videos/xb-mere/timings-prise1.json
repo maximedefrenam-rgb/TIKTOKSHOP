@@ -1,0 +1,326 @@
+{
+ "words": [
+  {
+   "word": "Un",
+   "start": 0.058,
+   "end": 0.067
+  },
+  {
+   "word": "cadeau",
+   "start": 0.121,
+   "end": 0.403
+  },
+  {
+   "word": "pour",
+   "start": 0.43,
+   "end": 0.538
+  },
+  {
+   "word": "ta",
+   "start": 0.605,
+   "end": 0.739
+  },
+  {
+   "word": "mère",
+   "start": 0.773,
+   "end": 1.277
+  },
+  {
+   "word": "qui",
+   "start": 1.294,
+   "end": 1.345
+  },
+  {
+   "word": "lui",
+   "start": 1.395,
+   "end": 1.546
+  },
+  {
+   "word": "sert",
+   "start": 1.6,
+   "end": 1.815
+  },
+  {
+   "word": "tous",
+   "start": 1.829,
+   "end": 1.882
+  },
+  {
+   "word": "les",
+   "start": 1.916,
+   "end": 2.017
+  },
+  {
+   "word": "jours",
+   "start": 2.073,
+   "end": 2.353
+  },
+  {
+   "word": "pendant",
+   "start": 2.387,
+   "end": 2.622
+  },
+  {
+   "word": "quatre",
+   "start": 2.65,
+   "end": 2.824
+  },
+  {
+   "word": "mois",
+   "start": 2.877,
+   "end": 3.092
+  },
+  {
+   "word": "la",
+   "start": 3.312,
+   "end": 3.32
+  },
+  {
+   "word": "biotine",
+   "start": 3.431,
+   "end": 4.059
+  },
+  {
+   "word": "Aldous",
+   "start": 4.126,
+   "end": 4.933
+  },
+  {
+   "word": "goût",
+   "start": 4.978,
+   "end": 5.135
+  },
+  {
+   "word": "cerise",
+   "start": 5.202,
+   "end": 5.941
+  },
+  {
+   "word": "vegan",
+   "start": 6.02,
+   "end": 6.479
+  },
+  {
+   "word": "sans",
+   "start": 6.56,
+   "end": 6.883
+  },
+  {
+   "word": "gluten",
+   "start": 6.95,
+   "end": 7.42
+  },
+  {
+   "word": "le",
+   "start": 7.576,
+   "end": 7.591
+  },
+  {
+   "word": "zinc",
+   "start": 7.659,
+   "end": 7.928
+  },
+  {
+   "word": "contribue",
+   "start": 7.978,
+   "end": 8.398
+  },
+  {
+   "word": "au",
+   "start": 8.421,
+   "end": 8.465
+  },
+  {
+   "word": "maintien",
+   "start": 8.499,
+   "end": 8.801
+  },
+  {
+   "word": "de",
+   "start": 8.824,
+   "end": 8.869
+  },
+  {
+   "word": "cheveux",
+   "start": 8.936,
+   "end": 9.541
+  },
+  {
+   "word": "d'ongles",
+   "start": 9.575,
+   "end": 9.944
+  },
+  {
+   "word": "et",
+   "start": 9.967,
+   "end": 10.012
+  },
+  {
+   "word": "d'une",
+   "start": 10.045,
+   "end": 10.146
+  },
+  {
+   "word": "peau",
+   "start": 10.191,
+   "end": 10.348
+  },
+  {
+   "word": "normaux",
+   "start": 10.388,
+   "end": 11.222
+  },
+  {
+   "word": "et",
+   "start": 11.28,
+   "end": 11.289
+  },
+  {
+   "word": "ça",
+   "start": 11.356,
+   "end": 11.491
+  },
+  {
+   "word": "fait",
+   "start": 11.544,
+   "end": 11.759
+  },
+  {
+   "word": "dix-huit",
+   "start": 11.827,
+   "end": 12.264
+  },
+  {
+   "word": "centimes",
+   "start": 12.297,
+   "end": 12.566
+  },
+  {
+   "word": "par",
+   "start": 12.6,
+   "end": 12.701
+  },
+  {
+   "word": "jour",
+   "start": 12.768,
+   "end": 13.575
+  },
+  {
+   "word": "retours",
+   "start": 13.751,
+   "end": 13.911
+  },
+  {
+   "word": "prolongés",
+   "start": 13.953,
+   "end": 14.381
+  },
+  {
+   "word": "jusqu'au",
+   "start": 14.415,
+   "end": 14.65
+  },
+  {
+   "word": "trente",
+   "start": 14.701,
+   "end": 14.986
+  },
+  {
+   "word": "et",
+   "start": 15.009,
+   "end": 15.054
+  },
+  {
+   "word": "un",
+   "start": 15.121,
+   "end": 15.255
+  },
+  {
+   "word": "janvier",
+   "start": 15.28,
+   "end": 15.995
+  },
+  {
+   "word": "n'attends",
+   "start": 16.109,
+   "end": 16.331
+  },
+  {
+   "word": "pas",
+   "start": 16.348,
+   "end": 16.398
+  },
+  {
+   "word": "la",
+   "start": 16.443,
+   "end": 16.533
+  },
+  {
+   "word": "dernière",
+   "start": 16.555,
+   "end": 16.734
+  },
+  {
+   "word": "minute",
+   "start": 16.792,
+   "end": 17.474
+  },
+  {
+   "word": "touche",
+   "start": 17.507,
+   "end": 17.743
+  },
+  {
+   "word": "le",
+   "start": 17.765,
+   "end": 17.81
+  },
+  {
+   "word": "panier",
+   "start": 17.86,
+   "end": 18.079
+  },
+  {
+   "word": "orange",
+   "start": 18.127,
+   "end": 18.415
+  },
+  {
+   "word": "pour",
+   "start": 18.442,
+   "end": 18.549
+  },
+  {
+   "word": "voir",
+   "start": 18.603,
+   "end": 18.818
+  },
+  {
+   "word": "le",
+   "start": 18.841,
+   "end": 18.886
+  },
+  {
+   "word": "prix",
+   "start": 18.926,
+   "end": 19.087
+  },
+  {
+   "word": "du",
+   "start": 19.11,
+   "end": 19.154
+  },
+  {
+   "word": "moment",
+   "start": 19.193,
+   "end": 19.423
+  }
+ ],
+ "durationSec": 19.54,
+ "model": "eleven_v3",
+ "tightened": {
+  "maxGap": 0.1,
+  "tempo": 1.19,
+  "cuts": 2
+ }
+}
